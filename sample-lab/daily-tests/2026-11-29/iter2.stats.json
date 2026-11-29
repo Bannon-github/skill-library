@@ -1,0 +1,105 @@
+{
+ "values": {
+  "M1": -17.0,
+  "M2": 0.9428,
+  "M3": 0.7383,
+  "M4": 0.3891,
+  "M5": -25.7006,
+  "M6": -6.1215,
+  "M7": 7.4962,
+  "M8": 0.8349,
+  "M9": -16.0446,
+  "M12": -47.849,
+  "M10": 0.8498,
+  "M11": 0.2384,
+  "M13": 0.0035,
+  "M14": 0.0
+ },
+ "subs": {
+  "M1": 1.0,
+  "M2": 1.0,
+  "M3": 1.0,
+  "M4": 1.0,
+  "M5": 1.0,
+  "M6": 1.0,
+  "M7": 1.0,
+  "M8": 1.0,
+  "M9": 1.0,
+  "M12": 1.0,
+  "M10": 1.0,
+  "M11": 1.0,
+  "M13": 0.965,
+  "M14": 1.0
+ },
+ "gates": {
+  "G7_finite": true,
+  "G1_true_peak": true,
+  "G2_no_clip": true,
+  "G3_dc": true,
+  "G5_tail_or_loopclick": true,
+  "G6_start": true
+ },
+ "extra": {
+  "true_peak_dbtp": -3.4454,
+  "clipped": 0,
+  "dc": 0.0,
+  "tail_rms_db": -240.0,
+  "start_first_samples": 0.0
+ },
+ "score": 99.83,
+ "pass": true,
+ "events": 144,
+ "lengthSec": 88.33,
+ "lufs": -17.0,
+ "drumsInSec": 10.67,
+ "checks": {
+  "side_below_120Hz_db": -32.0,
+  "hf_spikes_over_8x": 1560,
+  "section_lufs": [
+   -17.9,
+   -17.4,
+   -16.8,
+   -16.5,
+   -17.5
+  ],
+  "section_centroid_hz": [
+   741,
+   605,
+   667,
+   291,
+   695
+  ],
+  "centroid_span_oct": 1.35,
+  "info": {
+   "pad_lp_hz": [
+    4200,
+    8960
+   ],
+   "width_tests": {
+    "haas8ms_corr": 0.275,
+    "haas8ms_mono": {
+     "worst_third_oct_db": -6.6,
+     "deepest_fine_notch_db": -13.2
+    },
+    "phaser_corr": 0.884,
+    "phaser_mono": {
+     "worst_third_oct_db": -7.5,
+     "deepest_fine_notch_db": -14.4
+    }
+   },
+   "pad_side_gain": 2.66,
+   "pad_corr_after_ms": 0.362,
+   "notes": {
+    "ost": 66
+   },
+   "upperMidSide_used": 1.31,
+   "band_corr": {
+    "<110": 1.0,
+    "110-1600": 0.537,
+    "1600-7000": 0.066,
+    ">7000": 0.448,
+    "full": 0.738
+   }
+  }
+ }
+}
