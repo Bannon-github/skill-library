@@ -149,3 +149,19 @@ Source: [How To Sound Design Complex Risers (using Vital)](https://www.youtube.c
 - Main riser: LFO1 envelope (~2 bars) to global pitch and to the level of all oscillators (bias one osc louder). Spread osc pitches (e.g. +2 oct / dominant mid / −1 oct). LFO1 also to distortion drive, to a high-shelf or filter cutoff, and to reverb mix starting near 100% wet then decreasing while size grows.
 - Duplicate the main riser and pitch the copy higher (or down an octave for a variant); trim noise. Add an atmosphere patch: heavily detuned oscillators, lots of reverb, mild LFO1→global pitch rise, optional noise and higher-octave detuned layers.
 - Group the stack. Automate high-passes so early bars favour the downer + high stutter (other layers darker), then open them; high-pass the downer later so it does not dominate the end. Bus EQ (cut mud), light compression and a limiter; balance levels.
+
+### Hybrid cinematic explosion/impact: sine + white noise distorted together as the source, one-shot level envelope played very low, reverb placed BEFORE the main distortion so the distorted reverb becomes the body, a pitched-down duplicate for the tail, an optional OTT-compressed organic debris layer, and a mono transient on top of the stereo tail
+Source: [How To Sound Design Explosions (using Vital)](https://www.youtube.com/watch?v=B_Vc694xk0E) · was `hybrid-explosion-impact-sine-plus-noise-distorted-reverb-before-distortion-pitch-down-tail-layer-mono-transient`
+- Osc 1 = sine, noise osc = white noise; mix both and distort them together heavily.
+- Low-pass to cut some highs; compress to even out; EQ boost lows (and push highs slightly).
+- Make it stereo with a delay: feedback 0, mix 100%, stereo mode, both sides equal then delay one side a few ms more (Haas, ~10-20 ms ours).
+- Route a one-shot envelope (fast attack, falling decay; envelope mode, not looping) to the sine and noise levels.
+- Play the note very low in pitch (around the track root 1-2 octaves down, ours).
+- Last device in the synth: reverb ~50% mix, time and size raised; it must come before the distortion stage.
+- After the synth: EQ boost the lows more; transient shaper to add attack.
+- Heavy distortion on the whole signal (this distorts the reverb and creates the explosion body).
+- EQ: cut highs and lower everything but the very lows; then compressor pushed into a soft clipper.
+- Bounce. Duplicate, pitch the copy down (fixed, e.g. -12 st ours), lower both, fade the tail; process both together, optionally with another reverb.
+- Optional: add small organic debris recordings, cut their lows, multiband-compress (OTT) to pull out detail; group and balance under the synth layers.
+- Bounce the whole impact; layer a MONO transient (kick or snare sample, or a short synthesized white-noise hit) at the start so the attack punches through the stereo tail.
+- Variant: cut most of the tail for a short aggressive layer to stack under other sounds.

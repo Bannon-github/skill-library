@@ -261,3 +261,19 @@ Source: [How to Write Your First Piece of Cinematic Music](https://www.youtube.c
 - B: write 8-16 bars that keep at least one A element (e.g. the chord progression, varied) and change the rest: lower dynamics, drop the percussion and ostinato, put a new lyrical melody on violins with low strings holding the chords.
 - A2 climax: copy the A material again; play the melody in octaves, make percussion fuller (toms, bass drum, snare entering in the second half), add metals (tam-tam/cymbal) as punctuation, and write a horn countermelody in the melody's long held notes.
 - Mix: balance faders, high-pass low rumble on everything but the true bass parts, carve the bass to make room for cello/trombone, light compression, limiter on the master.
+
+### Outline-first ambient arrangement: map section start bars and per-track bar ranges with a one-line role note before producing, generate full-length chord/bass/pad MIDI then mute away what the outline doesn't use (subtraction method), two arpeggiated sequences that take turns, and an SFX layer only in the breakdown
+Source: [From Blank Project to Full Ambient Track in Bitwig](https://www.youtube.com/watch?v=3KHYguJIz48) · was `ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx`
+- Set key, tempo, time signature and total length (source: G minor, 75 BPM, 88 bars) in the DAW and outline.
+- List sections by start bar and name (intro, build, main, breakdown, return, outro, etc.); drag boundaries to resize.
+- Add one row per track with name, colour, bar range and a one-line description of what it will contain (2 pads, deep drone, 2 sequences, kick, top loop, SFX).
+- Make sequence 1 and sequence 2 take turns: one hands over to the other across sections.
+- Export the outline as section markers + empty named tracks (multi-track MIDI for any DAW).
+- Generate (or write) chords, pad and bass/drone MIDI across the whole timeline; drag into the matching tracks.
+- Subtraction method: mute or delete the bars each track doesn't play according to the outline.
+- Copy each section's chords onto the sequence tracks; place an arpeggiator before the synth; settle on 1/8 notes, choose pattern, length, octave range and note length.
+- On the pluck: multiband compression for clarity, ping-pong delay at dotted 1/8 so echoes bounce L/R.
+- Kick: short-decay synthesized kick + compressor for punch; simple 2-bar repeating clip and one variation, placed per the outline.
+- Top loops: set stretch mode, enter the loop's original tempo (e.g. 70) so it follows the song tempo (75), then fix the loop length; add variations for different sections.
+- Add compressor, filter and a utility/pan device on the top loops; record smooth filter cutoff/resonance and pan automation, then copy it to other sections.
+- SFX track: key/scale filter set to the song key before the synth; play a few sparse notes only in the breakdown.

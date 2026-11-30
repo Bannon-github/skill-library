@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-11-27T16:30:51.313425+00:00",
-  "entry_count": 308,
+  "updated_at": "2026-11-30T16:22:12.265490+00:00",
+  "entry_count": 310,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -4447,6 +4447,32 @@
       "skills": [
         "drum-synthesis-and-hybrid-percussion"
       ]
+    },
+    {
+      "id": "cinematic-synth-B_Vc694xk0E",
+      "video_id": "B_Vc694xk0E",
+      "url": "https://www.youtube.com/watch?v=B_Vc694xk0E",
+      "title": "How To Sound Design Explosions (using Vital)",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/B_Vc694xk0E/raw.txt",
+      "summary": "Skills: hybrid-explosion-impact-sine-plus-noise-distorted-reverb-before-distortion-pitch-down-tail-layer-mono-transient (folded into risers-impacts-transition-fx)",
+      "skills": [
+        "risers-impacts-transition-fx"
+      ]
+    },
+    {
+      "id": "cinematic-synth-3KHYguJIz48",
+      "video_id": "3KHYguJIz48",
+      "url": "https://www.youtube.com/watch?v=3KHYguJIz48",
+      "title": "From Blank Project to Full Ambient Track in Bitwig",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/3KHYguJIz48/raw.txt",
+      "summary": "Skills: ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx (folded into arrangement-ambient-cinematic-score)",
+      "skills": [
+        "arrangement-ambient-cinematic-score"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -5360,6 +5386,22 @@
           "cluster": "brainwave-binaural-isochronic-layers",
           "code": "sample-lab/theory/entrainment_tones.py#iso_ramp",
           "note": "no YouTube source; not a LIBRARY entry"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T16:22:12.265490+00:00",
+      "batch": "2026-11-30-morning-hunt",
+      "folded": [
+        {
+          "video_id": "B_Vc694xk0E",
+          "skill": "hybrid-explosion-impact-sine-plus-noise-distorted-reverb-before-distortion-pitch-down-tail-layer-mono-transient",
+          "cluster": "risers-impacts-transition-fx"
+        },
+        {
+          "video_id": "3KHYguJIz48",
+          "skill": "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx",
+          "cluster": "arrangement-ambient-cinematic-score"
         }
       ]
     }

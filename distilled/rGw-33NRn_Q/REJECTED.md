@@ -1,0 +1,2 @@
+# Rejected 2026-11-30: rGw-33NRn_Q (Cinematic SUB BOOM from kitchen recordings)
+Captions: YouTube-provided (yt-dlp). Plugin-name list (envelope shaper, RBass, Pro-Q, Valhalla Shimmer, Decapitator) with no settings, built on field recordings rather than synthesis; ends in a Patreon pitch. Nothing portable beyond "low-pass + bass enhancer + compress + dark wide shimmer reverb", already covered in risers-impacts and reverb clusters.

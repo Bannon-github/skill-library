@@ -1,0 +1,2 @@
+# Rejected 2026-11-30: ZdKxOsK4nQ8 (Serum Tutorial 09: Flanger, Phaser & Chorus)
+Captions: YouTube-provided (yt-dlp). Short Serum FX explainer, no pad recipe or numbers beyond phase 0/180/360 and 50% chorus mix. Its one trick (rate-0 static phaser as a fixed comb, then distortion) is already in pad-phaser-notch-comb-movement (phaser-static-notch-tone-shaping, static flanger variants). Chorus is pitch modulation (keep shallow per steady-pitch rule). Does not close the pure-phaser-pad gap.

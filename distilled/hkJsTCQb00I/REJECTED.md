@@ -1,0 +1,2 @@
+# Rejected 2026-11-30: hkJsTCQb00I (Crunchy Impacts and Textures)
+Captions: YouTube-provided (yt-dlp). Mostly stacked third-party distortion/compression plugins with no settings; the goal is crushed "crunchy" textures and short click transients, which conflict with Matt's no-clicking preference; synth version randomizes. The usable idea (distortion + compression on a low rumble used as a layer) is covered by today's hybrid explosion fold (B_Vc694xk0E) and the existing noise-impact-tail variant.

@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "id": "hybrid-explosion-impact-sine-plus-noise-distorted-reverb-before-distortion-pitch-down-tail-layer-mono-transient",
+  "name": "Hybrid cinematic explosion/impact: sine + white noise distorted together as the source, one-shot level envelope played very low, reverb placed BEFORE the main distortion so the distorted reverb becomes the body, a pitched-down duplicate for the tail, an optional OTT-compressed organic debris layer, and a mono transient on top of the stereo tail",
+  "goal": "Synthesize a hybrid cinematic impact/explosion from scratch: (1) source = sine wave + white noise distorted heavily together; low-pass to cut harsh highs, compress to even it out, EQ boost lows (and a little highs); (2) stereo via Haas: delay with feedback 0, mix 100%, stereo mode, one side delayed a few ms more; (3) one-shot envelope on the sine and noise levels (fast attack, falling decay) so it is percussive; play it very low in pitch; (4) reverb ~50% mix with larger time/size placed BEFORE distortion; (5) EQ low boost, transient shaper (more attack), then heavy distortion of the reverb (the explosion body), EQ cutting highs and everything but the very lows, compressor pushed into a soft clipper; bounce; (6) layer a pitched-down duplicate for a longer tail, fade both, process them together (optionally reverb again); (7) optional organic debris recordings through OTT-style multiband compression with lows cut for tail detail; (8) put a mono transient (kick/snare or synthesized white-noise hit) over the stereo tail so the attack punches through. Variant: cut most of the tail for a short aggressive layer. Delta vs existing noise-tail / whoosh-to-hit variants: sine+noise co-distortion source, reverb-before-distortion order, pitch-down self-layer tail, mono-attack/stereo-tail split.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "B_Vc694xk0E",
+    "url": "https://www.youtube.com/watch?v=B_Vc694xk0E",
+    "title": "How To Sound Design Explosions (using Vital)",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/B_Vc694xk0E/agent-skill-hybrid-explosion-impact-sine-plus-noise-distorted-reverb-before-distortion-pitch-down-tail-layer-mono-transient.json",
+    "batch": "2026-11-30-morning-hunt"
+  },
+  "prerequisites": [
+    "A synth with sine osc, noise osc, envelope-to-level routing, filter, delay, reverb (any DAW or Web Audio)",
+    "Distortion, transient shaper, EQ, compressor, soft clipper; optional multiband (OTT-style) compressor"
+  ],
+  "inputs": [
+    {
+      "name": "impact_length_s",
+      "type": "number",
+      "description": "Target impact length incl. tail, e.g. 3-6 s (ours)",
+      "required": false
+    },
+    {
+      "name": "track_root",
+      "type": "string",
+      "description": "Optional key root to tune the sine source",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "impact_stereo",
+      "type": "audio",
+      "description": "Bounced hybrid explosion impact: mono attack + wide distorted-reverb tail"
+    },
+    {
+      "name": "impact_short",
+      "type": "audio",
+      "description": "Optional short aggressive variant with the tail cut"
+    }
+  ],
+  "constraints": [
+    "Reverb must sit before the main distortion in the chain; distorting the reverb is the core of the sound.",
+    "Keep everything below ~120 Hz mono-compatible; stereo width comes from the Haas delay on the tail only, the attack layer is mono.",
+    "One hit per impact: a single one-shot envelope, no retriggered crackle, rolls or rapid clicking; if playing very low produces audible individual pulses, smooth them (lower distortion or LP lower) rather than keep a clicking texture.",
+    "Pitch-down layer is a fixed transposition (e.g. -12 st, ours), not a pitch wobble.",
+    "Organic debris layers are optional; source gives no specific recordings.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Osc 1 = sine, noise osc = white noise; mix both and distort them together heavily.",
+      "tool": "Synth oscillators + distortion",
+      "expect": "Gritty sine+noise rumble source"
+    },
+    {
+      "n": 2,
+      "action": "Low-pass to cut some highs; compress to even out; EQ boost lows (and push highs slightly).",
+      "tool": "Filter + compressor + EQ",
+      "expect": "Controlled, bass-heavy source"
+    },
+    {
+      "n": 3,
+      "action": "Make it stereo with a delay: feedback 0, mix 100%, stereo mode, both sides equal then delay one side a few ms more (Haas, ~10-20 ms ours).",
+      "tool": "Delay",
+      "expect": "Wide source without unison"
+    },
+    {
+      "n": 4,
+      "action": "Route a one-shot envelope (fast attack, falling decay; envelope mode, not looping) to the sine and noise levels.",
+      "tool": "LFO-as-envelope / amp env",
+      "expect": "Percussive single-hit shape"
+    },
+    {
+      "n": 5,
+      "action": "Play the note very low in pitch (around the track root 1-2 octaves down, ours).",
+      "tool": "Keyboard / MIDI",
+      "expect": "Deep, heavy hit"
+    },
+    {
+      "n": 6,
+      "action": "Last device in the synth: reverb ~50% mix, time and size raised; it must come before the distortion stage.",
+      "tool": "Reverb",
+      "expect": "Reverb tail ready to be distorted"
+    },
+    {
+      "n": 7,
+      "action": "After the synth: EQ boost the lows more; transient shaper to add attack.",
+      "tool": "EQ + transient shaper",
+      "expect": "More attack and weight"
+    },
+    {
+      "n": 8,
+      "action": "Heavy distortion on the whole signal (this distorts the reverb and creates the explosion body).",
+      "tool": "Distortion",
+      "expect": "Dense, ugly explosion body"
+    },
+    {
+      "n": 9,
+      "action": "EQ: cut highs and lower everything but the very lows; then compressor pushed into a soft clipper.",
+      "tool": "EQ + compressor + soft clip",
+      "expect": "Loud, controlled impact"
+    },
+    {
+      "n": 10,
+      "action": "Bounce. Duplicate, pitch the copy down (fixed, e.g. -12 st ours), lower both, fade the tail; process both together, optionally with another reverb.",
+      "tool": "Audio editing + reverb",
+      "expect": "Longer, more interesting tail"
+    },
+    {
+      "n": 11,
+      "action": "Optional: add small organic debris recordings, cut their lows, multiband-compress (OTT) to pull out detail; group and balance under the synth layers.",
+      "tool": "Sampler + OTT + EQ",
+      "expect": "Natural detail in the tail"
+    },
+    {
+      "n": 12,
+      "action": "Bounce the whole impact; layer a MONO transient (kick or snare sample, or a short synthesized white-noise hit) at the start so the attack punches through the stereo tail.",
+      "tool": "Sampler / noise hit",
+      "expect": "Punchy mono attack, wide tail"
+    },
+    {
+      "n": 13,
+      "action": "Variant: cut most of the tail for a short aggressive layer to stack under other sounds.",
+      "tool": "Audio editing",
+      "expect": "Short impact layer"
+    }
+  ],
+  "verification": [
+    "Chain order check: reverb precedes the main distortion stage.",
+    "First 30 ms correlation near +1 (mono attack); tail side/mid energy clearly > 0 (stereo).",
+    "Spectral energy concentrated below ~200 Hz after the final EQ; peak below 0 dBFS after soft clip.",
+    "Envelope has a single attack per impact (no retriggers / periodic clicks in the tail onset envelope)."
+  ],
+  "tags": [
+    "impact",
+    "explosion",
+    "hybrid-impact",
+    "cinematic",
+    "distortion",
+    "reverb",
+    "haas",
+    "transient",
+    "layering",
+    "sound-design",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://hybrid-explosion-impact-sine-plus-noise-distorted-reverb-before-distortion-pitch-down-tail-layer-mono-transient"
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "id": "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx",
+  "name": "Outline-first ambient arrangement: map section start bars and per-track bar ranges with a one-line role note before producing, generate full-length chord/bass/pad MIDI then mute away what the outline doesn't use (subtraction method), two arpeggiated sequences that take turns, and an SFX layer only in the breakdown",
+  "goal": "Plan an ambient track before sound design: set key, tempo and total length (source: G minor, 75 BPM, 88 bars), list sections by start bar, then give each track (2 pads, deep drone, 2 sequences, kick, top drum loop, SFX) a bar range and a one-line description. Export the outline as section markers + empty tracks (multi-track MIDI works in any DAW). Generate chords/pad/bass MIDI across the whole timeline and use the subtraction method: keep only the bars the outline assigns to each track. Sequences: copy each section's chords to the sequence tracks and run them through an arpeggiator (final: 1/8 notes) with ping-pong delay at dotted 1/8 (the delay adds its own notes, so slower arp + delay); sequence 1 and 2 hand over to each other across sections. Kick: short-decay synthesized kick + compressor in a simple 2-bar repeating clip plus a variation; top loops time-stretched from their original tempo (70 -> 75 BPM) with loop length corrected; movement via recorded filter cutoff/resonance and pan automation copied across sections; SFX layer through a key filter (scale lock) appears only in the breakdown.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "3KHYguJIz48",
+    "url": "https://www.youtube.com/watch?v=3KHYguJIz48",
+    "title": "From Blank Project to Full Ambient Track in Bitwig",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/3KHYguJIz48/agent-skill-ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx.json",
+    "batch": "2026-11-30-morning-hunt"
+  },
+  "prerequisites": [
+    "A DAW with arrangement markers, arpeggiator, ping-pong delay, filter and pan automation",
+    "Any pad/drone/pluck synth (source uses presets; map to generic patches)"
+  ],
+  "inputs": [
+    {
+      "name": "key",
+      "type": "string",
+      "description": "Track key, e.g. G minor",
+      "required": true
+    },
+    {
+      "name": "tempo",
+      "type": "number",
+      "description": "BPM, source 75",
+      "required": true
+    },
+    {
+      "name": "length_bars",
+      "type": "integer",
+      "description": "Total bars, source 88",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "arrangement_outline",
+      "type": "table",
+      "description": "Sections with start bars; tracks with bar ranges and role notes"
+    },
+    {
+      "name": "arrangement_project",
+      "type": "project",
+      "description": "DAW project with markers, outlined tracks and placed MIDI"
+    }
+  ],
+  "constraints": [
+    "The source's outline/generator apps and preset packs are the creator's own products (promo); this recipe keeps only the tool-agnostic method: any table, spreadsheet or multi-track MIDI file does the same job.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference). In the outline, give the kick track a bar range starting by bar 8; the source does not specify a kick entry bar.",
+    "Arpeggiator patterns stay fixed-rate; no random note order, no rapid ratchets or clicky rolls; ping-pong delay at dotted 1/8 with the arp at 1/8.",
+    "Filter and pan automation are drawn/recorded smooth moves; no pitch automation (steady pitch).",
+    "Set the DAW key and any scale/key filter to the same key as the generated MIDI.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Set key, tempo, time signature and total length (source: G minor, 75 BPM, 88 bars) in the DAW and outline.",
+      "tool": "DAW + outline table",
+      "expect": "Shared global settings"
+    },
+    {
+      "n": 2,
+      "action": "List sections by start bar and name (intro, build, main, breakdown, return, outro, etc.); drag boundaries to resize.",
+      "tool": "Outline table / markers",
+      "expect": "Section bar map"
+    },
+    {
+      "n": 3,
+      "action": "Add one row per track with name, colour, bar range and a one-line description of what it will contain (2 pads, deep drone, 2 sequences, kick, top loop, SFX).",
+      "tool": "Outline table",
+      "expect": "Track-role timeline before any sound design"
+    },
+    {
+      "n": 4,
+      "action": "Make sequence 1 and sequence 2 take turns: one hands over to the other across sections.",
+      "tool": "Outline table",
+      "expect": "Alternating foreground sequences"
+    },
+    {
+      "n": 5,
+      "action": "Export the outline as section markers + empty named tracks (multi-track MIDI for any DAW).",
+      "tool": "MIDI export / DAW import",
+      "expect": "Arrangement skeleton in the DAW"
+    },
+    {
+      "n": 6,
+      "action": "Generate (or write) chords, pad and bass/drone MIDI across the whole timeline; drag into the matching tracks.",
+      "tool": "MIDI generator or piano roll",
+      "expect": "Full-length harmonic parts"
+    },
+    {
+      "n": 7,
+      "action": "Subtraction method: mute or delete the bars each track doesn't play according to the outline.",
+      "tool": "Arrangement editing",
+      "expect": "Parts match the outline"
+    },
+    {
+      "n": 8,
+      "action": "Copy each section's chords onto the sequence tracks; place an arpeggiator before the synth; settle on 1/8 notes, choose pattern, length, octave range and note length.",
+      "tool": "Arpeggiator",
+      "expect": "Flowing sequences from the chords"
+    },
+    {
+      "n": 9,
+      "action": "On the pluck: multiband compression for clarity, ping-pong delay at dotted 1/8 so echoes bounce L/R.",
+      "tool": "Compressor + delay",
+      "expect": "Sequence sits forward and wide"
+    },
+    {
+      "n": 10,
+      "action": "Kick: short-decay synthesized kick + compressor for punch; simple 2-bar repeating clip and one variation, placed per the outline.",
+      "tool": "Drum synth + compressor",
+      "expect": "Steady simple pulse"
+    },
+    {
+      "n": 11,
+      "action": "Top loops: set stretch mode, enter the loop's original tempo (e.g. 70) so it follows the song tempo (75), then fix the loop length; add variations for different sections.",
+      "tool": "Audio warp/stretch",
+      "expect": "Tempo-locked top loops"
+    },
+    {
+      "n": 12,
+      "action": "Add compressor, filter and a utility/pan device on the top loops; record smooth filter cutoff/resonance and pan automation, then copy it to other sections.",
+      "tool": "Filter + pan automation",
+      "expect": "Movement in the drum layer"
+    },
+    {
+      "n": 13,
+      "action": "SFX track: key/scale filter set to the song key before the synth; play a few sparse notes only in the breakdown.",
+      "tool": "Scale filter + synth",
+      "expect": "In-key texture only in the breakdown"
+    }
+  ],
+  "verification": [
+    "Outline table exists with every track's bar range before sound design begins.",
+    "Kick bar range starts at or before bar 8.",
+    "Sequences 1 and 2 are never both foreground in the same section (handoff).",
+    "SFX notes occur only inside the breakdown section and all lie in the song key.",
+    "Top loop tempo matches song tempo (no drift over 8 bars)."
+  ],
+  "tags": [
+    "arrangement",
+    "ambient",
+    "structure",
+    "outline",
+    "subtraction-method",
+    "arpeggiator",
+    "ping-pong-delay",
+    "automation",
+    "sections",
+    "bar-map",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx"
+}

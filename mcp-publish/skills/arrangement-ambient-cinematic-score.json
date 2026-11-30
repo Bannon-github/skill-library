@@ -140,6 +140,12 @@
         "video_id": "Fj3jwdLBD60",
         "url": "https://www.youtube.com/watch?v=Fj3jwdLBD60",
         "title": "How to Write Your First Piece of Cinematic Music"
+      },
+      {
+        "from_skill": "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx",
+        "video_id": "3KHYguJIz48",
+        "url": "https://www.youtube.com/watch?v=3KHYguJIz48",
+        "title": "From Blank Project to Full Ambient Track in Bitwig"
       }
     ]
   },
@@ -572,6 +578,26 @@
         "A2 climax: copy the A material again; play the melody in octaves, make percussion fuller (toms, bass drum, snare entering in the second half), add metals (tam-tam/cymbal) as punctuation, and write a horn countermelody in the melody's long held notes.",
         "Mix: balance faders, high-pass low rumble on everything but the true bass parts, carve the bass to make room for cello/trombone, light compression, limiter on the master."
       ]
+    },
+    {
+      "from_skill": "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx",
+      "name": "Outline-first ambient arrangement: map section start bars and per-track bar ranges with a one-line role note before producing, generate full-length chord/bass/pad MIDI then mute away what the outline doesn't use (subtraction method), two arpeggiated sequences that take turns, and an SFX layer only in the breakdown",
+      "goal": "Plan an ambient track before sound design: set key, tempo and total length (source: G minor, 75 BPM, 88 bars), list sections by start bar, then give each track (2 pads, deep drone, 2 sequences, kick, top drum loop, SFX) a bar range and a one-line description. Export the outline as section markers + empty tracks (multi-track MIDI works in any DAW). Generate chords/pad/bass MIDI across the whole timeline and use the subtraction method: keep only the bars the outline assigns to each track. Sequences: copy each section's chords to the sequence tracks and run them through an arpeggiator (final: 1/8 notes) with ping-pong delay at dotted 1/8 (the delay adds its own notes, so slower arp + delay); sequence 1 and 2 hand over to each other across sections. Kick: short-decay synthesized kick + compressor in a simple 2-bar repeating clip plus a variation; top loops time-stretched from their original tempo (70 -> 75 BPM) with loop length corrected; movement via recorded filter cutoff/resonance and pan automation copied across sections; SFX layer through a key filter (scale lock) appears only in the breakdown.",
+      "steps": [
+        "Set key, tempo, time signature and total length (source: G minor, 75 BPM, 88 bars) in the DAW and outline.",
+        "List sections by start bar and name (intro, build, main, breakdown, return, outro, etc.); drag boundaries to resize.",
+        "Add one row per track with name, colour, bar range and a one-line description of what it will contain (2 pads, deep drone, 2 sequences, kick, top loop, SFX).",
+        "Make sequence 1 and sequence 2 take turns: one hands over to the other across sections.",
+        "Export the outline as section markers + empty named tracks (multi-track MIDI for any DAW).",
+        "Generate (or write) chords, pad and bass/drone MIDI across the whole timeline; drag into the matching tracks.",
+        "Subtraction method: mute or delete the bars each track doesn't play according to the outline.",
+        "Copy each section's chords onto the sequence tracks; place an arpeggiator before the synth; settle on 1/8 notes, choose pattern, length, octave range and note length.",
+        "On the pluck: multiband compression for clarity, ping-pong delay at dotted 1/8 so echoes bounce L/R.",
+        "Kick: short-decay synthesized kick + compressor for punch; simple 2-bar repeating clip and one variation, placed per the outline.",
+        "Top loops: set stretch mode, enter the loop's original tempo (e.g. 70) so it follows the song tempo (75), then fix the loop length; add variations for different sections.",
+        "Add compressor, filter and a utility/pan device on the top loops; record smooth filter cutoff/resonance and pan automation, then copy it to other sections.",
+        "SFX track: key/scale filter set to the song key before the synth; play a few sparse notes only in the breakdown."
+      ]
     }
   ],
   "merged_from": [
@@ -596,7 +622,8 @@
     "theme-to-theme-transition-list-differences-sentence-form-half-cadence-iv-start-borrowed-motifs-register-walk-hybrid-timbre-breath",
     "four-part-dreamy-ambient-common-tone-imaj7-iii-loop-melody-grows-by-unmuting-notes-pad-filter-opens-grain-delay-shimmer-air-ramp",
     "ambient-zone-owners-low-a1-body-150-800-focus-air-hand-off-foreground-one-sequence-quiet-noise-minus-20-establish-expand-contrast-return",
-    "cinematic-cue-intro-from-a-section-dna-first-two-chords-augmented-motive-preview-pitched-hit-long-reverb-ostinato-fade-in-horn-crescendo-a1-a1prime-borrowed-major-iv-b-keep-one-element-a2-octaves-countermelody"
+    "cinematic-cue-intro-from-a-section-dna-first-two-chords-augmented-motive-preview-pitched-hit-long-reverb-ostinato-fade-in-horn-crescendo-a1-a1prime-borrowed-major-iv-b-keep-one-element-a2-octaves-countermelody",
+    "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx"
   ],
   "tags": [
     "ambient",
@@ -656,6 +683,7 @@
     "theme-to-theme-transition-list-differences-sentence-form-half-cadence-iv-start-borrowed-motifs-register-walk-hybrid-timbre-breath",
     "four-part-dreamy-ambient-common-tone-imaj7-iii-loop-melody-grows-by-unmuting-notes-pad-filter-opens-grain-delay-shimmer-air-ramp",
     "ambient-zone-owners-low-a1-body-150-800-focus-air-hand-off-foreground-one-sequence-quiet-noise-minus-20-establish-expand-contrast-return",
-    "cinematic-cue-intro-from-a-section-dna-first-two-chords-augmented-motive-preview-pitched-hit-long-reverb-ostinato-fade-in-horn-crescendo-a1-a1prime-borrowed-major-iv-b-keep-one-element-a2-octaves-countermelody"
+    "cinematic-cue-intro-from-a-section-dna-first-two-chords-augmented-motive-preview-pitched-hit-long-reverb-ostinato-fade-in-horn-crescendo-a1-a1prime-borrowed-major-iv-b-keep-one-element-a2-octaves-countermelody",
+    "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx"
   ]
 }
