@@ -1,0 +1,480 @@
+{
+ "name": "Ember Map",
+ "seed": 1130,
+ "bpm": 84,
+ "bars": 28,
+ "tailSec": 3.0,
+ "category": "pad",
+ "key": "G minor",
+ "drumsIn": 4,
+ "chords": [
+  [
+   0,
+   2,
+   "Gm9",
+   [
+    58,
+    62,
+    65,
+    69
+   ],
+   43,
+   0.75
+  ],
+  [
+   2,
+   4,
+   "Ebmaj9",
+   [
+    55,
+    58,
+    62,
+    65
+   ],
+   39,
+   0.95
+  ],
+  [
+   4,
+   6,
+   "Cm9",
+   [
+    55,
+    58,
+    62,
+    63
+   ],
+   36,
+   0.6
+  ],
+  [
+   6,
+   8,
+   "Dm11",
+   [
+    57,
+    60,
+    62,
+    65
+   ],
+   38,
+   1.0
+  ],
+  [
+   8,
+   10,
+   "Gm9",
+   [
+    58,
+    62,
+    65,
+    69
+   ],
+   43,
+   0.75
+  ],
+  [
+   10,
+   12,
+   "Ebmaj9",
+   [
+    55,
+    58,
+    62,
+    65
+   ],
+   39,
+   0.95
+  ],
+  [
+   12,
+   14,
+   "Cm9",
+   [
+    55,
+    58,
+    62,
+    63
+   ],
+   36,
+   0.6
+  ],
+  [
+   14,
+   16,
+   "Dm11",
+   [
+    57,
+    60,
+    62,
+    65
+   ],
+   38,
+   1.0
+  ],
+  [
+   16,
+   18,
+   "Gm9",
+   [
+    58,
+    62,
+    65,
+    69
+   ],
+   43,
+   0.75
+  ],
+  [
+   18,
+   20,
+   "Ebmaj9",
+   [
+    55,
+    58,
+    62,
+    65
+   ],
+   39,
+   0.95
+  ],
+  [
+   20,
+   22,
+   "Cm9",
+   [
+    55,
+    58,
+    62,
+    63
+   ],
+   36,
+   0.6
+  ],
+  [
+   22,
+   24,
+   "Dm11",
+   [
+    57,
+    60,
+    62,
+    65
+   ],
+   38,
+   1.0
+  ],
+  [
+   24,
+   26,
+   "Gm9",
+   [
+    58,
+    62,
+    65,
+    69
+   ],
+   43,
+   0.75
+  ],
+  [
+   26,
+   28,
+   "Gm9",
+   [
+    58,
+    62,
+    65,
+    69
+   ],
+   43,
+   0.75
+  ]
+ ],
+ "sections": [
+  {
+   "n": "intro",
+   "b": [
+    0,
+    4
+   ]
+  },
+  {
+   "n": "build",
+   "b": [
+    4,
+    10
+   ]
+  },
+  {
+   "n": "main",
+   "b": [
+    10,
+    16
+   ]
+  },
+  {
+   "n": "breakdown",
+   "b": [
+    16,
+    20
+   ]
+  },
+  {
+   "n": "return",
+   "b": [
+    20,
+    26
+   ]
+  },
+  {
+   "n": "outro",
+   "b": [
+    26,
+    28
+   ]
+  }
+ ],
+ "outline": {
+  "pad1": {
+   "bars": [
+    [
+     0,
+     28
+    ]
+   ],
+   "role": "evolving tri pad, the bed under everything"
+  },
+  "pad2": {
+   "bars": [
+    [
+     10,
+     16
+    ],
+    [
+     20,
+     26
+    ]
+   ],
+   "role": "same pad +12 st, lifts main and return"
+  },
+  "drone": {
+   "bars": [
+    [
+     0,
+     28
+    ]
+   ],
+   "role": "deep G1/G2 sine drone, mono"
+  },
+  "seq1": {
+   "bars": [
+    [
+     4,
+     10
+    ],
+    [
+     20,
+     26
+    ]
+   ],
+   "role": "1/8 up-down arp, warm pluck, build + return"
+  },
+  "seq2": {
+   "bars": [
+    [
+     10,
+     16
+    ]
+   ],
+   "role": "1/8 up arp +12 bell, takes over in main"
+  },
+  "kick": {
+   "bars": [
+    [
+     4,
+     16
+    ],
+    [
+     20,
+     26
+    ]
+   ],
+   "role": "short synth kick, 2-bar clip + variation"
+  },
+  "bass": {
+   "bars": [
+    [
+     4,
+     16
+    ],
+    [
+     20,
+     26
+    ]
+   ],
+   "role": "root saw + sine sub"
+  },
+  "sfx": {
+   "bars": [
+    [
+     16,
+     20
+    ]
+   ],
+   "role": "hybrid impacts in key (G1, short D2) - breakdown only"
+  },
+  "foley": {
+   "bars": [
+    [
+     14,
+     22
+    ]
+   ],
+   "role": "smooth wind bed, looped, low"
+  }
+ },
+ "kickClip": {
+  "A": [
+   0,
+   2
+  ],
+  "B": [
+   0,
+   2,
+   2.5
+  ]
+ },
+ "kickClip4": {
+  "A": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "B": [
+   0,
+   1,
+   2,
+   3,
+   3.5
+  ]
+ },
+ "kick4From": 10,
+ "pad": {
+  "atk": 3.0,
+  "dec": 6.0,
+  "sus": 0.5,
+  "rel": 5.0,
+  "lfoHz": 0.2,
+  "shapeDepth": 1.0,
+  "lp": 2600,
+  "lpModOct": 1.0,
+  "hp": 40,
+  "q": 1.2,
+  "pad2Lp": 4500,
+  "doublerMs": [
+   20,
+   40
+  ],
+  "grain": {
+   "lenMs": 100,
+   "hopMs": 25,
+   "sprayMs": 260,
+   "minBackMs": 130,
+   "fb": 0.3
+  },
+  "lanes": {
+   "dry": 1.0,
+   "doubler": 0.6,
+   "grain": 0.18,
+   "verb": 0.6
+  },
+  "verbRt": 6.0,
+  "trimDb": -10,
+  "glueRt": 3.0,
+  "glueMix": 0.25,
+  "outerLp": 12000
+ },
+ "foley": {
+  "loopSec": 6.0,
+  "xfadeSec": 2.0,
+  "bp": [
+   300,
+   3000
+  ],
+  "level": 0.05
+ },
+ "seq": {
+  "dly16": 3,
+  "fb": 0.38,
+  "mix": 0.32,
+  "lp": 11000,
+  "pluckLp": 9000
+ },
+ "kick": {
+  "rootMidi": 31,
+  "pitchSt": 24,
+  "pitchTauS": 0.015,
+  "decayS": 0.18,
+  "compThrDb": -12,
+  "ratio": 4,
+  "attMs": 5,
+  "relMs": 80,
+  "makeupDb": 3
+ },
+ "impact": {
+  "midi": 31,
+  "shortMidi": 38,
+  "bars": [
+   16,
+   18
+  ],
+  "srcDrive": 4.0,
+  "srcLp": 5000,
+  "lowBoostDb": 6,
+  "haasMs": 15,
+  "decayS": 1.2,
+  "verbRt": 4.0,
+  "verbMix": 0.5,
+  "dist": 6.0,
+  "postLp": 2500,
+  "softClip": 1.5,
+  "downSt": -12,
+  "transientDb": -6,
+  "shortLenS": 0.6
+ },
+ "levels": {
+  "pad1": 0.5,
+  "pad2": 0.38,
+  "drone": 0.02,
+  "seq1": 0.22,
+  "seq2": 0.16,
+  "kick": 0.24,
+  "bass": 0.09,
+  "sub": 0.055,
+  "impact": 0.6,
+  "padDuckDb": 4,
+  "bassDuckDb": 6
+ },
+ "master": {
+  "targetLufs": -17.0,
+  "tpCeil": -1.2,
+  "fadeOutSec": 4.0,
+  "sideHp": 120,
+  "fadeInSec": 0.15,
+  "air": {
+   "hz": 3500,
+   "gain": 0.9,
+   "lp": 11500
+  }
+ },
+ "droneAlwaysOn": true,
+ "padTone": {
+  "loSplit": 400,
+  "loGain": 0.22,
+  "presHz": 1200,
+  "presGain": 4.0
+ },
+ "seq2Harm": true
+}
