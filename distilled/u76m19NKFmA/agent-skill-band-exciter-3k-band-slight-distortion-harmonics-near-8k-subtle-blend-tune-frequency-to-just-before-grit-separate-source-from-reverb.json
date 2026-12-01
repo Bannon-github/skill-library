@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "id": "band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb",
+  "name": "Dedicated exciter/air recipe: isolate a presence band (around 3 kHz), drive it into slight distortion so new harmonics appear around 8 kHz, blend those in subtly, then tune the frequency control to the narrow point where it just starts doing something and stop before it turns gritty or crackly; use it to pull a pad/guitar/noise source forward out of its own reverb",
+  "goal": "Build and dial a classic band-limited harmonic exciter for pads and ambient sources: (1) take a band of the signal centred around ~3 kHz (band-pass or HP copy); (2) drive it into SLIGHT distortion so it grows harmonics around ~8 kHz; (3) blend that back under the dry signal, calibrated so you can barely hear it; (4) sweep the frequency/range control to move where the overtones land, starting with amount exaggerated ('full sandpaper') to hear the range, then back the amount off; (5) find the narrow sweet spot where the effect starts to be obvious but before it becomes gritty; higher frequency settings crackle less on reverb-heavy material; (6) A/B: the source should separate from the background reverb and gain edge. Delta vs the brightness cluster's one-line exciter step: frequency-sweep tuning method, harmonics-land-at-~8 kHz target, 'just before grit' stopping rule, de-crackling by moving the band higher, and use for separating a dry source from its reverb.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "u76m19NKFmA",
+    "url": "https://www.youtube.com/watch?v=u76m19NKFmA",
+    "title": "Airwindows Exciter: Free Mac/Windows/Linux/Pi AU/VST",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/u76m19NKFmA/agent-skill-band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb.json",
+    "batch": "2026-12-01-morning-hunt"
+  },
+  "prerequisites": [
+    "Band-pass/high-pass filter, soft saturator (tanh/tube-like), dry/wet or parallel blend; any DAW, hardware or Web Audio (BiquadFilter + WaveShaper + GainNode)",
+    "Optional free open-source exciter plugin with amount + frequency controls"
+  ],
+  "inputs": [
+    {
+      "name": "source",
+      "type": "audio",
+      "description": "Pad, guitar, noise texture, snare or reverb-heavy bus to excite",
+      "required": true
+    },
+    {
+      "name": "band_hz",
+      "type": "number",
+      "description": "Centre of the excited band, start ~3000 Hz",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "excited_source",
+      "type": "audio",
+      "description": "Source with subtle added upper harmonics, more presence and separation from its reverb"
+    }
+  ],
+  "constraints": [
+    "The distortion is slight and the blend subtle: aim for 'barely audible on A/B', not obvious grit.",
+    "No crackle or clicky onsets: if transients gain an extra click or reverb tails crackle, raise the band frequency and/or lower the amount (Matt's no-clicks preference).",
+    "Excite before the final reverb if the goal is a pad that sits forward; on an already-reverbed source use higher frequency settings to avoid crackling.",
+    "Source states 3 kHz band / ~8 kHz harmonics; HP slope, drive dB and blend levels below are ours.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Split the source: on a parallel copy, isolate the band around ~3 kHz (HP ~3 kHz 12 dB/oct, or BP centred at 3 kHz, ours).",
+      "tool": "Filter",
+      "expect": "Copy contains only the presence band"
+    },
+    {
+      "n": 2,
+      "action": "Drive the band copy into slight distortion (soft clip / tanh, ~3-6 dB drive ours) so new harmonics form around ~8 kHz; optionally HP the result again above ~5 kHz (ours) to keep only the new overtones.",
+      "tool": "Saturator / waveshaper",
+      "expect": "Added overtones up near 8 kHz"
+    },
+    {
+      "n": 3,
+      "action": "Blend the excited copy under the dry signal from silence, calibrated so you can barely hear it (start ~-18 to -12 dB ours).",
+      "tool": "Parallel gain / dry-wet",
+      "expect": "Subtle extra presence, no obvious distortion"
+    },
+    {
+      "n": 4,
+      "action": "Calibrate by exaggeration: temporarily push amount to maximum ('full sandpaper') and sweep the frequency/range control to hear where the overtones land on this source.",
+      "tool": "Exciter amount + frequency",
+      "expect": "Clear sense of which band brings the source forward"
+    },
+    {
+      "n": 5,
+      "action": "Back the amount off and fine-tune frequency to the narrow point where the effect just becomes noticeable but before it turns gritty.",
+      "tool": "Exciter amount + frequency",
+      "expect": "Edge and presence without grit"
+    },
+    {
+      "n": 6,
+      "action": "On reverb-heavy or deep-reverb material, set the frequency higher to reduce crackling through the ambience; on transient sources check that no extra click is added to the onset and pull it back if so.",
+      "tool": "Exciter frequency",
+      "expect": "Clean energy pulled out of the reverb, no crackle"
+    },
+    {
+      "n": 7,
+      "action": "A/B in the full mix: the excited source should separate from the background reverb; if everything else now sounds over-saturated, reduce the blend.",
+      "tool": "Bypass toggle",
+      "expect": "Source forward, mix not harsh"
+    }
+  ],
+  "verification": [
+    "Spectrum: energy 6-10 kHz on the processed source rises by a few dB relative to dry while 200 Hz-2 kHz changes < 1 dB.",
+    "Blind A/B: difference audible but no audible distortion on sustained notes (THD of the summed output stays low, ours < 3%).",
+    "Onset check: transient peak level in the first 5 ms does not rise by more than ~1 dB versus dry (no added click).",
+    "No crackle: high-band (>8 kHz) envelope on reverb tails is smooth, without periodic spikes."
+  ],
+  "tags": [
+    "exciter",
+    "air",
+    "brightness",
+    "presence",
+    "harmonics",
+    "saturation",
+    "parallel-processing",
+    "pads",
+    "mixing",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb"
+}

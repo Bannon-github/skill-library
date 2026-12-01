@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-11-30T16:22:12.265490+00:00",
-  "entry_count": 310,
+  "updated_at": "2026-12-01T16:21:00.136963+00:00",
+  "entry_count": 313,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -4473,6 +4473,45 @@
       "skills": [
         "arrangement-ambient-cinematic-score"
       ]
+    },
+    {
+      "id": "cinematic-synth-W7EK9Y7io88",
+      "video_id": "W7EK9Y7io88",
+      "url": "https://www.youtube.com/watch?v=W7EK9Y7io88",
+      "title": "10 Must-Know Tricks for Punchy Bass",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/W7EK9Y7io88/raw.txt",
+      "summary": "Skills: punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone (folded into bass-design-sub-reese-808-and-layering)",
+      "skills": [
+        "bass-design-sub-reese-808-and-layering"
+      ]
+    },
+    {
+      "id": "cinematic-synth-u76m19NKFmA",
+      "video_id": "u76m19NKFmA",
+      "url": "https://www.youtube.com/watch?v=u76m19NKFmA",
+      "title": "Airwindows Exciter: Free Mac/Windows/Linux/Pi AU/VST",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/u76m19NKFmA/raw.txt",
+      "summary": "Skills: band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb (folded into brightness-and-air-at-the-source)",
+      "skills": [
+        "brightness-and-air-at-the-source"
+      ]
+    },
+    {
+      "id": "cinematic-synth--MGcBX0zYjc",
+      "video_id": "-MGcBX0zYjc",
+      "url": "https://www.youtube.com/watch?v=-MGcBX0zYjc",
+      "title": "How to Use the Waves Aphex Vintage Aural Exciter Plugin",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/-MGcBX0zYjc/raw.txt",
+      "summary": "Skills: aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after (folded into brightness-and-air-at-the-source)",
+      "skills": [
+        "brightness-and-air-at-the-source"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -5402,6 +5441,27 @@
           "video_id": "3KHYguJIz48",
           "skill": "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx",
           "cluster": "arrangement-ambient-cinematic-score"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T16:21:00.136963+00:00",
+      "batch": "2026-12-01-morning-hunt",
+      "folded": [
+        {
+          "video_id": "W7EK9Y7io88",
+          "skill": "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
+          "cluster": "bass-design-sub-reese-808-and-layering"
+        },
+        {
+          "video_id": "u76m19NKFmA",
+          "skill": "band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb",
+          "cluster": "brightness-and-air-at-the-source"
+        },
+        {
+          "video_id": "-MGcBX0zYjc",
+          "skill": "aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after",
+          "cluster": "brightness-and-air-at-the-source"
         }
       ]
     }

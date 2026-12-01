@@ -71,3 +71,23 @@ Source: [How to Create Unique PADS in VITAL, Serum and Phaseplant](https://www.y
 - Ping-pong delay with one side at 1/4, then a long, large reverb with mix up; skip the reverb filter.
 - EQ to place the pad (cut lows for a high pad, cut highs for a deep pad); if still too bright/tonal/noisy, rebalance the source layers.
 - Map one macro to the unison detune of oscs 1-3 for later tweaking.
+
+### Dedicated exciter/air recipe: isolate a presence band (around 3 kHz), drive it into slight distortion so new harmonics appear around 8 kHz, blend those in subtly, then tune the frequency control to the narrow point where it just starts doing something and stop before it turns gritty or crackly; use it to pull a pad/guitar/noise source forward out of its own reverb
+Source: [Airwindows Exciter: Free Mac/Windows/Linux/Pi AU/VST](https://www.youtube.com/watch?v=u76m19NKFmA) · was `band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb`
+- Split the source: on a parallel copy, isolate the band around ~3 kHz (HP ~3 kHz 12 dB/oct, or BP centred at 3 kHz, ours).
+- Drive the band copy into slight distortion (soft clip / tanh, ~3-6 dB drive ours) so new harmonics form around ~8 kHz; optionally HP the result again above ~5 kHz (ours) to keep only the new overtones.
+- Blend the excited copy under the dry signal from silence, calibrated so you can barely hear it (start ~-18 to -12 dB ours).
+- Calibrate by exaggeration: temporarily push amount to maximum ('full sandpaper') and sweep the frequency/range control to hear where the overtones land on this source.
+- Back the amount off and fine-tune frequency to the narrow point where the effect just becomes noticeable but before it turns gritty.
+- On reverb-heavy or deep-reverb material, set the frequency higher to reduce crackling through the ambience; on transient sources check that no extra click is added to the onset and pull it back if so.
+- A/B in the full mix: the excited source should separate from the background reverb; if everything else now sounds over-saturated, reduce the blend.
+
+### Exciter as a send/insert: run the exciter fully wet on a parallel send (or its mix mode on an insert), set the excited blend around 5-8 of 10 for melodic parts, use input drive to choose how much grunge, and always follow it with EQ plus a compressor or limiter to control the added edge; automate the send to change the effect through the track
+Source: [How to Use the Waves Aphex Vintage Aural Exciter Plugin](https://www.youtube.com/watch?v=-MGcBX0zYjc) · was `aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after`
+- Pick routing: on a send/return, put the exciter on the return at 100% wet and blend with the send level; on an insert, use a mix/parallel mode so dry and excited signal are blended inside the device.
+- Turn off any emulated mains hum and noise; leave output at unity (0 dB).
+- Melodic/vocal-like sources: set the excited blend around 5-8 of 10 (source sweet spot ~7) and moderate input.
+- Transient sources: clap — blend ~5.5-6 of 10, input pushed to ~+12-15; kick — input ~3 with blend at 10 in insert-mix mode.
+- Raise or lower input to set grunge: more input = more grunge and fatness.
+- Place EQ and a compressor or limiter after the exciter to control the added edge (source: compressor or low/high-level dynamics after it; A/B shows it is better with it in).
+- Automate the send level by section, e.g. more excitation at an intro so it cuts at the start, less in denser sections.

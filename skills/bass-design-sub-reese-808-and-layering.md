@@ -192,3 +192,20 @@ Source: [Unlock Punchy Bass in Serum | Mixing Trick for ANY DAW](https://www.you
 - Optional transient: enable an FM-from-sine source at ratio 0.5 (lower = bubbly, higher = metallic) with its own short envelope on FM amount, then low-pass to tame highs.
 - Chain two soft clippers (post-gain of the first drives the second), a light EQ and a limiter with saturation off to square off the peak.
 - Print/record it, fade out the tail, and set any loop or edit points on zero crossings so it doesn't click; save at 32-bit stereo.
+
+### Punchy, audible bass in a full mix: filter-envelope punch on the attack, a high-passed parallel distorted duplicate faded up only until just audible, a kick-keyed dynamic EQ dip at the kick fundamental instead of full sidechain ducking, a low/top split where only the top is saturated and given a short reverb, multiband distortion per band, and a fixed in-key ring-mod tone at low mix
+Source: [10 Must-Know Tricks for Punchy Bass](https://www.youtube.com/watch?v=W7EK9Y7io88) · was `punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone`
+- Start from a sine bass; add harmonics so it survives the mix: blend in triangle (softer) or square (brighter, more aggressive), or saturate/drive the sine; low-pass to shave the harshest highs. Watch a spectrum analyser for added harmonic lines.
+- Punch: route a filter envelope with a very short attack/decay (fast peak, ours ~5-40 ms decay) to cutoff so each note opens and quickly closes the filter.
+- Parallel harmonic distortion: duplicate the bass; on the copy add a saturator at the end with drive ~5-7 dB (custom waveshape or hard clip, output not exceeding 0 dB).
+- High-pass the copy to remove all lows (ours ~150-250 Hz); optionally low-pass the original at the same point so the two don't overlap.
+- Mute nothing: set the copy fully down, listen to the original, then raise the copy until it is just audible; bump slightly for laptop/phone playback. A/B on and off in the full mix.
+- Kick/bass clash: put an envelope follower on the kick (min 50% = EQ zero line, max 0% = full cut). Find the kick fundamental range on an analyser (example 41-190 Hz) and take its centre (~79 Hz).
+- On the bass, enable one EQ band at that centre, map its gain to the follower, dial Q (wider/narrower) and depth to taste; disable neighbouring bands.
+- Split rack: group the bass, duplicate into 'bottom' (EQ keeps lows only, untouched) and 'top' (EQ keeps mids+highs).
+- On the top chain: saturator BEFORE the band EQ, drive up with hard clip; then a short reverb after the saturator (decay just under 1 s), mix raised to taste.
+- Multiband distortion (optional): distort low/mid/high bands separately with their own amount and bias; use a different curve on highs (e.g. diode clip, softened); limit the output so level stays steady.
+- In-key ring-mod tone: pick a note that works as a pedal over the key (example G minor -> E). Convert to Hz with a note-frequency chart (E3 = 164.81 -> 165 Hz; A3 = 220 Hz), set the ring modulator frequency to it and bring mix down to ~45%.
+- If the loop needs two ring-mod notes, switch frequency only at fixed loop points (example 165 Hz first half, 220 Hz second half) as step automation.
+- Section contrast: for a B section use a comb-filter or notch+LP filter type on the bass (hollow tone) at a fixed setting, or chop a same-key bass sample (repitched by whole semitones, EQ-matched to the main bass, faded) into a gap as a fill.
+- Final bus: keep the bass mono below ~120 Hz (ours) and add a safety limiter.

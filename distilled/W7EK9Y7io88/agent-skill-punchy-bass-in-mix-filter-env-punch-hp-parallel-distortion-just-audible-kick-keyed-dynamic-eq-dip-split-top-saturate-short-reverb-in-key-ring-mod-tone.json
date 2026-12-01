@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "id": "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
+  "name": "Punchy, audible bass in a full mix: filter-envelope punch on the attack, a high-passed parallel distorted duplicate faded up only until just audible, a kick-keyed dynamic EQ dip at the kick fundamental instead of full sidechain ducking, a low/top split where only the top is saturated and given a short reverb, multiband distortion per band, and a fixed in-key ring-mod tone at low mix",
+  "goal": "Make a bass punchy and audible in a mix without louder lows: (1) add harmonics at the source (sine -> triangle/square, or saturation/drive) and low-pass the harsh highs; (2) punch = a fast filter envelope (short peak) that opens and closes the cutoff on every note, like a kick attack; (3) parallel harmonic distortion: duplicate the bass, saturate hard (drive ~5-7 dB, hard clip), high-pass away all lows (optionally low-pass the original so they don't overlap), then raise the duplicate from silence until it is JUST audible (a bit more for phone/laptop playback) so the listener hears distortion while the sub stays clean; (4) kick/bass clash: an envelope follower on the kick drives the gain of ONE EQ band on the bass at the kick's fundamental centre (kick 41-190 Hz -> ~79 Hz), moderate Q/depth, so only that band dips when the kick hits instead of ducking the whole bass; (5) split rack: lows untouched, mids/highs copy -> saturator (hard clip) -> short reverb (<1 s decay) on the top only; (6) multiband distortion: distort lows/mids/highs separately with different shapes (diode clip on highs), output limited; (7) ring modulator at a fixed in-key note frequency (e.g. E = 164.81 -> 165 Hz in G minor, or 220 Hz), mix ~45%, changing the frequency only at section/loop boundaries; (8) section contrast: comb/notch+LP filter types on the bass for a B part; chop in a same-key bass sample for a fill. Delta vs existing bass variants: just-audible parallel HP distortion method, kick-keyed single-band dynamic EQ dip, top-only short reverb, in-key fixed ring-mod tone.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "W7EK9Y7io88",
+    "url": "https://www.youtube.com/watch?v=W7EK9Y7io88",
+    "title": "10 Must-Know Tricks for Punchy Bass",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/W7EK9Y7io88/agent-skill-punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone.json",
+    "batch": "2026-12-01-morning-hunt"
+  },
+  "prerequisites": [
+    "Bass synth with filter envelope; saturator/waveshaper; EQ with modulatable band gain; envelope follower (or dynamic EQ with external sidechain); short reverb; optional multiband distortion and ring modulator",
+    "Kick track to key the dynamic EQ; spectrum analyser"
+  ],
+  "inputs": [
+    {
+      "name": "bass_midi",
+      "type": "midi",
+      "description": "Bass line (fixed pitches)",
+      "required": true
+    },
+    {
+      "name": "kick_audio",
+      "type": "audio",
+      "description": "Kick to key the dynamic EQ dip",
+      "required": false
+    },
+    {
+      "name": "track_key",
+      "type": "string",
+      "description": "Key, used to choose the ring-mod note frequency (e.g. G minor -> E 165 Hz)",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "bass_low",
+      "type": "audio",
+      "description": "Clean sub/low layer, mono"
+    },
+    {
+      "name": "bass_top",
+      "type": "audio",
+      "description": "High-passed saturated/distorted top layer at just-audible level"
+    },
+    {
+      "name": "bass_bus",
+      "type": "audio",
+      "description": "Summed punchy bass with kick-keyed dip at the kick fundamental"
+    }
+  ],
+  "constraints": [
+    "Lows stay clean and mono; distortion lives only on the high-passed duplicate/top band.",
+    "Raise the parallel distorted layer from silence until just audible, not louder; check on small speakers.",
+    "Kick fix is a single EQ band dip at the kick fundamental (moderate depth), not full-volume sidechain pumping.",
+    "Ring-mod frequency is a fixed in-key note (from a note-frequency chart); change it only at section/loop boundaries, never with random or wiggled automation; keep mix low (~45%).",
+    "Left out: random 'wiggle' drive automation / mud-pie resampling, vowel wobble automation and noise injection (random/wobble textures, against Matt's steady-pitch and no-clicks preferences); Patreon racks, sponsor segment and named plugin presets stripped to the generic method.",
+    "Short reverb only on the top layer (decay < 1 s); never on the sub.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Start from a sine bass; add harmonics so it survives the mix: blend in triangle (softer) or square (brighter, more aggressive), or saturate/drive the sine; low-pass to shave the harshest highs. Watch a spectrum analyser for added harmonic lines.",
+      "tool": "Osc mix + saturator + LP filter + analyser",
+      "expect": "Bass audible above the fundamental, character kept in mids"
+    },
+    {
+      "n": 2,
+      "action": "Punch: route a filter envelope with a very short attack/decay (fast peak, ours ~5-40 ms decay) to cutoff so each note opens and quickly closes the filter.",
+      "tool": "Filter envelope",
+      "expect": "Kick-like attack on each note"
+    },
+    {
+      "n": 3,
+      "action": "Parallel harmonic distortion: duplicate the bass; on the copy add a saturator at the end with drive ~5-7 dB (custom waveshape or hard clip, output not exceeding 0 dB).",
+      "tool": "Saturator / waveshaper",
+      "expect": "Exaggerated harmonics on the copy"
+    },
+    {
+      "n": 4,
+      "action": "High-pass the copy to remove all lows (ours ~150-250 Hz); optionally low-pass the original at the same point so the two don't overlap.",
+      "tool": "EQ",
+      "expect": "Copy holds only distorted harmonics, original holds only lows"
+    },
+    {
+      "n": 5,
+      "action": "Mute nothing: set the copy fully down, listen to the original, then raise the copy until it is just audible; bump slightly for laptop/phone playback. A/B on and off in the full mix.",
+      "tool": "Gain / A-B",
+      "expect": "Bass perceived louder/distorted while sub stays clean"
+    },
+    {
+      "n": 6,
+      "action": "Kick/bass clash: put an envelope follower on the kick (min 50% = EQ zero line, max 0% = full cut). Find the kick fundamental range on an analyser (example 41-190 Hz) and take its centre (~79 Hz).",
+      "tool": "Envelope follower + analyser",
+      "expect": "Control signal tracking each kick hit"
+    },
+    {
+      "n": 7,
+      "action": "On the bass, enable one EQ band at that centre, map its gain to the follower, dial Q (wider/narrower) and depth to taste; disable neighbouring bands.",
+      "tool": "EQ band gain modulation (dynamic EQ)",
+      "expect": "Only the kick-fundamental band of the bass dips when the kick hits; bass and kick sound like they play together, no house pump"
+    },
+    {
+      "n": 8,
+      "action": "Split rack: group the bass, duplicate into 'bottom' (EQ keeps lows only, untouched) and 'top' (EQ keeps mids+highs).",
+      "tool": "3-band EQ / crossover",
+      "expect": "Separate low and top chains"
+    },
+    {
+      "n": 9,
+      "action": "On the top chain: saturator BEFORE the band EQ, drive up with hard clip; then a short reverb after the saturator (decay just under 1 s), mix raised to taste.",
+      "tool": "Saturator + reverb",
+      "expect": "Gritty, slightly spacious top over a grounded dry sub"
+    },
+    {
+      "n": 10,
+      "action": "Multiband distortion (optional): distort low/mid/high bands separately with their own amount and bias; use a different curve on highs (e.g. diode clip, softened); limit the output so level stays steady.",
+      "tool": "Multiband distortion + limiter",
+      "expect": "Aggression added per band without clipping"
+    },
+    {
+      "n": 11,
+      "action": "In-key ring-mod tone: pick a note that works as a pedal over the key (example G minor -> E). Convert to Hz with a note-frequency chart (E3 = 164.81 -> 165 Hz; A3 = 220 Hz), set the ring modulator frequency to it and bring mix down to ~45%.",
+      "tool": "Ring modulator",
+      "expect": "A steady in-key tone threaded through the bass"
+    },
+    {
+      "n": 12,
+      "action": "If the loop needs two ring-mod notes, switch frequency only at fixed loop points (example 165 Hz first half, 220 Hz second half) as step automation.",
+      "tool": "Automation (stepped)",
+      "expect": "Tone follows the harmony, no glides"
+    },
+    {
+      "n": 13,
+      "action": "Section contrast: for a B section use a comb-filter or notch+LP filter type on the bass (hollow tone) at a fixed setting, or chop a same-key bass sample (repitched by whole semitones, EQ-matched to the main bass, faded) into a gap as a fill.",
+      "tool": "Filter types / sampler",
+      "expect": "B-part bass sounds different but in key"
+    },
+    {
+      "n": 14,
+      "action": "Final bus: keep the bass mono below ~120 Hz (ours) and add a safety limiter.",
+      "tool": "Utility + limiter",
+      "expect": "Mono-safe, peak-safe bass bus"
+    }
+  ],
+  "verification": [
+    "Spectrum: harmonics present above the fundamental after step 1 (energy 200 Hz-2 kHz clearly above the pure-sine baseline).",
+    "Parallel layer: high-passed copy has < -30 dB energy below its HP cutoff and sits at least 10 dB below the clean bass (ours) yet is audible on A/B.",
+    "Kick-keyed dip: during kick hits the bass band around the kick fundamental drops by a few dB while bass RMS outside that band changes < 1 dB.",
+    "Ring-mod frequency equals a note frequency in the track key (within 1 Hz) and changes only at loop/section boundaries.",
+    "Bass below 120 Hz correlation > 0.9 (mono); no output peak above 0 dBFS."
+  ],
+  "tags": [
+    "bass",
+    "punchy-bass",
+    "parallel-distortion",
+    "saturation",
+    "dynamic-eq",
+    "kick-bass",
+    "envelope-follower",
+    "multiband-distortion",
+    "ring-modulation",
+    "filter-envelope",
+    "mixing",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone"
+}

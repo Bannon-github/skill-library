@@ -116,6 +116,12 @@
         "video_id": "Pf0at7zMSDw",
         "url": "https://www.youtube.com/watch?v=Pf0at7zMSDw",
         "title": "Unlock Punchy Bass in Serum | Mixing Trick for ANY DAW"
+      },
+      {
+        "from_skill": "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
+        "video_id": "W7EK9Y7io88",
+        "url": "https://www.youtube.com/watch?v=W7EK9Y7io88",
+        "title": "10 Must-Know Tricks for Punchy Bass"
       }
     ]
   },
@@ -459,6 +465,27 @@
         "Chain two soft clippers (post-gain of the first drives the second), a light EQ and a limiter with saturation off to square off the peak.",
         "Print/record it, fade out the tail, and set any loop or edit points on zero crossings so it doesn't click; save at 32-bit stereo."
       ]
+    },
+    {
+      "from_skill": "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
+      "name": "Punchy, audible bass in a full mix: filter-envelope punch on the attack, a high-passed parallel distorted duplicate faded up only until just audible, a kick-keyed dynamic EQ dip at the kick fundamental instead of full sidechain ducking, a low/top split where only the top is saturated and given a short reverb, multiband distortion per band, and a fixed in-key ring-mod tone at low mix",
+      "goal": "Make a bass punchy and audible in a mix without louder lows: (1) add harmonics at the source (sine -> triangle/square, or saturation/drive) and low-pass the harsh highs; (2) punch = a fast filter envelope (short peak) that opens and closes the cutoff on every note, like a kick attack; (3) parallel harmonic distortion: duplicate the bass, saturate hard (drive ~5-7 dB, hard clip), high-pass away all lows (optionally low-pass the original so they don't overlap), then raise the duplicate from silence until it is JUST audible (a bit more for phone/laptop playback) so the listener hears distortion while the sub stays clean; (4) kick/bass clash: an envelope follower on the kick drives the gain of ONE EQ band on the bass at the kick's fundamental centre (kick 41-190 Hz -> ~79 Hz), moderate Q/depth, so only that band dips when the kick hits instead of ducking the whole bass; (5) split rack: lows untouched, mids/highs copy -> saturator (hard clip) -> short reverb (<1 s decay) on the top only; (6) multiband distortion: distort lows/mids/highs separately with different shapes (diode clip on highs), output limited; (7) ring modulator at a fixed in-key note frequency (e.g. E = 164.81 -> 165 Hz in G minor, or 220 Hz), mix ~45%, changing the frequency only at section/loop boundaries; (8) section contrast: comb/notch+LP filter types on the bass for a B part; chop in a same-key bass sample for a fill. Delta vs existing bass variants: just-audible parallel HP distortion method, kick-keyed single-band dynamic EQ dip, top-only short reverb, in-key fixed ring-mod tone.",
+      "steps": [
+        "Start from a sine bass; add harmonics so it survives the mix: blend in triangle (softer) or square (brighter, more aggressive), or saturate/drive the sine; low-pass to shave the harshest highs. Watch a spectrum analyser for added harmonic lines.",
+        "Punch: route a filter envelope with a very short attack/decay (fast peak, ours ~5-40 ms decay) to cutoff so each note opens and quickly closes the filter.",
+        "Parallel harmonic distortion: duplicate the bass; on the copy add a saturator at the end with drive ~5-7 dB (custom waveshape or hard clip, output not exceeding 0 dB).",
+        "High-pass the copy to remove all lows (ours ~150-250 Hz); optionally low-pass the original at the same point so the two don't overlap.",
+        "Mute nothing: set the copy fully down, listen to the original, then raise the copy until it is just audible; bump slightly for laptop/phone playback. A/B on and off in the full mix.",
+        "Kick/bass clash: put an envelope follower on the kick (min 50% = EQ zero line, max 0% = full cut). Find the kick fundamental range on an analyser (example 41-190 Hz) and take its centre (~79 Hz).",
+        "On the bass, enable one EQ band at that centre, map its gain to the follower, dial Q (wider/narrower) and depth to taste; disable neighbouring bands.",
+        "Split rack: group the bass, duplicate into 'bottom' (EQ keeps lows only, untouched) and 'top' (EQ keeps mids+highs).",
+        "On the top chain: saturator BEFORE the band EQ, drive up with hard clip; then a short reverb after the saturator (decay just under 1 s), mix raised to taste.",
+        "Multiband distortion (optional): distort low/mid/high bands separately with their own amount and bias; use a different curve on highs (e.g. diode clip, softened); limit the output so level stays steady.",
+        "In-key ring-mod tone: pick a note that works as a pedal over the key (example G minor -> E). Convert to Hz with a note-frequency chart (E3 = 164.81 -> 165 Hz; A3 = 220 Hz), set the ring modulator frequency to it and bring mix down to ~45%.",
+        "If the loop needs two ring-mod notes, switch frequency only at fixed loop points (example 165 Hz first half, 220 Hz second half) as step automation.",
+        "Section contrast: for a B section use a comb-filter or notch+LP filter type on the bass (hollow tone) at a fixed setting, or chop a same-key bass sample (repitched by whole semitones, EQ-matched to the main bass, faded) into a gap as a fill.",
+        "Final bus: keep the bass mono below ~120 Hz (ours) and add a safety limiter."
+      ]
     }
   ],
   "merged_from": [
@@ -479,7 +506,8 @@
     "short-kick-three-sub-layers-hierarchical-ducking",
     "house-organ-bass-sine-sub-unfiltered-plus-square-fifth-two-octaves-up-lp24-keytrack",
     "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
-    "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print"
+    "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
+    "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone"
   ],
   "tags": [
     "808",
@@ -535,6 +563,7 @@
     "short-kick-three-sub-layers-hierarchical-ducking",
     "house-organ-bass-sine-sub-unfiltered-plus-square-fifth-two-octaves-up-lp24-keytrack",
     "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
-    "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print"
+    "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
+    "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone"
   ]
 }

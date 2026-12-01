@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "id": "aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after",
+  "name": "Exciter as a send/insert: run the exciter fully wet on a parallel send (or its mix mode on an insert), set the excited blend around 5-8 of 10 for melodic parts, use input drive to choose how much grunge, and always follow it with EQ plus a compressor or limiter to control the added edge; automate the send to change the effect through the track",
+  "goal": "Operate a classic aural-exciter-style processor portably: (1) choose routing: parallel send/return with the return 100% wet, or an insert mix mode that recreates the parallel blend; (2) set the excited-signal blend (source: 5-8 of 10 sweet spot on vocals; ~5.5-6 of 10 on a clap with input pushed to ~+12-15; kick: input ~3, blend 10 in insert mix mode); (3) input drive controls grunge: more input = more grunge; (4) follow with EQ and a compressor/limiter so the added edge stays controlled; (5) automate the send amount for sections (e.g. extra cut at an intro). Delta vs the band-exciter recipe: routing modes, blend/drive pairs per source, mandatory post-dynamics, send automation by section.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "-MGcBX0zYjc",
+    "url": "https://www.youtube.com/watch?v=-MGcBX0zYjc",
+    "title": "How to Use the Waves Aphex Vintage Aural Exciter Plugin",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/-MGcBX0zYjc/agent-skill-aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after.json",
+    "batch": "2026-12-01-morning-hunt"
+  },
+  "prerequisites": [
+    "Exciter or band-pass + saturator chain on an aux/send; EQ; compressor or limiter after it"
+  ],
+  "inputs": [
+    {
+      "name": "source",
+      "type": "audio",
+      "description": "Pad, lead, clap or kick to add presence to",
+      "required": true
+    },
+    {
+      "name": "section_map",
+      "type": "json",
+      "description": "Optional sections where extra presence is wanted (e.g. intro)",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "excited_bus",
+      "type": "audio",
+      "description": "Parallel-excited source, dynamics-controlled"
+    },
+    {
+      "name": "send_automation",
+      "type": "automation",
+      "description": "Optional per-section send level"
+    }
+  ],
+  "constraints": [
+    "Ears over meters: judge by A/B, not VU readings.",
+    "Post-exciter dynamics (compressor or limiter) are part of the recipe, not optional, so added grunge doesn't poke out.",
+    "Emulated hum/noise options OFF for clean synth/ambient work.",
+    "Settings in the source are on the plugin's 0-10 blend scale and an input dB scale; treat them as relative starting points.",
+    "Promo framing stripped; product mode names mapped to generic send/insert routing.",
+    "No rapid clicking: on percussive sources stop before the onset sharpens into a click.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Pick routing: on a send/return, put the exciter on the return at 100% wet and blend with the send level; on an insert, use a mix/parallel mode so dry and excited signal are blended inside the device.",
+      "tool": "Aux send / insert mix mode",
+      "expect": "Parallel excitation with dry signal preserved"
+    },
+    {
+      "n": 2,
+      "action": "Turn off any emulated mains hum and noise; leave output at unity (0 dB).",
+      "tool": "Exciter settings",
+      "expect": "Clean, level-matched path"
+    },
+    {
+      "n": 3,
+      "action": "Melodic/vocal-like sources: set the excited blend around 5-8 of 10 (source sweet spot ~7) and moderate input.",
+      "tool": "Blend + input",
+      "expect": "More presence and a touch of grunge, cuts through"
+    },
+    {
+      "n": 4,
+      "action": "Transient sources: clap — blend ~5.5-6 of 10, input pushed to ~+12-15; kick — input ~3 with blend at 10 in insert-mix mode.",
+      "tool": "Blend + input",
+      "expect": "Drums gain presence without being louder"
+    },
+    {
+      "n": 5,
+      "action": "Raise or lower input to set grunge: more input = more grunge and fatness.",
+      "tool": "Input drive",
+      "expect": "Chosen amount of edge"
+    },
+    {
+      "n": 6,
+      "action": "Place EQ and a compressor or limiter after the exciter to control the added edge (source: compressor or low/high-level dynamics after it; A/B shows it is better with it in).",
+      "tool": "EQ + compressor/limiter",
+      "expect": "Edge stays controlled, adds fatness"
+    },
+    {
+      "n": 7,
+      "action": "Automate the send level by section, e.g. more excitation at an intro so it cuts at the start, less in denser sections.",
+      "tool": "Send automation",
+      "expect": "Presence changes with the arrangement"
+    }
+  ],
+  "verification": [
+    "Routing check: return channel is 100% wet or insert mode is a parallel blend (dry path present).",
+    "A compressor or limiter follows the exciter in the chain.",
+    "Spectrum: 3-10 kHz energy up on the processed bus vs bypass, low mids unchanged within ~1 dB.",
+    "If send automation is used, it changes only at section boundaries (stepped or slow ramps)."
+  ],
+  "tags": [
+    "exciter",
+    "air",
+    "presence",
+    "parallel-processing",
+    "send-return",
+    "saturation",
+    "compression",
+    "mixing",
+    "brightness",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after"
+}
