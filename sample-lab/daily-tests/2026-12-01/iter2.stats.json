@@ -1,0 +1,168 @@
+{
+ "values": {
+  "M1": -17.0,
+  "M2": 0.2841,
+  "M3": 0.8812,
+  "M4": 0.2631,
+  "M5": -14.8802,
+  "M6": -11.0103,
+  "M7": 16.9798,
+  "M8": 4.4293,
+  "M9": -25.6321,
+  "M12": -82.0988,
+  "M10": 0.2648,
+  "M11": 0.1219,
+  "M13": 0.0,
+  "M14": 0.0
+ },
+ "subs": {
+  "M1": 1.0,
+  "M2": 1.0,
+  "M3": 1.0,
+  "M4": 1.0,
+  "M5": 0.988,
+  "M6": 0.0,
+  "M7": 0.0,
+  "M8": 1.0,
+  "M9": 1.0,
+  "M12": 1.0,
+  "M10": 1.0,
+  "M11": 1.0,
+  "M13": 1.0,
+  "M14": 1.0
+ },
+ "gates": {
+  "G7_finite": true,
+  "G1_true_peak": true,
+  "G2_no_clip": true,
+  "G3_dc": true,
+  "G5_tail_or_loopclick": true,
+  "G6_start": true
+ },
+ "extra": {
+  "true_peak_dbtp": -5.5842,
+  "clipped": 0,
+  "dc": 0.0,
+  "tail_rms_db": -240.0,
+  "start_first_samples": 0.0
+ },
+ "score": 86.77,
+ "pass": false,
+ "events": 564,
+ "lengthSec": 84.82,
+ "lufs": -17.0,
+ "drumsInSec": 10.91,
+ "checks": {
+  "side_below_120Hz_db": -20.9,
+  "hf_spikes_over_8x": 2866,
+  "click_scan_times_s": [
+   13.7,
+   17.8,
+   19.1,
+   21.9,
+   23.2,
+   23.3,
+   24.6,
+   27.3,
+   27.4,
+   30.0,
+   30.1,
+   32.8,
+   34.1,
+   34.2,
+   35.5,
+   36.9,
+   38.2,
+   38.3,
+   39.6,
+   41.0,
+   42.3,
+   60.0,
+   60.1,
+   61.4,
+   62.8,
+   64.1,
+   65.5,
+   73.7,
+   76.4
+  ],
+  "click_scan_n": 29,
+  "section_lufs": [
+   -32.3,
+   -17.6,
+   -16.2,
+   -17.7,
+   -16.1,
+   -26.4
+  ],
+  "section_centroid_hz": [
+   586,
+   426,
+   433,
+   375,
+   431,
+   552
+  ],
+  "centroid_span_oct": 0.64,
+  "info": {
+   "home_lp_range": [
+    1800,
+    4200
+   ],
+   "exciter_sweep": [
+    {
+     "hz": 2000,
+     "rise_6_10k_db": -0.01,
+     "chg_200_2k_db": 0.0,
+     "grit": 544,
+     "grit_exaggerated": 529
+    },
+    {
+     "hz": 2500,
+     "rise_6_10k_db": -0.02,
+     "chg_200_2k_db": 0.0,
+     "grit": 528,
+     "grit_exaggerated": 513
+    },
+    {
+     "hz": 3000,
+     "rise_6_10k_db": -0.04,
+     "chg_200_2k_db": 0.0,
+     "grit": 517,
+     "grit_exaggerated": 484
+    },
+    {
+     "hz": 4000,
+     "rise_6_10k_db": -0.06,
+     "chg_200_2k_db": 0.0,
+     "grit": 483,
+     "grit_exaggerated": 396
+    },
+    {
+     "hz": 5000,
+     "rise_6_10k_db": -0.05,
+     "chg_200_2k_db": 0.0,
+     "grit": 480,
+     "grit_exaggerated": 380
+    }
+   ],
+   "exciter_pick_hz": 2000,
+   "exciter_dry_grit": 559,
+   "dip_band_db_on_hits": -2.67,
+   "dip_outside_band_change_db": -1.78,
+   "ring_hz": [
+    [
+     4,
+     16,
+     165.0
+    ],
+    [
+     16,
+     28,
+     220.0
+    ]
+   ],
+   "par_top_vs_clean_db": -19.9
+  }
+ }
+}
