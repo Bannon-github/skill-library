@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "melodic-infused-nature-ambience-vocoder-on-nature-bed-external-carrier-muted-melodic-swell-mix-50-pct-bands-bandwidth-attack-release-to-source",
+  "name": "Melodic-infused nature ambience: a vocoder on a nature-ambience channel with a muted melodic element (vocal swell or flute) as the external carrier, so the melody 'speaks' through the ambience's movement; dry/wet ~50% blends nature and tone",
+  "goal": "Fuse a nature bed with a melodic element so the tone rises wherever the ambience gets louder: two channels, (1) the nature ambience (fire, river, waterfall) and (2) the melodic element (vocal swell / flute). Mute the melodic channel, put a vocoder on the nature channel, set its carrier to external and pick the melodic channel as the carrier; dry/wet 0% = all nature, 100% = all melody, ~50% lets the melody come through on each swell or pop. Then shape bands, bandwidth, attack and release to the samples. Used as the opening bed of an ambient/meditative intro. Portable: the nature bed can be synthesized (filtered noise with slow, smooth amplitude movement) and the carrier a sustained in-key pad or flute-like tone.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "GiAAduRDexw",
+    "url": "https://www.youtube.com/watch?v=GiAAduRDexw",
+    "title": "The Secret to Starting Ambient Tracks",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/GiAAduRDexw/agent-skill-melodic-infused-nature-ambience-vocoder-on-nature-bed-external-carrier-muted-melodic-swell-mix-50-pct-bands-bandwidth-attack-release-to-source.json",
+    "batch": "2026-12-02-morning-hunt"
+  },
+  "prerequisites": [
+    "Vocoder with external carrier input (or a filter-bank vocoder)",
+    "Nature ambience recording or a synthesized noise bed; a sustained melodic carrier (vocal swell, flute, pad)"
+  ],
+  "inputs": [
+    {
+      "name": "nature_bed",
+      "type": "audio",
+      "description": "Ambience modulator: river, waterfall, wind (or synthesized filtered noise with slow swells)",
+      "required": true
+    },
+    {
+      "name": "melodic_carrier",
+      "type": "audio",
+      "description": "Muted melodic element in key (vocal swell, flute, sustained pad)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "infused_ambience",
+      "type": "audio",
+      "description": "Nature bed that carries the melody's pitch wherever its level rises"
+    }
+  ],
+  "constraints": [
+    "Prefer smooth beds (river, waterfall, wind, rain wash) over crackling fire: the source's fire pops would turn into rapid clicks, against Matt's no-clicking preference; if fire is used, slow the vocoder attack/release so pops become soft swells.",
+    "Carrier holds steady, in-key pitches (no pitch wobble or random notes).",
+    "Melodic carrier channel is muted; it is heard only through the vocoder.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Create two channels: the nature ambience bed and the melodic element (vocal swell or flute) in the track key.",
+      "tool": "Two audio/instrument tracks",
+      "expect": "Modulator and carrier ready"
+    },
+    {
+      "n": 2,
+      "action": "Mute the melodic channel and route it as the external carrier/sidechain of a vocoder placed on the nature channel (carrier = external, audio from = melodic channel).",
+      "tool": "Vocoder (external carrier)",
+      "expect": "Nature bed now shaped by the melody's pitch"
+    },
+    {
+      "n": 3,
+      "action": "Set vocoder dry/wet: 0% = all nature, 100% = all melody; start at 50% so the melody pops through as the bed gets louder.",
+      "tool": "Vocoder dry/wet",
+      "expect": "Tone appears inside each swell of the ambience"
+    },
+    {
+      "n": 4,
+      "action": "Tune bands, bandwidth, attack and release to the samples (ours: 16-32 bands, attack 20-50 ms and release 150-400 ms for a smooth, non-clicky result).",
+      "tool": "Vocoder bands / envelope",
+      "expect": "Melody follows the bed smoothly"
+    },
+    {
+      "n": 5,
+      "action": "Synth fallback (ours): modulator = pink noise -> low-pass ~3-6 kHz with slow random-free amplitude swells (e.g. 0.1-0.2 Hz sine), carrier = sustained sine/triangle pad or breathy flute tone holding chord tones.",
+      "tool": "Noise + LFO + pad",
+      "expect": "Portable version without recordings"
+    },
+    {
+      "n": 6,
+      "action": "Place it as the opening bed of the ambient intro; bring pads in on top later.",
+      "tool": "Arrangement",
+      "expect": "Intro bed with a hidden melodic voice"
+    }
+  ],
+  "verification": [
+    "With the carrier muted, the vocoder output's spectral peaks match the carrier's chord-tone frequencies (within 1 semitone).",
+    "Correlation: output level envelope follows the nature bed's envelope (r > 0.7).",
+    "Transient check: no output transients with rise time < 5 ms above the bed's average (no click texture).",
+    "At 50% mix both nature character and melody are audible on A/B."
+  ],
+  "tags": [
+    "vocoder",
+    "ambience",
+    "field-recording",
+    "nature",
+    "meditative",
+    "ambient",
+    "intro",
+    "texture",
+    "cross-synthesis",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://melodic-infused-nature-ambience-vocoder-on-nature-bed-external-carrier-muted-melodic-swell-mix-50-pct-bands-bandwidth-attack-release-to-source"
+}

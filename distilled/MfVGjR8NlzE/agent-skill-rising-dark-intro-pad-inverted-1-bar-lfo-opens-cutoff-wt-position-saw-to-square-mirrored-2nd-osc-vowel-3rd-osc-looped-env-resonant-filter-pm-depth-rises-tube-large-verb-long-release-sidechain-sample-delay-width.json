@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "id": "rising-dark-intro-pad-inverted-1-bar-lfo-opens-cutoff-wt-position-saw-to-square-mirrored-2nd-osc-vowel-3rd-osc-looped-env-resonant-filter-pm-depth-rises-tube-large-verb-long-release-sidechain-sample-delay-width",
+  "name": "Dark rising intro pad: three wavetable oscillators (detuned 6-voice saw-square an octave down, a mirrored body oscillator, a vowel-like layer on its own resonant filter driven by a looping envelope), a 1-bar tempo-synced LFO inverted so the cutoff and wavetable position RISE each bar, same-pitch phase modulation whose depth grows with that LFO, a little noise, low-mix tube drive, large bright reverb, EQ, long-release sidechain and sample-delay width",
+  "goal": "Build a dark, rising pad that turns thin strings or a loop into an intro that builds toward the drop: (1) osc 1 = saw-to-square wavetable one octave down, slow attack, full sustain, long release so chord changes overlap into one continuous sound; (2) 6 unison voices, polyphonic for chords (16 sounds messy); (3) a 1-bar synced LFO (1:1) on filter-1 cutoff with its direction INVERTED so each bar the cutoff opens upward (a rise, not a cut), plus a touch of resonance on the same LFO; (4) the same LFO sweeps wavetable position saw -> square; (5) osc 2 mirrors osc 1's routing and modulation for body; (6) osc 3 = vowel/speech-like wavetable routed only to filter 2 (a resonant filter type), whose cutoff and resonance follow an envelope with slow attack, short decay to ~half, looped per note; (7) phase modulation on osc 1 from a modulator at the SAME pitch, depth driven by the rising LFO so it gets more intense; (8) a little white noise; (9) FX: tube distortion at low dry/wet with drive just under default, large standard reverb (density a bit under centre, bright colour, big size, modest mix), internal EQ: low shelf down, small low-mid lift, highs trimmed; (10) channel EQ: high-pass unwanted sub, small upper-treble peak; (11) in the mix, sidechain from the kick/snare bus with a LONG release so the pad swells back slowly; (12) width via a sample delay on one side (source example 169 samples) for atmospheric, non-punchy sounds only. Delta vs existing wavetable variants: inverted (rising) 1-bar LFO as a build engine, PM depth tied to the rise, looped-envelope resonant third layer, and its use as an intro bed under strings.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "MfVGjR8NlzE",
+    "url": "https://www.youtube.com/watch?v=MfVGjR8NlzE",
+    "title": "This ONE trick made my pads EPIC",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/MfVGjR8NlzE/agent-skill-rising-dark-intro-pad-inverted-1-bar-lfo-opens-cutoff-wt-position-saw-to-square-mirrored-2nd-osc-vowel-3rd-osc-looped-env-resonant-filter-pm-depth-rises-tube-large-verb-long-release-sidechain-sample-delay-width.json",
+    "batch": "2026-12-02-morning-hunt"
+  },
+  "prerequisites": [
+    "Wavetable synth with >=3 oscillators, 2 filters, tempo-synced LFO, loopable envelope, phase modulation; noise source; tube/saturation; reverb; EQ; compressor with sidechain; sample/short delay",
+    "Optional: string layer or main loop to sit the pad under"
+  ],
+  "inputs": [
+    {
+      "name": "chord_midi",
+      "type": "midi",
+      "description": "Sustained chords (fixed pitches) for the intro/build",
+      "required": true
+    },
+    {
+      "name": "tempo_bpm",
+      "type": "number",
+      "description": "Tempo for the 1-bar LFO sync",
+      "required": true
+    },
+    {
+      "name": "sidechain_source",
+      "type": "audio",
+      "description": "Kick/snare bus to key the ducking",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "rising_pad",
+      "type": "audio",
+      "description": "Pad whose brightness, timbre and PM intensity rise each bar"
+    },
+    {
+      "name": "pad_stem_wide",
+      "type": "audio",
+      "description": "Final pad with long-release ducking and sample-delay width"
+    }
+  ],
+  "constraints": [
+    "The 1-bar LFO is inverted/unipolar-rising so modulation OPENS the cutoff over the bar; use a smooth ramp shape and a soft (ours ~10-20 ms) reset so the bar restart does not click.",
+    "Phase modulation uses a modulator at the same pitch as the carrier; nothing modulates pitch itself (steady pitch).",
+    "Osc-3 looped envelope runs at a fixed, tempo-related period (ours: 1/2 or 1 bar) and only moves filter cutoff/resonance; the source's free 'wobbles' are replaced by this steady loop.",
+    "Unison 6 voices; more gets messy.",
+    "Sample-delay width only on atmospheric pads (not punchy parts); check mono and keep the offset under ~5 ms (ours).",
+    "Sidechain release long so the pad breathes slowly, not a fast pump.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Osc 1: saw-to-square wavetable, transpose -1 octave. Amp envelope: slow attack (ours 0.6-1.5 s), sustain at max, long release (ours 1.5-3 s) so each release covers the next attack and chords join into one sound.",
+      "tool": "Wavetable osc + amp env",
+      "expect": "Smooth, continuous dark pad"
+    },
+    {
+      "n": 2,
+      "action": "Voicing: polyphonic, unison voices = 6 (A/B against 1 voice = dull, 16 = messy).",
+      "tool": "Unison",
+      "expect": "Thick but clean chord"
+    },
+    {
+      "n": 3,
+      "action": "Route osc 1 to filter 1 only. Modulate filter-1 cutoff from a 1-bar tempo-synced LFO (ratio 1:1) and invert its direction so the cutoff RISES across each bar instead of falling; add a small amount of resonance on the same LFO.",
+      "tool": "Filter 1 + synced LFO (inverted)",
+      "expect": "Each bar the sound brightens: a rising pulse of energy"
+    },
+    {
+      "n": 4,
+      "action": "Map the same LFO to osc-1 wavetable position so it moves from the saw end to the square end over the bar.",
+      "tool": "Wavetable position mod",
+      "expect": "Timbre moves with the rise"
+    },
+    {
+      "n": 5,
+      "action": "Osc 2: a second wavetable through filter 1 with the same position modulation, mirroring osc 1, for body.",
+      "tool": "Wavetable osc 2",
+      "expect": "More body, same motion"
+    },
+    {
+      "n": 6,
+      "action": "Osc 3: a vowel/speech-like wavetable routed only to filter 2, a resonant filter type. Drive filter-2 cutoff and resonance from an envelope: slow attack, short decay down to about half, then loop the envelope at a fixed rate (ours 1/2 or 1 bar).",
+      "tool": "Osc 3 + filter 2 + looping envelope",
+      "expect": "A breathing resonant vowel layer under the rise"
+    },
+    {
+      "n": 7,
+      "action": "Add phase modulation to osc 1 from a modulator at the same pitch; drive the PM amount from the rising LFO so harmonics grow as the bar progresses. A/B solo osc 1 with and without.",
+      "tool": "Phase modulation",
+      "expect": "Intensity builds with each bar"
+    },
+    {
+      "n": 8,
+      "action": "Blend in a little white noise.",
+      "tool": "Noise osc",
+      "expect": "Air and texture behind the tones"
+    },
+    {
+      "n": 9,
+      "action": "Insert FX: tube distortion with dry/wet low and drive a little under default (bite); large reverb (density a bit under centre, bright colour, large size, modest mix); internal EQ: low shelf down, small low-mid boost, highs reduced so it doesn't grate.",
+      "tool": "Tube drive + reverb + EQ",
+      "expect": "Full, wide-sounding but controlled pad"
+    },
+    {
+      "n": 10,
+      "action": "Channel EQ with an analyser: high-pass the unwanted sub, add a small peak in the upper treble to liven it.",
+      "tool": "EQ",
+      "expect": "No sub mud, a bit of sparkle"
+    },
+    {
+      "n": 11,
+      "action": "Layer the pad under the strings/loop for the intro: strings alone are thin; the rising pad supplies body and the per-bar build into the main drop.",
+      "tool": "Arrangement",
+      "expect": "Intro that builds to the drop"
+    },
+    {
+      "n": 12,
+      "action": "When drums enter, sidechain-compress the pad from the kick/snare bus with a long release so it ducks on hits and swells back slowly.",
+      "tool": "Compressor (sidechain)",
+      "expect": "Pad breathes with the groove"
+    },
+    {
+      "n": 13,
+      "action": "Width: put a sample delay on one channel (source: right delayed by 169 samples, ~3.8 ms at 44.1 kHz) for this atmospheric pad only; check mono for comb-filtering.",
+      "tool": "Sample delay",
+      "expect": "Wider pad in headphones, still mono-safe"
+    }
+  ],
+  "verification": [
+    "Cutoff modulation trace rises (not falls) within each bar; spectral centroid at end of bar > start of bar by a clear margin.",
+    "No pitch modulation: f0 steady per held chord (< 5 cents drift).",
+    "Bar restart: no click (no sample-to-sample jump > -30 dBFS at LFO reset).",
+    "Mono fold-down loses < 3 dB in the 200 Hz-2 kHz band after sample-delay widening.",
+    "Sidechain: gain reduction recovers over a long release (ours > 250 ms), no fast pumping."
+  ],
+  "tags": [
+    "pad",
+    "wavetable",
+    "rising-pad",
+    "build",
+    "intro",
+    "lfo",
+    "filter-modulation",
+    "phase-modulation",
+    "unison",
+    "sidechain",
+    "haas",
+    "reverb",
+    "sound-design",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://rising-dark-intro-pad-inverted-1-bar-lfo-opens-cutoff-wt-position-saw-to-square-mirrored-2nd-osc-vowel-3rd-osc-looped-env-resonant-filter-pm-depth-rises-tube-large-verb-long-release-sidechain-sample-delay-width"
+}

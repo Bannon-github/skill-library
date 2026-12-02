@@ -183,3 +183,15 @@ Source: [How to add PUNCH to your KICKS using Compression (3 SIMPLE STEPS)](http
 - Raise attack to about 40 ms so the initial transient passes before gain reduction starts.
 - Set release about 200 ms so it affects only the upper section and recovers before the next hit.
 - Add make-up gain (~+2.3 dB) and A/B against the dry kick at equal loudness; compare waveforms.
+
+### Epic cinematic/trailer percussion as a stack of roles added one at a time: a close, dry low ensemble driver with lows cut and highs boosted (the bass owns the lows), a pair of woody high layers panned apart on different rhythms, big boom-hits with a short pre-swell on every other downbeat, a topper loop with transient boost, high EQ and saturation, a hard-compressed ensemble layer, compressed and distorted cymbal swells tuned deeper, and long 12-beat risers with lows cut
+Source: [How to Make EPIC Drums like Hans Zimmer](https://www.youtube.com/watch?v=vLwPvaG1_xo) · was `trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser`
+- Low driver: play the cue's rhythmic pulse on a low ensemble drum (taiko-like). Make it close and dry (reduce room/reverb), cut some lows (ours HP ~40-60 Hz plus a gentle low-shelf cut) and boost highs strongly (ours +4-6 dB shelf above ~3 kHz).
+- High pair: two woody high-frequency percussion layers, one panned left and one right (ours +/-40-60%), each with a different sound and a different rhythm that fits the driver.
+- Big hits: a boom+hit one-shot with a short lead-in on the downbeat of every other bar; nudge timing so the hit (not the lead-in) lands on the beat.
+- Toppers: a busy high percussion loop in the track's meter (example 6/8); add a transient shaper (more attack), a high EQ boost and a little saturation; check in the full mix.
+- Ensemble/ethnic layer: compress it very hard so it sounds less transparent, and use it sparingly where it has cymbal-like content.
+- Cymbal swells (sounds with a rise and fall): compress hard, add distortion, tune a bit deeper, place before downbeats/sections.
+- Long risers before intense sections: lifter-type riser spanning 12 beats; roll off the lows and boost the highs hard so it doesn't eat tonal space.
+- Final layer: a trailer drum kit tuned to the track's key, then listen to the full drum stack alone and in context.
+- Synth mapping (ours): low driver = noise burst + sine body from this cluster's taiko recipe; woody = band-passed noise (~800 Hz-2 kHz) or modal resonator; swells = reversed noise with LP opening; risers = filtered noise + sine sweep.

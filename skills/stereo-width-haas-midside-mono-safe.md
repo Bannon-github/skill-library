@@ -79,3 +79,13 @@ Source: [Stereo Width Part 2 - Widening](https://www.youtube.com/watch?v=LcAcmBK
 - Pick the chorus type: a linear (non-detuning) chorus for natural instruments or classic synth leads, which only gets a bit quieter in mono; a detuning/unison-style spread chorus for thin, harsh digital synths that need thickening (it changes a little in mono but does not collapse).
 - Apply a multiband width map: split at ~100 Hz (try 100-300 Hz) and keep that band mono; low-mids up to ~1.6 kHz a little narrower but still solid; upper mids the widest, pushed until correlation touches 0 but does not cross it; highs (mostly transients) not too wide so they do not vanish in mono.
 - Check in the full mix with bass and drums and in mono, then trim band widths.
+
+### Background pad that sits behind the track: sine + saw (wavetable ~67%) through a 12 dB low-pass at ~460 Hz with no resonance, light 3-voice unison (~20%), EQ high-pass 65 Hz and 12 dB low-pass 4.33 kHz (Q 0.63), then mid/side EQ that high-passes the MID up to ~600 Hz while the SIDES keep lows down to ~110 Hz and get a high-shelf lift from ~1.35 kHz, so the pad lives in the stereo sides, plus a small bell cut
+Source: [Pad Sound Design in Wavetable for Beginners | Ableton Live Tutorial](https://www.youtube.com/watch?v=YduLklXcofM) · was `background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind`
+- Osc 1 = sine; enable osc 2 = saw (wavetable position ~67%); lower the track volume to compensate.
+- Filter: 12 dB/oct low-pass at ~460 Hz, resonance 0.
+- Unison (shimmer-style) with 3 voices, amount ~20%.
+- EQ 1: high-pass ~65 Hz with a low Q; 12 dB/oct low-pass at ~4.33 kHz, Q 0.63.
+- EQ 2 in mid/side mode. MID: high-pass around 600 Hz so the centre keeps only mids and highs.
+- SIDES: high-pass less (~110 Hz) and add a high shelf boost from ~1.35 kHz; add a small bell cut where it builds up.
+- Group the two EQs and A/B against the source pad; optionally add a kick-keyed sidechain compressor for a light pump.

@@ -101,3 +101,16 @@ Source: [How to create AMAZING Pads & Drones (for any genre) - Sound Design Tuto
 - Group the pad layers; apply shared EQ, light compression and a slowly opening filter automation.
 - Drone: find a section of a field recording with a single pitch, loop and warp it, transpose to the track key, low-cut, add reverb on the channel; duplicate and drop two octaves.
 - Top-down mix: with the main elements balanced, bring the pad in loud to hear clashes, cut its low end where the bass lives and its top where the vocal lives, add light kick sidechain; bring the drone in last until just audible, with less sidechain than the pad.
+
+### Mix pads/strings per section: a breakdown EQ that keeps the low body (full sound) and a cloned drop EQ that rolls off more lows, switched by automation; pad submix with gentle glue compression (slow attack, long release); reverb placed after the compressor; in the drop sidechain only the reverb (or only the pad's low band) instead of pumping the whole pad; pan pads/strings like orchestra seating with similar parts opposite
+Source: [How to Mix & Process Pads, Strings, and Similar Sounds](https://www.youtube.com/watch?v=pYHFKgJSkeQ) · was `section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan`
+- Route all pads/strings to a submix; keep individual EQs on each.
+- EQ A (breakdown): leave some low end in so the pad keeps body; a gentle high lift if wanted. A/B against a full low cut to hear it go thin and harsh.
+- EQ B (drop): clone EQ A so the tone stays close, then roll off more lows (ours: HP ~150-250 Hz) and slightly lower the pad relative to leads.
+- Automate EQ A on / EQ B off in the breakdown and the opposite in the drop (stepped at section starts).
+- Submix glue compression, gentle; for single pads use slow attack and fairly long release.
+- Reverb after the compressor, a modest amount (too much pushes the pad back and fills the mix).
+- Reverb swap: a plain reverb for the breakdown and a kick-sidechained copy for the drop, switched by automation; the dry pad is not ducked.
+- Alternatively duck only the pad's lows on each kick (band-limited sidechain / dynamic EQ on the low band).
+- Stereo: widen pads/strings moderately (wider = more forward, keep clear of leads); place similar-range layers on opposite sides like orchestral seating (e.g. violins L / brass R, horns L / cellos R); keep orchestral layouts authentic.
+- Optional: light saturation to brighten pads/strings; A/B in the mix.

@@ -44,6 +44,12 @@
         "video_id": "LcAcmBKryxE",
         "url": "https://www.youtube.com/watch?v=LcAcmBKryxE",
         "title": "Stereo Width Part 2 - Widening"
+      },
+      {
+        "from_skill": "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
+        "video_id": "YduLklXcofM",
+        "url": "https://www.youtube.com/watch?v=YduLklXcofM",
+        "title": "Pad Sound Design in Wavetable for Beginners | Ableton Live Tutorial"
       }
     ]
   },
@@ -214,6 +220,20 @@
         "Apply a multiband width map: split at ~100 Hz (try 100-300 Hz) and keep that band mono; low-mids up to ~1.6 kHz a little narrower but still solid; upper mids the widest, pushed until correlation touches 0 but does not cross it; highs (mostly transients) not too wide so they do not vanish in mono.",
         "Check in the full mix with bass and drums and in mono, then trim band widths."
       ]
+    },
+    {
+      "from_skill": "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
+      "name": "Background pad that sits behind the track: sine + saw (wavetable ~67%) through a 12 dB low-pass at ~460 Hz with no resonance, light 3-voice unison (~20%), EQ high-pass 65 Hz and 12 dB low-pass 4.33 kHz (Q 0.63), then mid/side EQ that high-passes the MID up to ~600 Hz while the SIDES keep lows down to ~110 Hz and get a high-shelf lift from ~1.35 kHz, so the pad lives in the stereo sides, plus a small bell cut",
+      "goal": "Make a simple, mellow background pad and push it behind the lead elements with mid/side EQ: (1) osc 1 sine (mellow, flute-like), osc 2 saw (wavetable position ~67%) for fullness; (2) 12 dB/oct low-pass at ~460 Hz, no resonance, to tame the brightness; (3) unison (shimmer-type) 3 voices, amount ~20%; (4) EQ: high-pass ~65 Hz (low Q), 12 dB low-pass at ~4.33 kHz with Q 0.63; (5) second EQ in mid/side mode: MID high-passed around 600 Hz (keeps only mids/highs in the centre), SIDES high-passed less (~110 Hz) with a high shelf boost from ~1.35 kHz, plus a small bell cut; this leaves more of the pad on the sides so it sits in the background instead of the mono centre; (6) group the two EQs to A/B; optional kick sidechain for the genre's pump. Example harmony: C - G - C in C Lydian with inversions. Delta vs existing width/mix variants: a concrete mid-vs-side asymmetric high-pass (600 Hz mid vs 110 Hz side) as a 'send to background' placement move for pads.",
+      "steps": [
+        "Osc 1 = sine; enable osc 2 = saw (wavetable position ~67%); lower the track volume to compensate.",
+        "Filter: 12 dB/oct low-pass at ~460 Hz, resonance 0.",
+        "Unison (shimmer-style) with 3 voices, amount ~20%.",
+        "EQ 1: high-pass ~65 Hz with a low Q; 12 dB/oct low-pass at ~4.33 kHz, Q 0.63.",
+        "EQ 2 in mid/side mode. MID: high-pass around 600 Hz so the centre keeps only mids and highs.",
+        "SIDES: high-pass less (~110 Hz) and add a high shelf boost from ~1.35 kHz; add a small bell cut where it builds up.",
+        "Group the two EQs and A/B against the source pad; optionally add a kick-keyed sidechain compressor for a light pump."
+      ]
     }
   ],
   "merged_from": [
@@ -222,7 +242,8 @@
     "pad-width-no-phase-smear-highband-pan-or-chord-split",
     "short-ir-widener-width-trim-drawn-pan-multiband-opposite-haas",
     "width-by-juxtaposition-ms-sides-reverb",
-    "correlation-meter-widening-haas-comb-fail-stereo-phaser-ms-side-gain-linear-vs-detune-chorus-multiband-width-map"
+    "correlation-meter-widening-haas-comb-fail-stereo-phaser-ms-side-gain-linear-vs-detune-chorus-multiband-width-map",
+    "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind"
   ],
   "tags": [
     "allpass",
@@ -262,6 +283,7 @@
     "pad-width-no-phase-smear-highband-pan-or-chord-split",
     "short-ir-widener-width-trim-drawn-pan-multiband-opposite-haas",
     "width-by-juxtaposition-ms-sides-reverb",
-    "correlation-meter-widening-haas-comb-fail-stereo-phaser-ms-side-gain-linear-vs-detune-chorus-multiband-width-map"
+    "correlation-meter-widening-haas-comb-fail-stereo-phaser-ms-side-gain-linear-vs-detune-chorus-multiband-width-map",
+    "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind"
   ]
 }

@@ -32,6 +32,12 @@
         "video_id": "MjijB6ExetI",
         "url": "https://www.youtube.com/watch?v=MjijB6ExetI",
         "title": "The Minifreak Vocoder is Awesome!"
+      },
+      {
+        "from_skill": "melodic-infused-nature-ambience-vocoder-on-nature-bed-external-carrier-muted-melodic-swell-mix-50-pct-bands-bandwidth-attack-release-to-source",
+        "video_id": "GiAAduRDexw",
+        "url": "https://www.youtube.com/watch?v=GiAAduRDexw",
+        "title": "The Secret to Starting Ambient Tracks"
       }
     ]
   },
@@ -170,13 +176,27 @@
         "Turn on the arpeggiator with a held chord so the vocoded voice is re-triggered rhythmically.",
         "Modulate formant with an LFO: square shape, slow rate, deep (even maximum) depth. Reduce unison spread if the result gets too smeared."
       ]
+    },
+    {
+      "from_skill": "melodic-infused-nature-ambience-vocoder-on-nature-bed-external-carrier-muted-melodic-swell-mix-50-pct-bands-bandwidth-attack-release-to-source",
+      "name": "Melodic-infused nature ambience: a vocoder on a nature-ambience channel with a muted melodic element (vocal swell or flute) as the external carrier, so the melody 'speaks' through the ambience's movement; dry/wet ~50% blends nature and tone",
+      "goal": "Fuse a nature bed with a melodic element so the tone rises wherever the ambience gets louder: two channels, (1) the nature ambience (fire, river, waterfall) and (2) the melodic element (vocal swell / flute). Mute the melodic channel, put a vocoder on the nature channel, set its carrier to external and pick the melodic channel as the carrier; dry/wet 0% = all nature, 100% = all melody, ~50% lets the melody come through on each swell or pop. Then shape bands, bandwidth, attack and release to the samples. Used as the opening bed of an ambient/meditative intro. Portable: the nature bed can be synthesized (filtered noise with slow, smooth amplitude movement) and the carrier a sustained in-key pad or flute-like tone.",
+      "steps": [
+        "Create two channels: the nature ambience bed and the melodic element (vocal swell or flute) in the track key.",
+        "Mute the melodic channel and route it as the external carrier/sidechain of a vocoder placed on the nature channel (carrier = external, audio from = melodic channel).",
+        "Set vocoder dry/wet: 0% = all nature, 100% = all melody; start at 50% so the melody pops through as the bed gets louder.",
+        "Tune bands, bandwidth, attack and release to the samples (ours: 16-32 bands, attack 20-50 ms and release 150-400 ms for a smooth, non-clicky result).",
+        "Synth fallback (ours): modulator = pink noise -> low-pass ~3-6 kHz with slow random-free amplitude swells (e.g. 0.1-0.2 Hz sine), carrier = sustained sine/triangle pad or breathy flute tone holding chord tones.",
+        "Place it as the opening bed of the ambient intro; bring pads in on top later."
+      ]
     }
   ],
   "merged_from": [
     "harmonic-multiple-frequency-shift-layer-vocoder-clean",
     "hybrid-score-five-stage-transform-chain-pitch-formant-heavy-saturation-key-tuned-peak-lp-pushback",
     "spectral-warp-vocode-formant-stretch-smear",
-    "vocoder-as-insert-fx-any-patch-carrier-mic-modulator-mode-decay-formant-dry-mic-slot-order-arp-square-lfo-formant"
+    "vocoder-as-insert-fx-any-patch-carrier-mic-modulator-mode-decay-formant-dry-mic-slot-order-arp-square-lfo-formant",
+    "melodic-infused-nature-ambience-vocoder-on-nature-bed-external-carrier-muted-melodic-swell-mix-50-pct-bands-bandwidth-attack-release-to-source"
   ],
   "tags": [
     "arpeggiator",
@@ -217,6 +237,7 @@
     "harmonic-multiple-frequency-shift-layer-vocoder-clean",
     "hybrid-score-five-stage-transform-chain-pitch-formant-heavy-saturation-key-tuned-peak-lp-pushback",
     "spectral-warp-vocode-formant-stretch-smear",
-    "vocoder-as-insert-fx-any-patch-carrier-mic-modulator-mode-decay-formant-dry-mic-slot-order-arp-square-lfo-formant"
+    "vocoder-as-insert-fx-any-patch-carrier-mic-modulator-mode-decay-formant-dry-mic-slot-order-arp-square-lfo-formant",
+    "melodic-infused-nature-ambience-vocoder-on-nature-bed-external-carrier-muted-melodic-swell-mix-50-pct-bands-bandwidth-attack-release-to-source"
   ]
 }

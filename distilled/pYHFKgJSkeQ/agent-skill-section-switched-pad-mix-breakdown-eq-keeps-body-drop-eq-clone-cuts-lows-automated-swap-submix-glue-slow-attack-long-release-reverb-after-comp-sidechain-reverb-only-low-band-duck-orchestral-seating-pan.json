@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "id": "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
+  "name": "Mix pads/strings per section: a breakdown EQ that keeps the low body (full sound) and a cloned drop EQ that rolls off more lows, switched by automation; pad submix with gentle glue compression (slow attack, long release); reverb placed after the compressor; in the drop sidechain only the reverb (or only the pad's low band) instead of pumping the whole pad; pan pads/strings like orchestra seating with similar parts opposite",
+  "goal": "Keep pads full in quiet sections and out of the way in busy ones without 'sidechaining them to death': (1) breakdown EQ: keep some lows so the pad keeps its body and warmth (a full low cut makes it thin, brittle, harsh); a high lift is fine; (2) drop: clone that EQ, remove more lows (and pull the pad slightly back for the leads), and automate the two EQs' on/off so breakdown uses EQ A, drop uses EQ B; do it on a pad submix when there are many pads (keep individual EQs too); (3) submix glue compression, gentle; for a single pad slow attack and fairly long release; (4) reverb after the compressor (else it takes too much space), modest amount since it pushes sounds back; (5) in the drop, instead of ducking the pad, sidechain only the reverb (duplicate reverb: plain one in the breakdown, kick-sidechained one in the drop, swapped by automation) or duck only the pad's low frequencies when the kick hits (band-limited sidechain / dynamic EQ), keeping the air; (6) stereo: place similar-range parts on opposite sides like orchestra seating (violins L / trumpets R, horns L / cellos R); widening pads pushes them forward, so keep them clear of leads; (7) optional saturation to brighten pads/strings.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "pYHFKgJSkeQ",
+    "url": "https://www.youtube.com/watch?v=pYHFKgJSkeQ",
+    "title": "How to Mix & Process Pads, Strings, and Similar Sounds",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/pYHFKgJSkeQ/agent-skill-section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan.json",
+    "batch": "2026-12-02-morning-hunt"
+  },
+  "prerequisites": [
+    "EQ with automatable bypass (two instances), bus compressor, reverb with sidechain-able ducking (or compressor after reverb), band-limited sidechain or dynamic EQ, panner/stereo separation, saturator",
+    "Arrangement with breakdown and drop/main sections"
+  ],
+  "inputs": [
+    {
+      "name": "pad_stems",
+      "type": "audio[]",
+      "description": "Pads/strings routed to a submix",
+      "required": true
+    },
+    {
+      "name": "kick_audio",
+      "type": "audio",
+      "description": "Kick for sidechain keys",
+      "required": true
+    },
+    {
+      "name": "section_map",
+      "type": "json",
+      "description": "Bars of breakdown vs drop/main sections",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "pad_submix",
+      "type": "audio",
+      "description": "Pad/string bus with section-switched EQ and reverb"
+    },
+    {
+      "name": "automation",
+      "type": "json",
+      "description": "EQ A/B and reverb A/B on/off points at section boundaries"
+    }
+  ],
+  "constraints": [
+    "Breakdown keeps the pad's low body; never fully low-cut it there.",
+    "The swap happens exactly at section boundaries (stepped on/off of matched EQ/reverb copies), not as a wobble.",
+    "Prefer sidechaining the reverb or only the low band over full pad pumping, to keep air.",
+    "Reverb comes after compression.",
+    "Compression on sustained pads stays gentle (slow attack, long release; ours: ratio 1.5-2:1, attack 30-80 ms, release 300-600 ms, 1-3 dB GR).",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Route all pads/strings to a submix; keep individual EQs on each.",
+      "tool": "Bus routing",
+      "expect": "One place to automate section moves"
+    },
+    {
+      "n": 2,
+      "action": "EQ A (breakdown): leave some low end in so the pad keeps body; a gentle high lift if wanted. A/B against a full low cut to hear it go thin and harsh.",
+      "tool": "EQ",
+      "expect": "Full, warm pad in quiet sections"
+    },
+    {
+      "n": 3,
+      "action": "EQ B (drop): clone EQ A so the tone stays close, then roll off more lows (ours: HP ~150-250 Hz) and slightly lower the pad relative to leads.",
+      "tool": "Cloned EQ",
+      "expect": "Pad makes room in the busiest section"
+    },
+    {
+      "n": 4,
+      "action": "Automate EQ A on / EQ B off in the breakdown and the opposite in the drop (stepped at section starts).",
+      "tool": "Automation",
+      "expect": "Section-appropriate EQ without heavy sidechain"
+    },
+    {
+      "n": 5,
+      "action": "Submix glue compression, gentle; for single pads use slow attack and fairly long release.",
+      "tool": "Bus compressor",
+      "expect": "Pads glued without losing sustain"
+    },
+    {
+      "n": 6,
+      "action": "Reverb after the compressor, a modest amount (too much pushes the pad back and fills the mix).",
+      "tool": "Reverb",
+      "expect": "Ambience without clutter"
+    },
+    {
+      "n": 7,
+      "action": "Reverb swap: a plain reverb for the breakdown and a kick-sidechained copy for the drop, switched by automation; the dry pad is not ducked.",
+      "tool": "Reverb x2 + sidechain",
+      "expect": "Ambience moves out of the kick's way, pad stays steady"
+    },
+    {
+      "n": 8,
+      "action": "Alternatively duck only the pad's lows on each kick (band-limited sidechain / dynamic EQ on the low band).",
+      "tool": "Dynamic EQ / band sidechain",
+      "expect": "Kick room with the pad's air intact"
+    },
+    {
+      "n": 9,
+      "action": "Stereo: widen pads/strings moderately (wider = more forward, keep clear of leads); place similar-range layers on opposite sides like orchestral seating (e.g. violins L / brass R, horns L / cellos R); keep orchestral layouts authentic.",
+      "tool": "Stereo separation + pan",
+      "expect": "Every element has its own place"
+    },
+    {
+      "n": 10,
+      "action": "Optional: light saturation to brighten pads/strings; A/B in the mix.",
+      "tool": "Saturator",
+      "expect": "Brighter, more present pad"
+    }
+  ],
+  "verification": [
+    "Breakdown pad energy 100-250 Hz is at least ~4 dB (ours) above the drop's.",
+    "EQ A/B and reverb A/B switch only at section boundaries.",
+    "In the drop the dry pad's broadband level changes < 1 dB on kick hits while the reverb return (or pad low band) dips.",
+    "Correlation of the pad bus stays > 0 (mono-safe).",
+    "Compressor GR on the pad bus stays small (ours <= 3 dB)."
+  ],
+  "tags": [
+    "mixing",
+    "pads",
+    "strings",
+    "eq",
+    "automation",
+    "sidechain",
+    "reverb",
+    "bus-compression",
+    "panning",
+    "stereo-width",
+    "arrangement",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan"
+}

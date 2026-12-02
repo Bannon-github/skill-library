@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "id": "ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow",
+  "name": "Write the ambient intro first and hold back: build one custom pad from three pads by keeping only the frequency ranges you like in each (octave-down low layer, octave-up layer with delays, mud cut), then low-pass that pad in the intro so its full version is saved for later, and draw the track's energy curve (min point, max point, ebb and flow) before arranging",
+  "goal": "Arrangement method for ambient/meditative (or any) tracks: (1) start every track by writing a calm ambient intro first; (2) make a custom lush pad from three pads in a group, EQing each so it keeps only the band you like (low mids, mids, sparkly highs), cutting low mud, adding an octave-down layer for lows and an octave-up layer with different delay settings for highs; (3) pull back your best idea early: put an auto-filter low-pass on the lush pad in the intro so only a dark version plays over the ambience bed, and open it later in the track; (4) step back and draw the energy curve on paper: mark the maximum and minimum energy points and how the track ebbs and flows between them, then arrange to that curve.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "GiAAduRDexw",
+    "url": "https://www.youtube.com/watch?v=GiAAduRDexw",
+    "title": "The Secret to Starting Ambient Tracks",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/GiAAduRDexw/agent-skill-ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow.json",
+    "batch": "2026-12-02-morning-hunt"
+  },
+  "prerequisites": [
+    "Any pad sources (3 different patches) or synth layers; EQ; pitch/octave shift; delay; auto-filter/low-pass",
+    "Pen and paper (or a drawn automation lane) for the energy curve"
+  ],
+  "inputs": [
+    {
+      "name": "chord_midi",
+      "type": "midi",
+      "description": "Chord clip (deliberately chosen chord tones), ~4 bars legato",
+      "required": true
+    },
+    {
+      "name": "ambience_bed",
+      "type": "audio",
+      "description": "Optional nature/ambience bed for the intro",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "custom_pad",
+      "type": "audio",
+      "description": "Grouped 3-layer pad, each layer EQ'd to its band"
+    },
+    {
+      "name": "energy_map",
+      "type": "json",
+      "description": "Section list with energy 0-1 per section, min and max points"
+    },
+    {
+      "name": "intro_stem",
+      "type": "audio",
+      "description": "Intro with the pad held back under a low-pass"
+    }
+  ],
+  "constraints": [
+    "Pick chord tones deliberately; the source's 'press random notes' step is replaced (Matt prefers steady, non-random melodies).",
+    "Layers sit in different registers (octave down / original / octave up) so they don't fight.",
+    "Low-pass hold-back in the intro, full opening reserved for later energy peaks.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Start the track by writing the ambient intro first (calm, meditative), even for non-ambient tracks.",
+      "tool": "Arrangement",
+      "expect": "An intro to grow the track from"
+    },
+    {
+      "n": 2,
+      "action": "Pad 1: load a pad, play a ~4-bar legato chord clip, group it. EQ with an analyser and cut low mud (ours: HP/shelf around 150-250 Hz).",
+      "tool": "Pad + EQ",
+      "expect": "Main mid layer"
+    },
+    {
+      "n": 3,
+      "action": "Pad 2: duplicate the clip to a second pad, pitch it an octave down to supply the lows; if a layer has frequencies you don't like, remove them with EQ or swap the patch.",
+      "tool": "Pad + octave shift + EQ",
+      "expect": "Low layer"
+    },
+    {
+      "n": 4,
+      "action": "Pad 3: a brighter pad for the highs, with fairly heavy delays; optionally an octave-up copy of another layer with different delay settings.",
+      "tool": "Pad + delay",
+      "expect": "Airy high layer"
+    },
+    {
+      "n": 5,
+      "action": "Balance the group: keep only the band you like from each layer, tie them together with EQ (and gentle glue) on the group.",
+      "tool": "Group EQ / bus",
+      "expect": "One custom pad you can name and reuse"
+    },
+    {
+      "n": 6,
+      "action": "Hold back: in the intro put a low-pass auto-filter on the custom pad so only a dark, reduced version sits over the ambience; automate it open later toward the main section.",
+      "tool": "Auto-filter low-pass + automation",
+      "expect": "Space saved for later; energy rises over the track"
+    },
+    {
+      "n": 7,
+      "action": "Draw the energy curve: mark the minimum and maximum energy points and how energy ebbs and flows between them (a rise-and-fall for progressive/ambient; near-flat for lounge/lofi), then map sections and filter/level automation to it.",
+      "tool": "Pen and paper / automation lane",
+      "expect": "Arrangement follows a planned energy shape"
+    }
+  ],
+  "verification": [
+    "Spectral split: each pad layer's energy peak sits in a different octave band.",
+    "Intro section spectral centroid at least ~1 octave below the peak section's (ours).",
+    "Energy map has exactly one global max and one global min and every section has an energy value.",
+    "Kick (if any) enters by ~12 s."
+  ],
+  "tags": [
+    "arrangement",
+    "ambient",
+    "intro",
+    "energy-curve",
+    "pad-layering",
+    "eq",
+    "lowpass",
+    "automation",
+    "meditative",
+    "structure",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow"
+}

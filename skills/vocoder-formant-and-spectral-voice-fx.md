@@ -54,3 +54,12 @@ Source: [The Minifreak Vocoder is Awesome!](https://www.youtube.com/watch?v=Mjij
 - Try different slot positions: vocoder first, then distortion, then chorus after the distortion; or vocoder after a chorus and distortion carrier. Add a long reverb after.
 - Turn on the arpeggiator with a held chord so the vocoded voice is re-triggered rhythmically.
 - Modulate formant with an LFO: square shape, slow rate, deep (even maximum) depth. Reduce unison spread if the result gets too smeared.
+
+### Melodic-infused nature ambience: a vocoder on a nature-ambience channel with a muted melodic element (vocal swell or flute) as the external carrier, so the melody 'speaks' through the ambience's movement; dry/wet ~50% blends nature and tone
+Source: [The Secret to Starting Ambient Tracks](https://www.youtube.com/watch?v=GiAAduRDexw) · was `melodic-infused-nature-ambience-vocoder-on-nature-bed-external-carrier-muted-melodic-swell-mix-50-pct-bands-bandwidth-attack-release-to-source`
+- Create two channels: the nature ambience bed and the melodic element (vocal swell or flute) in the track key.
+- Mute the melodic channel and route it as the external carrier/sidechain of a vocoder placed on the nature channel (carrier = external, audio from = melodic channel).
+- Set vocoder dry/wet: 0% = all nature, 100% = all melody; start at 50% so the melody pops through as the bed gets louder.
+- Tune bands, bandwidth, attack and release to the samples (ours: 16-32 bands, attack 20-50 ms and release 150-400 ms for a smooth, non-clicky result).
+- Synth fallback (ours): modulator = pink noise -> low-pass ~3-6 kHz with slow random-free amplitude swells (e.g. 0.1-0.2 Hz sine), carrier = sustained sine/triangle pad or breathy flute tone holding chord tones.
+- Place it as the opening bed of the ambient intro; bring pads in on top later.

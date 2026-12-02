@@ -206,3 +206,19 @@ Source: [How to Build Evolving Cinematic Pads with Wavetable Synths](https://www
 - FX chain after the rack: glue compressor (4:1, threshold just catching peaks), algorithmic reverb 100% wet with a vintage character, gentle soft-clip saturation, then a long lush reverb at 50% mix, and a limiter catching 2-3 dB.
 - Map one macro (mod wheel) on each instance to open filter 1 (or close it on the highs) and add filter drive, with only a small wavetable-position offset.
 - Hold one chord, then a single note, and check that the sound keeps evolving with no loud jumps.
+
+### Dark rising intro pad: three wavetable oscillators (detuned 6-voice saw-square an octave down, a mirrored body oscillator, a vowel-like layer on its own resonant filter driven by a looping envelope), a 1-bar tempo-synced LFO inverted so the cutoff and wavetable position RISE each bar, same-pitch phase modulation whose depth grows with that LFO, a little noise, low-mix tube drive, large bright reverb, EQ, long-release sidechain and sample-delay width
+Source: [This ONE trick made my pads EPIC](https://www.youtube.com/watch?v=MfVGjR8NlzE) · was `rising-dark-intro-pad-inverted-1-bar-lfo-opens-cutoff-wt-position-saw-to-square-mirrored-2nd-osc-vowel-3rd-osc-looped-env-resonant-filter-pm-depth-rises-tube-large-verb-long-release-sidechain-sample-delay-width`
+- Osc 1: saw-to-square wavetable, transpose -1 octave. Amp envelope: slow attack (ours 0.6-1.5 s), sustain at max, long release (ours 1.5-3 s) so each release covers the next attack and chords join into one sound.
+- Voicing: polyphonic, unison voices = 6 (A/B against 1 voice = dull, 16 = messy).
+- Route osc 1 to filter 1 only. Modulate filter-1 cutoff from a 1-bar tempo-synced LFO (ratio 1:1) and invert its direction so the cutoff RISES across each bar instead of falling; add a small amount of resonance on the same LFO.
+- Map the same LFO to osc-1 wavetable position so it moves from the saw end to the square end over the bar.
+- Osc 2: a second wavetable through filter 1 with the same position modulation, mirroring osc 1, for body.
+- Osc 3: a vowel/speech-like wavetable routed only to filter 2, a resonant filter type. Drive filter-2 cutoff and resonance from an envelope: slow attack, short decay down to about half, then loop the envelope at a fixed rate (ours 1/2 or 1 bar).
+- Add phase modulation to osc 1 from a modulator at the same pitch; drive the PM amount from the rising LFO so harmonics grow as the bar progresses. A/B solo osc 1 with and without.
+- Blend in a little white noise.
+- Insert FX: tube distortion with dry/wet low and drive a little under default (bite); large reverb (density a bit under centre, bright colour, large size, modest mix); internal EQ: low shelf down, small low-mid boost, highs reduced so it doesn't grate.
+- Channel EQ with an analyser: high-pass the unwanted sub, add a small peak in the upper treble to liven it.
+- Layer the pad under the strings/loop for the intro: strings alone are thin; the rising pad supplies body and the per-bar build into the main drop.
+- When drums enter, sidechain-compress the pad from the kick/snare bus with a long release so it ducks on hits and swells back slowly.
+- Width: put a sample delay on one channel (source: right delayed by 169 samples, ~3.8 ms at 44.1 kHz) for this atmospheric pad only; check mono for comb-filtering.

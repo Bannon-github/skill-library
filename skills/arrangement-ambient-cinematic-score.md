@@ -277,3 +277,13 @@ Source: [From Blank Project to Full Ambient Track in Bitwig](https://www.youtube
 - Top loops: set stretch mode, enter the loop's original tempo (e.g. 70) so it follows the song tempo (75), then fix the loop length; add variations for different sections.
 - Add compressor, filter and a utility/pan device on the top loops; record smooth filter cutoff/resonance and pan automation, then copy it to other sections.
 - SFX track: key/scale filter set to the song key before the synth; play a few sparse notes only in the breakdown.
+
+### Write the ambient intro first and hold back: build one custom pad from three pads by keeping only the frequency ranges you like in each (octave-down low layer, octave-up layer with delays, mud cut), then low-pass that pad in the intro so its full version is saved for later, and draw the track's energy curve (min point, max point, ebb and flow) before arranging
+Source: [The Secret to Starting Ambient Tracks](https://www.youtube.com/watch?v=GiAAduRDexw) · was `ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow`
+- Start the track by writing the ambient intro first (calm, meditative), even for non-ambient tracks.
+- Pad 1: load a pad, play a ~4-bar legato chord clip, group it. EQ with an analyser and cut low mud (ours: HP/shelf around 150-250 Hz).
+- Pad 2: duplicate the clip to a second pad, pitch it an octave down to supply the lows; if a layer has frequencies you don't like, remove them with EQ or swap the patch.
+- Pad 3: a brighter pad for the highs, with fairly heavy delays; optionally an octave-up copy of another layer with different delay settings.
+- Balance the group: keep only the band you like from each layer, tie them together with EQ (and gentle glue) on the group.
+- Hold back: in the intro put a low-pass auto-filter on the custom pad so only a dark, reduced version sits over the ambience; automate it open later toward the main section.
+- Draw the energy curve: mark the minimum and maximum energy points and how energy ebbs and flows between them (a rise-and-fall for progressive/ambient; near-flat for lounge/lofi), then map sections and filter/level automation to it.

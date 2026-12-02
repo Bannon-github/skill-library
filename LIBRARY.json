@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-01T16:21:00.136963+00:00",
-  "entry_count": 313,
+  "updated_at": "2026-12-02T16:37:13.537406+00:00",
+  "entry_count": 319,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -4512,6 +4512,84 @@
       "skills": [
         "brightness-and-air-at-the-source"
       ]
+    },
+    {
+      "id": "cinematic-synth-GiAAduRDexw",
+      "video_id": "GiAAduRDexw",
+      "url": "https://www.youtube.com/watch?v=GiAAduRDexw",
+      "title": "The Secret to Starting Ambient Tracks",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/GiAAduRDexw/raw.txt",
+      "summary": "Skills: ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow (folded into arrangement-ambient-cinematic-score)",
+      "skills": [
+        "arrangement-ambient-cinematic-score"
+      ]
+    },
+    {
+      "id": "cinematic-synth-GiAAduRDexw-2",
+      "video_id": "GiAAduRDexw",
+      "url": "https://www.youtube.com/watch?v=GiAAduRDexw",
+      "title": "The Secret to Starting Ambient Tracks",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/GiAAduRDexw/raw.txt",
+      "summary": "Skills: melodic-infused-nature-ambience-vocoder-on-nature-bed-external-carrier-muted-melodic-swell-mix-50-pct-bands-bandwidth-attack-release-to-source (folded into vocoder-formant-and-spectral-voice-fx)",
+      "skills": [
+        "vocoder-formant-and-spectral-voice-fx"
+      ]
+    },
+    {
+      "id": "cinematic-synth-MfVGjR8NlzE",
+      "video_id": "MfVGjR8NlzE",
+      "url": "https://www.youtube.com/watch?v=MfVGjR8NlzE",
+      "title": "This ONE trick made my pads EPIC",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/MfVGjR8NlzE/raw.txt",
+      "summary": "Skills: rising-dark-intro-pad-inverted-1-bar-lfo-opens-cutoff-wt-position-saw-to-square-mirrored-2nd-osc-vowel-3rd-osc-looped-env-resonant-filter-pm-depth-rises-tube-large-verb-long-release-sidechain-sample-delay-width (folded into wavetable-and-vector-morph-pads)",
+      "skills": [
+        "wavetable-and-vector-morph-pads"
+      ]
+    },
+    {
+      "id": "cinematic-synth-vLwPvaG1_xo",
+      "video_id": "vLwPvaG1_xo",
+      "url": "https://www.youtube.com/watch?v=vLwPvaG1_xo",
+      "title": "How to Make EPIC Drums like Hans Zimmer",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/vLwPvaG1_xo/raw.txt",
+      "summary": "Skills: trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser (folded into drum-synthesis-and-hybrid-percussion)",
+      "skills": [
+        "drum-synthesis-and-hybrid-percussion"
+      ]
+    },
+    {
+      "id": "cinematic-synth-pYHFKgJSkeQ",
+      "video_id": "pYHFKgJSkeQ",
+      "url": "https://www.youtube.com/watch?v=pYHFKgJSkeQ",
+      "title": "How to Mix & Process Pads, Strings, and Similar Sounds",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/pYHFKgJSkeQ/raw.txt",
+      "summary": "Skills: section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan (folded into mix-eq-gain-staging-and-balance)",
+      "skills": [
+        "mix-eq-gain-staging-and-balance"
+      ]
+    },
+    {
+      "id": "cinematic-synth-YduLklXcofM",
+      "video_id": "YduLklXcofM",
+      "url": "https://www.youtube.com/watch?v=YduLklXcofM",
+      "title": "Pad Sound Design in Wavetable for Beginners | Ableton Live Tutorial",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/YduLklXcofM/raw.txt",
+      "summary": "Skills: background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind (folded into stereo-width-haas-midside-mono-safe)",
+      "skills": [
+        "stereo-width-haas-midside-mono-safe"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -5462,6 +5540,42 @@
           "video_id": "-MGcBX0zYjc",
           "skill": "aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after",
           "cluster": "brightness-and-air-at-the-source"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-02T16:37:13.537406+00:00",
+      "batch": "2026-12-02-morning-hunt",
+      "folded": [
+        {
+          "video_id": "GiAAduRDexw",
+          "skill": "ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow",
+          "cluster": "arrangement-ambient-cinematic-score"
+        },
+        {
+          "video_id": "GiAAduRDexw",
+          "skill": "melodic-infused-nature-ambience-vocoder-on-nature-bed-external-carrier-muted-melodic-swell-mix-50-pct-bands-bandwidth-attack-release-to-source",
+          "cluster": "vocoder-formant-and-spectral-voice-fx"
+        },
+        {
+          "video_id": "MfVGjR8NlzE",
+          "skill": "rising-dark-intro-pad-inverted-1-bar-lfo-opens-cutoff-wt-position-saw-to-square-mirrored-2nd-osc-vowel-3rd-osc-looped-env-resonant-filter-pm-depth-rises-tube-large-verb-long-release-sidechain-sample-delay-width",
+          "cluster": "wavetable-and-vector-morph-pads"
+        },
+        {
+          "video_id": "vLwPvaG1_xo",
+          "skill": "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser",
+          "cluster": "drum-synthesis-and-hybrid-percussion"
+        },
+        {
+          "video_id": "pYHFKgJSkeQ",
+          "skill": "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
+          "cluster": "mix-eq-gain-staging-and-balance"
+        },
+        {
+          "video_id": "YduLklXcofM",
+          "skill": "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
+          "cluster": "stereo-width-haas-midside-mono-safe"
         }
       ]
     }
