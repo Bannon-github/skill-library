@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-02T16:37:13.537406+00:00",
-  "entry_count": 319,
+  "updated_at": "2026-12-03T16:33:31.431753+00:00",
+  "entry_count": 324,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -4590,6 +4590,71 @@
       "skills": [
         "stereo-width-haas-midside-mono-safe"
       ]
+    },
+    {
+      "id": "cinematic-synth-VP3OmHcvMew",
+      "video_id": "VP3OmHcvMew",
+      "url": "https://www.youtube.com/watch?v=VP3OmHcvMew",
+      "title": "Industrial Cinematic drums that ROAR!",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/VP3OmHcvMew/raw.txt",
+      "summary": "Skills: industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render (folded into drum-synthesis-and-hybrid-percussion)",
+      "skills": [
+        "drum-synthesis-and-hybrid-percussion"
+      ]
+    },
+    {
+      "id": "cinematic-synth-YtGqFx2W_FQ",
+      "video_id": "YtGqFx2W_FQ",
+      "url": "https://www.youtube.com/watch?v=YtGqFx2W_FQ",
+      "title": "How to Write Ambient Fantasy Music (Like Skyrim)",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/YtGqFx2W_FQ/raw.txt",
+      "summary": "Skills: ambient-fantasy-aaabaa-incremental-complexity-6-phrase-template-2-3-voice-open-start-voices-added-every-2-bars-pedal-ostinati-theme-b-wide-voicing-reverse-drop-out-pad-crossfade (folded into arrangement-ambient-cinematic-score)",
+      "skills": [
+        "arrangement-ambient-cinematic-score"
+      ]
+    },
+    {
+      "id": "cinematic-synth-YtGqFx2W_FQ-2",
+      "video_id": "YtGqFx2W_FQ",
+      "url": "https://www.youtube.com/watch?v=YtGqFx2W_FQ",
+      "title": "How to Write Ambient Fantasy Music (Like Skyrim)",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/YtGqFx2W_FQ/raw.txt",
+      "summary": "Skills: epic-two-chord-idea-expanded-by-period-abac-or-sentence-aabc-triads-only-common-tone-rule-of-cool-voicing-top-line-pseudo-melody-half-cadence-night-minor-day-major (folded into harmony-chords-voicing-and-slow-motion)",
+      "skills": [
+        "harmony-chords-voicing-and-slow-motion"
+      ]
+    },
+    {
+      "id": "cinematic-synth-VRq4PzW4ztU",
+      "video_id": "VRq4PzW4ztU",
+      "url": "https://www.youtube.com/watch?v=VRq4PzW4ztU",
+      "title": "Ableton Live Tutorials: Exploring Ableton Live's Phaser-Flanger",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/VRq4PzW4ztU/raw.txt",
+      "summary": "Skills: phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive (folded into pad-phaser-notch-comb-movement)",
+      "skills": [
+        "pad-phaser-notch-comb-movement"
+      ]
+    },
+    {
+      "id": "cinematic-synth-JUz2rnmJ8Zo",
+      "video_id": "JUz2rnmJ8Zo",
+      "url": "https://www.youtube.com/watch?v=JUz2rnmJ8Zo",
+      "title": "Creating Cinematic Music From A Simple Idea",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/JUz2rnmJ8Zo/raw.txt",
+      "summary": "Skills: plain-progression-to-emotional-cue-play-less-hold-the-one-chord-major-minor-quality-swaps-major-v-to-minor-i-chord-from-a-shared-note-soft-piano-self-keyed-ducked-reverb-drone-morphing-textures (folded into harmony-chords-voicing-and-slow-motion)",
+      "skills": [
+        "harmony-chords-voicing-and-slow-motion"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -5576,6 +5641,37 @@
           "video_id": "YduLklXcofM",
           "skill": "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
           "cluster": "stereo-width-haas-midside-mono-safe"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T16:33:31.431753+00:00",
+      "batch": "2026-12-03-morning-hunt",
+      "folded": [
+        {
+          "video_id": "VP3OmHcvMew",
+          "skill": "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
+          "cluster": "drum-synthesis-and-hybrid-percussion"
+        },
+        {
+          "video_id": "YtGqFx2W_FQ",
+          "skill": "ambient-fantasy-aaabaa-incremental-complexity-6-phrase-template-2-3-voice-open-start-voices-added-every-2-bars-pedal-ostinati-theme-b-wide-voicing-reverse-drop-out-pad-crossfade",
+          "cluster": "arrangement-ambient-cinematic-score"
+        },
+        {
+          "video_id": "YtGqFx2W_FQ",
+          "skill": "epic-two-chord-idea-expanded-by-period-abac-or-sentence-aabc-triads-only-common-tone-rule-of-cool-voicing-top-line-pseudo-melody-half-cadence-night-minor-day-major",
+          "cluster": "harmony-chords-voicing-and-slow-motion"
+        },
+        {
+          "video_id": "VRq4PzW4ztU",
+          "skill": "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
+          "cluster": "pad-phaser-notch-comb-movement"
+        },
+        {
+          "video_id": "JUz2rnmJ8Zo",
+          "skill": "plain-progression-to-emotional-cue-play-less-hold-the-one-chord-major-minor-quality-swaps-major-v-to-minor-i-chord-from-a-shared-note-soft-piano-self-keyed-ducked-reverb-drone-morphing-textures",
+          "cluster": "harmony-chords-voicing-and-slow-motion"
         }
       ]
     }

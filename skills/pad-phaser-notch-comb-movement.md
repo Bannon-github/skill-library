@@ -137,3 +137,13 @@ Source: [How To Use Phasers In Your Songs](https://www.youtube.com/watch?v=xO9Ci
 - Hat loop: phaser with ~5 notches, feedback up to hear notch resonances, slow LFO, centre frequency in the hats' upper range; use on looser, fuller hats.
 - Send trick: on a delay (or reverb) return, add a slow 4-notch phaser after the delay so repeats smear around the stereo image and clear room for the centre element.
 - Arrangement variation: automate a phaser on the bus (everything except the lead) for a single section such as the pre-chorus or outro, or for the last beat of a phrase as ear candy.
+
+### Phaser pad delta (stereo + dynamics): choose phaser over flanger for a softer, less metallic sweep; flip feedback polarity for a thinner variant; offset the left/right LFOs by phase (up to 180°) or run them at two slightly different rates ('spin') so the notches drift in and out of alignment; modulate notch spread with the centre held static (blend max) for an expand/contract motion; add an envelope follower with slow attack/release so the sweep follows the pad's swells; finish with a warmth (gentle low-pass + soft drive) stage
+Source: [Ableton Live Tutorials: Exploring Ableton Live's Phaser-Flanger](https://www.youtube.com/watch?v=VRq4PzW4ztU) · was `phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive`
+- Insert a phaser (all-pass mode, not flanger/doubler) on the pad. Start with 1 notch and sweep the centre by hand to hear the single notch, then raise the notch count for a richer timbre change.
+- Set feedback for emphasis; A/B the feedback polarity flip and keep the flipped (thinner, subtler) version if the pad gets too resonant.
+- LFO: sine or triangle, amount = how far notches travel, rate slow (synced bars or free; ours 2-8 bars).
+- Stereo: offset L/R LFO phase (90-180°) for width, or switch to spin (L and R at two slightly different slow rates) so the channels drift in and out of alignment over time.
+- With many notches, modulate spread with blend at max so the centre stays still and the notches expand/compress around it (blend at min instead slides the whole set).
+- Enable the envelope follower, add positive depth, slow attack and release so louder pad swells push the notch centre up and it relaxes as the pad fades.
+- Add warmth (low-pass + light drive) to taste for a vintage, slightly darker tone; check the pad's level after.

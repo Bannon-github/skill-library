@@ -50,6 +50,18 @@
         "video_id": "PUycGHv-2Jo",
         "url": "https://www.youtube.com/watch?v=PUycGHv-2Jo",
         "title": "Tension and Release: How to Add Emotional Impact To Your Music"
+      },
+      {
+        "from_skill": "epic-two-chord-idea-expanded-by-period-abac-or-sentence-aabc-triads-only-common-tone-rule-of-cool-voicing-top-line-pseudo-melody-half-cadence-night-minor-day-major",
+        "video_id": "YtGqFx2W_FQ",
+        "url": "https://www.youtube.com/watch?v=YtGqFx2W_FQ",
+        "title": "How to Write Ambient Fantasy Music (Like Skyrim)"
+      },
+      {
+        "from_skill": "plain-progression-to-emotional-cue-play-less-hold-the-one-chord-major-minor-quality-swaps-major-v-to-minor-i-chord-from-a-shared-note-soft-piano-self-keyed-ducked-reverb-drone-morphing-textures",
+        "video_id": "JUz2rnmJ8Zo",
+        "url": "https://www.youtube.com/watch?v=JUz2rnmJ8Zo",
+        "title": "Creating Cinematic Music From A Simple Idea"
       }
     ]
   },
@@ -229,6 +241,33 @@
         "Grow dynamics and widen pitch range throughout: start narrow and soft, end wide (low brass/tuba under, high parts above). Double the theme in unison the first time, then in octaves once the bVII arrives.",
         "Add rising gliss/riser effects as audio clips placed exactly where needed (bounce them out first for precise placement)."
       ]
+    },
+    {
+      "from_skill": "epic-two-chord-idea-expanded-by-period-abac-or-sentence-aabc-triads-only-common-tone-rule-of-cool-voicing-top-line-pseudo-melody-half-cadence-night-minor-day-major",
+      "name": "Epic cinematic chord progressions from a two-chord idea: pick two triads you like (a shared common tone almost always works), expand them with period (A B A C) or sentence (A A B C) structure, keep to plain major/minor triads (occasional sus or 6th), voice by ear rather than voice-leading rules, treat the top line as a pseudo-melody, and end on a cadence such as a half cadence",
+      "goal": "Write cinematic/epic progressions that carry a melody-less ambient cue: (1) pick two chords that sound good together, in or out of key; chords sharing at least one common tone almost always work (source: Am -> C); (2) expand with period structure A B A C (two-chord motif, a different pair, the motif again, a closing pair that forms a cadence: source Am C | F G | Am C | Dm E = half cadence) or sentence structure A A B C; (3) stick to major/minor triads, occasional sus or 6th chords, avoid 7ths/9ths; (4) voice with whatever inversions sound good rather than strict voice leading; (5) the top line is heard as a pseudo-melody, so shape it; (6) mostly minor chords for a night mood, mostly major for a day mood; write two progressions for themes A and B.",
+      "steps": [
+        "Choose two triads you like together (prefer a shared common tone, e.g. Am -> C share C and E).",
+        "Choose structure: period A B A C or sentence A A B C. For period, pick a second pair (source: F -> G), repeat cell A, then a closing pair that forms a cadence (source: Dm -> E major, a half cadence).",
+        "Keep chords to major/minor triads; allow an occasional sus or 6th; avoid sevenths and ninths.",
+        "Voice each chord by ear with any inversion; ignore strict voice-leading rules ('rule of cool').",
+        "Shape the top line of the voicings as a pseudo-melody, since listeners follow it.",
+        "Write a second progression the same way for theme B; use mostly minor chords for night, mostly major for day."
+      ]
+    },
+    {
+      "from_skill": "plain-progression-to-emotional-cue-play-less-hold-the-one-chord-major-minor-quality-swaps-major-v-to-minor-i-chord-from-a-shared-note-soft-piano-self-keyed-ducked-reverb-drone-morphing-textures",
+      "name": "Turn a plain chord progression into an emotional cinematic cue with three moves: play less (sparse, slow voicings; stay on the i chord longer so the change lands harder), swap chord qualities (minor <-> major, a major V into minor i, a new chord built on a note already in the current chord, a mixolydian-style major turnaround), and drive emotion with timbre/texture (soft felt piano, a long reverb ducked by the dry piano so it blooms when notes are released, a steady drone, slow-enveloped morphing texture layers, string swells)",
+      "goal": "From the source's cue for a mountain/ice scene in G# minor: (1) play the same progression two ways, busy vs slow and sparse; the sparse version, lingering on the one chord before moving, draws the listener in and makes the change feel bigger; (2) borrow outside the key by swapping chord qualities: find a note in an existing chord and build a chord on it (e.g. use V built on the fifth instead of going to the expected chord), try it minor then major, make the normally-minor v a major V for a spooky V -> i, later return to the tonic as major for a 'clouds cleared' moment, and use the major chord to set up a mixolydian-flavoured turnaround; (3) texture: switch to a softer felt-piano timbre; add a long reverb sidechain-compressed by the dry piano so the tail is pushed down while a chord sounds and swells in when it is released; a long reverb throw becomes a drone underneath; add one steady airy drone to hold the centre; add morphing nature/synth texture layers with softened (slow attack/release) envelopes, controlled by a morph control and a volume fader; a granular-affected piano accent layer; viola/cello swells; a final icy texture layer.",
+      "steps": [
+        "Play the progression busy, then slow and sparse; keep the sparse version and hold the one chord longer before the first change.",
+        "Reharmonise by quality swaps: pick a note in a current chord and build a new chord on it (e.g. a V chord instead of the expected chord), audition it minor and major, and keep the one that works.",
+        "Make the in-key minor v a major V before the minor i for a spooky pull; on a later pass return to the tonic as major for a 'clouds cleared' moment, and use the major chord to set up a mixolydian-style turnaround back home.",
+        "Switch the piano to a softer felt-type timbre (or a synth piano with low-passed hammer and slow attack, ours).",
+        "Add a long reverb on a send and sidechain-compress the reverb return from the dry piano so it ducks while a chord is played and swells when released; let the long throw sit as a drone underneath.",
+        "Add a steady airy drone to hold the tonal centre, then 1-2 morphing texture pads with softened envelopes; map morph and volume to controller faders and ride them slowly.",
+        "Accent the piano with a granular/affected piano layer, add viola/cello swells for movement, and a final airy/icy texture layer; mix, then compare with the original plain idea."
+      ]
     }
   ],
   "merged_from": [
@@ -238,7 +277,9 @@
     "drone-role-pedal-point-and-polychords",
     "ambient-meta-chord-loop-2-4-chords-one-step-voice-leading-mixed-interval-extensions-no-dominant-7-first-inversion-v-bvii-constant-ostinato-line",
     "one-progression-to-ambient-layers-parallel-maj7-bass-root-split-upper-voicing-octave-tighten-common-tone-root-4-5-arp-seconds-dyad-pad-anticipated-melody-octave-double-long-attack-swells",
-    "sus4-tension-rising-key-steps-pedal-bvi-bvii-over-pedal-big-tonic-release-widening-range-unison-to-octaves"
+    "sus4-tension-rising-key-steps-pedal-bvi-bvii-over-pedal-big-tonic-release-widening-range-unison-to-octaves",
+    "epic-two-chord-idea-expanded-by-period-abac-or-sentence-aabc-triads-only-common-tone-rule-of-cool-voicing-top-line-pseudo-melody-half-cadence-night-minor-day-major",
+    "plain-progression-to-emotional-cue-play-less-hold-the-one-chord-major-minor-quality-swaps-major-v-to-minor-i-chord-from-a-shared-note-soft-piano-self-keyed-ducked-reverb-drone-morphing-textures"
   ],
   "tags": [
     "ambient",
@@ -272,6 +313,8 @@
     "drone-role-pedal-point-and-polychords",
     "ambient-meta-chord-loop-2-4-chords-one-step-voice-leading-mixed-interval-extensions-no-dominant-7-first-inversion-v-bvii-constant-ostinato-line",
     "one-progression-to-ambient-layers-parallel-maj7-bass-root-split-upper-voicing-octave-tighten-common-tone-root-4-5-arp-seconds-dyad-pad-anticipated-melody-octave-double-long-attack-swells",
-    "sus4-tension-rising-key-steps-pedal-bvi-bvii-over-pedal-big-tonic-release-widening-range-unison-to-octaves"
+    "sus4-tension-rising-key-steps-pedal-bvi-bvii-over-pedal-big-tonic-release-widening-range-unison-to-octaves",
+    "epic-two-chord-idea-expanded-by-period-abac-or-sentence-aabc-triads-only-common-tone-rule-of-cool-voicing-top-line-pseudo-melody-half-cadence-night-minor-day-major",
+    "plain-progression-to-emotional-cue-play-less-hold-the-one-chord-major-minor-quality-swaps-major-v-to-minor-i-chord-from-a-shared-note-soft-piano-self-keyed-ducked-reverb-drone-morphing-textures"
   ]
 }

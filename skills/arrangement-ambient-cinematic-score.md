@@ -287,3 +287,16 @@ Source: [The Secret to Starting Ambient Tracks](https://www.youtube.com/watch?v=
 - Balance the group: keep only the band you like from each layer, tie them together with EQ (and gentle glue) on the group.
 - Hold back: in the intro put a low-pass auto-filter on the custom pad so only a dark, reduced version sits over the ambience; automate it open later toward the main section.
 - Draw the energy curve: mark the minimum and maximum energy points and how energy ebbs and flows between them (a rise-and-fall for progressive/ambient; near-flat for lounge/lofi), then map sections and filter/level automation to it.
+
+### Ambient fantasy (Skyrim-style) six-phrase template: themes A/B as chord progressions in an A A A B A A form at ~60 BPM, kept alive by incremental complexity (2-3 voices without full triads, then a voice added every 2 bars, then pedal + two ostinati, then theme B with root bass and a wide open voicing, a full six-voice return, and a reverse drop-out that crossfades voices into pads), orchestrated for strings, choir and a root+fifth pedal pad
+Source: [How to Write Ambient Fantasy Music (Like Skyrim)](https://www.youtube.com/watch?v=YtGqFx2W_FQ) · was `ambient-fantasy-aaabaa-incremental-complexity-6-phrase-template-2-3-voice-open-start-voices-added-every-2-bars-pedal-ostinati-theme-b-wide-voicing-reverse-drop-out-pad-crossfade`
+- Set tempo ~60 BPM. Choose two 8-bar chord progressions; call one theme A and the other theme B. Lay out the form A A A B A A.
+- Phrase 1 (A): copy the progression's top line as a pseudo-melody. Add line 2 using only each chord's root or fifth (whichever the top line isn't using). Add line 3 the same way, but avoid spelling a full triad (double the fifth if needed) until the last two bars, where you add the missing third.
+- Phrase 2 (A): repeat the three voices, add voice 4 from bar 1 so every bar spells a full chord, voice 5 from bar 3, voice 6 from bar 5 (chord tones only). Check: thirds never outnumber roots or fifths.
+- Phrase 3 (A): four layers: the chords; a high pedal on the key tonic (or the progression's most frequent note); ostinato 1 and ostinato 2: a simple repeating rhythm moved through chord tones like an arpeggio, the first 4 bars repeated in the second 4.
+- Phrase 4 (B): add a bass line a couple of octaves below, mostly chord roots; drop the middle voice of the chords an octave for a wide, open voicing.
+- Phrase 5 (A): copy phrase 2 but have all six voices playing from the first bar.
+- Phrase 6 (A): copy phrase 3, then remove a layer about every two bars (e.g. a chord voice in bar 3, an ostinato in bar 5, another chord voice in bar 7), fading additional atmospheric pads in as each voice fades out.
+- Orchestrate: a synth pad plays the key's root + fifth (or the most frequent note) across several octaves through the whole piece, quiet in the back.
+- Phrases 1-2: strings and choir double the lines. Phrase 3: chords + pedal to strings or choir, ostinati to the other (or to solo instruments). Phrase 4: given to the section that did not play the ostinati; the other section's ostinati fade out while the chords continue.
+- Use plenty of reverb on everything for the characteristic wet ambient sound; render and listen through for any phrase that repeats without a change.

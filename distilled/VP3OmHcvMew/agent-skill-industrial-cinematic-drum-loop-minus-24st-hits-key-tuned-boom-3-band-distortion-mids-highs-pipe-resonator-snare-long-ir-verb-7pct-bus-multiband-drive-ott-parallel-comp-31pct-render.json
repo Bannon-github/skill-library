@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "id": "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
+  "name": "Industrial cinematic drum loop from three plain hits: hits pitched down 24 semitones with long fades and varied velocities, key-tuned boom on the kick, 3-band multiband distortion (lows < ~136 Hz / band-pass ~746 Hz / highs > ~2.23 kHz) driving only mids and highs per hit, a pipe-type resonator tuned to the key on the snare, then a bus chain: very long convolution-style reverb at ~7% wet, bus multiband drive including the lows, upward/downward multiband compression, parallel compression at ~31% mix, EQ, glue with soft clip, and a render to audio",
+  "goal": "Turn three simple drum sounds (kick, 808-style snare, bongo/hand-drum hit) into a crushing industrial cinematic loop: (1) program a loop with varied velocities; (2) lengthen every hit's fade-out; snare and bongo transposed -24 semitones, bongo level well down (source ~-19.7 dB vs ~-12 dB default); (3) kick: drum-bus style drive + crunch, damping ~2 kHz, sub 'boom' tuned to the song's root (source G, decay ~62%); 3-band multiband distortion with crossovers ~136 Hz / ~746 Hz / ~2.23 kHz, distortion only on mids (polynomial-type, ~77%) and highs (shard/foldback-type, ~21%), lows clean; feedback delay inside the distortion (dotted 1/8, ~41% feedback, ~78% wet); multiband upward/downward compression ~37%; EQ push ~200 Hz, trim lows, low-pass the highs; glue comp with soft clip, threshold ~-4.3 dB, makeup ~+3.2 dB; (4) bongo: drive/crunch/compression, distortion on mids (fractal-type) and highs (shard-type), glue with soft clip ~-5.9 dB; (5) snare: resonator (pipe model) subtle, tuned to the key (source G, ~96 Hz), mids distortion (polynomial ~76%) + highs shard, ~1.5 s mid-band-only reverb at ~39% wet, EQ mids up / highs down, glue + soft clip, makeup ~+3.65 dB; (6) drum bus: hybrid reverb (80% convolution cave IR / 20% dark-hall algorithm, decay ~12.8 s, only ~7.1% wet), multiband drive with lows boosted (soft shaper, +5.3 dB), mids noise-type shaper, highs soft shaper ~36%; multiband compression mostly on mids and lows (tames the boom), parallel compression (threshold ~-42 dB, 6:1, output pushed, ~31% wet), EQ, glue; (7) render/resample to audio so delay/reverb tails do not keep ringing. Delta vs existing drum variants: per-band distortion as the core sound, key-tuned boom and resonator, -24 st repitching, bus-level drive including lows after a long low-wet reverb.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "VP3OmHcvMew",
+    "url": "https://www.youtube.com/watch?v=VP3OmHcvMew",
+    "title": "Industrial Cinematic drums that ROAR!",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/VP3OmHcvMew/agent-skill-industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render.json",
+    "batch": "2026-12-03-morning-hunt"
+  },
+  "prerequisites": [
+    "Sampler/drum rack with transpose and fade; drum-bus style processor (drive, crunch, damping, tuned boom) or saturator + tuned sine-sub layer; 3-band multiband distortion (or 3-band split + 3 waveshapers); resonator (tube/pipe model) or comb/modal resonator; multiband compressor; convolution + algorithmic reverb; parallel compressor; EQ; glue compressor with soft clip",
+    "Three short source hits (kick, snare, hand drum) or synthesized equivalents"
+  ],
+  "inputs": [
+    {
+      "name": "kick_hit",
+      "type": "audio",
+      "description": "Simple kick sample or synthesized kick",
+      "required": true
+    },
+    {
+      "name": "snare_hit",
+      "type": "audio",
+      "description": "808-style snare or noise+tone snare",
+      "required": true
+    },
+    {
+      "name": "hand_drum_hit",
+      "type": "audio",
+      "description": "Bongo/hand-drum hit or synthesized membrane hit",
+      "required": true
+    },
+    {
+      "name": "key_root",
+      "type": "note",
+      "description": "Song root for the tuned boom and resonator (source: G minor)",
+      "required": true
+    },
+    {
+      "name": "tempo_bpm",
+      "type": "number",
+      "description": "Tempo for the dotted-1/8 feedback delay",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "drum_loop_processed",
+      "type": "audio",
+      "description": "Rendered industrial cinematic drum loop"
+    },
+    {
+      "name": "per_hit_stems",
+      "type": "audio",
+      "description": "Processed kick / hand drum / snare before the bus chain"
+    }
+  ],
+  "constraints": [
+    "Leave out the source's random-waveform LFO on kick transpose (random pitch every quarter note): it is random pitch variation, against Matt's preference; keep kick pitch fixed and tuned to the key.",
+    "The dotted-1/8 feedback delay inside the kick distortion produces a 'glitchy' tail in the source; keep feedback moderate and low-pass its feedback path (ours: <= 4 kHz) so it reads as a rumble, not a clicky stutter; drop it if it turns into rapid ticks.",
+    "Distortion bands: keep the kick's low band clean at hit level; only at bus level boost the lows, then tame boom with multiband compression.",
+    "Soft clip on every glue compressor so peaks never exceed 0 dBFS.",
+    "Judge each distorted band in context with the others, not soloed.",
+    "Render the processed loop to audio before arranging so tails stop with the transport.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Program a simple loop from three hits (kick, 808-style snare, bongo/hand drum) and vary velocities so hits are not all the same loudness.",
+      "tool": "Drum rack / sequencer",
+      "expect": "Dynamic, human-sounding pattern"
+    },
+    {
+      "n": 2,
+      "action": "On each hit lengthen the fade-out so sounds don't stop abruptly. Transpose snare and hand drum -24 semitones; turn the hand drum well down (source ~-19.7 dB; others at default).",
+      "tool": "Sampler: fade, transpose, level",
+      "expect": "Darker, heavier, larger-than-life hits"
+    },
+    {
+      "n": 3,
+      "action": "Kick: drum-bus style drive and crunch, damping down to ~2 kHz; set the boom (tuned sub) to the song's root (source G0) with decay ~62% so the kick blooms in key.",
+      "tool": "Drum bus / saturator + tuned sub",
+      "expect": "Kick booms in key and sounds bigger"
+    },
+    {
+      "n": 4,
+      "action": "Kick: 3-band multiband distortion: lows low-pass ~136 Hz, mids band-pass centred ~746 Hz, highs high-pass ~2.23 kHz (save the split as a preset). Distort only mids (polynomial-type shaper ~77%, bias ~-0.86) and highs (shard/foldback-type ~21%); lows stay clean.",
+      "tool": "Multiband distortion",
+      "expect": "Gritty mids/highs on a clean, solid low end"
+    },
+    {
+      "n": 5,
+      "action": "Optional: feedback delay in the distortion at dotted 1/8, feedback ~41%, dry/wet ~78%, its filter limiting the delayed band (ours: low-pass feedback <= 4 kHz).",
+      "tool": "Feedback delay",
+      "expect": "Rumbling repeat tail behind the kick"
+    },
+    {
+      "n": 6,
+      "action": "Kick: multiband upward/downward compression ~37% amount, time ~143%; EQ: push ~200 Hz, cut lows below the boom, low-pass the highs; glue compressor with soft clip, threshold ~-4.3 dB, makeup ~+3.2 dB to even out velocities.",
+      "tool": "OTT-style multiband comp + EQ + glue",
+      "expect": "Dense, controlled cinematic kick"
+    },
+    {
+      "n": 7,
+      "action": "Hand drum (-24 st): drum-bus drive/crunch/compression; multiband distortion on mids (fractal-type) and highs (shard-type); glue comp with soft clip, threshold ~-5.9 dB.",
+      "tool": "Drum bus + multiband distortion + glue",
+      "expect": "Deep, distorted tom-like hand drum"
+    },
+    {
+      "n": 8,
+      "action": "Snare (-24 st): resonator using a pipe model (alternatives tube/membrane/plate), subtle mix, tuned to the key (source G, ~96 Hz); then mids distortion (polynomial ~76%) and highs (shard).",
+      "tool": "Resonator + multiband distortion",
+      "expect": "Snare gains an in-key metallic ring"
+    },
+    {
+      "n": 9,
+      "action": "Snare: ~1.5 s reverb filtered to the mid band (lows and highs cut), dry/wet ~39%; EQ mids up, highs down; glue comp + soft clip, makeup ~+3.65 dB.",
+      "tool": "Reverb + EQ + glue",
+      "expect": "Snare tails out instead of stopping dead"
+    },
+    {
+      "n": 10,
+      "action": "Drum bus: hybrid reverb 80% convolution (cave-type IR) / 20% dark-hall algorithm, decay ~12.8 s, dry/wet only ~7.1%: subtle background information for the next stage to push.",
+      "tool": "Hybrid reverb",
+      "expect": "Huge space felt more than heard"
+    },
+    {
+      "n": 11,
+      "action": "Drum bus: multiband distortion again: lows soft shaper boosted +5.3 dB, mids noise-type shaper boosted, highs soft shaper ~36%.",
+      "tool": "Multiband distortion (bus)",
+      "expect": "Super crunchy, saturated industrial loop (boomy for now)"
+    },
+    {
+      "n": 12,
+      "action": "Drum bus: multiband upward/downward compression mostly on mids and lows (only a touch on highs) to refine the boom; parallel compressor threshold ~-42.4 dB, 6:1, output pushed high, mix ~31%; EQ to shape mids; glue compressor.",
+      "tool": "Multiband comp + parallel comp + EQ + glue",
+      "expect": "Less boomy, glued, roaring loop"
+    },
+    {
+      "n": 13,
+      "action": "Render/resample the finished loop to an audio file so delay/reverb tails do not ring on after stop; A/B against the unprocessed loop.",
+      "tool": "Resample / render",
+      "expect": "Clean audio loop ready to arrange"
+    }
+  ],
+  "verification": [
+    "Kick f0 constant across all hits (no random pitch modulation; < 5 cents drift).",
+    "Kick boom fundamental and snare resonator peak are within 1 semitone of the key root (or its octaves).",
+    "Snare and hand-drum spectral centroid drop vs unprocessed (-24 st transposition audible).",
+    "Kick low band (< 136 Hz) crest factor before the bus stage stays close to the clean hit (distortion only above the crossover).",
+    "True peak of the rendered loop <= 0 dBFS (soft clip).",
+    "Reverb send: wet level ~-20 dB or lower relative to dry (≈7% wet) yet tail RT60 > 8 s audible after the last hit."
+  ],
+  "tags": [
+    "drums",
+    "cinematic-drums",
+    "industrial",
+    "multiband-distortion",
+    "saturation",
+    "resonator",
+    "drum-bus",
+    "parallel-compression",
+    "ott",
+    "reverb",
+    "hybrid-percussion",
+    "sound-design",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render"
+}

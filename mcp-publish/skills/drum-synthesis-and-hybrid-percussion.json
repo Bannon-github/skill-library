@@ -110,6 +110,12 @@
         "video_id": "vLwPvaG1_xo",
         "url": "https://www.youtube.com/watch?v=vLwPvaG1_xo",
         "title": "How to Make EPIC Drums like Hans Zimmer"
+      },
+      {
+        "from_skill": "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
+        "video_id": "VP3OmHcvMew",
+        "url": "https://www.youtube.com/watch?v=VP3OmHcvMew",
+        "title": "Industrial Cinematic drums that ROAR!"
       }
     ]
   },
@@ -452,6 +458,26 @@
         "Final layer: a trailer drum kit tuned to the track's key, then listen to the full drum stack alone and in context.",
         "Synth mapping (ours): low driver = noise burst + sine body from this cluster's taiko recipe; woody = band-passed noise (~800 Hz-2 kHz) or modal resonator; swells = reversed noise with LP opening; risers = filtered noise + sine sweep."
       ]
+    },
+    {
+      "from_skill": "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
+      "name": "Industrial cinematic drum loop from three plain hits: hits pitched down 24 semitones with long fades and varied velocities, key-tuned boom on the kick, 3-band multiband distortion (lows < ~136 Hz / band-pass ~746 Hz / highs > ~2.23 kHz) driving only mids and highs per hit, a pipe-type resonator tuned to the key on the snare, then a bus chain: very long convolution-style reverb at ~7% wet, bus multiband drive including the lows, upward/downward multiband compression, parallel compression at ~31% mix, EQ, glue with soft clip, and a render to audio",
+      "goal": "Turn three simple drum sounds (kick, 808-style snare, bongo/hand-drum hit) into a crushing industrial cinematic loop: (1) program a loop with varied velocities; (2) lengthen every hit's fade-out; snare and bongo transposed -24 semitones, bongo level well down (source ~-19.7 dB vs ~-12 dB default); (3) kick: drum-bus style drive + crunch, damping ~2 kHz, sub 'boom' tuned to the song's root (source G, decay ~62%); 3-band multiband distortion with crossovers ~136 Hz / ~746 Hz / ~2.23 kHz, distortion only on mids (polynomial-type, ~77%) and highs (shard/foldback-type, ~21%), lows clean; feedback delay inside the distortion (dotted 1/8, ~41% feedback, ~78% wet); multiband upward/downward compression ~37%; EQ push ~200 Hz, trim lows, low-pass the highs; glue comp with soft clip, threshold ~-4.3 dB, makeup ~+3.2 dB; (4) bongo: drive/crunch/compression, distortion on mids (fractal-type) and highs (shard-type), glue with soft clip ~-5.9 dB; (5) snare: resonator (pipe model) subtle, tuned to the key (source G, ~96 Hz), mids distortion (polynomial ~76%) + highs shard, ~1.5 s mid-band-only reverb at ~39% wet, EQ mids up / highs down, glue + soft clip, makeup ~+3.65 dB; (6) drum bus: hybrid reverb (80% convolution cave IR / 20% dark-hall algorithm, decay ~12.8 s, only ~7.1% wet), multiband drive with lows boosted (soft shaper, +5.3 dB), mids noise-type shaper, highs soft shaper ~36%; multiband compression mostly on mids and lows (tames the boom), parallel compression (threshold ~-42 dB, 6:1, output pushed, ~31% wet), EQ, glue; (7) render/resample to audio so delay/reverb tails do not keep ringing. Delta vs existing drum variants: per-band distortion as the core sound, key-tuned boom and resonator, -24 st repitching, bus-level drive including lows after a long low-wet reverb.",
+      "steps": [
+        "Program a simple loop from three hits (kick, 808-style snare, bongo/hand drum) and vary velocities so hits are not all the same loudness.",
+        "On each hit lengthen the fade-out so sounds don't stop abruptly. Transpose snare and hand drum -24 semitones; turn the hand drum well down (source ~-19.7 dB; others at default).",
+        "Kick: drum-bus style drive and crunch, damping down to ~2 kHz; set the boom (tuned sub) to the song's root (source G0) with decay ~62% so the kick blooms in key.",
+        "Kick: 3-band multiband distortion: lows low-pass ~136 Hz, mids band-pass centred ~746 Hz, highs high-pass ~2.23 kHz (save the split as a preset). Distort only mids (polynomial-type shaper ~77%, bias ~-0.86) and highs (shard/foldback-type ~21%); lows stay clean.",
+        "Optional: feedback delay in the distortion at dotted 1/8, feedback ~41%, dry/wet ~78%, its filter limiting the delayed band (ours: low-pass feedback <= 4 kHz).",
+        "Kick: multiband upward/downward compression ~37% amount, time ~143%; EQ: push ~200 Hz, cut lows below the boom, low-pass the highs; glue compressor with soft clip, threshold ~-4.3 dB, makeup ~+3.2 dB to even out velocities.",
+        "Hand drum (-24 st): drum-bus drive/crunch/compression; multiband distortion on mids (fractal-type) and highs (shard-type); glue comp with soft clip, threshold ~-5.9 dB.",
+        "Snare (-24 st): resonator using a pipe model (alternatives tube/membrane/plate), subtle mix, tuned to the key (source G, ~96 Hz); then mids distortion (polynomial ~76%) and highs (shard).",
+        "Snare: ~1.5 s reverb filtered to the mid band (lows and highs cut), dry/wet ~39%; EQ mids up, highs down; glue comp + soft clip, makeup ~+3.65 dB.",
+        "Drum bus: hybrid reverb 80% convolution (cave-type IR) / 20% dark-hall algorithm, decay ~12.8 s, dry/wet only ~7.1%: subtle background information for the next stage to push.",
+        "Drum bus: multiband distortion again: lows soft shaper boosted +5.3 dB, mids noise-type shaper boosted, highs soft shaper ~36%.",
+        "Drum bus: multiband upward/downward compression mostly on mids and lows (only a touch on highs) to refine the boom; parallel compressor threshold ~-42.4 dB, 6:1, output pushed high, mix ~31%; EQ to shape mids; glue compressor.",
+        "Render/resample the finished loop to an audio file so delay/reverb tails do not ring on after stop; A/B against the unprocessed loop."
+      ]
     }
   ],
   "merged_from": [
@@ -471,7 +497,8 @@
     "punchy-deep-kick-tuned-to-track-root-sine-sub-hold-decay-unipolar-pitch-env-driven-lp-filter-env-noise-attack-eq-transient-compression",
     "soft-felt-to-punchy-kick-dial-attack-vs-tone-pitch-env-amount-x-time-separate-attack-layer-saw-or-bandpass-noise-fm-body",
     "kick-punch-compression-threshold-on-top-section-3-to-1-slow-40ms-attack-keeps-transient-200ms-release-makeup-gain",
-    "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser"
+    "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser",
+    "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render"
   ],
   "tags": [
     "808",
@@ -526,6 +553,7 @@
     "punchy-deep-kick-tuned-to-track-root-sine-sub-hold-decay-unipolar-pitch-env-driven-lp-filter-env-noise-attack-eq-transient-compression",
     "soft-felt-to-punchy-kick-dial-attack-vs-tone-pitch-env-amount-x-time-separate-attack-layer-saw-or-bandpass-noise-fm-body",
     "kick-punch-compression-threshold-on-top-section-3-to-1-slow-40ms-attack-keeps-transient-200ms-release-makeup-gain",
-    "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser"
+    "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser",
+    "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render"
   ]
 }

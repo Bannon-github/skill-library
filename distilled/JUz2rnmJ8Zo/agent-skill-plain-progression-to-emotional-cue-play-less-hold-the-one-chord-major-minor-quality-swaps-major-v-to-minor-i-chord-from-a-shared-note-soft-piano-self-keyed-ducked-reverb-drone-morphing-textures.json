@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "id": "plain-progression-to-emotional-cue-play-less-hold-the-one-chord-major-minor-quality-swaps-major-v-to-minor-i-chord-from-a-shared-note-soft-piano-self-keyed-ducked-reverb-drone-morphing-textures",
+  "name": "Turn a plain chord progression into an emotional cinematic cue with three moves: play less (sparse, slow voicings; stay on the i chord longer so the change lands harder), swap chord qualities (minor <-> major, a major V into minor i, a new chord built on a note already in the current chord, a mixolydian-style major turnaround), and drive emotion with timbre/texture (soft felt piano, a long reverb ducked by the dry piano so it blooms when notes are released, a steady drone, slow-enveloped morphing texture layers, string swells)",
+  "goal": "From the source's cue for a mountain/ice scene in G# minor: (1) play the same progression two ways, busy vs slow and sparse; the sparse version, lingering on the one chord before moving, draws the listener in and makes the change feel bigger; (2) borrow outside the key by swapping chord qualities: find a note in an existing chord and build a chord on it (e.g. use V built on the fifth instead of going to the expected chord), try it minor then major, make the normally-minor v a major V for a spooky V -> i, later return to the tonic as major for a 'clouds cleared' moment, and use the major chord to set up a mixolydian-flavoured turnaround; (3) texture: switch to a softer felt-piano timbre; add a long reverb sidechain-compressed by the dry piano so the tail is pushed down while a chord sounds and swells in when it is released; a long reverb throw becomes a drone underneath; add one steady airy drone to hold the centre; add morphing nature/synth texture layers with softened (slow attack/release) envelopes, controlled by a morph control and a volume fader; a granular-affected piano accent layer; viola/cello swells; a final icy texture layer.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "JUz2rnmJ8Zo",
+    "url": "https://www.youtube.com/watch?v=JUz2rnmJ8Zo",
+    "title": "Creating Cinematic Music From A Simple Idea",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/JUz2rnmJ8Zo/agent-skill-plain-progression-to-emotional-cue-play-less-hold-the-one-chord-major-minor-quality-swaps-major-v-to-minor-i-chord-from-a-shared-note-soft-piano-self-keyed-ducked-reverb-drone-morphing-textures.json",
+    "batch": "2026-12-03-morning-hunt"
+  },
+  "prerequisites": [
+    "Piano (soft/felt timbre or synthesized equivalent), drone pad, texture pads, strings; reverb; compressor with sidechain input; MIDI controller (mod wheel / fader) optional"
+  ],
+  "inputs": [
+    {
+      "name": "progression",
+      "type": "midi",
+      "description": "Existing chord progression (source: G# minor)",
+      "required": true
+    },
+    {
+      "name": "picture_or_mood",
+      "type": "string",
+      "description": "Scene/mood the cue serves",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "cue",
+      "type": "audio",
+      "description": "Sparse, reharmonised, textured cinematic cue"
+    },
+    {
+      "name": "reharm_progression",
+      "type": "midi",
+      "description": "Progression with quality swaps / borrowed chords"
+    }
+  ],
+  "constraints": [
+    "Sparseness first: fewer notes, longer holds; don't leave the one chord until the change will feel earned.",
+    "Quality swaps must be heard in context; keep any that add a feeling (major V -> minor i for spooky, major I for release).",
+    "Reverb ducking keyed by the dry piano: ours ratio 3-4:1, attack 10-30 ms, release 300-800 ms so the tail blooms smoothly after the chord.",
+    "Texture envelopes slow (ours attack >= 1 s) so layers creep in and fade out; morph controls move slowly, no pitch modulation.",
+    "Leave out crackling/ice textures if they turn into rapid clicking; prefer smooth wind/air beds (Matt's preference).",
+    "The source's sample-library names are not needed; any soft piano, airy drone and evolving texture pad works.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Play the progression busy, then slow and sparse; keep the sparse version and hold the one chord longer before the first change.",
+      "tool": "Piano / MIDI",
+      "expect": "Bigger-feeling first chord change"
+    },
+    {
+      "n": 2,
+      "action": "Reharmonise by quality swaps: pick a note in a current chord and build a new chord on it (e.g. a V chord instead of the expected chord), audition it minor and major, and keep the one that works.",
+      "tool": "MIDI reharmonisation",
+      "expect": "Out-of-key colour without theory overhead"
+    },
+    {
+      "n": 3,
+      "action": "Make the in-key minor v a major V before the minor i for a spooky pull; on a later pass return to the tonic as major for a 'clouds cleared' moment, and use the major chord to set up a mixolydian-style turnaround back home.",
+      "tool": "Chord quality swap",
+      "expect": "Emotional turns in the progression"
+    },
+    {
+      "n": 4,
+      "action": "Switch the piano to a softer felt-type timbre (or a synth piano with low-passed hammer and slow attack, ours).",
+      "tool": "Instrument",
+      "expect": "Softer, more cinematic tone"
+    },
+    {
+      "n": 5,
+      "action": "Add a long reverb on a send and sidechain-compress the reverb return from the dry piano so it ducks while a chord is played and swells when released; let the long throw sit as a drone underneath.",
+      "tool": "Reverb + sidechain compressor",
+      "expect": "Clear chords with a blooming tail between them"
+    },
+    {
+      "n": 6,
+      "action": "Add a steady airy drone to hold the tonal centre, then 1-2 morphing texture pads with softened envelopes; map morph and volume to controller faders and ride them slowly.",
+      "tool": "Drone + texture pads",
+      "expect": "Stable centre with evolving atmosphere"
+    },
+    {
+      "n": 7,
+      "action": "Accent the piano with a granular/affected piano layer, add viola/cello swells for movement, and a final airy/icy texture layer; mix, then compare with the original plain idea.",
+      "tool": "Layers + mix",
+      "expect": "Finished cue that feels much bigger than the source idea"
+    }
+  ],
+  "verification": [
+    "Sparse version has fewer note onsets per bar than the busy version and a longer first-chord hold.",
+    "Reharmonised progression contains >= 1 chord-quality change vs the original (e.g. v -> V or i -> I).",
+    "Reverb return level drops by >= 4 dB (ours) while piano chords sound and recovers within ~1 s after release.",
+    "Drone pitch class = tonic (or fifth) throughout; no pitch drift > 5 cents.",
+    "Texture-layer onsets have rise times > 500 ms (no hard entries)."
+  ],
+  "tags": [
+    "harmony",
+    "reharmonisation",
+    "borrowed-chords",
+    "modal-mixture",
+    "cinematic",
+    "piano",
+    "reverb",
+    "sidechain",
+    "drone",
+    "texture",
+    "arrangement",
+    "emotion",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://plain-progression-to-emotional-cue-play-less-hold-the-one-chord-major-minor-quality-swaps-major-v-to-minor-i-chord-from-a-shared-note-soft-piano-self-keyed-ducked-reverb-drone-morphing-textures"
+}

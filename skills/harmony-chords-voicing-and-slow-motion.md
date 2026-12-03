@@ -85,3 +85,22 @@ Source: [Tension and Release: How to Add Emotional Impact To Your Music](https:/
 - Final approach: a low pedal on bVI (Ab in C) held for 2 bars, then a bVII (Bb) chord over the same pedal for 2 bars with added movement, then resolve onto a big tonic chord, with a roll (timpani or noise swell) leading into it.
 - Grow dynamics and widen pitch range throughout: start narrow and soft, end wide (low brass/tuba under, high parts above). Double the theme in unison the first time, then in octaves once the bVII arrives.
 - Add rising gliss/riser effects as audio clips placed exactly where needed (bounce them out first for precise placement).
+
+### Epic cinematic chord progressions from a two-chord idea: pick two triads you like (a shared common tone almost always works), expand them with period (A B A C) or sentence (A A B C) structure, keep to plain major/minor triads (occasional sus or 6th), voice by ear rather than voice-leading rules, treat the top line as a pseudo-melody, and end on a cadence such as a half cadence
+Source: [How to Write Ambient Fantasy Music (Like Skyrim)](https://www.youtube.com/watch?v=YtGqFx2W_FQ) · was `epic-two-chord-idea-expanded-by-period-abac-or-sentence-aabc-triads-only-common-tone-rule-of-cool-voicing-top-line-pseudo-melody-half-cadence-night-minor-day-major`
+- Choose two triads you like together (prefer a shared common tone, e.g. Am -> C share C and E).
+- Choose structure: period A B A C or sentence A A B C. For period, pick a second pair (source: F -> G), repeat cell A, then a closing pair that forms a cadence (source: Dm -> E major, a half cadence).
+- Keep chords to major/minor triads; allow an occasional sus or 6th; avoid sevenths and ninths.
+- Voice each chord by ear with any inversion; ignore strict voice-leading rules ('rule of cool').
+- Shape the top line of the voicings as a pseudo-melody, since listeners follow it.
+- Write a second progression the same way for theme B; use mostly minor chords for night, mostly major for day.
+
+### Turn a plain chord progression into an emotional cinematic cue with three moves: play less (sparse, slow voicings; stay on the i chord longer so the change lands harder), swap chord qualities (minor <-> major, a major V into minor i, a new chord built on a note already in the current chord, a mixolydian-style major turnaround), and drive emotion with timbre/texture (soft felt piano, a long reverb ducked by the dry piano so it blooms when notes are released, a steady drone, slow-enveloped morphing texture layers, string swells)
+Source: [Creating Cinematic Music From A Simple Idea](https://www.youtube.com/watch?v=JUz2rnmJ8Zo) · was `plain-progression-to-emotional-cue-play-less-hold-the-one-chord-major-minor-quality-swaps-major-v-to-minor-i-chord-from-a-shared-note-soft-piano-self-keyed-ducked-reverb-drone-morphing-textures`
+- Play the progression busy, then slow and sparse; keep the sparse version and hold the one chord longer before the first change.
+- Reharmonise by quality swaps: pick a note in a current chord and build a new chord on it (e.g. a V chord instead of the expected chord), audition it minor and major, and keep the one that works.
+- Make the in-key minor v a major V before the minor i for a spooky pull; on a later pass return to the tonic as major for a 'clouds cleared' moment, and use the major chord to set up a mixolydian-style turnaround back home.
+- Switch the piano to a softer felt-type timbre (or a synth piano with low-passed hammer and slow attack, ours).
+- Add a long reverb on a send and sidechain-compress the reverb return from the dry piano so it ducks while a chord is played and swells when released; let the long throw sit as a drone underneath.
+- Add a steady airy drone to hold the tonal centre, then 1-2 morphing texture pads with softened envelopes; map morph and volume to controller faders and ride them slowly.
+- Accent the piano with a granular/affected piano layer, add viola/cello swells for movement, and a final airy/icy texture layer; mix, then compare with the original plain idea.

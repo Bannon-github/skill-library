@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "id": "epic-two-chord-idea-expanded-by-period-abac-or-sentence-aabc-triads-only-common-tone-rule-of-cool-voicing-top-line-pseudo-melody-half-cadence-night-minor-day-major",
+  "name": "Epic cinematic chord progressions from a two-chord idea: pick two triads you like (a shared common tone almost always works), expand them with period (A B A C) or sentence (A A B C) structure, keep to plain major/minor triads (occasional sus or 6th), voice by ear rather than voice-leading rules, treat the top line as a pseudo-melody, and end on a cadence such as a half cadence",
+  "goal": "Write cinematic/epic progressions that carry a melody-less ambient cue: (1) pick two chords that sound good together, in or out of key; chords sharing at least one common tone almost always work (source: Am -> C); (2) expand with period structure A B A C (two-chord motif, a different pair, the motif again, a closing pair that forms a cadence: source Am C | F G | Am C | Dm E = half cadence) or sentence structure A A B C; (3) stick to major/minor triads, occasional sus or 6th chords, avoid 7ths/9ths; (4) voice with whatever inversions sound good rather than strict voice leading; (5) the top line is heard as a pseudo-melody, so shape it; (6) mostly minor chords for a night mood, mostly major for a day mood; write two progressions for themes A and B.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "YtGqFx2W_FQ",
+    "url": "https://www.youtube.com/watch?v=YtGqFx2W_FQ",
+    "title": "How to Write Ambient Fantasy Music (Like Skyrim)",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/YtGqFx2W_FQ/agent-skill-epic-two-chord-idea-expanded-by-period-abac-or-sentence-aabc-triads-only-common-tone-rule-of-cool-voicing-top-line-pseudo-melody-half-cadence-night-minor-day-major.json",
+    "batch": "2026-12-03-morning-hunt"
+  },
+  "prerequisites": [
+    "DAW or score editor with MIDI; any pad/strings/piano sound"
+  ],
+  "inputs": [
+    {
+      "name": "mood",
+      "type": "string",
+      "description": "night (mostly minor) or day (mostly major)",
+      "required": true
+    },
+    {
+      "name": "structure",
+      "type": "string",
+      "description": "period (ABAC) or sentence (AABC)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "progression_a",
+      "type": "midi",
+      "description": "8-bar progression (4 two-chord cells)"
+    },
+    {
+      "name": "progression_b",
+      "type": "midi",
+      "description": "Second progression for theme B"
+    }
+  ],
+  "constraints": [
+    "Triads only (sus/6th allowed sparingly); no 7th/9th extensions in this style.",
+    "Each letter = one two-chord cell; the last cell forms a cadence (half cadence ending on V, e.g. E major in A minor).",
+    "Pick the first pair by ear; a shared common tone is the safe default.",
+    "Top voice moves smoothly enough to read as a melody; pitches steady (block chords, no glides).",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Choose two triads you like together (prefer a shared common tone, e.g. Am -> C share C and E).",
+      "tool": "Keyboard / MIDI",
+      "expect": "Motif cell A"
+    },
+    {
+      "n": 2,
+      "action": "Choose structure: period A B A C or sentence A A B C. For period, pick a second pair (source: F -> G), repeat cell A, then a closing pair that forms a cadence (source: Dm -> E major, a half cadence).",
+      "tool": "MIDI",
+      "expect": "8-bar progression with a clear ending"
+    },
+    {
+      "n": 3,
+      "action": "Keep chords to major/minor triads; allow an occasional sus or 6th; avoid sevenths and ninths.",
+      "tool": "Chord check",
+      "expect": "Plain, epic-sounding harmony"
+    },
+    {
+      "n": 4,
+      "action": "Voice each chord by ear with any inversion; ignore strict voice-leading rules ('rule of cool').",
+      "tool": "Voicing",
+      "expect": "Wide, impressive-sounding chords"
+    },
+    {
+      "n": 5,
+      "action": "Shape the top line of the voicings as a pseudo-melody, since listeners follow it.",
+      "tool": "Top voice",
+      "expect": "Implied melody without a lead instrument"
+    },
+    {
+      "n": 6,
+      "action": "Write a second progression the same way for theme B; use mostly minor chords for night, mostly major for day.",
+      "tool": "MIDI",
+      "expect": "Two themes ready for the A A A B A A ambient template"
+    }
+  ],
+  "verification": [
+    "Progression = 4 two-chord cells matching ABAC or AABC (cells 1 and 3 identical for period; 1 and 2 for sentence).",
+    "All chords are triads (or sus/6) with no 7th/9th.",
+    "Cell 1 chords share >= 1 common tone (default rule).",
+    "Final cell ends on a cadence chord (V for a half cadence or I for authentic)."
+  ],
+  "tags": [
+    "harmony",
+    "chord-progression",
+    "cinematic",
+    "epic",
+    "period-structure",
+    "sentence-structure",
+    "triads",
+    "common-tone",
+    "voicing",
+    "fantasy",
+    "ambient",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://epic-two-chord-idea-expanded-by-period-abac-or-sentence-aabc-triads-only-common-tone-rule-of-cool-voicing-top-line-pseudo-melody-half-cadence-night-minor-day-major"
+}

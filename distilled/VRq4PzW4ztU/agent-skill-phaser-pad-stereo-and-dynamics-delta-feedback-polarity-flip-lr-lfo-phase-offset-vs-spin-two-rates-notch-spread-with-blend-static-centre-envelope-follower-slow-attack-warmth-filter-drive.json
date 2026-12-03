@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
+  "name": "Phaser pad delta (stereo + dynamics): choose phaser over flanger for a softer, less metallic sweep; flip feedback polarity for a thinner variant; offset the left/right LFOs by phase (up to 180°) or run them at two slightly different rates ('spin') so the notches drift in and out of alignment; modulate notch spread with the centre held static (blend max) for an expand/contract motion; add an envelope follower with slow attack/release so the sweep follows the pad's swells; finish with a warmth (gentle low-pass + soft drive) stage",
+  "goal": "Extend the phaser-pad cluster with controls not yet covered: (1) phasing = all-pass filters summed with the dry signal; one all-pass gives one notch, more give a richer timbre change; a phaser softens the sound where a flanger with feedback becomes metallic/resonant, so pads usually want the phaser; (2) feedback emphasises the effect; flipping the feedback polarity gives a thinner, subtler colour; (3) LFO shape (sine/triangle/saw), amount (how far notches move) and rate (synced or free); (4) stereo: phase offset between L and R LFOs (180° = opposite) or spin mode, where L and R run at different rates so their relation keeps drifting between aligned and opposite; (5) with many notches, modulate spread: blend at minimum shifts the whole set up and down, blend at maximum keeps the centre static and the notches expand/compress around it; (6) envelope follower: depth +/- pushes the notch centre with the input level; attack/release set how quickly it reacts (fast = rhythmic tracking, slow = lazy rise with swells); (7) warmth = filter + distortion for a vintage, slightly darker, slightly driven tone. Mapped to pads: slow LFO, static-centre spread motion, L/R spin at two close slow rates, slow envelope follower on a swelling pad.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "VRq4PzW4ztU",
+    "url": "https://www.youtube.com/watch?v=VRq4PzW4ztU",
+    "title": "Ableton Live Tutorials: Exploring Ableton Live's Phaser-Flanger",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/VRq4PzW4ztU/agent-skill-phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive.json",
+    "batch": "2026-12-03-morning-hunt"
+  },
+  "prerequisites": [
+    "Phaser with notch count, centre, spread, feedback (with polarity flip), LFO (shape/rate/amount/stereo phase or dual rates) and an envelope follower; or a DIY all-pass chain with two LFOs; low-pass + soft saturator",
+    "A sustained pad with slow volume swells"
+  ],
+  "inputs": [
+    {
+      "name": "pad",
+      "type": "audio",
+      "description": "Sustained pad or chord bed with swells",
+      "required": true
+    },
+    {
+      "name": "tempo_bpm",
+      "type": "number",
+      "description": "For synced LFO rates",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "phased_pad",
+      "type": "audio",
+      "description": "Pad with a soft, stereo-drifting phaser sweep that follows its swells"
+    }
+  ],
+  "constraints": [
+    "Phaser mode only: the source's flanger and doubler modulate a delay time, which moves pitch slightly; leave them out of steady-pitch pads.",
+    "Leave out the source's fast second-LFO 'wobble' layer (rapid wobble, against Matt's taste); one slow LFO (ours 0.03-0.2 Hz or 2-8 bars) plus the slow envelope follower.",
+    "Spin/dual-rate: keep the two rates close and slow (ours e.g. 0.07 vs 0.09 Hz) so L/R drift is gradual; check mono.",
+    "Envelope follower attack/release slow on pads (ours attack 200-800 ms, release 1-3 s) so it follows swells, not transients.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them. The source demonstrates the device on a mix bus; applying it to a pad is our mapping.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Insert a phaser (all-pass mode, not flanger/doubler) on the pad. Start with 1 notch and sweep the centre by hand to hear the single notch, then raise the notch count for a richer timbre change.",
+      "tool": "Phaser: notches + centre",
+      "expect": "Soft, non-metallic notch movement"
+    },
+    {
+      "n": 2,
+      "action": "Set feedback for emphasis; A/B the feedback polarity flip and keep the flipped (thinner, subtler) version if the pad gets too resonant.",
+      "tool": "Feedback + polarity",
+      "expect": "Chosen intensity/colour"
+    },
+    {
+      "n": 3,
+      "action": "LFO: sine or triangle, amount = how far notches travel, rate slow (synced bars or free; ours 2-8 bars).",
+      "tool": "LFO shape/amount/rate",
+      "expect": "Slow, smooth sweep"
+    },
+    {
+      "n": 4,
+      "action": "Stereo: offset L/R LFO phase (90-180°) for width, or switch to spin (L and R at two slightly different slow rates) so the channels drift in and out of alignment over time.",
+      "tool": "LFO stereo phase / spin",
+      "expect": "Evolving stereo motion, mono-safe"
+    },
+    {
+      "n": 5,
+      "action": "With many notches, modulate spread with blend at max so the centre stays still and the notches expand/compress around it (blend at min instead slides the whole set).",
+      "tool": "Spread + blend",
+      "expect": "Breathing notch pattern around a fixed tone"
+    },
+    {
+      "n": 6,
+      "action": "Enable the envelope follower, add positive depth, slow attack and release so louder pad swells push the notch centre up and it relaxes as the pad fades.",
+      "tool": "Envelope follower",
+      "expect": "Sweep tracks the pad's dynamics"
+    },
+    {
+      "n": 7,
+      "action": "Add warmth (low-pass + light drive) to taste for a vintage, slightly darker tone; check the pad's level after.",
+      "tool": "Warmth / LP + saturator",
+      "expect": "Vintage, slightly driven phased pad"
+    }
+  ],
+  "verification": [
+    "Pad f0 steady (< 5 cents drift): no delay-time modulation in the chain.",
+    "Notch centre trace correlates positively with the pad's RMS envelope when the follower is on (r > 0.5).",
+    "With spin: L/R notch-centre difference varies over time (not constant), and mono fold-down loss in 300 Hz-3 kHz < 3 dB averaged.",
+    "No modulation component faster than ~1 Hz on the phaser centre."
+  ],
+  "tags": [
+    "phaser",
+    "pads",
+    "all-pass",
+    "notches",
+    "spread",
+    "stereo",
+    "spin",
+    "envelope-follower",
+    "feedback",
+    "modulation",
+    "warmth",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive"
+}

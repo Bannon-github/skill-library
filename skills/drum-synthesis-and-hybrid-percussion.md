@@ -195,3 +195,19 @@ Source: [How to Make EPIC Drums like Hans Zimmer](https://www.youtube.com/watch?
 - Long risers before intense sections: lifter-type riser spanning 12 beats; roll off the lows and boost the highs hard so it doesn't eat tonal space.
 - Final layer: a trailer drum kit tuned to the track's key, then listen to the full drum stack alone and in context.
 - Synth mapping (ours): low driver = noise burst + sine body from this cluster's taiko recipe; woody = band-passed noise (~800 Hz-2 kHz) or modal resonator; swells = reversed noise with LP opening; risers = filtered noise + sine sweep.
+
+### Industrial cinematic drum loop from three plain hits: hits pitched down 24 semitones with long fades and varied velocities, key-tuned boom on the kick, 3-band multiband distortion (lows < ~136 Hz / band-pass ~746 Hz / highs > ~2.23 kHz) driving only mids and highs per hit, a pipe-type resonator tuned to the key on the snare, then a bus chain: very long convolution-style reverb at ~7% wet, bus multiband drive including the lows, upward/downward multiband compression, parallel compression at ~31% mix, EQ, glue with soft clip, and a render to audio
+Source: [Industrial Cinematic drums that ROAR!](https://www.youtube.com/watch?v=VP3OmHcvMew) · was `industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render`
+- Program a simple loop from three hits (kick, 808-style snare, bongo/hand drum) and vary velocities so hits are not all the same loudness.
+- On each hit lengthen the fade-out so sounds don't stop abruptly. Transpose snare and hand drum -24 semitones; turn the hand drum well down (source ~-19.7 dB; others at default).
+- Kick: drum-bus style drive and crunch, damping down to ~2 kHz; set the boom (tuned sub) to the song's root (source G0) with decay ~62% so the kick blooms in key.
+- Kick: 3-band multiband distortion: lows low-pass ~136 Hz, mids band-pass centred ~746 Hz, highs high-pass ~2.23 kHz (save the split as a preset). Distort only mids (polynomial-type shaper ~77%, bias ~-0.86) and highs (shard/foldback-type ~21%); lows stay clean.
+- Optional: feedback delay in the distortion at dotted 1/8, feedback ~41%, dry/wet ~78%, its filter limiting the delayed band (ours: low-pass feedback <= 4 kHz).
+- Kick: multiband upward/downward compression ~37% amount, time ~143%; EQ: push ~200 Hz, cut lows below the boom, low-pass the highs; glue compressor with soft clip, threshold ~-4.3 dB, makeup ~+3.2 dB to even out velocities.
+- Hand drum (-24 st): drum-bus drive/crunch/compression; multiband distortion on mids (fractal-type) and highs (shard-type); glue comp with soft clip, threshold ~-5.9 dB.
+- Snare (-24 st): resonator using a pipe model (alternatives tube/membrane/plate), subtle mix, tuned to the key (source G, ~96 Hz); then mids distortion (polynomial ~76%) and highs (shard).
+- Snare: ~1.5 s reverb filtered to the mid band (lows and highs cut), dry/wet ~39%; EQ mids up, highs down; glue comp + soft clip, makeup ~+3.65 dB.
+- Drum bus: hybrid reverb 80% convolution (cave-type IR) / 20% dark-hall algorithm, decay ~12.8 s, dry/wet only ~7.1%: subtle background information for the next stage to push.
+- Drum bus: multiband distortion again: lows soft shaper boosted +5.3 dB, mids noise-type shaper boosted, highs soft shaper ~36%.
+- Drum bus: multiband upward/downward compression mostly on mids and lows (only a touch on highs) to refine the boom; parallel compressor threshold ~-42.4 dB, 6:1, output pushed high, mix ~31%; EQ to shape mids; glue compressor.
+- Render/resample the finished loop to an audio file so delay/reverb tails do not ring on after stop; A/B against the unprocessed loop.
