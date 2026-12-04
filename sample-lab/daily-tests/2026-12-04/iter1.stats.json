@@ -1,0 +1,94 @@
+{
+ "values": {
+  "M1": -17.0,
+  "M2": 1.4139,
+  "M3": 0.5336,
+  "M4": 0.5526,
+  "M5": -20.5834,
+  "M6": -4.3046,
+  "M7": 5.6071,
+  "M8": 1.384,
+  "M9": -10.247,
+  "M12": -28.9815,
+  "M10": 0.728,
+  "M11": 0.2454,
+  "M13": 0.0068,
+  "M14": 0.0
+ },
+ "subs": {
+  "M1": 1.0,
+  "M2": 1.0,
+  "M3": 1.0,
+  "M4": 1.0,
+  "M5": 1.0,
+  "M6": 1.0,
+  "M7": 1.0,
+  "M8": 1.0,
+  "M9": 0.708,
+  "M12": 1.0,
+  "M10": 1.0,
+  "M11": 1.0,
+  "M13": 0.932,
+  "M14": 1.0
+ },
+ "gates": {
+  "G7_finite": true,
+  "G1_true_peak": true,
+  "G2_no_clip": true,
+  "G3_dc": true,
+  "G5_tail_or_loopclick": true,
+  "G6_start": true
+ },
+ "extra": {
+  "true_peak_dbtp": -3.7287,
+  "clipped": 0,
+  "dc": 0.0,
+  "tail_rms_db": -240.0,
+  "start_first_samples": 0.0
+ },
+ "score": 97.75,
+ "pass": true,
+ "events": 42,
+ "lengthSec": 76.83,
+ "lufs": -17.0,
+ "drumsInSec": 10.0,
+ "checks": {
+  "side_below_120Hz_db": -26.5,
+  "hf_spikes_over_8x": 394,
+  "click_scan_times_s": [
+   0.5,
+   0.6
+  ],
+  "click_scan_n": 2,
+  "section_lufs": [
+   -20.3,
+   -16.7,
+   -17.2,
+   -16.6,
+   -16.7,
+   -16.3
+  ],
+  "section_centroid_hz": [
+   1619,
+   749,
+   533,
+   830,
+   663,
+   1243
+  ],
+  "centroid_span_oct": 1.6,
+  "info": {
+   "wt_cut_range": [
+    1656,
+    7610
+   ],
+   "binaural_check_Dm7_D3": {
+    "L_Hz": 154.54,
+    "R_Hz": 154.63,
+    "cents": 17.6
+   },
+   "desq_8bar_windows": 15,
+   "desq_unique_windows": 15
+  }
+ }
+}
