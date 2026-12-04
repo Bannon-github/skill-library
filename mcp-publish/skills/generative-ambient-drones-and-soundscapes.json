@@ -74,6 +74,12 @@
         "video_id": "2faaqrLjTs8",
         "url": "https://www.youtube.com/watch?v=2faaqrLjTs8",
         "title": "The Empty Loop Technique (how to make seamless soundscapes loops)"
+      },
+      {
+        "from_skill": "ambient-loop-de-sequencing-elements-appear-and-disappear-irregular-placement-frequency-shifter-feedback-found-sound-bed-faded-sections-wall-of-sound-rides-wet-only-guitar-send",
+        "video_id": "CEKBMJHj-V4",
+        "url": "https://www.youtube.com/watch?v=CEKBMJHj-V4",
+        "title": "how to MAKE your AMBIENT LOOPS SHINE (from snoozefest to absolute ambient bangers)"
       }
     ]
   },
@@ -325,6 +331,22 @@
         "Overdub (stack) the wet drone onto the empty loop, entering whenever you like at roughly the same tempo.",
         "Listen through several cycles for any cut or gap at the loop point; if none, continue overdubbing more ambient layers on top."
       ]
+    },
+    {
+      "from_skill": "ambient-loop-de-sequencing-elements-appear-and-disappear-irregular-placement-frequency-shifter-feedback-found-sound-bed-faded-sections-wall-of-sound-rides-wet-only-guitar-send",
+      "name": "De-sequence a static ambient loop so it never repeats the same way: split each layer (pad, guitar/lead, field recording) into sections that fade in and out at irregular, non-aligned points; add a found-sound bed resampled through a frequency shifter with feedback while sweeping the shift; drop the most rhythmic layer for a while and reintroduce it as single notes placed by ear; ride the wall-of-sound fader so the dense layer comes and goes; extra texture via a wet-only send (reverb, chorus, delay, octave-up shifter) and barely-audible gated voice fragments",
+      "goal": "Turn a lifeless repeating ambient loop into a non-repeating piece (forest analogy: same ingredients, never the same order): (1) gather background sounds, stretch them, cut into small bits and arrange them rhythmically; (2) resample them through a frequency shifter with feedback while changing the shift amount; (3) mute the most rhythmic layer (guitar) for a while; (4) split the found-sound bed into short sections with fade-ins/outs, pitch it down, carve out unneeded parts; (5) split the original field recording so it enters and leaves to complement the bed, add delay; (6) stretch the guitar, split into sections, place individual notes strategically (not on a fixed repeat); send to a wet-only bus (reverb, chorus, delay, octave-up pitch shifter) plus an optional spectral 'sand' layer ~30% mix; (7) automate the dense pad (wall of sound) volume so it comes and goes; (8) optional voice fragments heavily granulated + spectral gate so they barely pop in and out; (9) compare to the original loop. Delta vs existing loop/drone variants: irregular non-aligned section placement of each layer (de-sequencing) and frequency-shifter-feedback resampling of found sound, rather than seamless looping or build/drop.",
+      "steps": [
+        "Collect background/found sounds (own field recordings or synthesized noise), stretch them, cut into small bits and arrange them loosely in rhythm.",
+        "Resample the bed through a frequency shifter with some feedback while slowly changing the shift; record the result and low-pass it (ours: <= 6 kHz).",
+        "Mute the most rhythmic layer (guitar/lead) for now; split the bed into short sections, fade each in and out, pitch it down, carve out unneeded parts.",
+        "Split the original field recording into sections that enter and leave where the bed is thin; add delay to it.",
+        "Stretch the guitar/lead, split into sections, and place single notes by ear at irregular points rather than on a fixed repeat.",
+        "Make a wet-only send with reverb, chorus, delay and an octave-up pitch shifter for the guitar; optional spectral 'sand' effect high frequency, small offset, ~30% mix.",
+        "Automate the dense pad (wall of sound) volume so it comes and goes at chosen points, using long ramps.",
+        "Optional: voice/speech fragments heavily granulated with a spectral gate so they barely pop in and out.",
+        "Render and A/B against the original loop; check no two 8-bar windows have the same layer set."
+      ]
     }
   ],
   "merged_from": [
@@ -338,7 +360,8 @@
     "generative-midi-chord-arp-random-scale-quantize-pad",
     "looper-drone-clips-sine-utility-fade-overdub-clusters-faders-capped-0db-group-8s-verb-pingpong-resample-commit",
     "async-dual-bandpass-sweep-micro-loop-texture-parallel-delays-octave-down-lane-slow-autopan-bus",
-    "empty-loop-seamless-drone-loop-record-silent-counted-loop-first-then-overdub-wet-only-reverb-drone-no-seam-gap"
+    "empty-loop-seamless-drone-loop-record-silent-counted-loop-first-then-overdub-wet-only-reverb-drone-no-seam-gap",
+    "ambient-loop-de-sequencing-elements-appear-and-disappear-irregular-placement-frequency-shifter-feedback-found-sound-bed-faded-sections-wall-of-sound-rides-wet-only-guitar-send"
   ],
   "tags": [
     "ambience",
@@ -387,6 +410,7 @@
     "generative-midi-chord-arp-random-scale-quantize-pad",
     "looper-drone-clips-sine-utility-fade-overdub-clusters-faders-capped-0db-group-8s-verb-pingpong-resample-commit",
     "async-dual-bandpass-sweep-micro-loop-texture-parallel-delays-octave-down-lane-slow-autopan-bus",
-    "empty-loop-seamless-drone-loop-record-silent-counted-loop-first-then-overdub-wet-only-reverb-drone-no-seam-gap"
+    "empty-loop-seamless-drone-loop-record-silent-counted-loop-first-then-overdub-wet-only-reverb-drone-no-seam-gap",
+    "ambient-loop-de-sequencing-elements-appear-and-disappear-irregular-placement-frequency-shifter-feedback-found-sound-bed-faded-sections-wall-of-sound-rides-wet-only-guitar-send"
   ]
 }

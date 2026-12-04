@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-03T16:33:31.431753+00:00",
-  "entry_count": 324,
+  "updated_at": "2026-12-04T16:27:11.028817+00:00",
+  "entry_count": 327,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -4655,6 +4655,45 @@
       "skills": [
         "harmony-chords-voicing-and-slow-motion"
       ]
+    },
+    {
+      "id": "cinematic-synth-XiuEzb7ze4E",
+      "video_id": "XiuEzb7ze4E",
+      "url": "https://www.youtube.com/watch?v=XiuEzb7ze4E",
+      "title": "FM7 Binaural Composing Brainwave Entrainment Harmony",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/XiuEzb7ze4E/raw.txt",
+      "summary": "Skills: binaural-chord-instrument-cents-detune-hard-pan-pitch-scaled-beat-rate-major7-progression-fmaj7-cmaj7-ebmaj7-g7-csus2-home (folded into brainwave-binaural-isochronic-layers)",
+      "skills": [
+        "brainwave-binaural-isochronic-layers"
+      ]
+    },
+    {
+      "id": "cinematic-synth-6IiC5jUKv4A",
+      "video_id": "6IiC5jUKv4A",
+      "url": "https://www.youtube.com/watch?v=6IiC5jUKv4A",
+      "title": "How to make interesting pads in Vital",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/6IiC5jUKv4A/raw.txt",
+      "summary": "Skills: complex-wavetable-pad-unison-per-voice-table-spectral-distortion-spread-centre-voices-drop-octave-stereo-random-wt-and-cutoff-ring-mod-fm-river-noise-synced-32-bar-lfo-matched-phaser-note-tracked-eq (folded into wavetable-and-vector-morph-pads)",
+      "skills": [
+        "wavetable-and-vector-morph-pads"
+      ]
+    },
+    {
+      "id": "cinematic-synth-CEKBMJHj-V4",
+      "video_id": "CEKBMJHj-V4",
+      "url": "https://www.youtube.com/watch?v=CEKBMJHj-V4",
+      "title": "how to MAKE your AMBIENT LOOPS SHINE (from snoozefest to absolute ambient bangers)",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/CEKBMJHj-V4/raw.txt",
+      "summary": "Skills: ambient-loop-de-sequencing-elements-appear-and-disappear-irregular-placement-frequency-shifter-feedback-found-sound-bed-faded-sections-wall-of-sound-rides-wet-only-guitar-send (folded into generative-ambient-drones-and-soundscapes)",
+      "skills": [
+        "generative-ambient-drones-and-soundscapes"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -5672,6 +5711,27 @@
           "video_id": "JUz2rnmJ8Zo",
           "skill": "plain-progression-to-emotional-cue-play-less-hold-the-one-chord-major-minor-quality-swaps-major-v-to-minor-i-chord-from-a-shared-note-soft-piano-self-keyed-ducked-reverb-drone-morphing-textures",
           "cluster": "harmony-chords-voicing-and-slow-motion"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-04T16:27:11.028817+00:00",
+      "batch": "2026-12-04-morning-hunt",
+      "folded": [
+        {
+          "video_id": "XiuEzb7ze4E",
+          "skill": "binaural-chord-instrument-cents-detune-hard-pan-pitch-scaled-beat-rate-major7-progression-fmaj7-cmaj7-ebmaj7-g7-csus2-home",
+          "cluster": "brainwave-binaural-isochronic-layers"
+        },
+        {
+          "video_id": "6IiC5jUKv4A",
+          "skill": "complex-wavetable-pad-unison-per-voice-table-spectral-distortion-spread-centre-voices-drop-octave-stereo-random-wt-and-cutoff-ring-mod-fm-river-noise-synced-32-bar-lfo-matched-phaser-note-tracked-eq",
+          "cluster": "wavetable-and-vector-morph-pads"
+        },
+        {
+          "video_id": "CEKBMJHj-V4",
+          "skill": "ambient-loop-de-sequencing-elements-appear-and-disappear-irregular-placement-frequency-shifter-feedback-found-sound-bed-faded-sections-wall-of-sound-rides-wet-only-guitar-send",
+          "cluster": "generative-ambient-drones-and-soundscapes"
         }
       ]
     }

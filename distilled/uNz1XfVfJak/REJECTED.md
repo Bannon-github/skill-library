@@ -1,0 +1,1 @@
+REJECTED 2026-12-04: core method is random note selection + probability and rapid burst arps (3-12 triggers in quick succession), against Matt's steady-melody and no-rapid-clicks preferences; slow modulation / voice drop-out / micro-looping already covered by generative-ambient-drones and granular skills.

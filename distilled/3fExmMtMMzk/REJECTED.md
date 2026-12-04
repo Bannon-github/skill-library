@@ -1,0 +1,1 @@
+REJECTED 2026-12-04: comedy parody wub/wobble bass; core trick is LFO-to-pitch wobble (against Matt's steady-pitch preference); remaining steps (filter env, FM amount LFO, OTT, mono sub) already in bass-design and modulation skills.

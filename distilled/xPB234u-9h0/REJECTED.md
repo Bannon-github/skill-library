@@ -1,0 +1,1 @@
+REJECTED 2026-12-04: mostly genre talk + Eurorack gear tour/performance; only concrete step (stretch a 1.5-min sketch 5x in Paulstretch, pitch down ~half an octave) is already in granular-and-spectral-texture-design (Paulstretch 8-50x).

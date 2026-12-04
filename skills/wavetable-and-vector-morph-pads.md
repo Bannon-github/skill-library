@@ -222,3 +222,16 @@ Source: [This ONE trick made my pads EPIC](https://www.youtube.com/watch?v=MfVGj
 - Layer the pad under the strings/loop for the intro: strings alone are thin; the rising pad supplies body and the per-bar build into the main drop.
 - When drums enter, sidechain-compress the pad from the kick/snare bus with a long release so it ducks on hits and swells back slowly.
 - Width: put a sample delay on one channel (source: right delayed by 169 samples, ~3.8 ms at 44.1 kHz) for this atmospheric pad only; check mono for comb-filtering.
+
+### Complex evolving wavetable pad from many small per-voice differences: 3-voice wavetable osc with random start phase, ring-modulated by a silent osc 7 semitones down and lightly FMing a 16-voice detuned saw an octave down whose 2 centre voices drop another octave; unison table/spectral/distortion spread so every voice differs; smooth stereo-random modulators on wavetable position and filter cutoff (different L and R); high-passed river-noise layer swelled by a slow envelope; 12 dB low-pass with key tracking, slow tempo-synced (not retriggered) 32-bar LFO; FX chain chorus -> phaser at the same 32-bar rate -> light distortion -> 2-band multiband comp ~50% -> note-tracked EQ cut -> dotted-1/4 delay -> reverb
+Source: [How to make interesting pads in Vital](https://www.youtube.com/watch?v=6IiC5jUKv4A) · was `complex-wavetable-pad-unison-per-voice-table-spectral-distortion-spread-centre-voices-drop-octave-stereo-random-wt-and-cutoff-ring-mod-fm-river-noise-synced-32-bar-lfo-matched-phaser-note-tracked-eq`
+- Osc 1: dispersed-pulse-type (or any bright) wavetable, 3 unison voices, random start phase on, so voices land at different stereo positions each note.
+- Osc 2: same synth, level 0, 1 voice, phase reset (random phase off), pitch -7 semitones; set osc 1's second warp to ring mod from osc 2. Optional low spectral warp on osc 1 (ours: <= 20%).
+- Osc 3: saw, 16 voices, detune ~20%, phase 0 with random phase on, -12 semitones, slight formant/shape bend; light FM from osc 1 (ours: 5-10%); unison 'centre drop 12' so the 2 centre voices sound at -24 st.
+- Advanced/unison: table spread on osc 1 (each voice a different frame), small spectral and distortion spread on osc 1 and osc 3 so each voice gets a slightly different warp/ring-mod amount.
+- Noise layer: river/water noise pitched +12 st, through a 24 dB/oct high-pass (ours: 300-500 Hz); level modulated by a slow envelope (slow attack, slight dip, long release).
+- Filter: osc 1 + osc 3 through a 12 dB low-pass, moderate resonance, some key tracking (brighter on higher notes).
+- Cutoff modulation: LFO in tempo sync free-running mode at 32 bars per cycle; plus a smooth stereo-random modulator (different L/R cutoff); plus a per-note envelope for small movement. Route the stereo random also to osc 1/2 wavetable position.
+- FX 1-3: chorus (8 voices, subtle mix); phaser at the same 32-bar rate, small stereo offset; distortion mixed low so chord tones interact.
+- FX 4-5: multiband compressor in 2-band mode (low/high, one crossover) at ~50% mix for steady lows and high detail; EQ with one cut band whose frequency follows the played note (note/key modulator).
+- FX 6-7: delay dotted 1/4, mono, high feedback (ours: 50-60%) so notes smear into the next; reverb with mix brought down. A/B dry vs full chain on a chord progression.

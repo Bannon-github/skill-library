@@ -97,3 +97,13 @@ Source: [In-house: iso_ramp() in sample-lab/theory/entrainment_tones.py (render:
 - Gate shape: on for ph < duty; edges are raised-cosine ramps of ~4 ms, converted to cycles as edge*r and capped at duty/2 so fast rates still get a full on-plateau or a smooth bump.
 - Multiply the fixed-pitch carrier by the gate; render, then mix it under the pad.
 - Verify: count pulse onsets per 2 s window from a 60 Hz low-passed envelope; the counts should follow the stage plan (e.g. 12, 12, 11.5 ... 6.5, 6, 6).
+
+### Binaural harmony from a whole chord instrument: duplicate the synth, detune one copy by a fixed number of cents (source ~16 cents), pan the copies hard left and right, and play a bright major-7 progression so every note and harmonic carries its own beat rate (beat Hz = f x (2^(cents/1200) - 1), e.g. F3 174.6 Hz -> ~1.6 Hz delta); choose cents from the target rate at the root, and use a fixed-Hz offset instead when the target is alpha or faster
+Source: [FM7 Binaural Composing Brainwave Entrainment Harmony](https://www.youtube.com/watch?v=XiuEzb7ze4E) · was `binaural-chord-instrument-cents-detune-hard-pan-pitch-scaled-beat-rate-major7-progression-fmaj7-cmaj7-ebmaj7-g7-csus2-home`
+- Pick the target beat rate and the progression's lowest root; compute cents = 1200 x log2(1 + target_Hz / root_Hz) (ours). Source check: 16 cents at F3 (174.6 Hz) gives ~1.6 Hz (delta).
+- If the needed offset is more than ~30 cents (ours; e.g. alpha 10 Hz at low roots), switch to a fixed-Hz offset per voice (carrier method already in this skill) because a big cents detune sounds out of tune.
+- Duplicate the chord instrument. Set copy A fine tune 0 and pan 100% L; copy B fine tune +cents and pan 100% R. Alternatively detune the entire second synth and pan the two synths L/R in the mixer.
+- Write the progression: Fmaj7 <-> Cmaj7 twice, then Csus2, Ebmaj7 (borrowed major 7 for colour), Cmaj7, G7 (dominant pull), Dm7, back to Csus2. Use sustained whole-bar chords with soft attack.
+- Build a beat-rate table: for each chord tone and its octave, beat Hz = f x (2^(cents/1200) - 1). Note how the chord yields a family of related rates (root, fifth, octaves).
+- Check on a spectrum analyser (per channel) that L and R partials differ by the computed Hz; listen on headphones.
+- Layer under a pad or drone and mix the binaural pair modestly (ours: -6 to -12 dB under the lead pad); keep reverb on a separate, centred send fed by both copies at low level.

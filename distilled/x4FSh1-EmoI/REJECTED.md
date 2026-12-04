@@ -1,0 +1,1 @@
+REJECTED 2026-12-04: thin (669 words) cinematic drum MIDI walkthrough; low/mid/high role split, sub layer, pre-beat flams and space-before-impact already covered by drum-synthesis trailer percussion role stack (2026-12-02) and arrangement skills.
