@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "id": "track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note",
+  "name": "Pad that always fits the track, made from one of the track's own parts: drop the arp/loop an octave or two, remove delay but keep reverb, record about 2.5 passes and keep only the middle pass (its start already carries the previous pass's tail), spectral-blur it with a flat impulse shape, fade the seam, EQ out lows/highs and dip 2-3 kHz, and if the chord is too dense re-record with only root, fifth and one upper tone",
+  "goal": "Make a pad or drone sample that matches the key, tone and harmony of a track by resampling an existing part: (1) pick an arp/synth loop already in the song; lower it one or two octaves until it sits as a pad; disable its delay, keep its reverb; (2) record the loop to audio for two full passes plus part of a third, and keep only the middle pass so the loop start already contains the previous pass's tail (a smooth wrap that sounds like the instrument keeps playing, trading a clean start for a seamless loop); (3) apply a spectral/convolution blur (smear) with a flat, even impulse shape (front-weighted = plucky transients, back-weighted = long swell then sharp cut), amount high but not maximum, offset centred (shift it for a fade-in or fade-out), mix 100%; (4) trim to the middle pass and add tiny fades at both ends so the wrap does not click; (5) EQ: roll off deep lows and highs, sweep a narrow peak to find harsh spots and dip around 2 kHz and 3 kHz; (6) layer under the original part at its normal octave with its delay restored; (7) if harmonics collide, re-voice the source to fewer notes (root, fifth and one upper chord tone) and repeat; any loop (even a percussion loop) can be blurred into a scraping atmosphere. Delta vs existing arp-smear and spectral-freeze variants: resampling the track's own part for guaranteed fit, the middle-pass capture for a seamless loop, impulse-shape choices, and harmonic thinning before blur.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "MprrU3QmnuA",
+    "url": "https://www.youtube.com/watch?v=MprrU3QmnuA",
+    "title": "Easy Pads & Atmospheres That Will ALWAYS Fit Your Track | FL Studio & Edison | Ghosthack",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/MprrU3QmnuA/agent-skill-track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note.json",
+    "batch": "2026-12-07-morning-hunt"
+  },
+  "prerequisites": [
+    "Audio editor or DAW with a spectral/convolution blur, smear, or freeze effect (Edison-like blur; or reverb-convolution smear / spectral freeze in any DAW / Web Audio ConvolverNode with a noise impulse)",
+    "An existing arp, pluck or synth loop from the track",
+    "EQ"
+  ],
+  "inputs": [
+    {
+      "name": "source_loop",
+      "type": "MIDI or audio",
+      "description": "Part from the current track (arp, pluck, chord loop or percussion loop)",
+      "required": true
+    },
+    {
+      "name": "key",
+      "type": "text",
+      "description": "Track key, to choose the thinned voicing (root, fifth, one upper tone)",
+      "required": true
+    },
+    {
+      "name": "tempo_bpm",
+      "type": "number",
+      "description": "For loop length (2.5 passes recorded)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "blur_pad_loop",
+      "type": "stereo audio",
+      "description": "Seamless pad/drone loop that fits the track"
+    },
+    {
+      "name": "thinned_variant",
+      "type": "stereo audio",
+      "description": "Simpler root-fifth-top pad for dense mixes"
+    }
+  ],
+  "constraints": [
+    "Use only parts of the track itself (or original material) as the source; no sample-pack content redistributed.",
+    "Keep the source's pitch: no pitch modulation, random notes or glides; the blur only smears time.",
+    "Seam must not click: tiny fades at both ends (ours: 5-20 ms) and check the wrap; the middle-pass capture means the start is not silent.",
+    "Blur amount high but not maximum; flat impulse for smooth pads; avoid front-weighted (plucky transient) shapes if the result ticks.",
+    "Dip harsh/nasal 2-3 kHz; roll off lows so the pad does not fight the bass (ours: high-pass 100-150 Hz).",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Choose a melodic loop already in the track (arp/pluck/chords); transpose it down one or two octaves until it works as a pad; turn its delay off, keep its reverb.",
+      "tool": "Synth/MIDI clip",
+      "expect": "Source part at pad register, no echoes"
+    },
+    {
+      "n": 2,
+      "action": "Record the loop to audio for two full passes plus part of a third (loop playback on).",
+      "tool": "Audio recording / bounce",
+      "expect": "~2.5 passes of audio"
+    },
+    {
+      "n": 3,
+      "action": "Apply blur/smear to the whole recording: flat even impulse shape, amount high but below max, offset centred (move it for a built-in fade-in or fade-out), mix 100%.",
+      "tool": "Spectral/convolution blur",
+      "expect": "Notes smeared into a continuous pad"
+    },
+    {
+      "n": 4,
+      "action": "Cut out only the middle pass (its start already holds the previous pass's tail) and give both ends a tiny fade.",
+      "tool": "Audio editor trim + fades",
+      "expect": "Loop wraps smoothly with no click or restart gap"
+    },
+    {
+      "n": 5,
+      "action": "EQ the pad on its own channel: roll off deep lows and some highs; sweep a narrow peak to find harsh spots and dip around 2 kHz and 3 kHz.",
+      "tool": "EQ",
+      "expect": "Smooth, non-nasal pad"
+    },
+    {
+      "n": 6,
+      "action": "Layer the pad quietly under the original part, which goes back to its normal octave with its delay restored; check they match.",
+      "tool": "Mixer",
+      "expect": "Pad and part share the same tone and harmony"
+    },
+    {
+      "n": 7,
+      "action": "If harmonics collide, re-voice the source to root + fifth + one upper chord tone, re-record, re-blur, trim and fade the same way, and swap it in.",
+      "tool": "MIDI edit + repeat",
+      "expect": "Simpler, cleaner pad with a steady centre note"
+    },
+    {
+      "n": 8,
+      "action": "Optional: blur a percussion loop the same way and darken it with a high roll-off for an ominous scraping atmosphere (keep it smooth, no ticks).",
+      "tool": "Blur + EQ",
+      "expect": "Unpitched atmosphere bed"
+    }
+  ],
+  "verification": [
+    "The loop seam has no discontinuity: sample difference across the wrap below -40 dBFS and no click detected at the boundary.",
+    "Pad pitch classes are a subset of the track key's chord tones (chroma check).",
+    "Spectral flux of the blurred pad is far lower than the source loop (notes smeared, no attacks: no events with rise < 10 ms above -30 dBFS).",
+    "Pad energy below 100 Hz is at least 12 dB lower than 200-800 Hz (lows rolled off)."
+  ],
+  "tags": [
+    "pad",
+    "drone",
+    "resampling",
+    "spectral-blur",
+    "convolution",
+    "loops",
+    "seamless-loop",
+    "ambient",
+    "atmosphere",
+    "voicing",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note"
+}

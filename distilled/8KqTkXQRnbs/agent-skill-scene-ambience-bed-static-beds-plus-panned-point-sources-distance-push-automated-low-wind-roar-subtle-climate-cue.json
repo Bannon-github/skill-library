@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "id": "scene-ambience-bed-static-beds-plus-panned-point-sources-distance-push-automated-low-wind-roar-subtle-climate-cue",
+  "name": "Detailed scene ambience bed for an ambient/cinematic track: static bed layers (wind, distant insects, soft birds) that never move in level, panned point-source layers pushed back with reverb + high cut, a volume-automated low wind roar, a reverb/delay-spaced single distant call, and one barely audible climate cue",
+  "goal": "Build an immersive nature/scene soundscape layer under an ambient or cinematic track by separating static ambience beds (no level movement, not tied to an object) from object-tied point sources (panned, louder when closer): answer the scene questions first (place, type of forest/water, time of day, era, temperature, wildlife), lay the static beds by channel role (wide stereo: wind, distant insects, soft birds; centre: mid-range wind + grass movement; optional surround/rear: one very static mid wind), then add point sources one by one with distance processing (reverb, lower level, pan, high cut), a separate low wind roar whose volume is heavily automated, a generic bird bed plus one single distant call with heavy reverb and some delay, and finally one 'climate' cue (e.g. a summer insect) panned slightly off-centre and kept at the edge of audibility. Portable to stereo: the source works in 5.1 because down-mixing is easier than up-mixing.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "8KqTkXQRnbs",
+    "url": "https://www.youtube.com/watch?v=8KqTkXQRnbs",
+    "title": "How To Create Detailed Ambiance Beds In Games & Films",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/8KqTkXQRnbs/agent-skill-scene-ambience-bed-static-beds-plus-panned-point-sources-distance-push-automated-low-wind-roar-subtle-climate-cue.json",
+    "batch": "2026-12-07-morning-hunt"
+  },
+  "prerequisites": [
+    "Field recordings or synthesized nature layers (wind = filtered noise, insects, birds, grass/leaves)",
+    "DAW or Web Audio graph with per-layer gain, pan, EQ/low-pass, reverb and delay sends, volume automation"
+  ],
+  "inputs": [
+    {
+      "name": "scene_brief",
+      "type": "text",
+      "description": "Place, forest/water type, time of day, era, temperature, wildlife",
+      "required": true
+    },
+    {
+      "name": "music_track",
+      "type": "stereo audio",
+      "description": "Ambient/cinematic music the bed sits under",
+      "required": false
+    },
+    {
+      "name": "layer_sources",
+      "type": "audio list",
+      "description": "Recordings or synth patches for wind, insects, birds, leaves/grass",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "ambience_bed",
+      "type": "stereo audio",
+      "description": "Static bed + point sources + automated roar, ready to mix under music"
+    },
+    {
+      "name": "layer_map",
+      "type": "table",
+      "description": "Each layer: role (static bed / point source), pan, distance processing, automation"
+    }
+  ],
+  "constraints": [
+    "Static bed layers keep a constant level (ours: no more than ~1-2 dB drift); movement comes from point sources and the automated roar only.",
+    "Point sources are tied to one object and panned; farther = more reverb, lower level, fewer highs.",
+    "Leave out repetitive percussive point sources (the source's anvil hammering) and any rapid clicking/chirping insect texture: use a sustained, low-passed insect/cicada-style hiss or tone instead (Matt's no-clicks preference).",
+    "The climate cue is 'super subtle: you want to know it's there, but not really hear it' (ours: about -30 to -24 dB under the bed).",
+    "Keep the bed under the music: high-pass the bed's lows (ours: 80-120 Hz) unless the low wind roar is the intended low layer; check mono fold-down.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Scene brief: answer place / type of forest (coniferous, deciduous, tropical) / water nearby / time of day / era / temperature / wildlife; list obvious sounds, then extra sounds that would plausibly be there.",
+      "tool": "Text brief",
+      "expect": "Short list of bed layers and point sources"
+    },
+    {
+      "n": 2,
+      "action": "Classify each sound: static ambience (wind, traffic, flowing water, trees, room tone; not tied to an object, level does not change with position) vs point source (object-tied, panable, louder when closer).",
+      "tool": "Layer map",
+      "expect": "Two lists: static beds and point sources"
+    },
+    {
+      "n": 3,
+      "action": "Static beds, wide stereo: wind, distant insects and soft birds filling the stereo channels at a constant level.",
+      "tool": "Stereo bed tracks",
+      "expect": "Even, wide background with no level movement"
+    },
+    {
+      "n": 4,
+      "action": "Static beds, centre: more mid-range wind and grass movement (in stereo: a narrower/mono-ish layer; in 5.1: centre/mono channels). Optional rear/surround: one very static mid-range wind plus grass movement just to fill the surrounds.",
+      "tool": "Centre / surround bed",
+      "expect": "Filled-in middle; bed sounds complete on its own"
+    },
+    {
+      "n": 5,
+      "action": "Point source at distance: place it, add reverb, pull the level down to push it back, pan to its side, take some high frequencies out (low-pass/high shelf).",
+      "tool": "Pan + reverb send + LPF",
+      "expect": "Source sits clearly behind the bed, on one side"
+    },
+    {
+      "n": 6,
+      "action": "Large moving object (e.g. a tree): its own tracks for leaves/branches, a little reverb, panned mostly hard to its side, plus the gust of wind that moves it; less detail for objects farther back.",
+      "tool": "Multi-track point source",
+      "expect": "Object that feels physically present"
+    },
+    {
+      "n": 7,
+      "action": "Add a separate low wind roar as a stereo layer and heavily automate its volume (swells/gusts) so it 'shakes' the trees.",
+      "tool": "Stereo layer + volume automation",
+      "expect": "Slow, large-scale movement over the static beds"
+    },
+    {
+      "n": 8,
+      "action": "Life layer: a generic stereo bird track, plus one single distant call (source: a crow) panned to one side with a lot of reverb and a fair amount of delay for a sense of space.",
+      "tool": "Bird bed + reverb + delay",
+      "expect": "Depth: one distant voice in a big space"
+    },
+    {
+      "n": 9,
+      "action": "Climate cue: one small sound that conveys temperature (source: a grasshopper for a warm day) panned slightly mid-left, kept barely audible; for us use a sustained, non-clicking insect hiss/tone.",
+      "tool": "Subtle panned layer",
+      "expect": "Felt rather than heard; adds warmth/season"
+    },
+    {
+      "n": 10,
+      "action": "Play 15+ s uninterrupted under the music; mute layers one at a time to confirm each adds something and nothing pulls focus.",
+      "tool": "Solo/mute audition",
+      "expect": "Immersive bed with no distracting element"
+    }
+  ],
+  "verification": [
+    "Static bed tracks' short-term RMS (1 s windows) varies by <= 2 dB over the clip; the low wind roar varies by >= 6 dB (automation present).",
+    "At least one point source has a reverb send and a high cut and is panned off-centre (|pan| >= 0.4).",
+    "The climate cue's RMS is at least 20 dB below the bed sum.",
+    "No events with rise < 5 ms above -30 dBFS in the bed (no clicks, no hammer/tick layers).",
+    "Mono fold-down keeps every layer audible (no phase cancellation > 3 dB)."
+  ],
+  "tags": [
+    "ambient",
+    "soundscape",
+    "field-recording",
+    "nature",
+    "foley",
+    "ambience-bed",
+    "spatial",
+    "depth",
+    "panning",
+    "reverb",
+    "boreal",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://scene-ambience-bed-static-beds-plus-panned-point-sources-distance-push-automated-low-wind-roar-subtle-climate-cue"
+}

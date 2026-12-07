@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-04T16:27:11.028817+00:00",
-  "entry_count": 327,
+  "updated_at": "2026-12-07T16:27:27.914111+00:00",
+  "entry_count": 330,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -4694,6 +4694,45 @@
       "skills": [
         "generative-ambient-drones-and-soundscapes"
       ]
+    },
+    {
+      "id": "cinematic-synth-8KqTkXQRnbs",
+      "video_id": "8KqTkXQRnbs",
+      "url": "https://www.youtube.com/watch?v=8KqTkXQRnbs",
+      "title": "How To Create Detailed Ambiance Beds In Games & Films",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/8KqTkXQRnbs/raw.txt",
+      "summary": "Skills: scene-ambience-bed-static-beds-plus-panned-point-sources-distance-push-automated-low-wind-roar-subtle-climate-cue (folded into generative-ambient-drones-and-soundscapes)",
+      "skills": [
+        "generative-ambient-drones-and-soundscapes"
+      ]
+    },
+    {
+      "id": "cinematic-synth-kI4m5UBaeC8",
+      "video_id": "kI4m5UBaeC8",
+      "url": "https://www.youtube.com/watch?v=kI4m5UBaeC8",
+      "title": "7+ Ways to Create Cinematic Pulses and Rhythms (Synths, Drums and More)",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/kI4m5UBaeC8/raw.txt",
+      "summary": "Skills: cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity (folded into drum-synthesis-and-hybrid-percussion)",
+      "skills": [
+        "drum-synthesis-and-hybrid-percussion"
+      ]
+    },
+    {
+      "id": "cinematic-synth-MprrU3QmnuA",
+      "video_id": "MprrU3QmnuA",
+      "url": "https://www.youtube.com/watch?v=MprrU3QmnuA",
+      "title": "Easy Pads & Atmospheres That Will ALWAYS Fit Your Track | FL Studio & Edison | Ghosthack",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/MprrU3QmnuA/raw.txt",
+      "summary": "Skills: track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note (folded into granular-and-spectral-texture-design)",
+      "skills": [
+        "granular-and-spectral-texture-design"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -5732,6 +5771,27 @@
           "video_id": "CEKBMJHj-V4",
           "skill": "ambient-loop-de-sequencing-elements-appear-and-disappear-irregular-placement-frequency-shifter-feedback-found-sound-bed-faded-sections-wall-of-sound-rides-wet-only-guitar-send",
           "cluster": "generative-ambient-drones-and-soundscapes"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-07T16:27:27.914111+00:00",
+      "batch": "2026-12-07-morning-hunt",
+      "folded": [
+        {
+          "video_id": "8KqTkXQRnbs",
+          "skill": "scene-ambience-bed-static-beds-plus-panned-point-sources-distance-push-automated-low-wind-roar-subtle-climate-cue",
+          "cluster": "generative-ambient-drones-and-soundscapes"
+        },
+        {
+          "video_id": "kI4m5UBaeC8",
+          "skill": "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity",
+          "cluster": "drum-synthesis-and-hybrid-percussion"
+        },
+        {
+          "video_id": "MprrU3QmnuA",
+          "skill": "track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note",
+          "cluster": "granular-and-spectral-texture-design"
         }
       ]
     }

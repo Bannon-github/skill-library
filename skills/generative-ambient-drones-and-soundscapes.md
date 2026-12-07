@@ -144,3 +144,16 @@ Source: [how to MAKE your AMBIENT LOOPS SHINE (from snoozefest to absolute ambie
 - Automate the dense pad (wall of sound) volume so it comes and goes at chosen points, using long ramps.
 - Optional: voice/speech fragments heavily granulated with a spectral gate so they barely pop in and out.
 - Render and A/B against the original loop; check no two 8-bar windows have the same layer set.
+
+### Detailed scene ambience bed for an ambient/cinematic track: static bed layers (wind, distant insects, soft birds) that never move in level, panned point-source layers pushed back with reverb + high cut, a volume-automated low wind roar, a reverb/delay-spaced single distant call, and one barely audible climate cue
+Source: [How To Create Detailed Ambiance Beds In Games & Films](https://www.youtube.com/watch?v=8KqTkXQRnbs) · was `scene-ambience-bed-static-beds-plus-panned-point-sources-distance-push-automated-low-wind-roar-subtle-climate-cue`
+- Scene brief: answer place / type of forest (coniferous, deciduous, tropical) / water nearby / time of day / era / temperature / wildlife; list obvious sounds, then extra sounds that would plausibly be there.
+- Classify each sound: static ambience (wind, traffic, flowing water, trees, room tone; not tied to an object, level does not change with position) vs point source (object-tied, panable, louder when closer).
+- Static beds, wide stereo: wind, distant insects and soft birds filling the stereo channels at a constant level.
+- Static beds, centre: more mid-range wind and grass movement (in stereo: a narrower/mono-ish layer; in 5.1: centre/mono channels). Optional rear/surround: one very static mid-range wind plus grass movement just to fill the surrounds.
+- Point source at distance: place it, add reverb, pull the level down to push it back, pan to its side, take some high frequencies out (low-pass/high shelf).
+- Large moving object (e.g. a tree): its own tracks for leaves/branches, a little reverb, panned mostly hard to its side, plus the gust of wind that moves it; less detail for objects farther back.
+- Add a separate low wind roar as a stereo layer and heavily automate its volume (swells/gusts) so it 'shakes' the trees.
+- Life layer: a generic stereo bird track, plus one single distant call (source: a crow) panned to one side with a lot of reverb and a fair amount of delay for a sense of space.
+- Climate cue: one small sound that conveys temperature (source: a grasshopper for a warm day) panned slightly mid-left, kept barely audible; for us use a sustained, non-clicking insect hiss/tone.
+- Play 15+ s uninterrupted under the music; mute layers one at a time to confirm each adds something and nothing pulls focus.

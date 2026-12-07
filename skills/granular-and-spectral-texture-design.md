@@ -187,3 +187,14 @@ Source: [Lo-Fi Resampling in Ableton Live [Tutorial]](https://www.youtube.com/wa
 - In the audio clip, turn warping off (repitch/varispeed playback) and transpose the clip down a perfect fifth (-7 semitones). Because 3:2 = a fifth, the clip returns to near-original tempo and pitch, now coloured by the resample.
 - Group the resampled track with a second audio track holding a very low-level noise bed. EQ out its low bumps and keep it far below the music.
 - Glue the group with a gentle saturation/lo-fi colour stage (crackle set to zero) so the noise and part sound like one source. Repeat the whole process for the strings part.
+
+### Pad that always fits the track, made from one of the track's own parts: drop the arp/loop an octave or two, remove delay but keep reverb, record about 2.5 passes and keep only the middle pass (its start already carries the previous pass's tail), spectral-blur it with a flat impulse shape, fade the seam, EQ out lows/highs and dip 2-3 kHz, and if the chord is too dense re-record with only root, fifth and one upper tone
+Source: [Easy Pads & Atmospheres That Will ALWAYS Fit Your Track | FL Studio & Edison | Ghosthack](https://www.youtube.com/watch?v=MprrU3QmnuA) · was `track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note`
+- Choose a melodic loop already in the track (arp/pluck/chords); transpose it down one or two octaves until it works as a pad; turn its delay off, keep its reverb.
+- Record the loop to audio for two full passes plus part of a third (loop playback on).
+- Apply blur/smear to the whole recording: flat even impulse shape, amount high but below max, offset centred (move it for a built-in fade-in or fade-out), mix 100%.
+- Cut out only the middle pass (its start already holds the previous pass's tail) and give both ends a tiny fade.
+- EQ the pad on its own channel: roll off deep lows and some highs; sweep a narrow peak to find harsh spots and dip around 2 kHz and 3 kHz.
+- Layer the pad quietly under the original part, which goes back to its normal octave with its delay restored; check they match.
+- If harmonics collide, re-voice the source to root + fifth + one upper chord tone, re-record, re-blur, trim and fade the same way, and swap it in.
+- Optional: blur a percussion loop the same way and darken it with a high roll-off for an ominous scraping atmosphere (keep it smooth, no ticks).

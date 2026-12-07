@@ -1,0 +1,2 @@
+# Rejected 2026-12-07 (morning hunt)
+UTYNHvFasxM 'How to Make Dark Ambient/Dreamscape Music for Beginners' (Tyler.l, 1794 words): largely a sample-pack/preset walkthrough with a discount-code promo; melody made by random arpeggiator settings (against Matt's steady-melody preference); remaining recipe (60-80 BPM minor, m9/maj7 pads, root-note rumble bass, noise riser at section changes, volume fade-in) already covered by generative-ambient three-layer starter and arrangement-ambient variants.

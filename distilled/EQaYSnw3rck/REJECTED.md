@@ -1,0 +1,2 @@
+# Rejected 2026-12-07 (morning hunt)
+EQaYSnw3rck 'BITWIG BLUR: Full Tutorial And Sound Design Tips' (Garron, 2888 words): single-device walkthrough (all-pass/short-delay L/R widener, cascaded blurs as flanger/comb or metallic diffuse tail, settings 'set randomly'). Covered by stereo-width-haas-midside-mono-safe (Haas/short-delay widening, mono check, low mix on transients) and pad-phaser 'build a phaser from scratch' (all-pass chains); no reproducible numbers to add.

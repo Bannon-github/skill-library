@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "id": "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity",
+  "name": "Cinematic pulse/rhythm bed that drives a cue without being in your face: low muted-drum loop with highs cut and tape-style saturation, hand-perc loop squashed by heavy compression then band-passed with an automated sweep and a dotted-1/8 delay, a 16th-note near-sine tonal pulse plus a percussive-envelope unison saw (filter env + slow cutoff automation) over a clean same-pitch sub, a slowly decaying wavetable-scan texture, and a low-mid-cut kick; layers removed to match scene intensity",
+  "goal": "Build a driving but unobtrusive cinematic pulse bed from scratch, portable to any percussion library and synth: (1) unpitched low layer: a muted bass-drum loop with most highs EQ'd out and dense tape-style saturation for body; (2) filtered percussion layer: compress hard first (even dynamics, otherwise a filtered rhythm disappears in the mix), then an EQ/filter acting as a band-pass (lows and highs cut) whose centre frequency is automated across the loop, then a dotted-1/8 delay with some cut-off and panning (short 1/16 delays also suit filtered rhythms); (3) tonal pulse: a 16th-note almost-sine with a percussive envelope (exponential-curve decay), optionally gated shorter so it becomes a percussive sub; (4) unison saw at the same notes with a percussive amp envelope, a low-pass with an envelope on cutoff plus slow cutoff automation (sweep or saw-shaped), lows cut, and a clean sub at the same pitch underneath because a heavily detuned unison does not collapse to a solid mono sub; (5) texture: a complex wavetable whose position is scanned top-to-bottom by one very long envelope plus slow manual automation of a warp/bend control, gentle low-pass, lows cut, delay; (6) a simple kick sample with low-mids cut; (7) scale intensity by removing layers (stealthy/light: drop the bass elements; subtle: bass elements only). Delta vs existing drum-synthesis variants: a sustained pulse bed for underscore rather than hits, with compress-before-filter and same-pitch clean-sub rules.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "kI4m5UBaeC8",
+    "url": "https://www.youtube.com/watch?v=kI4m5UBaeC8",
+    "title": "7+ Ways to Create Cinematic Pulses and Rhythms (Synths, Drums and More)",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/kI4m5UBaeC8/agent-skill-cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity.json",
+    "batch": "2026-12-07-morning-hunt"
+  },
+  "prerequisites": [
+    "Percussion loops (any library or self-synthesized noise/drum hits)",
+    "Wavetable synth with unison, filter envelope and long envelopes (e.g. Vital, free)",
+    "EQ/filter with automatable frequency, compressor, saturation, delay, reverb"
+  ],
+  "inputs": [
+    {
+      "name": "tempo_bpm",
+      "type": "number",
+      "description": "Cue tempo for 16th pulses and dotted-1/8 / 1/16 delays",
+      "required": true
+    },
+    {
+      "name": "chord_or_root",
+      "type": "MIDI",
+      "description": "Pulse notes (root/chord tones)",
+      "required": true
+    },
+    {
+      "name": "intensity",
+      "type": "enum",
+      "description": "light / subtle / full: which layers stay in",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "pulse_bed",
+      "type": "stereo audio",
+      "description": "Layered pulse/rhythm bed"
+    },
+    {
+      "name": "layer_stems",
+      "type": "audio list",
+      "description": "Per-layer stems so intensity can be scaled by muting"
+    }
+  ],
+  "constraints": [
+    "No rapid clicking textures (Matt's preference): leave out the shaker/rattle layer and hard-cut gating; give 16th pulses soft edges (ours: >= 3-5 ms attack and release fade on every pulse/gate) and low-pass the percussion layers (ours: <= 6-8 kHz).",
+    "Pulse pitch is fixed on chord tones: no pitch modulation or random notes; the slow movement is timbre only (cutoff, band-pass centre, wavetable position, warp).",
+    "Compress the filtered percussion before the band-pass so its level stays even; otherwise it vanishes in the mix.",
+    "Keep the sub clean and mono: a sine at the same pitch as the unison saw; high-pass the saw and the delay returns (ours: 120-150 Hz).",
+    "Cut low-mids on the kick and full-range percussion loops; they build up fast.",
+    "Bed sits under the cue: 'drive the track forward without being in your face'.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Low unpitched layer: muted bass-drum loop, EQ most highs out (ours: low-pass ~2-4 kHz), dense tape-style saturation kept subtle in context.",
+      "tool": "Perc loop + EQ + saturation",
+      "expect": "Warm low pulse with body"
+    },
+    {
+      "n": 2,
+      "action": "Filtered percussion: hand-perc loop -> hard compression (squash dynamics) -> EQ as band-pass (cut lows and highs) with the centre frequency automated across the loop -> dotted-1/8 delay with cut-off and slight pan (or 1/16 delay).",
+      "tool": "Compressor -> band-pass automation -> delay",
+      "expect": "Even, moving mid rhythm that stays audible"
+    },
+    {
+      "n": 3,
+      "action": "Tonal pulse: 16th-note near-sine on the root with a percussive amp envelope (exponential decay curve); optionally gate each note shorter to turn it into a percussive sub (soft gate edges).",
+      "tool": "Synth + env (+ soft gate)",
+      "expect": "Pitched heartbeat under the cue"
+    },
+    {
+      "n": 4,
+      "action": "Unison saw on the same notes: add unison voices and detune, percussive amp envelope, low-pass with envelope -> cutoff, plus slow cutoff automation (sweep, or saw-shaped ramps per phrase); cut its lows.",
+      "tool": "Unison saw + filter env + automation",
+      "expect": "Wide driving pulse that opens and closes"
+    },
+    {
+      "n": 5,
+      "action": "Clean sub: a sine at the same pitch as the unison saw, mono, carrying the lows the detuned saw cannot.",
+      "tool": "Sine sub",
+      "expect": "Solid mono low end under the wide pulse"
+    },
+    {
+      "n": 6,
+      "action": "Texture: pick a complex wavetable; one very long envelope scans the wavetable position from the top down over the phrase; slow manual automation on a warp/bend control; gentle low-pass, lows cut, delay.",
+      "tool": "Wavetable + long env + automation",
+      "expect": "Slowly evolving tonal colour on top"
+    },
+    {
+      "n": 7,
+      "action": "Simple kick on a sparse pattern with low-mids EQ'd out; enters early.",
+      "tool": "Kick sample + EQ",
+      "expect": "Anchors the pulse without mud"
+    },
+    {
+      "n": 8,
+      "action": "Balance all layers, then scale intensity by muting: light/stealthy = remove bass elements; subtle = bass elements only; full = all.",
+      "tool": "Mixer / mute groups",
+      "expect": "Same bed fits several scene intensities"
+    }
+  ],
+  "verification": [
+    "Every pulse/gate edge has rise and fall >= 3 ms (no events with rise < 3 ms above -30 dBFS).",
+    "Band-passed percussion short-term RMS varies <= 4 dB across the loop (compression before filtering works).",
+    "Mono fold-down keeps the sub within 1 dB of the stereo level below 100 Hz.",
+    "Pulse note pitches stay within 5 cents of their chord tones (no pitch modulation).",
+    "Muting the bass group leaves a usable light version (no layer depends on it to keep time)."
+  ],
+  "tags": [
+    "cinematic",
+    "pulse",
+    "rhythm",
+    "ostinato",
+    "underscore",
+    "percussion",
+    "band-pass",
+    "compression",
+    "unison",
+    "sub",
+    "wavetable",
+    "delay",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity"
+}

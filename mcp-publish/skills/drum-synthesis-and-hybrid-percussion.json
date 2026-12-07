@@ -116,6 +116,12 @@
         "video_id": "VP3OmHcvMew",
         "url": "https://www.youtube.com/watch?v=VP3OmHcvMew",
         "title": "Industrial Cinematic drums that ROAR!"
+      },
+      {
+        "from_skill": "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity",
+        "video_id": "kI4m5UBaeC8",
+        "url": "https://www.youtube.com/watch?v=kI4m5UBaeC8",
+        "title": "7+ Ways to Create Cinematic Pulses and Rhythms (Synths, Drums and More)"
       }
     ]
   },
@@ -478,6 +484,21 @@
         "Drum bus: multiband upward/downward compression mostly on mids and lows (only a touch on highs) to refine the boom; parallel compressor threshold ~-42.4 dB, 6:1, output pushed high, mix ~31%; EQ to shape mids; glue compressor.",
         "Render/resample the finished loop to an audio file so delay/reverb tails do not ring on after stop; A/B against the unprocessed loop."
       ]
+    },
+    {
+      "from_skill": "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity",
+      "name": "Cinematic pulse/rhythm bed that drives a cue without being in your face: low muted-drum loop with highs cut and tape-style saturation, hand-perc loop squashed by heavy compression then band-passed with an automated sweep and a dotted-1/8 delay, a 16th-note near-sine tonal pulse plus a percussive-envelope unison saw (filter env + slow cutoff automation) over a clean same-pitch sub, a slowly decaying wavetable-scan texture, and a low-mid-cut kick; layers removed to match scene intensity",
+      "goal": "Build a driving but unobtrusive cinematic pulse bed from scratch, portable to any percussion library and synth: (1) unpitched low layer: a muted bass-drum loop with most highs EQ'd out and dense tape-style saturation for body; (2) filtered percussion layer: compress hard first (even dynamics, otherwise a filtered rhythm disappears in the mix), then an EQ/filter acting as a band-pass (lows and highs cut) whose centre frequency is automated across the loop, then a dotted-1/8 delay with some cut-off and panning (short 1/16 delays also suit filtered rhythms); (3) tonal pulse: a 16th-note almost-sine with a percussive envelope (exponential-curve decay), optionally gated shorter so it becomes a percussive sub; (4) unison saw at the same notes with a percussive amp envelope, a low-pass with an envelope on cutoff plus slow cutoff automation (sweep or saw-shaped), lows cut, and a clean sub at the same pitch underneath because a heavily detuned unison does not collapse to a solid mono sub; (5) texture: a complex wavetable whose position is scanned top-to-bottom by one very long envelope plus slow manual automation of a warp/bend control, gentle low-pass, lows cut, delay; (6) a simple kick sample with low-mids cut; (7) scale intensity by removing layers (stealthy/light: drop the bass elements; subtle: bass elements only). Delta vs existing drum-synthesis variants: a sustained pulse bed for underscore rather than hits, with compress-before-filter and same-pitch clean-sub rules.",
+      "steps": [
+        "Low unpitched layer: muted bass-drum loop, EQ most highs out (ours: low-pass ~2-4 kHz), dense tape-style saturation kept subtle in context.",
+        "Filtered percussion: hand-perc loop -> hard compression (squash dynamics) -> EQ as band-pass (cut lows and highs) with the centre frequency automated across the loop -> dotted-1/8 delay with cut-off and slight pan (or 1/16 delay).",
+        "Tonal pulse: 16th-note near-sine on the root with a percussive amp envelope (exponential decay curve); optionally gate each note shorter to turn it into a percussive sub (soft gate edges).",
+        "Unison saw on the same notes: add unison voices and detune, percussive amp envelope, low-pass with envelope -> cutoff, plus slow cutoff automation (sweep, or saw-shaped ramps per phrase); cut its lows.",
+        "Clean sub: a sine at the same pitch as the unison saw, mono, carrying the lows the detuned saw cannot.",
+        "Texture: pick a complex wavetable; one very long envelope scans the wavetable position from the top down over the phrase; slow manual automation on a warp/bend control; gentle low-pass, lows cut, delay.",
+        "Simple kick on a sparse pattern with low-mids EQ'd out; enters early.",
+        "Balance all layers, then scale intensity by muting: light/stealthy = remove bass elements; subtle = bass elements only; full = all."
+      ]
     }
   ],
   "merged_from": [
@@ -498,7 +519,8 @@
     "soft-felt-to-punchy-kick-dial-attack-vs-tone-pitch-env-amount-x-time-separate-attack-layer-saw-or-bandpass-noise-fm-body",
     "kick-punch-compression-threshold-on-top-section-3-to-1-slow-40ms-attack-keeps-transient-200ms-release-makeup-gain",
     "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser",
-    "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render"
+    "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
+    "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity"
   ],
   "tags": [
     "808",
@@ -554,6 +576,7 @@
     "soft-felt-to-punchy-kick-dial-attack-vs-tone-pitch-env-amount-x-time-separate-attack-layer-saw-or-bandpass-noise-fm-body",
     "kick-punch-compression-threshold-on-top-section-3-to-1-slow-40ms-attack-keeps-transient-200ms-release-makeup-gain",
     "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser",
-    "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render"
+    "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
+    "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity"
   ]
 }

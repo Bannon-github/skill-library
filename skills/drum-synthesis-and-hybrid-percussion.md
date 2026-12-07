@@ -211,3 +211,14 @@ Source: [Industrial Cinematic drums that ROAR!](https://www.youtube.com/watch?v=
 - Drum bus: multiband distortion again: lows soft shaper boosted +5.3 dB, mids noise-type shaper boosted, highs soft shaper ~36%.
 - Drum bus: multiband upward/downward compression mostly on mids and lows (only a touch on highs) to refine the boom; parallel compressor threshold ~-42.4 dB, 6:1, output pushed high, mix ~31%; EQ to shape mids; glue compressor.
 - Render/resample the finished loop to an audio file so delay/reverb tails do not ring on after stop; A/B against the unprocessed loop.
+
+### Cinematic pulse/rhythm bed that drives a cue without being in your face: low muted-drum loop with highs cut and tape-style saturation, hand-perc loop squashed by heavy compression then band-passed with an automated sweep and a dotted-1/8 delay, a 16th-note near-sine tonal pulse plus a percussive-envelope unison saw (filter env + slow cutoff automation) over a clean same-pitch sub, a slowly decaying wavetable-scan texture, and a low-mid-cut kick; layers removed to match scene intensity
+Source: [7+ Ways to Create Cinematic Pulses and Rhythms (Synths, Drums and More)](https://www.youtube.com/watch?v=kI4m5UBaeC8) · was `cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity`
+- Low unpitched layer: muted bass-drum loop, EQ most highs out (ours: low-pass ~2-4 kHz), dense tape-style saturation kept subtle in context.
+- Filtered percussion: hand-perc loop -> hard compression (squash dynamics) -> EQ as band-pass (cut lows and highs) with the centre frequency automated across the loop -> dotted-1/8 delay with cut-off and slight pan (or 1/16 delay).
+- Tonal pulse: 16th-note near-sine on the root with a percussive amp envelope (exponential decay curve); optionally gate each note shorter to turn it into a percussive sub (soft gate edges).
+- Unison saw on the same notes: add unison voices and detune, percussive amp envelope, low-pass with envelope -> cutoff, plus slow cutoff automation (sweep, or saw-shaped ramps per phrase); cut its lows.
+- Clean sub: a sine at the same pitch as the unison saw, mono, carrying the lows the detuned saw cannot.
+- Texture: pick a complex wavetable; one very long envelope scans the wavetable position from the top down over the phrase; slow manual automation on a warp/bend control; gentle low-pass, lows cut, delay.
+- Simple kick on a sparse pattern with low-mids EQ'd out; enters early.
+- Balance all layers, then scale intensity by muting: light/stealthy = remove bass elements; subtle = bass elements only; full = all.
