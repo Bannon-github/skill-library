@@ -209,3 +209,11 @@ Source: [10 Must-Know Tricks for Punchy Bass](https://www.youtube.com/watch?v=W7
 - If the loop needs two ring-mod notes, switch frequency only at fixed loop points (example 165 Hz first half, 220 Hz second half) as step automation.
 - Section contrast: for a B section use a comb-filter or notch+LP filter type on the bass (hollow tone) at a fixed setting, or chop a same-key bass sample (repitched by whole semitones, EQ-matched to the main bass, faded) into a gap as a fill.
 - Final bus: keep the bass mono below ~120 Hz (ours) and add a safety limiter.
+
+### Two-layer bass built sub-first: chord-root notes, a square through a closed low-pass opened by a filter envelope, tuned to 40-60 Hz, then a unison high layer with the same envelope
+Source: [The Key To HUGE Bass Every time (EDM Tutorial)](https://www.youtube.com/watch?v=FA2iwomjy8M) · was `two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer`
+- Copy the chords and keep only the lowest note of each chord as the bass line on the sub track.
+- Sub: initialise a synth, square wave, low-pass filter fully closed, filter envelope routed to cutoff at full depth, sustain turned down.
+- With an analyser open, transpose the sub line by octaves until its strongest energy is 40-60 Hz (source: it started at 100-200 Hz, moved down two octaves then up one); move individual notes down where it helps; open the filter slightly to add warmth/harmonics.
+- High layer: a second synth, square with unison, low-pass + the same full-depth filter envelope and low sustain (plucked bass); transpose to taste.
+- Open the high layer's filter a little to show more harmonics and low-cut it so it does not overlap the sub.

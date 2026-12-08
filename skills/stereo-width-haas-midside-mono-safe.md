@@ -89,3 +89,13 @@ Source: [Pad Sound Design in Wavetable for Beginners | Ableton Live Tutorial](ht
 - EQ 2 in mid/side mode. MID: high-pass around 600 Hz so the centre keeps only mids and highs.
 - SIDES: high-pass less (~110 Hz) and add a high shelf boost from ~1.35 kHz; add a small bell cut where it builds up.
 - Group the two EQs and A/B against the source pad; optionally add a kick-keyed sidechain compressor for a light pump.
+
+### Mono-compatible wide mix: level-only panning, balance in mono first, side-boost only on textures, and panned/narrowed FX returns
+Source: [How to Mix in Stereo... Without Sucking in Mono (part 1)](https://www.youtube.com/watch?v=spaqBr-cCFw) · was `mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns`
+- Check how the mono sum treats each part: centred parts unchanged, hard-panned parts ~6 dB lower electrically (~3 dB perceived); note which parts matter to the song.
+- Balance in mono first: pan everything centre, make the main EQ decisions so each part has its own space without relying on panning.
+- Pan: keep backbone parts (drums, bass, lead, key harmony) near the centre; pan textures (pads, rhythmic noise) as wide as you like.
+- Optionally push textures beyond hard-pan: route them to a stereo group and raise side gain with mid/side processing (turn the mid down, make up gain), knowing this disappears in mono.
+- Delay returns: feed a mono delay from the part and pan it hard opposite the dry signal (bouncing depth) or hard on the same side (part seems further out; mono version gets drier).
+- Reverb returns: either widen the reverb past 100% (more space in stereo, quieter in mono) or narrow it to mono and pan it with or opposite the dry part so the dry/wet balance stays the same in mono for parts whose reverb matters.
+- A/B stereo vs mono: the mono version should still make musical sense with the backbone intact.

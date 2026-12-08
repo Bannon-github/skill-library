@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "id": "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
+  "name": "Two-layer bass built sub-first: chord-root notes, a square through a closed low-pass opened by a filter envelope, tuned to 40-60 Hz, then a unison high layer with the same envelope",
+  "goal": "Build a big bass in two separate synth layers, always sub first: take the lowest note of each chord as the bass line, make the sub from a square wave through a fully closed low-pass whose cutoff is opened by a full-depth filter envelope with low sustain (a plucky sub), move the notes by octaves until the strongest sub energy sits between ~40 and 60 Hz (not 100-200 Hz), then make the high layer from a square with unison and the same closed-filter envelope, opening each filter slightly to show a few more harmonics and low-cutting the high layer to make room for the sub.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "FA2iwomjy8M",
+    "url": "https://www.youtube.com/watch?v=FA2iwomjy8M",
+    "title": "The Key To HUGE Bass Every time (EDM Tutorial)",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/FA2iwomjy8M/agent-skill-two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer.json",
+    "batch": "2026-12-08-morning-hunt"
+  },
+  "prerequisites": [
+    "Two synth instances (or two voices) with square oscillator, unison, low-pass filter and an envelope routable to cutoff",
+    "Spectrum analyser/EQ display on the sub"
+  ],
+  "inputs": [
+    {
+      "name": "chords",
+      "type": "MIDI",
+      "description": "The track's chord progression (source: Cm, Db, Eb, Fm)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "sub_layer",
+      "type": "synth track",
+      "description": "Plucky square sub, strongest at 40-60 Hz"
+    },
+    {
+      "name": "high_layer",
+      "type": "synth track",
+      "description": "Unison square pluck, low-cut, same rhythm"
+    }
+  ],
+  "constraints": [
+    "Build and balance the sub before touching the high layer.",
+    "Bass notes = lowest notes of the chords.",
+    "Sub energy peak between ~40 and 60 Hz (keep within 40-80 Hz); transpose by octaves, per note if needed.",
+    "Unison only on the high layer; keep the sub mono with no unison (ours, consistent with mono-safe low end).",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Copy the chords and keep only the lowest note of each chord as the bass line on the sub track.",
+      "tool": "MIDI edit",
+      "expect": "Root-note bass line"
+    },
+    {
+      "n": 2,
+      "action": "Sub: initialise a synth, square wave, low-pass filter fully closed, filter envelope routed to cutoff at full depth, sustain turned down.",
+      "tool": "Synth: osc + LPF + env",
+      "expect": "Short plucky sub tone"
+    },
+    {
+      "n": 3,
+      "action": "With an analyser open, transpose the sub line by octaves until its strongest energy is 40-60 Hz (source: it started at 100-200 Hz, moved down two octaves then up one); move individual notes down where it helps; open the filter slightly to add warmth/harmonics.",
+      "tool": "Analyser + MIDI transpose",
+      "expect": "Sub peak in 40-60 Hz, filling the low region"
+    },
+    {
+      "n": 4,
+      "action": "High layer: a second synth, square with unison, low-pass + the same full-depth filter envelope and low sustain (plucked bass); transpose to taste.",
+      "tool": "Synth: osc + unison + LPF + env",
+      "expect": "Plucky mid bass above the sub"
+    },
+    {
+      "n": 5,
+      "action": "Open the high layer's filter a little to show more harmonics and low-cut it so it does not overlap the sub.",
+      "tool": "LPF + high-pass EQ",
+      "expect": "Sub and high layer stack without mud"
+    }
+  ],
+  "verification": [
+    "Sub spectrum peak (FFT of the sub track) lies between 40 and 60 Hz for most notes.",
+    "High layer has < -18 dB energy below ~80-100 Hz relative to its peak (low-cut present).",
+    "Both layers share the same note onsets.",
+    "Sub track correlation ~+1 (mono)."
+  ],
+  "tags": [
+    "bass",
+    "sub-bass",
+    "layering",
+    "punchy-bass",
+    "filter-envelope",
+    "unison",
+    "low-end",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer"
+}

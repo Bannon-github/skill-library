@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "id": "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
+  "name": "Huge but tight bass: a maximum low boost near the 40 Hz fundamental first, then a high-pass near 40 Hz, a small 240 Hz cut and 4:1 compression",
+  "goal": "Get a big yet controlled low end on a bass bus (source: bass DI + amp; applies to a synth bass bus) with two EQ stages in series: first a character EQ whose lowest band sits as close to the bass fundamental (~40 Hz; 35 Hz on that EQ) as possible and is boosted all the way, then a channel-strip stage that high-pass filters up to about 40 Hz, trims some top end, does most of its work in the 200-300 Hz low mids (source: -1.6 dB at 240 Hz), and compresses at 4:1 to rein in the boosted low end.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "zrWA9rglG24",
+    "url": "https://www.youtube.com/watch?v=zrWA9rglG24",
+    "title": "Andy Wallace Bass EQ Trick | Get Huge, Tight Bass In Your Mix",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/zrWA9rglG24/agent-skill-huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression.json",
+    "batch": "2026-12-08-morning-hunt"
+  },
+  "prerequisites": [
+    "EQ with a low band near 35-40 Hz, a second EQ with high-pass/low-pass filters and parametric mids, a compressor (any vendor)"
+  ],
+  "inputs": [
+    {
+      "name": "bass_sources",
+      "type": "audio",
+      "description": "Bass DI + amp (or synth bass layers) on one bus",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "bass_bus",
+      "type": "processed audio",
+      "description": "Big, controlled low end"
+    }
+  ],
+  "constraints": [
+    "Order matters: boost at the fundamental first, then filter/cut and compress after it.",
+    "The boost is extreme on purpose; the following high-pass (~40 Hz) and compression keep it controlled. Check on small speakers and watch headroom.",
+    "Most corrective EQ is in 200-300 Hz; extra upper-mid moves are optional character.",
+    "Genre note: the source is a rock bass; for ambient/cinematic synth bass, aim the boost at the actual note fundamental of the line (ours).",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Route the bass sources (e.g. DI and amp, or sub and mid layers) to one bus.",
+      "tool": "Bus routing",
+      "expect": "Single bass bus"
+    },
+    {
+      "n": 2,
+      "action": "First EQ on the bus: lowest band as close to the bass fundamental as it allows (~40 Hz; 35 Hz on that EQ); boost it all the way.",
+      "tool": "EQ low band",
+      "expect": "Very large, almost out-of-control low end"
+    },
+    {
+      "n": 3,
+      "action": "Second EQ after it: high-pass filter up to around 40 Hz and low-pass some of the top end.",
+      "tool": "HPF + LPF",
+      "expect": "Low end focused; sub rumble below 40 Hz removed"
+    },
+    {
+      "n": 4,
+      "action": "Low-mid work: cut a little around 240 Hz (source: -1.6 dB), sweeping 200-300 Hz for the best spot; optional small upper-mid lift for amp/harmonic character.",
+      "tool": "Parametric EQ",
+      "expect": "Bigger yet clearer bass"
+    },
+    {
+      "n": 5,
+      "action": "Compress the bus at 4:1 (threshold so it acts on the boosted lows; release to taste).",
+      "tool": "Compressor",
+      "expect": "Big low end with controlled dynamics"
+    },
+    {
+      "n": 6,
+      "action": "A/B against the unprocessed bass at matched loudness.",
+      "tool": "Bypass compare",
+      "expect": "Bass is bigger and steadier, not boomier"
+    }
+  ],
+  "verification": [
+    "Spectrum: energy near 40 Hz increased vs unprocessed, energy below ~30 Hz reduced (HPF).",
+    "~240 Hz band slightly lower than unprocessed (cut present).",
+    "Short-term dynamic range of the bass bus is smaller than unprocessed (compression active).",
+    "True peak headroom remains (no clipping)."
+  ],
+  "tags": [
+    "bass",
+    "eq",
+    "low-end",
+    "compression",
+    "punchy-bass",
+    "mixing",
+    "fundamental",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression"
+}

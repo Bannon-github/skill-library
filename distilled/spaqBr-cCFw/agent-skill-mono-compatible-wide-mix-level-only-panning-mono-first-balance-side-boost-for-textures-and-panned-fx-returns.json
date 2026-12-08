@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "id": "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns",
+  "name": "Mono-compatible wide mix: level-only panning, balance in mono first, side-boost only on textures, and panned/narrowed FX returns",
+  "goal": "Make a mix sound wide in stereo yet hold together in a mono downmix: know that mono = (L+R)/2 so hard-panned parts drop ~6 dB electrically (~3 dB perceived) while centred parts stay put, that pan law only matters for automated panning, build EQ/balance with everything centred first, keep the backbone parts nearer the centre and push only textures (pads, rhythmic noise) wide or beyond hard-pan with mid/side side-gain (which vanishes in mono), and treat delay/reverb returns as mix elements: pan a mono delay hard opposite or same-side, and for important reverbs narrow the reverb to mono and pan it with or against its dry part so the dry/wet ratio is unchanged in mono.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "spaqBr-cCFw",
+    "url": "https://www.youtube.com/watch?v=spaqBr-cCFw",
+    "title": "How to Mix in Stereo... Without Sucking in Mono (part 1)",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/spaqBr-cCFw/agent-skill-mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns.json",
+    "batch": "2026-12-08-morning-hunt"
+  },
+  "prerequisites": [
+    "DAW with pan, mono button on the master, mid/side-capable EQ or utility, delay and reverb returns with width control",
+    "Goniometer/correlation meter (optional but useful)"
+  ],
+  "inputs": [
+    {
+      "name": "mix",
+      "type": "multitrack session",
+      "description": "Stems or a session with backbone parts and textures",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "stereo_mix",
+      "type": "stereo audio",
+      "description": "Wide mix that keeps its balance in mono"
+    },
+    {
+      "name": "pan_plan",
+      "type": "table",
+      "description": "Per part: centre/near-centre/wide/beyond-hard, and FX return pan"
+    }
+  ],
+  "constraints": [
+    "Panning should be level-only (no L/R time/phase offsets) for backbone parts; phase differences cause the worst mono comb filtering.",
+    "Hard-panned parts drop ~3 dB perceived in mono; if the song loses impact, pan them closer to centre.",
+    "Pan law choice does not fix mono compatibility for static pans (-3 dB normal for stereo, -6 dB for mono-critical broadcast, -4.5 dB compromise).",
+    "Side-boost (beyond hard-pan) only on non-essential textures; removing the mid entirely makes a part disappear in mono: avoid.",
+    "Sparser arrangement and spectral separation give more mono leeway than any trick.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Check how the mono sum treats each part: centred parts unchanged, hard-panned parts ~6 dB lower electrically (~3 dB perceived); note which parts matter to the song.",
+      "tool": "Master mono button / meter",
+      "expect": "List of parts at risk in mono"
+    },
+    {
+      "n": 2,
+      "action": "Balance in mono first: pan everything centre, make the main EQ decisions so each part has its own space without relying on panning.",
+      "tool": "EQ + faders, all centred",
+      "expect": "Mix works in mono"
+    },
+    {
+      "n": 3,
+      "action": "Pan: keep backbone parts (drums, bass, lead, key harmony) near the centre; pan textures (pads, rhythmic noise) as wide as you like.",
+      "tool": "Pan pots",
+      "expect": "Wide image with a solid centre"
+    },
+    {
+      "n": 4,
+      "action": "Optionally push textures beyond hard-pan: route them to a stereo group and raise side gain with mid/side processing (turn the mid down, make up gain), knowing this disappears in mono.",
+      "tool": "Mid/side EQ/utility",
+      "expect": "Textures wider in stereo; quieter in mono by design"
+    },
+    {
+      "n": 5,
+      "action": "Delay returns: feed a mono delay from the part and pan it hard opposite the dry signal (bouncing depth) or hard on the same side (part seems further out; mono version gets drier).",
+      "tool": "Mono send + panned delay",
+      "expect": "Depth and width from the delay"
+    },
+    {
+      "n": 6,
+      "action": "Reverb returns: either widen the reverb past 100% (more space in stereo, quieter in mono) or narrow it to mono and pan it with or opposite the dry part so the dry/wet balance stays the same in mono for parts whose reverb matters.",
+      "tool": "Reverb width + pan",
+      "expect": "Reverb choice matched to the part's role"
+    },
+    {
+      "n": 7,
+      "action": "A/B stereo vs mono: the mono version should still make musical sense with the backbone intact.",
+      "tool": "Mono button",
+      "expect": "Song holds together in mono"
+    }
+  ],
+  "verification": [
+    "Mono downmix: backbone parts' RMS changes < 1 dB vs stereo; texture parts may drop more.",
+    "Master correlation stays mostly > 0 over the song.",
+    "No backbone part uses L/R delay/phase offsets (only level panning).",
+    "Any part with side-only (mid removed) content is a non-essential texture."
+  ],
+  "tags": [
+    "stereo-width",
+    "mono-compatibility",
+    "panning",
+    "pan-law",
+    "mid-side",
+    "delay",
+    "reverb",
+    "mixing",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns"
+}

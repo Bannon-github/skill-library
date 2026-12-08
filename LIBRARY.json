@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-07T16:27:27.914111+00:00",
-  "entry_count": 330,
+  "updated_at": "2026-12-08T16:27:24.356565+00:00",
+  "entry_count": 337,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -4733,6 +4733,97 @@
       "skills": [
         "granular-and-spectral-texture-design"
       ]
+    },
+    {
+      "id": "cinematic-synth-5wIcu7h334w",
+      "video_id": "5wIcu7h334w",
+      "url": "https://www.youtube.com/watch?v=5wIcu7h334w",
+      "title": "Techno Production: How to think about song structure and arrangements",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/5wIcu7h334w/raw.txt",
+      "summary": "Skills: three-section-macro-arrangement-16-bar-micro-entries-one-off-fills-ride-through-break (folded into arrangement-loop-to-song-build-drop)",
+      "skills": [
+        "arrangement-loop-to-song-build-drop"
+      ]
+    },
+    {
+      "id": "cinematic-synth-CP0yk0TVR2Q",
+      "video_id": "CP0yk0TVR2Q",
+      "url": "https://www.youtube.com/watch?v=CP0yk0TVR2Q",
+      "title": "breaking down a cinematic lofi track [track breakdown]",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/CP0yk0TVR2Q/raw.txt",
+      "summary": "Skills: drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash (folded into arrangement-ambient-cinematic-score)",
+      "skills": [
+        "arrangement-ambient-cinematic-score"
+      ]
+    },
+    {
+      "id": "cinematic-synth-UC2hLWImUEA",
+      "video_id": "UC2hLWImUEA",
+      "url": "https://www.youtube.com/watch?v=UC2hLWImUEA",
+      "title": "Cubase Tutorial - Adding movement to a reverb tail using a phaser",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/UC2hLWImUEA/raw.txt",
+      "summary": "Skills: phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate (folded into pad-phaser-notch-comb-movement)",
+      "skills": [
+        "pad-phaser-notch-comb-movement"
+      ]
+    },
+    {
+      "id": "cinematic-synth-FA2iwomjy8M",
+      "video_id": "FA2iwomjy8M",
+      "url": "https://www.youtube.com/watch?v=FA2iwomjy8M",
+      "title": "The Key To HUGE Bass Every time (EDM Tutorial)",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/FA2iwomjy8M/raw.txt",
+      "summary": "Skills: two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer (folded into bass-design-sub-reese-808-and-layering)",
+      "skills": [
+        "bass-design-sub-reese-808-and-layering"
+      ]
+    },
+    {
+      "id": "cinematic-synth-g11aNq3C7gg",
+      "video_id": "g11aNq3C7gg",
+      "url": "https://www.youtube.com/watch?v=g11aNq3C7gg",
+      "title": "BETTER AMBIENT DNB IN 8 MINUTES | Ableton ambient drum and bass tutorial",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/g11aNq3C7gg/raw.txt",
+      "summary": "Skills: ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass (folded into drum-groove-programming-swing-and-ghosts)",
+      "skills": [
+        "drum-groove-programming-swing-and-ghosts"
+      ]
+    },
+    {
+      "id": "cinematic-synth-spaqBr-cCFw",
+      "video_id": "spaqBr-cCFw",
+      "url": "https://www.youtube.com/watch?v=spaqBr-cCFw",
+      "title": "How to Mix in Stereo... Without Sucking in Mono (part 1)",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/spaqBr-cCFw/raw.txt",
+      "summary": "Skills: mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns (folded into stereo-width-haas-midside-mono-safe)",
+      "skills": [
+        "stereo-width-haas-midside-mono-safe"
+      ]
+    },
+    {
+      "id": "cinematic-synth-zrWA9rglG24",
+      "video_id": "zrWA9rglG24",
+      "url": "https://www.youtube.com/watch?v=zrWA9rglG24",
+      "title": "Andy Wallace Bass EQ Trick | Get Huge, Tight Bass In Your Mix",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/zrWA9rglG24/raw.txt",
+      "summary": "Skills: huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression (folded into mix-eq-gain-staging-and-balance)",
+      "skills": [
+        "mix-eq-gain-staging-and-balance"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -5792,6 +5883,47 @@
           "video_id": "MprrU3QmnuA",
           "skill": "track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note",
           "cluster": "granular-and-spectral-texture-design"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-08T16:27:24.356565+00:00",
+      "batch": "2026-12-08-morning-hunt",
+      "folded": [
+        {
+          "video_id": "5wIcu7h334w",
+          "skill": "three-section-macro-arrangement-16-bar-micro-entries-one-off-fills-ride-through-break",
+          "cluster": "arrangement-loop-to-song-build-drop"
+        },
+        {
+          "video_id": "CP0yk0TVR2Q",
+          "skill": "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash",
+          "cluster": "arrangement-ambient-cinematic-score"
+        },
+        {
+          "video_id": "UC2hLWImUEA",
+          "skill": "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
+          "cluster": "pad-phaser-notch-comb-movement"
+        },
+        {
+          "video_id": "FA2iwomjy8M",
+          "skill": "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
+          "cluster": "bass-design-sub-reese-808-and-layering"
+        },
+        {
+          "video_id": "g11aNq3C7gg",
+          "skill": "ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass",
+          "cluster": "drum-groove-programming-swing-and-ghosts"
+        },
+        {
+          "video_id": "spaqBr-cCFw",
+          "skill": "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns",
+          "cluster": "stereo-width-haas-midside-mono-safe"
+        },
+        {
+          "video_id": "zrWA9rglG24",
+          "skill": "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
+          "cluster": "mix-eq-gain-staging-and-balance"
         }
       ]
     }

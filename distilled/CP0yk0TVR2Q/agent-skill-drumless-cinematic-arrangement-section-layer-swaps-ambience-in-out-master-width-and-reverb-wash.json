@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "id": "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash",
+  "name": "Drumless cinematic arrangement: per-section layer swaps, ambience in/out, reversed bass swells, string reverb swell-outs, and a master that widens and washes in",
+  "goal": "Arrange a drumless cinematic/lo-fi instrumental (source: 87 BPM in 3/4) so sections differ by which layers play rather than by drums: two piano layers split by EQ so they melt together, a constant main pad plus a second pad only in the first section, a mallet/bell layer and guitar only from the second section, reversed bass notes that swell into the verse, dry strings whose grouped reverb wet is automated up at phrase ends, one FX one-shot at each section entry into shared reverb/delay returns, ambience layers that enter for variation and drop out for the last chorus, and a master chain that keeps bass mono below ~70 Hz, automates width wider over the intro, and automates a master reverb to wash in at the intro and out at the outro.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "CP0yk0TVR2Q",
+    "url": "https://www.youtube.com/watch?v=CP0yk0TVR2Q",
+    "title": "breaking down a cinematic lofi track [track breakdown]",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/CP0yk0TVR2Q/agent-skill-drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash.json",
+    "batch": "2026-12-08-morning-hunt"
+  },
+  "prerequisites": [
+    "DAW with groups, return (send) tracks, freeze/flatten or bounce, reverse, and automation on master-bus devices",
+    "Piano, pad, mallet/bell, strings, bass and ambience sources (any synth or sampler; no specific library needed)"
+  ],
+  "inputs": [
+    {
+      "name": "chord_progression",
+      "type": "MIDI",
+      "description": "Progression that stays almost the same all through, with slight variations at breaks",
+      "required": true
+    },
+    {
+      "name": "melody",
+      "type": "MIDI",
+      "description": "Main motif for chorus sections",
+      "required": true
+    },
+    {
+      "name": "ambience_layers",
+      "type": "audio list",
+      "description": "Forest/leaf/bird beds (no crackle: see constraints)",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "arranged_track",
+      "type": "stereo audio",
+      "description": "Drumless cinematic instrumental"
+    },
+    {
+      "name": "layer_section_map",
+      "type": "table",
+      "description": "Which layer plays in which section"
+    }
+  ],
+  "constraints": [
+    "Sections are defined by layer swaps (add/remove pads, mallets, guitars, ambience), not by drums; chords stay near-constant.",
+    "Piano layering: high-cut the body piano and low-cut the brighter piano, so one supplies the body and the other the top end and they melt together.",
+    "Bell/mallet layers: compress/limit lightly, then EQ away most lows and the highs above ~1.8 kHz (source value) so they sit back.",
+    "Let pads also play the melody's top notes: barely audible, but they fill the high end.",
+    "Ambience: the source uses a vinyl-crackle bed; replace it with a smooth, non-clicking hiss/room tone (Matt dislikes rapid clicking textures). Keep tape-warmth wow/flutter turned down to zero (steady pitch).",
+    "Master: bass mono below ~70 Hz; prefer a limiter over a clipper on an all-instrumental track to avoid artifacts.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Set tempo/metre to suit the melody (source: 87 BPM, 3/4) and keep one chord progression through the track with slight variations at the breaks.",
+      "tool": "Project setup",
+      "expect": "Harmonic bed defined"
+    },
+    {
+      "n": 2,
+      "action": "Layer two pianos on the motif: piano A with a touch of reverb, a subtle exciter/saturation for warmth, and a high cut; piano B with its own reverb and a low cut, so B provides the top end and A the body.",
+      "tool": "Two instruments + EQ",
+      "expect": "Pianos blend into one instrument"
+    },
+    {
+      "n": 3,
+      "action": "Pads: a main pad playing the same thing throughout (also used alone in the intro); a second, more analog-key pad only in the first section, removed for the second part of the chorus.",
+      "tool": "Pad tracks",
+      "expect": "Section change audible through pad swap"
+    },
+    {
+      "n": 4,
+      "action": "Second section: bring in a mallet/marimba (light exciter, EQ out the lows) doubling the melody and a guitar part; halfway through, add a quiet clean electric guitar pair, bussed with a glue compressor and panned left/right for that section only.",
+      "tool": "Layer entries",
+      "expect": "Second section clearly fuller"
+    },
+    {
+      "n": 5,
+      "action": "Bass swell: render bass notes to audio (freeze/flatten), reverse them so each swells into the next chord in the verse, and send them to the instrument reverb return.",
+      "tool": "Bounce + reverse + send",
+      "expect": "Bass breathes in rather than attacking"
+    },
+    {
+      "n": 6,
+      "action": "Strings: cello/viola/violin parts kept fairly dry with low-cut EQ only; group the legato strings into one reverb and automate dry down / wet up at phrase ends so they swell out.",
+      "tool": "Group + reverb automation",
+      "expect": "Strings bloom into reverb at phrase ends"
+    },
+    {
+      "n": 7,
+      "action": "FX: one one-shot (sweep/rain-stick/ride swell) at each section entry and the chorus end, all routed into shared FX reverb (long tail) and FX delay returns.",
+      "tool": "FX tracks + returns",
+      "expect": "Each transition marked by a single, washed FX"
+    },
+    {
+      "n": 8,
+      "action": "Ambience: smooth forest/leaf beds under the track, birds added in the second verse for variety; remove all ambience for the final chorus so only instruments remain.",
+      "tool": "Ambience tracks",
+      "expect": "Ambience changes mark sections"
+    },
+    {
+      "n": 9,
+      "action": "Master: bass mono below ~70 Hz; automate stereo width from narrower to full over the intro; volume fade-in at the start and a long tail at the end; automate a master reverb wet up at the intro and outro so the track washes in and out; light tape warmth (noise and wow/flutter down) then a limiter.",
+      "tool": "Master chain automation",
+      "expect": "Track widens and washes in, fades out on a reverb tail"
+    }
+  ],
+  "verification": [
+    "Every section differs from its neighbour by at least one layer entering or leaving (layer_section_map).",
+    "Master correlation below 70 Hz is ~+1 (mono low end).",
+    "Measured side/mid ratio rises over the intro (width automation present).",
+    "No clicking textures: no events with rise < 5 ms above -30 dBFS in the ambience bus; no pitch modulation on the master (no wow/flutter).",
+    "Strings' reverb return level rises at phrase ends (automation present)."
+  ],
+  "tags": [
+    "arrangement",
+    "cinematic",
+    "lo-fi",
+    "drumless",
+    "layering",
+    "transitions",
+    "ambience",
+    "master-automation",
+    "stereo-width",
+    "reverb-swell",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash"
+}

@@ -158,6 +158,12 @@
         "video_id": "YtGqFx2W_FQ",
         "url": "https://www.youtube.com/watch?v=YtGqFx2W_FQ",
         "title": "How to Write Ambient Fantasy Music (Like Skyrim)"
+      },
+      {
+        "from_skill": "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash",
+        "video_id": "CP0yk0TVR2Q",
+        "url": "https://www.youtube.com/watch?v=CP0yk0TVR2Q",
+        "title": "breaking down a cinematic lofi track [track breakdown]"
       }
     ]
   },
@@ -641,6 +647,22 @@
         "Phrases 1-2: strings and choir double the lines. Phrase 3: chords + pedal to strings or choir, ostinati to the other (or to solo instruments). Phrase 4: given to the section that did not play the ostinati; the other section's ostinati fade out while the chords continue.",
         "Use plenty of reverb on everything for the characteristic wet ambient sound; render and listen through for any phrase that repeats without a change."
       ]
+    },
+    {
+      "from_skill": "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash",
+      "name": "Drumless cinematic arrangement: per-section layer swaps, ambience in/out, reversed bass swells, string reverb swell-outs, and a master that widens and washes in",
+      "goal": "Arrange a drumless cinematic/lo-fi instrumental (source: 87 BPM in 3/4) so sections differ by which layers play rather than by drums: two piano layers split by EQ so they melt together, a constant main pad plus a second pad only in the first section, a mallet/bell layer and guitar only from the second section, reversed bass notes that swell into the verse, dry strings whose grouped reverb wet is automated up at phrase ends, one FX one-shot at each section entry into shared reverb/delay returns, ambience layers that enter for variation and drop out for the last chorus, and a master chain that keeps bass mono below ~70 Hz, automates width wider over the intro, and automates a master reverb to wash in at the intro and out at the outro.",
+      "steps": [
+        "Set tempo/metre to suit the melody (source: 87 BPM, 3/4) and keep one chord progression through the track with slight variations at the breaks.",
+        "Layer two pianos on the motif: piano A with a touch of reverb, a subtle exciter/saturation for warmth, and a high cut; piano B with its own reverb and a low cut, so B provides the top end and A the body.",
+        "Pads: a main pad playing the same thing throughout (also used alone in the intro); a second, more analog-key pad only in the first section, removed for the second part of the chorus.",
+        "Second section: bring in a mallet/marimba (light exciter, EQ out the lows) doubling the melody and a guitar part; halfway through, add a quiet clean electric guitar pair, bussed with a glue compressor and panned left/right for that section only.",
+        "Bass swell: render bass notes to audio (freeze/flatten), reverse them so each swells into the next chord in the verse, and send them to the instrument reverb return.",
+        "Strings: cello/viola/violin parts kept fairly dry with low-cut EQ only; group the legato strings into one reverb and automate dry down / wet up at phrase ends so they swell out.",
+        "FX: one one-shot (sweep/rain-stick/ride swell) at each section entry and the chorus end, all routed into shared FX reverb (long tail) and FX delay returns.",
+        "Ambience: smooth forest/leaf beds under the track, birds added in the second verse for variety; remove all ambience for the final chorus so only instruments remain.",
+        "Master: bass mono below ~70 Hz; automate stereo width from narrower to full over the intro; volume fade-in at the start and a long tail at the end; automate a master reverb wet up at the intro and outro so the track washes in and out; light tape warmth (noise and wow/flutter down) then a limiter."
+      ]
     }
   ],
   "merged_from": [
@@ -668,7 +690,8 @@
     "cinematic-cue-intro-from-a-section-dna-first-two-chords-augmented-motive-preview-pitched-hit-long-reverb-ostinato-fade-in-horn-crescendo-a1-a1prime-borrowed-major-iv-b-keep-one-element-a2-octaves-countermelody",
     "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx",
     "ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow",
-    "ambient-fantasy-aaabaa-incremental-complexity-6-phrase-template-2-3-voice-open-start-voices-added-every-2-bars-pedal-ostinati-theme-b-wide-voicing-reverse-drop-out-pad-crossfade"
+    "ambient-fantasy-aaabaa-incremental-complexity-6-phrase-template-2-3-voice-open-start-voices-added-every-2-bars-pedal-ostinati-theme-b-wide-voicing-reverse-drop-out-pad-crossfade",
+    "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash"
   ],
   "tags": [
     "ambient",
@@ -731,6 +754,7 @@
     "cinematic-cue-intro-from-a-section-dna-first-two-chords-augmented-motive-preview-pitched-hit-long-reverb-ostinato-fade-in-horn-crescendo-a1-a1prime-borrowed-major-iv-b-keep-one-element-a2-octaves-countermelody",
     "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx",
     "ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow",
-    "ambient-fantasy-aaabaa-incremental-complexity-6-phrase-template-2-3-voice-open-start-voices-added-every-2-bars-pedal-ostinati-theme-b-wide-voicing-reverse-drop-out-pad-crossfade"
+    "ambient-fantasy-aaabaa-incremental-complexity-6-phrase-template-2-3-voice-open-start-voices-added-every-2-bars-pedal-ostinati-theme-b-wide-voicing-reverse-drop-out-pad-crossfade",
+    "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash"
   ]
 }

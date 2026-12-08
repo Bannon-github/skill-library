@@ -1,0 +1,432 @@
+{
+  "schema_version": "1.0",
+  "id": "pad-phaser-notch-comb-movement",
+  "name": "Phaser, flanger and comb movement on pads",
+  "goal": "Add sweeping notch movement to pads with phasers (all-pass notches), flangers/combs (harmonic notches) and chorus/ensemble, including the high-pass phaser chord pad and the dual slow stereo phaser dreamy pad.",
+  "domain": "music-production",
+  "source": {
+    "kind": "merged-youtube-transcripts",
+    "transcript": "youtube-provided",
+    "merged_at": "2026-11-03T15:01:03.604619+00:00",
+    "sources": [
+      {
+        "from_skill": "chorus-ensemble-classic-vibrato-pad-modes",
+        "video_id": "25Uiav5UA9c",
+        "url": "https://www.youtube.com/watch?v=25Uiav5UA9c",
+        "title": "Learn Live: Chorus-Ensemble"
+      },
+      {
+        "from_skill": "cinematic-formant-comb-pad-phaser-fx",
+        "video_id": "TmoP3i6-jl0",
+        "url": "https://www.youtube.com/watch?v=TmoP3i6-jl0",
+        "title": "HOW TO MAKE THE WEEKND CINEMATIC PAD | Serum 2 Sound Design Tutorial"
+      },
+      {
+        "from_skill": "eerie-dreamy-phaser-pad-supersaw-keytracked-cutoff-dual-slow-stereo-phasers-low-res-half-second-mod-delay-1-5s-pingpong-reverb-cyclic-env-cutoff-lfo-on-rise-fall",
+        "video_id": "XRCwoFjZFMc",
+        "url": "https://www.youtube.com/watch?v=XRCwoFjZFMc",
+        "title": "Synth + Pedal Sound Design Tutorial - Arturia MicroFreak and Zoom MS-70CDR"
+      },
+      {
+        "from_skill": "high-pass-phaser-chord-pad-saw-resonant-highpass-automated-pingpong-quarter-delay-and-big-reverb-lowcut-200hz-two-bar-phaser-cycle-harmonizer-third-harmonic-bell-unison-light-compression",
+        "video_id": "cR23JfH_33U",
+        "url": "https://www.youtube.com/watch?v=cR23JfH_33U",
+        "title": "Sound Design Weekly 6: High Pass Phaser Chord / Pad"
+      },
+      {
+        "from_skill": "nested-multi-notch-phaser-pad-shimmer-pinch-breath-scale-random",
+        "video_id": "H8fsiSJzKTA",
+        "url": "https://www.youtube.com/watch?v=H8fsiSJzKTA",
+        "title": "You’ve Never Heard a Phaser Sound Like This"
+      },
+      {
+        "from_skill": "parallel-fx-network-phase-flip-dry-cancel-insert-loop",
+        "video_id": "t0X_HQ25jmg",
+        "url": "https://www.youtube.com/watch?v=t0X_HQ25jmg",
+        "title": "Pedals in Parallel - Discovering new ways to use effects you thought you knew"
+      },
+      {
+        "from_skill": "flanger-sequence-pad-tri-plus-pulse-octave-1-bar-fade-lfo-static-flanger-time-stepped-by-square-lfo-vocoder-formant-slow-env-resample-down-swelling-fx-transition",
+        "video_id": "QdveXtMhAnk",
+        "url": "https://www.youtube.com/watch?v=QdveXtMhAnk",
+        "title": "Tutorial #36 | Flanger Sequence Pads"
+      },
+      {
+        "from_skill": "build-stereo-phaser-from-allpass-chain-1-7-stages-dry-plus-wet-half-gain-q-0-7071-center-500hz-exponential-lfo-16x-depth-right-channel-phase-offset-180",
+        "video_id": "1s_wcjB31iA",
+        "url": "https://www.youtube.com/watch?v=1s_wcjB31iA",
+        "title": "How to build a basic Phaser Effect | Max for Live Tutorial"
+      },
+      {
+        "from_skill": "phaser-chorus-pure-wave-octave-pad",
+        "video_id": "ZsbcQZtklGI",
+        "url": "https://www.youtube.com/watch?v=ZsbcQZtklGI",
+        "title": "Sylenth 1 Tutorial \"Phasing\" Pad"
+      },
+      {
+        "from_skill": "phaser-pad-four-bar-ramp-inverse-filter-peaks-reverb-mix-counter-automation",
+        "video_id": "nIGiY1jYgWM",
+        "url": "https://www.youtube.com/watch?v=nIGiY1jYgWM",
+        "title": "Using Phaser Effects"
+      },
+      {
+        "from_skill": "phaser-drums-ping-allpass-bank-short-impulse-feedback-ring-poles-sequenced-sweep-and-resonance",
+        "video_id": "TSiH9MUh4Ec",
+        "url": "https://www.youtube.com/watch?v=TSiH9MUh4Ec",
+        "title": "Phaser Drums - How to turn a Phaser into a Drum Synthesizer"
+      },
+      {
+        "from_skill": "phaser-static-notch-tone-shaping-few-notch-slow-swirl-pad-hat-loop-phaser-after-delay-send-section-bus-phaser-variation",
+        "video_id": "xO9CiDa3324",
+        "url": "https://www.youtube.com/watch?v=xO9CiDa3324",
+        "title": "How To Use Phasers In Your Songs"
+      },
+      {
+        "from_skill": "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
+        "video_id": "VRq4PzW4ztU",
+        "url": "https://www.youtube.com/watch?v=VRq4PzW4ztU",
+        "title": "Ableton Live Tutorials: Exploring Ableton Live's Phaser-Flanger"
+      }
+    ]
+  },
+  "theory": "A phaser sums the dry signal with an all-pass-shifted copy -> irregularly spaced notches; a flanger uses a 1-5 ms delay -> harmonically spaced comb notches. Slow LFOs (bars-long cycles) read as 'dreamy'; fast ones read as effects.",
+  "generator": {
+    "path": "sample-lab/theory/phaser_notch.py",
+    "python": "/home/box/audio-tools/bin/python",
+    "output": "sample-lab/theory/out/phaser_notch.wav"
+  },
+  "prerequisites": [
+    "A phaser with many notches and per-group spacing — or build one: several cascaded all-pass chains whose notch frequencies are distributed in groups (Web Audio: many BiquadFilter(type='allpass') nodes with computed frequencies summed with dry; implementation note)",
+    "A phaser with stereo mode, a modulated delay, a ping-pong delay and a reverb (pedal, plugin or Web Audio)",
+    "A synth with a supersaw/unison oscillator, key-tracking mod and a looping (cyclic) envelope or function generator",
+    "Any synth (or DAW FX) with a resonant high-pass filter, phaser with tempo-synced rate, ping-pong delay, reverb; harmonic or octave stacking (harmonizer or extra oscillators) optional",
+    "Drive/distortion, delay (ideally with insert/feedback loop), chorus/flanger, tremolo",
+    "LFO, step sequencer with glide, random modulator with scale quantize",
+    "Multi-osc synth with unison, formant and comb-like filters, phaser/flanger/chorus/delay/reverb",
+    "Parallel mixer/bus with per-branch gain, phase invert and EQ (Web Audio: split to 3 GainNodes, sum; invert = gain −1; implementation note)",
+    "Stereo chorus/ensemble FX with Classic/Ensemble/Vibrato-style modes (or portable multi-voice chorus + vibrato); pad/synth source"
+  ],
+  "inputs": [
+    {
+      "name": "key",
+      "type": "string",
+      "description": "Song key/mode",
+      "required": false
+    },
+    {
+      "name": "bpm",
+      "type": "number",
+      "description": "Tempo",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "audio-or-recipe",
+      "description": "Rendered part or recipe following the workflow"
+    }
+  ],
+  "constraints": [
+    "Portable recipe; not affiliated with any vendor; do not copy factory presets or sample packs.",
+    "Numbers in variants come from the source video transcripts; workflow steps are the consolidated mainstream practice.",
+    "Bring drums in early and avoid pitch wobble unless asked (user preferences from daily tests)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Start from a harmonically rich source (detuned saw/supersaw pad); notches need harmonics to cut.",
+      "expect": "Rich source"
+    },
+    {
+      "n": 2,
+      "action": "Optional resonant high-pass (cutoff automated 200-800 Hz) to make the pad hollow/glassy before the phaser.",
+      "expect": "Thin, glassy chord pad"
+    },
+    {
+      "n": 3,
+      "action": "Insert phaser: 4-12 stages, rate synced to 1-2 bars (or 0.05-0.3 Hz free), feedback 30-60%, low resonance for smooth, higher for whistling.",
+      "expect": "Audible sweeping notches"
+    },
+    {
+      "n": 4,
+      "action": "For width, run two phasers on L and R at slightly different rates (e.g. 0.11 and 0.13 Hz).",
+      "expect": "Stereo shimmering motion"
+    },
+    {
+      "n": 5,
+      "action": "Alternative: flanger/comb (1-5 ms delay, feedback) for metallic jet sweeps, or chorus/ensemble for gentle 80s width.",
+      "expect": "Different colour of movement"
+    },
+    {
+      "n": 6,
+      "action": "Follow with ping-pong quarter delay and large reverb; low-cut reverb at ~200 Hz.",
+      "expect": "Dreamy space"
+    },
+    {
+      "n": 7,
+      "action": "Check mono: deep stereo phasing can cancel; reduce depth or mix if the pad disappears in mono.",
+      "expect": "Mono-safe movement"
+    },
+    {
+      "n": 8,
+      "action": "Hear the theory: run `/home/box/audio-tools/bin/python sample-lab/theory/phaser_notch.py` from the repo root and compare the sections; reuse its functions as a starting point for renders.",
+      "expect": "WAV in sample-lab/theory/out/ demonstrating the principle"
+    }
+  ],
+  "verification": [
+    "Render a short test and A/B against a reference at matched loudness",
+    "Run the generator and confirm it writes a WAV without error",
+    "Check mono compatibility and that no element masks the kick/bass"
+  ],
+  "variants": [
+    {
+      "from_skill": "chorus-ensemble-classic-vibrato-pad-modes",
+      "name": "Chorus-Ensemble modes: Classic, Ensemble, Vibrato",
+      "goal": "Thicken cinematic pads with a multi-mode chorus: Classic (2 delayed copies + LFO on delay time), Ensemble (third evenly-split copy for fuller body), or Vibrato (pitch-only wobble); tune rate/amount/feedback/width/dry-wet, high-pass the wet to avoid mud, optional warmth/saturation, and LFO offset for stereo vibrato.",
+      "steps": [
+        "Choose mode: Classic duplicates the input twice with short delay; LFO modulates those delay times (also slight pitch) so stacked copies thicken/widen. Ensemble adds a third evenly-split copy for a richer full-bodied chorus. Vibrato modulates pitch only (feedback and dry/wet disabled in that mode).",
+        "In Classic/Ensemble: set rate and amount to a warm sweet spot; raise both together only when you want obvious oscillations. Use feedback to stack more copies—extreme feedback turns metallic; Invert Polarity makes feedback hollow.",
+        "Enable high-pass on the processed path and raise cutoff so lows are cut—prevents mud/clipping when feedback/rate are high.",
+        "Set width: 0% = mono chorus; up to extreme (~200% when available) spreads copies L/R. Blend with dry/wet so the pad stays present.",
+        "Optional warmth/saturation at end of the device for subtle drive. In Vibrato: use small amount + faster rate to humanize leads/pads; Offset splits LFO L vs R (up to 180°) for spatial vibrato; Shape sine→triangle for sharper edges."
+      ]
+    },
+    {
+      "from_skill": "cinematic-formant-comb-pad-phaser-fx",
+      "name": "Cinematic multi-osc pad with formant/comb and slow FX motion",
+      "goal": "Build a Weeknd-style cinematic pad: three analog basic-shape oscs with unison/detune (B −1 oct, high unison; C light unison), formant filter on C, comb filter on all, pad attack/release, free slow LFO→cutoff, then phaser→flanger→chorus→slow LFO-filtered FX→delay→reverb with restrained mixes.",
+      "steps": [
+        "Osc A: analog basic shapes + unison/detune for width.",
+        "Osc B: same family, −1 octave, higher unison (tutorial ~14) + detune.",
+        "Osc C: light unison (~2) + detune; Filter1 formant-style on C only — set cutoff/resonance for vocal-like body.",
+        "Filter2 comb-minus (or comb) on A+B+C; set cutoff, resonance, drive.",
+        "Amp env: raise attack and release for pad.",
+        "Free slow LFO1 → filter cutoff(s) for movement.",
+        "FX: phaser (lower mix) → flanger (lower mix) → chorus (tweak delay/depth/mix down) → extra FX filter (low 24 dB) with very slow free LFO2 (e.g. 2 bars) unipolar to cutoff → delay → reverb; keep mixes moderate."
+      ]
+    },
+    {
+      "from_skill": "eerie-dreamy-phaser-pad-supersaw-keytracked-cutoff-dual-slow-stereo-phasers-low-res-half-second-mod-delay-1-5s-pingpong-reverb-cyclic-env-cutoff-lfo-on-rise-fall",
+      "name": "Eerie, dreamy pad from a basic paraphonic supersaw patch plus outboard-style effects: cutoff key-tracked about 50%, long attack and release, two slow low-resonance phasers in stereo mode, about 0.5 s modulated delay, a second about 1.5 s ping-pong delay with a little more feedback and lower mix, a reverb with dwell at zero, then a looping (cyclic) envelope on cutoff whose rise/fall times an LFO slowly varies",
+      "goal": "Turn an init-patch supersaw into a wide, whooshing, dreamy pad using mainly a phaser-delay-reverb chain. The effects do most of the work: slow stereo phasing for the whoosh, two delay lengths for stereo spread, and an irregular filter breath from a cycling envelope whose speed drifts. Fills the phaser-pad gap with a non-high-pass recipe.",
+      "steps": [
+        "Start from an init patch, switch to paraphonic (up to 4 notes) and choose the supersaw oscillator at default settings.",
+        "Set filter cutoff and resonance by ear, then key-track cutoff by about 50% so higher notes open the filter. Raise attack and release for a pad envelope (shorten them temporarily while designing effects).",
+        "Add two phasers (dual phaser) for the whoosh. Reduce the rates for slow movement, lower resonance so the effect is subtle, turn on stereo mode and reduce depth a little.",
+        "Add a modulated delay at default (about half a second), then a second delay of about 1.5 s with slightly more feedback, lower mix, in ping-pong mode.",
+        "Add a lush (particle-style) reverb with dwell set to zero, other settings default.",
+        "Automate cutoff with a cyclic (looping rise/fall) envelope, and change rise and fall times to set its rate.",
+        "Route a slow LFO to the cyclic envelope's rise and fall times, and also directly to cutoff, so the breathing speed keeps changing.",
+        "Play chords, adjusting resonance, cutoff and cyclic-envelope amount live."
+      ]
+    },
+    {
+      "from_skill": "high-pass-phaser-chord-pad-saw-resonant-highpass-automated-pingpong-quarter-delay-and-big-reverb-lowcut-200hz-two-bar-phaser-cycle-harmonizer-third-harmonic-bell-unison-light-compression",
+      "name": "High-pass phaser chord pad: saw chords through a heavily resonant high-pass whose cutoff is automated, ping-pong 1/4 delay and a big reverb both low-cut at about 200 Hz, a phaser on a slow 2-bar cycle, a harmonizer shifted to the 3rd harmonic for a bell tone, unison and light compression",
+      "goal": "Make moving chords or a pad from a plain saw wave using a high-pass filter and a phaser (works in any synth with these, or as post-processing on a saw). Play low chords on a single saw. Add a high-pass filter with resonance turned way up and automate its cutoff to sweep the chord's movement. Add a ping-pong delay at 1/4 note with a low cut around 200 Hz (so the bass isn't muddy) and some stereo spread, then a large reverb, also low-cut about 200 Hz, with size up, slightly longer decay, damping and wet up. Add a phaser set to complete one cycle every 2 bars (its direction sets whether it sweeps up or down) for slow top-end motion. Add a harmonizer (octave copies) with amount and width high, then shift its interval from the octave to the 3rd harmonic for a bell-like tone. Add unison voices to taste, light compression, and pull the highs and some mids down a little.",
+      "steps": [
+        "Play low chords on a single saw oscillator.",
+        "Insert a high-pass with resonance very high; automate its cutoff across the chords.",
+        "Add a ping-pong 1/4-note delay with a ~200 Hz low cut and some extra stereo width.",
+        "Add a big reverb: low cut ~200 Hz, size up, decay slightly up, damping up, wet up.",
+        "Add a phaser synced to one full cycle per 2 bars; choose its sweep direction (up or down).",
+        "Add harmonic stacking: harmonizer amount and width high, interval shifted from the octave to the 3rd harmonic.",
+        "Add unison voices to taste, light compression, and pull the highs and some mids down slightly."
+      ]
+    },
+    {
+      "from_skill": "nested-multi-notch-phaser-pad-shimmer-pinch-breath-scale-random",
+      "name": "Nested multi-notch phaser techniques for pads: grouped notches (groups × notches-per-group), pinch spacing, slow pinch 'breathing', stepped cutoff wah→flanger, scale-quantized random cutoff, slow triangle-swept full-depth bed",
+      "goal": "Use a dense, nested phaser (notches arranged in up to ~6 groups × ~11 notches, one cutoff sliding all of them, resonance = notch width, depth = intensity, pinch = squeeze/spread within each group) as a cinematic pad mover: metallic shimmer layer (4 groups, 9 notches, depth ~82, raise pinch), inside-out 'tubular' breathing (pinch modulated by a slow quarter-note-synced LFO, depth ~63, try 2 vs 4 groups), static 'radio' sculpt (1 group, 1 notch, depth ~72), 1/16 stepped cutoff that turns from wah (1 notch) into flanger-like (7–9 notches) with glide, formant-like vowel push by slowly lowering cutoff (4/7, depth 65, low resonance), scale-quantized random cutoff (1/16, minor pentatonic, ~7 octave range) that stays in tune, and a slow breathing bed (6 groups, 11 notches, depth 100%, triangle sweep with ~10% glide).",
+      "steps": [
+        "Map the controls: groups ('nests'), notches per group ('peaks'), cutoff (moves all notches), resonance (notch width), depth (0 transparent → full phaser), pinch (squeeze/spread notches within each group).",
+        "Shimmer layer on a pad: 4 groups, 9 notches, depth ~82; slowly raise pinch until a metallic bell-like shimmer appears without taking over.",
+        "Tubular breathing: same density (4/9), depth ~63; modulate pinch with a slow LFO synced to ~1/4 note. Compare 4 groups vs 2 groups — same motion, different character.",
+        "Static sculpt: 1 group, 1 notch, depth ~72 for a radio/telephone colour; move the notch up for 'pickup switch' tones; add groups to smooth it.",
+        "Stepped wah→flanger: 1/16-synced sequencer on cutoff at ~40–50% amount, 1 notch (wah); raise to 7–9 notches for a flanger-like texture; add glide so steps don't snap.",
+        "Vowel push on vocal-like material: 4 groups, 7 notches, depth 65, resonance low (~4), slowly lower cutoff.",
+        "Tuned random: random modulator on cutoff at ~1/16, quantized to a scale (e.g. minor pentatonic), range ~7.2 octaves. Change the scale to change the mood.",
+        "Breathing bed under a pad: 6 groups, 11 notches (maximum density), depth 100%, cutoff swept by a slow triangle sequence (rate ~2) with ~10% glide; then vary pattern, pinch and depth."
+      ]
+    },
+    {
+      "from_skill": "parallel-fx-network-phase-flip-dry-cancel-insert-loop",
+      "name": "Parallel FX network: same input to up to three effects, heavy drive alongside clean delay, phase-flip a loop to cancel its dry and keep only wet, per-loop EQ/levels, effects inside the delay loop",
+      "goal": "Turn a serial chain into a parallel effects network for synth/pad/lead layers: feed the same dry input to up to three effect loops and sum them (so a high-gain drive can growl in the background while a delay stays clean), use a per-loop phase invert to cancel the dry component of an effect without a wet-only mode (inverted dry + summed dry ≈ wet only), check for effects that already invert phase (chorus) against the dry, balance with per-loop EQ, send/return levels and master, and place an effect inside a delay's feedback/insert loop so repeats get processed — the portable parallel-distortion wet/dry recipe that was missing from the library.",
+      "steps": [
+        "Baseline: compare serial distortion→echo with echo→distortion to hear order-dependence.",
+        "Parallel: split the same dry input to drive and delay branches and sum. Keep drive high and sustaining in its branch while the delay branch handles clean repeats.",
+        "Remove the dry from an effect that has no wet-only mode: flip the phase of that branch so its dry component cancels against the dry in the sum, leaving (mostly) the delay.",
+        "Chorus = vibrato + dry: test phase flip on modulation effects; inverted dry won't fully 'unbake' into pure vibrato, and some pedals already invert phase, so pick the setting that sounds fuller.",
+        "Balance each branch with its EQ, send and return levels and a master volume; take the dry out entirely when only effects are wanted.",
+        "Insert loop: put another effect (e.g. modulation/space) inside the delay's insert/feedback path so delayed sound is processed again on each recirculation.",
+        "Swap in different trios of effects (e.g. delay + modulation + tremolo, envelope-controlled tremolo) to discover combinations."
+      ]
+    },
+    {
+      "from_skill": "flanger-sequence-pad-tri-plus-pulse-octave-1-bar-fade-lfo-static-flanger-time-stepped-by-square-lfo-vocoder-formant-slow-env-resample-down-swelling-fx-transition",
+      "name": "Flanger sequence pad: triangle plus a pulse one octave up whose level fades out and in once per bar, low-pass, a flanger with its own rate at zero whose delay time is stepped by a square/synced LFO for an arpeggio-like comb movement, then resample pitched down with rising delay/reverb mix for a transition",
+      "goal": "Make a pad on held chords that moves like an arpeggio without playing extra notes: freeze the flanger's own sweep and step its delay time with a square or saw LFO so the comb peaks jump between positions. Then resample it slowed down into an ambient transition whose delay/reverb mix rises as the sample plays.",
+      "steps": [
+        "Osc A: triangle with about 3 unison voices and low detune (it plays all the time). Osc B: pulse/square one octave up, level at zero, slightly more voices/detune.",
+        "Put an LFO on osc B's level at a rate of about one bar, retriggered, with a shape that fades out and back in (or drops fast and comes back up slowly).",
+        "Low-pass the sound for a mellow tone, with key tracking; filter the harsher upper oscillator more if needed.",
+        "Add a flanger at full mix (or high), set its own rate to zero, and modulate its delay time (depth/time) with a second LFO: a square wave as an on/off switch, or a tempo-synced 1/8 saw, unipolar, at a small amount. Find a sweet spot by ear, then adjust flanger feedback and phase.",
+        "Optionally add a vocoder/formant effect and adjust bandwidth, formant and band count for color. Lengthen the amp attack and release to remove sharp clicks.",
+        "Record the pad. For a transition, resample it pitched down (slower), place it before a section change, send it to delay and reverb, automate both FX mixes to rise as the sample plays, and fade the sample's level from 0 up to about half."
+      ]
+    },
+    {
+      "from_skill": "build-stereo-phaser-from-allpass-chain-1-7-stages-dry-plus-wet-half-gain-q-0-7071-center-500hz-exponential-lfo-16x-depth-right-channel-phase-offset-180",
+      "name": "Build a phaser from scratch: a chain of 1-7 all-pass biquads summed with the dry signal at half gain to make notches, Q 0.7071 for 'spread', a center frequency (50 Hz-18 kHz, start 500 Hz) swept exponentially by a 0.05-30 Hz sine/triangle LFO, a per-channel LFO phase offset up to 180 degrees and a dry/wet mix",
+      "goal": "Implement your own stereo phaser in any patching environment or Web Audio (BiquadFilterNode type 'allpass'): phase-shift the signal through a chain of all-pass filters, add it back to the dry signal to create moving notches, and sweep the shared center frequency exponentially with an LFO offset between left and right. This gives Polyrhythm Studio a native phaser for slow phaser pads.",
+      "steps": [
+        "Chain up to seven all-pass biquad filters (two-pole all-pass coefficients) and use a selector so only the chosen number of stages (1-7, the 'order' or notch count) is in the path.",
+        "Add the phase-shifted signal to the original and multiply the sum by 0.5 for gain matching.",
+        "Controls for the filters: 'spread' = Q (range up to about 16, start at 0.7071 = square root of 0.5; higher means narrower notches) and 'center' frequency (50 Hz to about 18 kHz, start 500 Hz).",
+        "Duplicate the whole chain for the right channel so left and right are processed separately.",
+        "Build the LFO from a 0-1 ramp (phasor) at 0.05-30 Hz, starting at 1 Hz: map it to a triangle with a centered peak or to a sine, selectable.",
+        "Sweep exponentially: center × 16^(LFO × depth), so at the LFO maximum the center is multiplied by a factor and at the minimum divided by the same factor. Scale with a depth control.",
+        "For stereo, add an offset to the right channel's ramp before the wave shaper and wrap it with modulo 1. Scale the offset control by 0.5 so 100% equals 180 degrees.",
+        "Add dry/wet: multiply the processed path by wet and the dry path by (1 - wet) per channel, then sum."
+      ]
+    },
+    {
+      "from_skill": "phaser-chorus-pure-wave-octave-pad",
+      "name": "Phaser + chorus pad from pure waves: triangle and sine unison stacks on one note in three octaves, slow filter-envelope opening, triplet-synced phaser, deep feedback chorus, notch the phaser whistle, dark church-style reverb",
+      "goal": "Make a soft trance/ambient background pad whose movement comes almost entirely from a phaser and a feedback chorus rather than modulation: soft triangle and sine unison stacks play the same note in three octaves, a slow filter envelope opens the tone as notes hold, and the space comes from a dark, low-cut convolution-style reverb. Delta vs the phaser cluster: pure-wave (triangle/sine) source, phaser + chorus in series as the only motion, and cutting the resonant 'whistle' the phaser creates.",
+      "steps": [
+        "Write the clip as the same note in three octaves (e.g. B0, B1, B2) following the progression of the bass.",
+        "Osc 1: triangle, 6 unison voices, small static detune, wide stereo, centre pan, retrigger on. Osc 2: sine, 8 unison voices, slightly more detune, phase offset (~85 degrees), retrigger on. Raise polyphony since several notes play.",
+        "Amp envelope: back the attack off so each note fades in slowly; keep sustain high.",
+        "24 dB/oct low-pass with a mod envelope on cutoff: cutoff a little below full (about 70% of range), slow envelope attack (about 65% of its range) and medium sustain (about 50%), so the filter opens gradually while notes hold.",
+        "Phaser: spread at maximum, left/right offset centred, width about half, default feedback, dry/wet about 38-40%, LFO rate tempo-synced slightly slower than 1/8 (the source uses a 4/1-triplet style setting).",
+        "Chorus after the phaser: delay about 4 ms, rate about 0.25 Hz, depth about 60%, feedback on (chorus feeds back into itself), width maximum, dry/wet about 40%.",
+        "Solo the pad and listen for a resonant whistle the phaser creates; cut that band with a narrow, deep EQ notch.",
+        "Reverb as an insert or send at about 35% wet: slow, large hall/church-type space, pre-delay about 10 ms, size and decay at maximum; on the reverb's EQ cut everything below 150 Hz and roll the highs off around 4.5 kHz. Add a light compressor after it (shorter release) to bring the reverb up.",
+        "Sidechain-compress the pad to the kick for gentle pump and automate the pad filter so it comes in and out across sections."
+      ]
+    },
+    {
+      "from_skill": "phaser-pad-four-bar-ramp-inverse-filter-peaks-reverb-mix-counter-automation",
+      "name": "Phaser pad depth chain: 12-stage phaser on a slow 4-bar ramp modulator with high resonance, then a delay used as two narrow HP/LP filter peaks moving inversely, then a narrow-band 100%-wet reverb whose mix is automated opposite to the filter peaks",
+      "goal": "Turn a static, near-mono pad into a wide, whispering, evolving texture with a serial phaser → delay-filter → reverb chain. Phaser theory first: stages are all-pass filters and notches = stages/2; spread 0 = mono/centred, 100 = wide. The pad gets 12 stages and a ramp-up modulator looped once every 4 bars (not a sine/triangle), with resonance pushed high. A delay's two narrow filters (one HP, one LP) are moved in opposite directions by sine LFOs with glide, so two frequency peaks pass each other. Then a 100%-wet reverb, filtered to a narrow band with feedback at 0, has its mix automated opposite to the filter peaks: dry while the peaks are strong, fully wet as they fade. Delta vs pad-phaser cluster (eerie-dreamy phaser-delay-reverb, HP phaser chord pad, nested multi-notch): adds the inverse-moving delay filter peaks and the peak↔reverb-mix counter-automation for front-back plus left-right motion.",
+      "steps": [
+        "Test the phaser basics on the pad: compare 2 stages with 18 (more stages = stronger phasing; notches = stages/2), and spread 0 (mono/centred) with 100 (wide, needs a stereo source). Use a slow rate.",
+        "Set the pad phaser to 12 stages with resonance pushed high. Use a ramp-up (rising) modulator shape instead of sine/triangle, looped once every 4 bars, for a gentle sweeping swell.",
+        "After the phaser, insert a delay used mainly as a filter. Enable two narrow-bandwidth filters, one high-pass and one low-pass, and modulate their cutoffs with sine LFOs of different rates and glide, set in opposite directions (one rising while the other falls). Optionally delay the LFO onset with an envelope so the peaks drift slightly.",
+        "Keep stereo/time modulation in only one of phaser or delay. If the phaser already spreads the sound, don't also widen in the delay.",
+        "Add a reverb as the last insert, 100% wet, band-filtered to a small frequency range that highlights the moving peaks, feedback/regeneration at 0. Expect it to sound too wet at first.",
+        "Automate: increase the delay's filter-peak amounts during the sweep, and automate the reverb mix in the opposite direction. Fully dry when the filter peaks are strongest, jumping to 100% wet as the peaks move away and fade.",
+        "Check over 16 bars with a simple drum beat and compare with the dry pad."
+      ]
+    },
+    {
+      "from_skill": "phaser-drums-ping-allpass-bank-short-impulse-feedback-ring-poles-sequenced-sweep-and-resonance",
+      "name": "Phaser drums: ping a phaser's all-pass filter bank with a very short impulse (a gate/trigger or just the attack of a sample), raise feedback/resonance until the bank rings like a tom, use more poles for complex liquid timbres, and sequence the sweep (centre frequency) and resonance per step to get tuned, accented percussion",
+      "goal": "Turn any phaser into a resonant percussion voice. Delta vs phaser cluster (phaser pads, four-bar ramps, notch/comb movement, building a phaser from all-pass stages): here the phaser is the sound source, excited by impulses (filter pinging), not a modulation effect on a sustained pad.",
+      "steps": [
+        "Set the phaser's LFO depth/rate to minimum so it doesn't sweep on its own; keep only the output up.",
+        "Feed a very short impulse into the phaser: a gate/trigger pulse, or a sampler playing only the attack portion of any sample.",
+        "Raise feedback/resonance until the click rings with body.",
+        "Increase the pole/stage count (e.g. 4 to 8 to 12) for more complex, liquid timbres; try the phaser's alternative mode if it has one for a drummier tone.",
+        "Turn the sweep/centre frequency by hand to find the tuning range, then sequence it per step (automation or CV/mod lane) to play a melodic percussion line in key.",
+        "Sequence feedback/resonance per step too, so some hits ring longer as accents.",
+        "Optionally modulate the phaser's internal LFO rate/amount slowly for evolving timbre, then add reverb."
+      ]
+    },
+    {
+      "from_skill": "phaser-static-notch-tone-shaping-few-notch-slow-swirl-pad-hat-loop-phaser-after-delay-send-section-bus-phaser-variation",
+      "name": "Phaser as a mix and arrangement tool (delta on our phaser pads): static notch-centre tone shaping with LFO depth at zero, few-notch high-spread slow swirl on pads, a phaser after the delay send to clear the centre, and a bus phaser switched on only for a pre-chorus/outro or phrase-end ear candy",
+      "goal": "Use a phaser on sustained, harmonically rich sources (not short or narrow-band ones). Delta beyond our existing phaser-pad variants: (1) tone-shape a bass by setting the LFO amount to zero and sweeping only the notch centre (low notch count; more notches/feedback ~50% for extreme), (2) keep pads to ~3 notches with high spread and a slow LFO so they swirl L/R and leave the centre free, (3) put a slow 4-notch phaser after a delay (or reverb) on a send so the echoes spread away from the centre element, (4) automate a phaser on the bus for one section (pre-chorus, outro) or a phrase end as variation.",
+      "steps": [
+        "Bass tone shaping: phaser on a synth bass, ~3 notches, LFO amount 0; sweep only the centre frequency to audition tones and keep the one you like. For extreme colour lower spread, raise feedback to ~50%, 4-5 notches; blend with dry/wet (automatable).",
+        "Pad life: ~3 notches, spread high, amount up, slow LFO so the left/right phase relationship swirls; check on headphones; raise rate only for a stronger effect.",
+        "Hat loop: phaser with ~5 notches, feedback up to hear notch resonances, slow LFO, centre frequency in the hats' upper range; use on looser, fuller hats.",
+        "Send trick: on a delay (or reverb) return, add a slow 4-notch phaser after the delay so repeats smear around the stereo image and clear room for the centre element.",
+        "Arrangement variation: automate a phaser on the bus (everything except the lead) for a single section such as the pre-chorus or outro, or for the last beat of a phrase as ear candy."
+      ]
+    },
+    {
+      "from_skill": "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
+      "name": "Phaser pad delta (stereo + dynamics): choose phaser over flanger for a softer, less metallic sweep; flip feedback polarity for a thinner variant; offset the left/right LFOs by phase (up to 180°) or run them at two slightly different rates ('spin') so the notches drift in and out of alignment; modulate notch spread with the centre held static (blend max) for an expand/contract motion; add an envelope follower with slow attack/release so the sweep follows the pad's swells; finish with a warmth (gentle low-pass + soft drive) stage",
+      "goal": "Extend the phaser-pad cluster with controls not yet covered: (1) phasing = all-pass filters summed with the dry signal; one all-pass gives one notch, more give a richer timbre change; a phaser softens the sound where a flanger with feedback becomes metallic/resonant, so pads usually want the phaser; (2) feedback emphasises the effect; flipping the feedback polarity gives a thinner, subtler colour; (3) LFO shape (sine/triangle/saw), amount (how far notches move) and rate (synced or free); (4) stereo: phase offset between L and R LFOs (180° = opposite) or spin mode, where L and R run at different rates so their relation keeps drifting between aligned and opposite; (5) with many notches, modulate spread: blend at minimum shifts the whole set up and down, blend at maximum keeps the centre static and the notches expand/compress around it; (6) envelope follower: depth +/- pushes the notch centre with the input level; attack/release set how quickly it reacts (fast = rhythmic tracking, slow = lazy rise with swells); (7) warmth = filter + distortion for a vintage, slightly darker, slightly driven tone. Mapped to pads: slow LFO, static-centre spread motion, L/R spin at two close slow rates, slow envelope follower on a swelling pad.",
+      "steps": [
+        "Insert a phaser (all-pass mode, not flanger/doubler) on the pad. Start with 1 notch and sweep the centre by hand to hear the single notch, then raise the notch count for a richer timbre change.",
+        "Set feedback for emphasis; A/B the feedback polarity flip and keep the flipped (thinner, subtler) version if the pad gets too resonant.",
+        "LFO: sine or triangle, amount = how far notches travel, rate slow (synced bars or free; ours 2-8 bars).",
+        "Stereo: offset L/R LFO phase (90-180°) for width, or switch to spin (L and R at two slightly different slow rates) so the channels drift in and out of alignment over time.",
+        "With many notches, modulate spread with blend at max so the centre stays still and the notches expand/compress around it (blend at min instead slides the whole set).",
+        "Enable the envelope follower, add positive depth, slow attack and release so louder pad swells push the notch centre up and it relaxes as the pad fades.",
+        "Add warmth (low-pass + light drive) to taste for a vintage, slightly darker tone; check the pad's level after."
+      ]
+    }
+  ],
+  "merged_from": [
+    "chorus-ensemble-classic-vibrato-pad-modes",
+    "cinematic-formant-comb-pad-phaser-fx",
+    "eerie-dreamy-phaser-pad-supersaw-keytracked-cutoff-dual-slow-stereo-phasers-low-res-half-second-mod-delay-1-5s-pingpong-reverb-cyclic-env-cutoff-lfo-on-rise-fall",
+    "high-pass-phaser-chord-pad-saw-resonant-highpass-automated-pingpong-quarter-delay-and-big-reverb-lowcut-200hz-two-bar-phaser-cycle-harmonizer-third-harmonic-bell-unison-light-compression",
+    "nested-multi-notch-phaser-pad-shimmer-pinch-breath-scale-random",
+    "parallel-fx-network-phase-flip-dry-cancel-insert-loop",
+    "flanger-sequence-pad-tri-plus-pulse-octave-1-bar-fade-lfo-static-flanger-time-stepped-by-square-lfo-vocoder-formant-slow-env-resample-down-swelling-fx-transition",
+    "build-stereo-phaser-from-allpass-chain-1-7-stages-dry-plus-wet-half-gain-q-0-7071-center-500hz-exponential-lfo-16x-depth-right-channel-phase-offset-180",
+    "phaser-chorus-pure-wave-octave-pad",
+    "phaser-pad-four-bar-ramp-inverse-filter-peaks-reverb-mix-counter-automation",
+    "phaser-drums-ping-allpass-bank-short-impulse-feedback-ring-poles-sequenced-sweep-and-resonance",
+    "phaser-static-notch-tone-shaping-few-notch-slow-swirl-pad-hat-loop-phaser-after-delay-send-section-bus-phaser-variation",
+    "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive"
+  ],
+  "tags": [
+    "allpass",
+    "ambient",
+    "bell",
+    "chords",
+    "chorus",
+    "cinematic-synth",
+    "comb",
+    "cyclic-envelope",
+    "delay",
+    "distortion",
+    "dreamy",
+    "ensemble",
+    "formant",
+    "from-youtube",
+    "fx",
+    "fx-routing",
+    "high-pass",
+    "modulation",
+    "movement",
+    "music-production",
+    "notch",
+    "pad",
+    "pads",
+    "parallel-processing",
+    "phase",
+    "phaser",
+    "portable",
+    "resonance",
+    "scale-quantize",
+    "shimmer"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://pad-phaser-notch-comb-movement",
+  "aliases": [
+    "chorus-ensemble-classic-vibrato-pad-modes",
+    "cinematic-formant-comb-pad-phaser-fx",
+    "eerie-dreamy-phaser-pad-supersaw-keytracked-cutoff-dual-slow-stereo-phasers-low-res-half-second-mod-delay-1-5s-pingpong-reverb-cyclic-env-cutoff-lfo-on-rise-fall",
+    "high-pass-phaser-chord-pad-saw-resonant-highpass-automated-pingpong-quarter-delay-and-big-reverb-lowcut-200hz-two-bar-phaser-cycle-harmonizer-third-harmonic-bell-unison-light-compression",
+    "nested-multi-notch-phaser-pad-shimmer-pinch-breath-scale-random",
+    "parallel-fx-network-phase-flip-dry-cancel-insert-loop",
+    "flanger-sequence-pad-tri-plus-pulse-octave-1-bar-fade-lfo-static-flanger-time-stepped-by-square-lfo-vocoder-formant-slow-env-resample-down-swelling-fx-transition",
+    "build-stereo-phaser-from-allpass-chain-1-7-stages-dry-plus-wet-half-gain-q-0-7071-center-500hz-exponential-lfo-16x-depth-right-channel-phase-offset-180",
+    "phaser-chorus-pure-wave-octave-pad",
+    "phaser-pad-four-bar-ramp-inverse-filter-peaks-reverb-mix-counter-automation",
+    "phaser-drums-ping-allpass-bank-short-impulse-feedback-ring-poles-sequenced-sweep-and-resonance",
+    "phaser-static-notch-tone-shaping-few-notch-slow-swirl-pad-hat-loop-phaser-after-delay-send-section-bus-phaser-variation",
+    "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive"
+  ]
+}

@@ -159,3 +159,13 @@ Source: [Tips and Tricks for Creating Tension in Electronic Music](https://www.y
 - Before a return, cut the full mix to silence for a few beats at the end of a build; the kick and bass re-enter on the downbeat.
 - Freeze riser: play a consonant chord into a reverb with size and decay high, write automation, freeze immediately, let it hold, then automate size on a long curve so the frozen tone moves into dissonance. Raise dry/wet more than usual, render to audio and fade it in.
 - Place renders and pad tension only at structural points (bar ends before section changes) so the levers keep their effect.
+
+### Three-section macro arrangement with 16-bar micro entries, one-off fills and a ride that carries energy through the break
+Source: [Techno Production: How to think about song structure and arrangements](https://www.youtube.com/watch?v=5wIcu7h334w) · was `three-section-macro-arrangement-16-bar-micro-entries-one-off-fills-ride-through-break`
+- Sketch the macro form: split the target length into three roughly equal sections (source: ~2 min / ~64 bars each) and mark intro, middle and ending on the timeline.
+- Intro: start from the groove and add one element per 16-bar block (e.g. bass enters at bar 17, slightly high-passed; an offbeat 8th-note shaker or soft noise bed early).
+- Middle section (~2 min in): introduce the main hook (keys/chords); fade a secondary arp in and out with its fader so it weaves in and out rather than switching on hard.
+- Vary the hook every 8 bars: a fill at the end of a phrase, a simpler repetitive pass, a fade-in pass in the breakdown; avoid the identical loop repeating untouched.
+- Energy levers: a sustained ride/top layer builds energy; either keep it running through the break when the kick drops out (holds some energy) or remove it too (drops energy further).
+- Breakdown: keep it about 16 bars; put the one-and-only snare roll (wet, reverberant) here, then build energy back and drop.
+- Ending: a 16-32 bar outro (source: bars 201-217) that mirrors the intro, with fades/automation taking elements out.

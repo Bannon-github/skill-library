@@ -1,6 +1,6 @@
 {
  "schema": "yt-knowledge-graph/kg-v1",
- "updated_at": "2026-11-19T16:25:27.797837+00:00",
+ "updated_at": "2026-12-08T16:24:17.284698+00:00",
  "videos": {
   "A7q9L5wd7Mk": {
    "domain": "synth",
@@ -2890,6 +2890,78 @@
    "merged_at": "2026-11-19T16:25:27.797444+00:00",
    "gap_nodes": 21,
    "gap_edges": 0
+  },
+  "5wIcu7h334w": {
+   "domain": "arrangement",
+   "title": "Techno Production: How to think about song structure and arrangements",
+   "route": "auto-target-original-audio",
+   "translated": false,
+   "merged_at": "2026-12-08T16:23:45.664275+00:00",
+   "gap_nodes": 13,
+   "gap_edges": 0
+  },
+  "CP0yk0TVR2Q": {
+   "domain": "synth",
+   "title": "breaking down a cinematic lofi track [track breakdown]",
+   "route": "auto-target-original-audio",
+   "translated": false,
+   "merged_at": "2026-12-08T16:23:48.698552+00:00",
+   "gap_nodes": 30,
+   "gap_edges": 0
+  },
+  "zYYtvQayXHc": {
+   "domain": "synth",
+   "title": "How To Make Binaural Beats [EASY]",
+   "route": "auto-target-original-audio",
+   "translated": false,
+   "merged_at": "2026-12-08T16:23:51.774639+00:00",
+   "gap_nodes": 8,
+   "gap_edges": 2
+  },
+  "UC2hLWImUEA": {
+   "domain": "synth",
+   "title": "Cubase Tutorial - Adding movement to a reverb tail using a phaser",
+   "route": "auto-target-original-audio",
+   "translated": false,
+   "merged_at": "2026-12-08T16:23:58.593711+00:00",
+   "gap_nodes": 14,
+   "gap_edges": 2
+  },
+  "FA2iwomjy8M": {
+   "domain": "synth",
+   "title": "The Key To HUGE Bass Every time (EDM Tutorial)",
+   "route": "auto-target-original-audio",
+   "translated": false,
+   "merged_at": "2026-12-08T16:24:03.157991+00:00",
+   "gap_nodes": 18,
+   "gap_edges": 2
+  },
+  "g11aNq3C7gg": {
+   "domain": "synth",
+   "title": "BETTER AMBIENT DNB IN 8 MINUTES | Ableton ambient drum and bass tutorial",
+   "route": "auto-target-original-audio",
+   "translated": false,
+   "merged_at": "2026-12-08T16:24:06.303331+00:00",
+   "gap_nodes": 32,
+   "gap_edges": 1
+  },
+  "spaqBr-cCFw": {
+   "domain": "synth",
+   "title": "How to Mix in Stereo... Without Sucking in Mono (part 1)",
+   "route": "manual-target",
+   "translated": false,
+   "merged_at": "2026-12-08T16:24:14.150516+00:00",
+   "gap_nodes": 31,
+   "gap_edges": 6
+  },
+  "zrWA9rglG24": {
+   "domain": "synth",
+   "title": "Andy Wallace Bass EQ Trick | Get Huge, Tight Bass In Your Mix",
+   "route": "auto-target-original-audio",
+   "translated": false,
+   "merged_at": "2026-12-08T16:24:17.284325+00:00",
+   "gap_nodes": 12,
+   "gap_edges": 3
   }
  },
  "nodes": {
@@ -3018,7 +3090,10 @@
     "mmn6iSBKdp8",
     "zEkCere2A_Y",
     "5XGrxp0ANME",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "g11aNq3C7gg",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -3195,7 +3270,9 @@
     "rk7k6bJTgVo",
     "VhjJlD0Gck0",
     "Cx8mEhPdtB4",
-    "wU6agSvjmgQ"
+    "wU6agSvjmgQ",
+    "CP0yk0TVR2Q",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -3477,7 +3554,11 @@
     "0IgwdHg0ZwM",
     "zEkCere2A_Y",
     "5XGrxp0ANME",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "zYYtvQayXHc",
+    "UC2hLWImUEA",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -3891,7 +3972,13 @@
     "zEkCere2A_Y",
     "5XGrxp0ANME",
     "-HDM5IZARyg",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "zYYtvQayXHc",
+    "UC2hLWImUEA",
+    "g11aNq3C7gg",
+    "spaqBr-cCFw",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -4193,7 +4280,10 @@
     "0IgwdHg0ZwM",
     "zEkCere2A_Y",
     "5XGrxp0ANME",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "FA2iwomjy8M",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -4622,7 +4712,8 @@
     "Pf0at7zMSDw",
     "sfO-0ht06SE",
     "mmn6iSBKdp8",
-    "zEkCere2A_Y"
+    "zEkCere2A_Y",
+    "FA2iwomjy8M"
    ],
    "refs": [
     {
@@ -4816,7 +4907,9 @@
     "7idR6B2UyJg",
     "mmn6iSBKdp8",
     "zEkCere2A_Y",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -5025,7 +5118,10 @@
     "mmn6iSBKdp8",
     "zEkCere2A_Y",
     "5XGrxp0ANME",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -5274,7 +5370,8 @@
     "rK0pEiBYfq8",
     "mmn6iSBKdp8",
     "5XGrxp0ANME",
-    "-HDM5IZARyg"
+    "-HDM5IZARyg",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -5491,7 +5588,8 @@
     "4fDLsJOP2MM",
     "rEXT0z75IyQ",
     "X2xijc3S8cc",
-    "mmn6iSBKdp8"
+    "mmn6iSBKdp8",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -5783,7 +5881,11 @@
     "EuPisVu55oU",
     "mmn6iSBKdp8",
     "zEkCere2A_Y",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "zYYtvQayXHc",
+    "UC2hLWImUEA",
+    "g11aNq3C7gg",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -6044,7 +6146,10 @@
     "HRtqWS5oqtA",
     "mmn6iSBKdp8",
     "0IgwdHg0ZwM",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -6384,7 +6489,11 @@
     "7idR6B2UyJg",
     "rK0pEiBYfq8",
     "mmn6iSBKdp8",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "CP0yk0TVR2Q",
+    "UC2hLWImUEA",
+    "g11aNq3C7gg",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -6616,7 +6725,9 @@
     "rK0pEiBYfq8",
     "Ky7jN8QmxDo",
     "mmn6iSBKdp8",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "CP0yk0TVR2Q",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -6825,7 +6936,9 @@
     "Aqe3ISng8jA",
     "00oV6DJkK3E",
     "dMzMmnRT_HE",
-    "rK0pEiBYfq8"
+    "rK0pEiBYfq8",
+    "CP0yk0TVR2Q",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -7100,7 +7213,11 @@
     "mmn6iSBKdp8",
     "0IgwdHg0ZwM",
     "zEkCere2A_Y",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "zYYtvQayXHc",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -7518,7 +7635,13 @@
     "0IgwdHg0ZwM",
     "zEkCere2A_Y",
     "5XGrxp0ANME",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "zYYtvQayXHc",
+    "UC2hLWImUEA",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -7808,7 +7931,9 @@
     "HRtqWS5oqtA",
     "rK0pEiBYfq8",
     "0IgwdHg0ZwM",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -8415,7 +8540,12 @@
     "rK0pEiBYfq8",
     "mmn6iSBKdp8",
     "zEkCere2A_Y",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "CP0yk0TVR2Q",
+    "UC2hLWImUEA",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -8774,7 +8904,10 @@
     "mmn6iSBKdp8",
     "zEkCere2A_Y",
     "5XGrxp0ANME",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -9891,7 +10024,9 @@
     "mmn6iSBKdp8",
     "zEkCere2A_Y",
     "5XGrxp0ANME",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -10114,7 +10249,8 @@
     "HnDS1YURJkE",
     "rEXT0z75IyQ",
     "X2xijc3S8cc",
-    "TYU764RIkmE"
+    "TYU764RIkmE",
+    "FA2iwomjy8M"
    ],
    "refs": [
     {
@@ -10234,7 +10370,9 @@
     "Aqe3ISng8jA",
     "QPfIOH-CWhU",
     "mmn6iSBKdp8",
-    "zEkCere2A_Y"
+    "zEkCere2A_Y",
+    "UC2hLWImUEA",
+    "FA2iwomjy8M"
    ],
    "refs": [
     {
@@ -10395,7 +10533,9 @@
     "X2xijc3S8cc",
     "dMzMmnRT_HE",
     "mmn6iSBKdp8",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "CP0yk0TVR2Q",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -10664,7 +10804,12 @@
     "0IgwdHg0ZwM",
     "5XGrxp0ANME",
     "-HDM5IZARyg",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "UC2hLWImUEA",
+    "g11aNq3C7gg",
+    "spaqBr-cCFw",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -10879,7 +11024,9 @@
     "wU6agSvjmgQ",
     "TYU764RIkmE",
     "EuPisVu55oU",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "UC2hLWImUEA",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -11187,7 +11334,12 @@
     "Ky7jN8QmxDo",
     "5XGrxp0ANME",
     "-HDM5IZARyg",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "zYYtvQayXHc",
+    "UC2hLWImUEA",
+    "g11aNq3C7gg",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -11516,7 +11668,10 @@
     "EuPisVu55oU",
     "Ky7jN8QmxDo",
     "zEkCere2A_Y",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "CP0yk0TVR2Q",
+    "g11aNq3C7gg",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -11680,7 +11835,9 @@
     "p0x7e9AKqFg",
     "QPfIOH-CWhU",
     "dMzMmnRT_HE",
-    "7idR6B2UyJg"
+    "7idR6B2UyJg",
+    "CP0yk0TVR2Q",
+    "UC2hLWImUEA"
    ],
    "refs": [
     {
@@ -11878,7 +12035,11 @@
     "Ky7jN8QmxDo",
     "mmn6iSBKdp8",
     "0IgwdHg0ZwM",
-    "zEkCere2A_Y"
+    "zEkCere2A_Y",
+    "CP0yk0TVR2Q",
+    "FA2iwomjy8M",
+    "spaqBr-cCFw",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -12068,7 +12229,10 @@
     "mmn6iSBKdp8",
     "0IgwdHg0ZwM",
     "zEkCere2A_Y",
-    "-HDM5IZARyg"
+    "-HDM5IZARyg",
+    "CP0yk0TVR2Q",
+    "g11aNq3C7gg",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -12204,7 +12368,8 @@
     "TSiH9MUh4Ec",
     "wU6agSvjmgQ",
     "p0x7e9AKqFg",
-    "mmn6iSBKdp8"
+    "mmn6iSBKdp8",
+    "UC2hLWImUEA"
    ],
    "refs": [
     {
@@ -12361,7 +12526,8 @@
     "rEXT0z75IyQ",
     "X2xijc3S8cc",
     "rK0pEiBYfq8",
-    "EuPisVu55oU"
+    "EuPisVu55oU",
+    "CP0yk0TVR2Q"
    ],
    "refs": [
     {
@@ -12809,7 +12975,8 @@
     "mmn6iSBKdp8",
     "0IgwdHg0ZwM",
     "zEkCere2A_Y",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -12992,7 +13159,10 @@
     "X2xijc3S8cc",
     "sfO-0ht06SE",
     "TYU764RIkmE",
-    "dMzMmnRT_HE"
+    "dMzMmnRT_HE",
+    "CP0yk0TVR2Q",
+    "g11aNq3C7gg",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -13487,7 +13657,9 @@
     "dMzMmnRT_HE",
     "rK0pEiBYfq8",
     "mmn6iSBKdp8",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -13693,7 +13865,8 @@
     "QPfIOH-CWhU",
     "TYU764RIkmE",
     "ET1CvImwzxw",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -13874,7 +14047,8 @@
     "rK0pEiBYfq8",
     "mmn6iSBKdp8",
     "zEkCere2A_Y",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -14158,7 +14332,9 @@
     "4sereDbtdLw",
     "X2xijc3S8cc",
     "sfO-0ht06SE",
-    "TYU764RIkmE"
+    "TYU764RIkmE",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -14658,7 +14834,8 @@
     "EuPisVu55oU",
     "Ky7jN8QmxDo",
     "0IgwdHg0ZwM",
-    "-HDM5IZARyg"
+    "-HDM5IZARyg",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -14866,7 +15043,9 @@
     "mmn6iSBKdp8",
     "0IgwdHg0ZwM",
     "5XGrxp0ANME",
-    "-HDM5IZARyg"
+    "-HDM5IZARyg",
+    "CP0yk0TVR2Q",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -15044,7 +15223,8 @@
     "MjijB6ExetI",
     "QdveXtMhAnk",
     "1s_wcjB31iA",
-    "mmn6iSBKdp8"
+    "mmn6iSBKdp8",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -15122,7 +15302,8 @@
     "HPDGp6b829s",
     "_MgJJpqxcn8",
     "sNdpvcQqrP8",
-    "X2xijc3S8cc"
+    "X2xijc3S8cc",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -15250,7 +15431,8 @@
     "Ky7jN8QmxDo",
     "mmn6iSBKdp8",
     "zEkCere2A_Y",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q"
    ],
    "refs": [
     {
@@ -15401,7 +15583,10 @@
     "rK0pEiBYfq8",
     "mmn6iSBKdp8",
     "5XGrxp0ANME",
-    "-HDM5IZARyg"
+    "-HDM5IZARyg",
+    "CP0yk0TVR2Q",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -15581,7 +15766,11 @@
     "0IgwdHg0ZwM",
     "zEkCere2A_Y",
     "5XGrxp0ANME",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "FA2iwomjy8M",
+    "spaqBr-cCFw",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -15950,12 +16139,17 @@
    "label": "5 s",
    "domain": "synth",
    "videos": [
-    "IK7cIBPKM1s"
+    "IK7cIBPKM1s",
+    "UC2hLWImUEA"
    ],
    "refs": [
     {
      "video_id": "IK7cIBPKM1s",
      "t": "7:29"
+    },
+    {
+     "video_id": "UC2hLWImUEA",
+     "t": "1:14"
     }
    ],
    "covered_by": []
@@ -16092,7 +16286,8 @@
     "X_yfys8wAJ4",
     "X2xijc3S8cc",
     "TYU764RIkmE",
-    "ET1CvImwzxw"
+    "ET1CvImwzxw",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -16367,7 +16562,9 @@
     "TYU764RIkmE",
     "dMzMmnRT_HE",
     "rK0pEiBYfq8",
-    "mmn6iSBKdp8"
+    "mmn6iSBKdp8",
+    "zYYtvQayXHc",
+    "UC2hLWImUEA"
    ],
    "refs": [
     {
@@ -16628,7 +16825,8 @@
     "00oV6DJkK3E",
     "sfO-0ht06SE",
     "7idR6B2UyJg",
-    "EuPisVu55oU"
+    "EuPisVu55oU",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -16694,7 +16892,8 @@
    "videos": [
     "T2poUGh6qPg",
     "Ev4nV2G-47s",
-    "00oV6DJkK3E"
+    "00oV6DJkK3E",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -16708,6 +16907,10 @@
     {
      "video_id": "00oV6DJkK3E",
      "t": "4:54"
+    },
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "2:44"
     }
    ],
    "covered_by": []
@@ -16796,7 +16999,9 @@
     "dMzMmnRT_HE",
     "HRtqWS5oqtA",
     "rK0pEiBYfq8",
-    "-HDM5IZARyg"
+    "-HDM5IZARyg",
+    "g11aNq3C7gg",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -17078,7 +17283,8 @@
     "InSUr0vGgxw",
     "nIGiY1jYgWM",
     "TSiH9MUh4Ec",
-    "wU6agSvjmgQ"
+    "wU6agSvjmgQ",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -17177,7 +17383,8 @@
     "sFckKx8rsCs",
     "HPDGp6b829s",
     "HpSC2SFb9E4",
-    "dMzMmnRT_HE"
+    "dMzMmnRT_HE",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -17326,7 +17533,8 @@
    "videos": [
     "D4K5g8t3aIc",
     "TrkXgDQbhjk",
-    "3nhk0CD_NKg"
+    "3nhk0CD_NKg",
+    "zYYtvQayXHc"
    ],
    "refs": [
     {
@@ -17340,6 +17548,10 @@
     {
      "video_id": "3nhk0CD_NKg",
      "t": "16:31"
+    },
+    {
+     "video_id": "zYYtvQayXHc",
+     "t": "5:57"
     }
    ],
    "covered_by": []
@@ -17411,7 +17623,8 @@
     "Aqe3ISng8jA",
     "rEXT0z75IyQ",
     "TfBMKlJV96U",
-    "7idR6B2UyJg"
+    "7idR6B2UyJg",
+    "FA2iwomjy8M"
    ],
    "refs": [
     {
@@ -17883,7 +18096,8 @@
     "Cx8mEhPdtB4",
     "sfO-0ht06SE",
     "-QIN_4VybDQ",
-    "mmn6iSBKdp8"
+    "mmn6iSBKdp8",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -18049,7 +18263,8 @@
     "wU6agSvjmgQ",
     "QPfIOH-CWhU",
     "dMzMmnRT_HE",
-    "mmn6iSBKdp8"
+    "mmn6iSBKdp8",
+    "UC2hLWImUEA"
    ],
    "refs": [
     {
@@ -18135,15 +18350,26 @@
    "label": "reverb tail",
    "domain": "synth",
    "videos": [
-    "K4osI9yrQQY"
+    "K4osI9yrQQY",
+    "UC2hLWImUEA"
    ],
    "refs": [
     {
      "video_id": "K4osI9yrQQY",
      "t": "2:15"
+    },
+    {
+     "video_id": "UC2hLWImUEA",
+     "t": "1:17"
     }
    ],
-   "covered_by": []
+   "covered_by": [
+    "arrangement-ambient-cinematic-score",
+    "arrangement-loop-to-song-build-drop",
+    "drum-synthesis-and-hybrid-percussion",
+    "generative-ambient-drones-and-soundscapes",
+    "risers-impacts-transition-fx"
+   ]
   },
   "phrase:reverse_reverb": {
    "type": "phrase",
@@ -18880,7 +19106,8 @@
    "domain": "synth",
    "videos": [
     "EW12RYc7QRA",
-    "ojDea0jCQ5o"
+    "ojDea0jCQ5o",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -18890,9 +19117,15 @@
     {
      "video_id": "ojDea0jCQ5o",
      "t": "13:51"
+    },
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "1:34"
     }
    ],
-   "covered_by": []
+   "covered_by": [
+    "physical-modeling-plucks-strings-resonators"
+   ]
   },
   "phrase:first_part": {
    "type": "phrase",
@@ -20164,7 +20397,8 @@
     "Pf0at7zMSDw",
     "Ky7jN8QmxDo",
     "mmn6iSBKdp8",
-    "-HDM5IZARyg"
+    "-HDM5IZARyg",
+    "CP0yk0TVR2Q"
    ],
    "refs": [
     {
@@ -20242,7 +20476,8 @@
     "WctiTN8PLWY",
     "wU6agSvjmgQ",
     "LANPsnGB_yY",
-    "TYU764RIkmE"
+    "TYU764RIkmE",
+    "CP0yk0TVR2Q"
    ],
    "refs": [
     {
@@ -20918,7 +21153,8 @@
     "7idR6B2UyJg",
     "rK0pEiBYfq8",
     "zEkCere2A_Y",
-    "-HDM5IZARyg"
+    "-HDM5IZARyg",
+    "CP0yk0TVR2Q"
    ],
    "refs": [
     {
@@ -21461,7 +21697,8 @@
     "HpSC2SFb9E4",
     "u4DPfvDX7Sg",
     "LANPsnGB_yY",
-    "TYU764RIkmE"
+    "TYU764RIkmE",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -27428,15 +27665,25 @@
    "label": "dry signal",
    "domain": "synth",
    "videos": [
-    "t0X_HQ25jmg"
+    "t0X_HQ25jmg",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
      "video_id": "t0X_HQ25jmg",
      "t": "6:11"
+    },
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "13:45"
     }
    ],
    "covered_by": [
+    "brightness-and-air-at-the-source",
+    "drum-synthesis-and-hybrid-percussion",
+    "filter-types-and-resonance-design",
+    "generative-ambient-drones-and-soundscapes",
+    "mix-eq-gain-staging-and-balance",
     "six-pole-bandpass-stepped-freq-bandwidth-snapshot-morph",
     "stereo-delay-pingpong-dual-parallel-two-tap",
     "tuned-filtered-delay-resonator-insert-bipolar-feedback"
@@ -32634,7 +32881,8 @@
    "domain": "synth",
    "videos": [
     "ojDea0jCQ5o",
-    "eu0zpa7OiYA"
+    "eu0zpa7OiYA",
+    "FA2iwomjy8M"
    ],
    "refs": [
     {
@@ -32644,9 +32892,14 @@
     {
      "video_id": "eu0zpa7OiYA",
      "t": "7:37"
+    },
+    {
+     "video_id": "FA2iwomjy8M",
+     "t": "6:03"
     }
    ],
    "covered_by": [
+    "drum-synthesis-and-hybrid-percussion",
     "reverb-delay-space-and-shimmer",
     "reverse-reverb-swell-print-reverse-print"
    ]
@@ -33006,7 +33259,8 @@
     "EXx9At3iUOw",
     "j4nHoXGXF8A",
     "1VlYGttVbxE",
-    "6UYbsqHRrZ8"
+    "6UYbsqHRrZ8",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -33054,7 +33308,8 @@
     "j4nHoXGXF8A",
     "1VlYGttVbxE",
     "6UYbsqHRrZ8",
-    "dGGMbqe4QYQ"
+    "dGGMbqe4QYQ",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -33098,7 +33353,8 @@
    "domain": "arrangement",
    "videos": [
     "gIVUpqVRf-w",
-    "EXx9At3iUOw"
+    "EXx9At3iUOw",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -33112,6 +33368,10 @@
     {
      "video_id": "EXx9At3iUOw",
      "t": "2:15"
+    },
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "2:53"
     }
    ],
    "covered_by": []
@@ -33159,7 +33419,8 @@
    "domain": "arrangement",
    "videos": [
     "gIVUpqVRf-w",
-    "j4nHoXGXF8A"
+    "j4nHoXGXF8A",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -33177,6 +33438,14 @@
     {
      "video_id": "j4nHoXGXF8A",
      "t": "13:06"
+    },
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "0:50"
+    },
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "2:11"
     }
    ],
    "covered_by": []
@@ -33193,7 +33462,8 @@
     "1VlYGttVbxE",
     "8ZerPdrCs-4",
     "6UYbsqHRrZ8",
-    "dGGMbqe4QYQ"
+    "dGGMbqe4QYQ",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -33269,7 +33539,8 @@
     "EXx9At3iUOw",
     "j4nHoXGXF8A",
     "6UYbsqHRrZ8",
-    "dGGMbqe4QYQ"
+    "dGGMbqe4QYQ",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -33317,7 +33588,8 @@
     "j4nHoXGXF8A",
     "L0mST_BaaBA",
     "8ZerPdrCs-4",
-    "dGGMbqe4QYQ"
+    "dGGMbqe4QYQ",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -33362,7 +33634,8 @@
    "videos": [
     "gIVUpqVRf-w",
     "EXx9At3iUOw",
-    "6UYbsqHRrZ8"
+    "6UYbsqHRrZ8",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -33388,6 +33661,14 @@
     {
      "video_id": "6UYbsqHRrZ8",
      "t": "0:13"
+    },
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "0:34"
+    },
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "1:02"
     }
    ],
    "covered_by": []
@@ -33399,7 +33680,8 @@
    "videos": [
     "gIVUpqVRf-w",
     "1VlYGttVbxE",
-    "8ZerPdrCs-4"
+    "8ZerPdrCs-4",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -33417,6 +33699,14 @@
     {
      "video_id": "8ZerPdrCs-4",
      "t": "0:38"
+    },
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "5:57"
+    },
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "7:04"
     }
    ],
    "covered_by": []
@@ -33455,7 +33745,8 @@
     "j4nHoXGXF8A",
     "L0mST_BaaBA",
     "6UYbsqHRrZ8",
-    "dGGMbqe4QYQ"
+    "dGGMbqe4QYQ",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -33501,7 +33792,8 @@
     "gIVUpqVRf-w",
     "j4nHoXGXF8A",
     "L0mST_BaaBA",
-    "6UYbsqHRrZ8"
+    "6UYbsqHRrZ8",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -33531,6 +33823,10 @@
     {
      "video_id": "6UYbsqHRrZ8",
      "t": "4:39"
+    },
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "2:53"
     }
    ],
    "covered_by": []
@@ -34887,7 +35183,8 @@
     "j4nHoXGXF8A",
     "L0mST_BaaBA",
     "1VlYGttVbxE",
-    "dGGMbqe4QYQ"
+    "dGGMbqe4QYQ",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -34909,6 +35206,14 @@
     {
      "video_id": "dGGMbqe4QYQ",
      "t": "1:32"
+    },
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "1:02"
+    },
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "2:53"
     }
    ],
    "covered_by": []
@@ -35343,7 +35648,8 @@
    "domain": "synth",
    "videos": [
     "Pd28UMiGoBI",
-    "bN7dgR9a7BI"
+    "bN7dgR9a7BI",
+    "zYYtvQayXHc"
    ],
    "refs": [
     {
@@ -35353,6 +35659,10 @@
     {
      "video_id": "bN7dgR9a7BI",
      "t": "4:05"
+    },
+    {
+     "video_id": "zYYtvQayXHc",
+     "t": "0:00"
     }
    ],
    "covered_by": [
@@ -36686,7 +36996,8 @@
    "label": "variation",
    "domain": "arrangement",
    "videos": [
-    "L0mST_BaaBA"
+    "L0mST_BaaBA",
+    "5wIcu7h334w"
    ],
    "refs": [
     {
@@ -36696,6 +37007,14 @@
     {
      "video_id": "L0mST_BaaBA",
      "t": "22:14"
+    },
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "3:41"
+    },
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "4:13"
     }
    ],
    "covered_by": []
@@ -38264,7 +38583,8 @@
    "domain": "synth",
    "videos": [
     "Nck9SX52qpU",
-    "00oV6DJkK3E"
+    "00oV6DJkK3E",
+    "zYYtvQayXHc"
    ],
    "refs": [
     {
@@ -38274,6 +38594,10 @@
     {
      "video_id": "00oV6DJkK3E",
      "t": "0:35"
+    },
+    {
+     "video_id": "zYYtvQayXHc",
+     "t": "0:00"
     }
    ],
    "covered_by": [
@@ -39947,12 +40271,21 @@
    "label": "asymmetric stereo",
    "domain": "synth",
    "videos": [
-    "SR9XWpVhWqU"
+    "SR9XWpVhWqU",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
      "video_id": "SR9XWpVhWqU",
      "t": "3:46"
+    },
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "10:38"
+    },
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "11:08"
     }
    ],
    "covered_by": []
@@ -42727,12 +43060,17 @@
    "label": "super massive",
    "domain": "synth",
    "videos": [
-    "-QIN_4VybDQ"
+    "-QIN_4VybDQ",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
      "video_id": "-QIN_4VybDQ",
      "t": "2:38"
+    },
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "0:37"
     }
    ],
    "covered_by": []
@@ -43119,12 +43457,17 @@
    "label": "10 db",
    "domain": "synth",
    "videos": [
-    "mmn6iSBKdp8"
+    "mmn6iSBKdp8",
+    "zYYtvQayXHc"
    ],
    "refs": [
     {
      "video_id": "mmn6iSBKdp8",
      "t": "15:17"
+    },
+    {
+     "video_id": "zYYtvQayXHc",
+     "t": "5:57"
     }
    ],
    "covered_by": []
@@ -43592,6 +43935,540 @@
     }
    ],
    "covered_by": []
+  },
+  "phrase:middle_section": {
+   "type": "phrase",
+   "label": "middle section",
+   "domain": "arrangement",
+   "videos": [
+    "5wIcu7h334w"
+   ],
+   "refs": [
+    {
+     "video_id": "5wIcu7h334w",
+     "t": "0:45"
+    }
+   ],
+   "covered_by": [
+    "brainwave-binaural-isochronic-layers"
+   ]
+  },
+  "phrase:second_section": {
+   "type": "phrase",
+   "label": "second section",
+   "domain": "synth",
+   "videos": [
+    "CP0yk0TVR2Q"
+   ],
+   "refs": [
+    {
+     "video_id": "CP0yk0TVR2Q",
+     "t": "4:01"
+    }
+   ],
+   "covered_by": [
+    "arrangement-loop-to-song-build-drop"
+   ]
+  },
+  "phrase:brain_wave": {
+   "type": "phrase",
+   "label": "brain wave",
+   "domain": "synth",
+   "videos": [
+    "zYYtvQayXHc"
+   ],
+   "refs": [
+    {
+     "video_id": "zYYtvQayXHc",
+     "t": "0:57"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:room_works": {
+   "type": "phrase",
+   "label": "room works",
+   "domain": "synth",
+   "videos": [
+    "UC2hLWImUEA"
+   ],
+   "refs": [
+    {
+     "video_id": "UC2hLWImUEA",
+     "t": "0:23"
+    }
+   ],
+   "covered_by": []
+  },
+  "value:eq=60 hz": {
+   "type": "value",
+   "label": "60 hz",
+   "domain": "synth",
+   "videos": [
+    "FA2iwomjy8M"
+   ],
+   "refs": [
+    {
+     "video_id": "FA2iwomjy8M",
+     "t": "2:38"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:sub_base": {
+   "type": "phrase",
+   "label": "sub base",
+   "domain": "synth",
+   "videos": [
+    "FA2iwomjy8M"
+   ],
+   "refs": [
+    {
+     "video_id": "FA2iwomjy8M",
+     "t": "1:13"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:high_base": {
+   "type": "phrase",
+   "label": "high base",
+   "domain": "synth",
+   "videos": [
+    "FA2iwomjy8M"
+   ],
+   "refs": [
+    {
+     "video_id": "FA2iwomjy8M",
+     "t": "1:10"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:drum_loop": {
+   "type": "phrase",
+   "label": "drum loop",
+   "domain": "synth",
+   "videos": [
+    "g11aNq3C7gg"
+   ],
+   "refs": [
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "3:47"
+    }
+   ],
+   "covered_by": [
+    "arrangement-ambient-cinematic-score",
+    "arrangement-loop-to-song-build-drop",
+    "bass-design-sub-reese-808-and-layering",
+    "mix-eq-gain-staging-and-balance",
+    "vocoder-formant-and-spectral-voice-fx"
+   ]
+  },
+  "phrase:top_drum": {
+   "type": "phrase",
+   "label": "top drum",
+   "domain": "synth",
+   "videos": [
+    "g11aNq3C7gg"
+   ],
+   "refs": [
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "3:59"
+    }
+   ],
+   "covered_by": [
+    "arrangement-ambient-cinematic-score"
+   ]
+  },
+  "value:level=6.02 db": {
+   "type": "value",
+   "label": "6.02 db",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "2:18"
+    }
+   ],
+   "covered_by": []
+  },
+  "value:level=3 db": {
+   "type": "value",
+   "label": "3 db",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "3:56"
+    },
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "6:02"
+    }
+   ],
+   "covered_by": []
+  },
+  "value:mix=6 db": {
+   "type": "value",
+   "label": "6 db",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "5:20"
+    }
+   ],
+   "covered_by": []
+  },
+  "value:stereo=45 degrees": {
+   "type": "value",
+   "label": "45 degrees",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "10:18"
+    }
+   ],
+   "covered_by": []
+  },
+  "value:stereo=100 %": {
+   "type": "value",
+   "label": "100 %",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "14:43"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:hard_panned": {
+   "type": "phrase",
+   "label": "hard panned",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "2:44"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:pan_law": {
+   "type": "phrase",
+   "label": "pan law",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "4:38"
+    }
+   ],
+   "covered_by": [
+    "wavetable-and-vector-morph-pads"
+   ]
+  },
+  "phrase:guitar_and_keys": {
+   "type": "phrase",
+   "label": "guitar and keys",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "3:14"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:differences_between": {
+   "type": "phrase",
+   "label": "differences between",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "1:16"
+    }
+   ],
+   "covered_by": [
+    "arrangement-ambient-cinematic-score"
+   ]
+  },
+  "phrase:hard_panned_signals": {
+   "type": "phrase",
+   "label": "hard panned signals",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "2:50"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:mono_downmix": {
+   "type": "phrase",
+   "label": "mono downmix",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "0:15"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:phase_differences": {
+   "type": "phrase",
+   "label": "phase differences",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "1:34"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:vice_versa": {
+   "type": "phrase",
+   "label": "vice versa",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "1:34"
+    }
+   ],
+   "covered_by": [
+    "bass-design-sub-reese-808-and-layering",
+    "filter-types-and-resonance-design",
+    "harmony-chords-voicing-and-slow-motion"
+   ]
+  },
+  "phrase:signal_is_panned": {
+   "type": "phrase",
+   "label": "signal is panned",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "2:37"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:panned_centrally": {
+   "type": "phrase",
+   "label": "panned centrally",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "5:29"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:mono_sum": {
+   "type": "phrase",
+   "label": "mono sum",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "2:12"
+    }
+   ],
+   "covered_by": [
+    "mix-eq-gain-staging-and-balance",
+    "reverb-delay-space-and-shimmer",
+    "stereo-width-haas-midside-mono-safe"
+   ]
+  },
+  "phrase:each_part": {
+   "type": "phrase",
+   "label": "each part",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "8:17"
+    }
+   ],
+   "covered_by": [
+    "arrangement-ambient-cinematic-score",
+    "drum-synthesis-and-hybrid-percussion",
+    "fm-pm-phase-distortion-sync-synthesis",
+    "generative-rhythm-euclidean-polyrhythm",
+    "harmony-chords-voicing-and-slow-motion"
+   ]
+  },
+  "phrase:mono_version": {
+   "type": "phrase",
+   "label": "mono version",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "0:42"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:hard_left": {
+   "type": "phrase",
+   "label": "hard left",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "3:08"
+    }
+   ],
+   "covered_by": [
+    "brainwave-binaural-isochronic-layers",
+    "drum-groove-programming-swing-and-ghosts",
+    "reverb-delay-space-and-shimmer",
+    "risers-impacts-transition-fx"
+   ]
+  },
+  "phrase:mono_mix": {
+   "type": "phrase",
+   "label": "mono mix",
+   "domain": "synth",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "0:33"
+    }
+   ],
+   "covered_by": []
+  },
+  "value:eq=40 hz": {
+   "type": "value",
+   "label": "40 hz",
+   "domain": "synth",
+   "videos": [
+    "zrWA9rglG24"
+   ],
+   "refs": [
+    {
+     "video_id": "zrWA9rglG24",
+     "t": "1:40"
+    }
+   ],
+   "covered_by": []
+  },
+  "value:eq=35 hz": {
+   "type": "value",
+   "label": "35 hz",
+   "domain": "synth",
+   "videos": [
+    "zrWA9rglG24"
+   ],
+   "refs": [
+    {
+     "video_id": "zrWA9rglG24",
+     "t": "1:40"
+    }
+   ],
+   "covered_by": []
+  },
+  "value:filter=300 hz": {
+   "type": "value",
+   "label": "300 hz",
+   "domain": "synth",
+   "videos": [
+    "zrWA9rglG24"
+   ],
+   "refs": [
+    {
+     "video_id": "zrWA9rglG24",
+     "t": "1:53"
+    }
+   ],
+   "covered_by": []
+  },
+  "phrase:andy_wallace": {
+   "type": "phrase",
+   "label": "andy wallace",
+   "domain": "synth",
+   "videos": [
+    "zrWA9rglG24"
+   ],
+   "refs": [
+    {
+     "video_id": "zrWA9rglG24",
+     "t": "0:06"
+    }
+   ],
+   "covered_by": []
   }
  },
  "edges": {
@@ -43808,7 +44685,11 @@
     "0IgwdHg0ZwM",
     "zEkCere2A_Y",
     "5XGrxp0ANME",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "zYYtvQayXHc",
+    "UC2hLWImUEA",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -44062,7 +44943,8 @@
     "Pf0at7zMSDw",
     "sfO-0ht06SE",
     "mmn6iSBKdp8",
-    "zEkCere2A_Y"
+    "zEkCere2A_Y",
+    "FA2iwomjy8M"
    ],
    "refs": [
     {
@@ -44211,7 +45093,9 @@
     "7idR6B2UyJg",
     "mmn6iSBKdp8",
     "zEkCere2A_Y",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -44319,7 +45203,8 @@
     "4fDLsJOP2MM",
     "rEXT0z75IyQ",
     "X2xijc3S8cc",
-    "mmn6iSBKdp8"
+    "mmn6iSBKdp8",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -44538,7 +45423,11 @@
     "mmn6iSBKdp8",
     "0IgwdHg0ZwM",
     "zEkCere2A_Y",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "zYYtvQayXHc",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -45551,7 +46440,9 @@
     "mmn6iSBKdp8",
     "zEkCere2A_Y",
     "5XGrxp0ANME",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -45663,7 +46554,8 @@
     "HnDS1YURJkE",
     "rEXT0z75IyQ",
     "X2xijc3S8cc",
-    "TYU764RIkmE"
+    "TYU764RIkmE",
+    "FA2iwomjy8M"
    ],
    "refs": [
     {
@@ -45796,7 +46688,9 @@
     "Aqe3ISng8jA",
     "QPfIOH-CWhU",
     "mmn6iSBKdp8",
-    "zEkCere2A_Y"
+    "zEkCere2A_Y",
+    "UC2hLWImUEA",
+    "FA2iwomjy8M"
    ],
    "refs": [
     {
@@ -46020,7 +46914,12 @@
     "0IgwdHg0ZwM",
     "5XGrxp0ANME",
     "-HDM5IZARyg",
-    "s3t02k1-G74"
+    "s3t02k1-G74",
+    "CP0yk0TVR2Q",
+    "UC2hLWImUEA",
+    "g11aNq3C7gg",
+    "spaqBr-cCFw",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -46125,7 +47024,9 @@
     "wU6agSvjmgQ",
     "TYU764RIkmE",
     "EuPisVu55oU",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "UC2hLWImUEA",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -46320,7 +47221,9 @@
     "p0x7e9AKqFg",
     "QPfIOH-CWhU",
     "dMzMmnRT_HE",
-    "7idR6B2UyJg"
+    "7idR6B2UyJg",
+    "CP0yk0TVR2Q",
+    "UC2hLWImUEA"
    ],
    "refs": [
     {
@@ -46730,7 +47633,8 @@
     "QPfIOH-CWhU",
     "TYU764RIkmE",
     "ET1CvImwzxw",
-    "5XGrxp0ANME"
+    "5XGrxp0ANME",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -47390,12 +48294,17 @@
    "dst": "value:decay_time=5 s",
    "type": "sets",
    "videos": [
-    "IK7cIBPKM1s"
+    "IK7cIBPKM1s",
+    "UC2hLWImUEA"
    ],
    "refs": [
     {
      "video_id": "IK7cIBPKM1s",
      "t": "7:29"
+    },
+    {
+     "video_id": "UC2hLWImUEA",
+     "t": "1:14"
     }
    ],
    "covered_by": []
@@ -47525,7 +48434,8 @@
     "X_yfys8wAJ4",
     "X2xijc3S8cc",
     "TYU764RIkmE",
-    "ET1CvImwzxw"
+    "ET1CvImwzxw",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -47762,7 +48672,9 @@
     "TYU764RIkmE",
     "dMzMmnRT_HE",
     "rK0pEiBYfq8",
-    "mmn6iSBKdp8"
+    "mmn6iSBKdp8",
+    "zYYtvQayXHc",
+    "UC2hLWImUEA"
    ],
    "refs": [
     {
@@ -47833,7 +48745,8 @@
     "00oV6DJkK3E",
     "sfO-0ht06SE",
     "7idR6B2UyJg",
-    "EuPisVu55oU"
+    "EuPisVu55oU",
+    "zrWA9rglG24"
    ],
    "refs": [
     {
@@ -47878,7 +48791,8 @@
    "videos": [
     "T2poUGh6qPg",
     "Ev4nV2G-47s",
-    "00oV6DJkK3E"
+    "00oV6DJkK3E",
+    "spaqBr-cCFw"
    ],
    "refs": [
     {
@@ -47892,6 +48806,10 @@
     {
      "video_id": "00oV6DJkK3E",
      "t": "4:54"
+    },
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "2:44"
     }
    ],
    "covered_by": [
@@ -48057,7 +48975,8 @@
     "5oW5Mb-3sF0",
     "ySjZQ697Mt0",
     "VhjJlD0Gck0",
-    "TYU764RIkmE"
+    "TYU764RIkmE",
+    "FA2iwomjy8M"
    ],
    "refs": [
     {
@@ -48102,7 +49021,8 @@
    "videos": [
     "D4K5g8t3aIc",
     "TrkXgDQbhjk",
-    "3nhk0CD_NKg"
+    "3nhk0CD_NKg",
+    "zYYtvQayXHc"
    ],
    "refs": [
     {
@@ -48116,6 +49036,10 @@
     {
      "video_id": "3nhk0CD_NKg",
      "t": "16:31"
+    },
+    {
+     "video_id": "zYYtvQayXHc",
+     "t": "5:57"
     }
    ],
    "covered_by": [
@@ -48140,7 +49064,8 @@
     "Cx8mEhPdtB4",
     "X2xijc3S8cc",
     "sfO-0ht06SE",
-    "TYU764RIkmE"
+    "TYU764RIkmE",
+    "FA2iwomjy8M"
    ],
    "refs": [
     {
@@ -48318,12 +49243,17 @@
    "dst": "tool:Vital",
    "type": "part-of",
    "videos": [
-    "9v-p2k8Nnec"
+    "9v-p2k8Nnec",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
      "video_id": "9v-p2k8Nnec",
      "t": "6:32"
+    },
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "0:55"
     }
    ],
    "covered_by": []
@@ -48523,7 +49453,8 @@
     "CwRN2ZVZweA",
     "HPDGp6b829s",
     "_MgJJpqxcn8",
-    "X2xijc3S8cc"
+    "X2xijc3S8cc",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -48577,7 +49508,8 @@
     "SR9XWpVhWqU",
     "HsCHTobiv6Y",
     "Cx8mEhPdtB4",
-    "-QIN_4VybDQ"
+    "-QIN_4VybDQ",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -48635,7 +49567,8 @@
     "wU6agSvjmgQ",
     "QPfIOH-CWhU",
     "dMzMmnRT_HE",
-    "mmn6iSBKdp8"
+    "mmn6iSBKdp8",
+    "UC2hLWImUEA"
    ],
    "refs": [
     {
@@ -49004,7 +49937,8 @@
     "Z2mgB3LYkgQ",
     "X4TPAWQw4ss",
     "oZsiE6KckQM",
-    "LANPsnGB_yY"
+    "LANPsnGB_yY",
+    "CP0yk0TVR2Q"
    ],
    "refs": [
     {
@@ -49022,6 +49956,10 @@
     {
      "video_id": "LANPsnGB_yY",
      "t": "9:23"
+    },
+    {
+     "video_id": "CP0yk0TVR2Q",
+     "t": "8:18"
     }
    ],
    "covered_by": []
@@ -49140,7 +50078,9 @@
     "pO5BOqCS9mo",
     "p1-WmITJqBk",
     "5oW5Mb-3sF0",
-    "wU6agSvjmgQ"
+    "wU6agSvjmgQ",
+    "FA2iwomjy8M",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -49166,6 +50106,14 @@
     {
      "video_id": "wU6agSvjmgQ",
      "t": "3:43"
+    },
+    {
+     "video_id": "FA2iwomjy8M",
+     "t": "4:02"
+    },
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "2:37"
     }
    ],
    "covered_by": []
@@ -49185,7 +50133,8 @@
     "36RxPGRMsZU",
     "p1-WmITJqBk",
     "5oW5Mb-3sF0",
-    "VhjJlD0Gck0"
+    "VhjJlD0Gck0",
+    "FA2iwomjy8M"
    ],
    "refs": [
     {
@@ -49786,7 +50735,8 @@
     "iFkph3sCmw0",
     "p1-WmITJqBk",
     "5oW5Mb-3sF0",
-    "VhjJlD0Gck0"
+    "VhjJlD0Gck0",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -49804,6 +50754,10 @@
     {
      "video_id": "VhjJlD0Gck0",
      "t": "8:58"
+    },
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "0:55"
     }
    ],
    "covered_by": []
@@ -50284,7 +51238,8 @@
     "WctiTN8PLWY",
     "wU6agSvjmgQ",
     "LANPsnGB_yY",
-    "TYU764RIkmE"
+    "TYU764RIkmE",
+    "CP0yk0TVR2Q"
    ],
    "refs": [
     {
@@ -50786,7 +51741,8 @@
    "type": "part-of",
    "videos": [
     "SMB34GRgQWQ",
-    "auztdZ8ysLU"
+    "auztdZ8ysLU",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -50796,6 +51752,10 @@
     {
      "video_id": "auztdZ8ysLU",
      "t": "1:05"
+    },
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "2:53"
     }
    ],
    "covered_by": []
@@ -53005,7 +53965,8 @@
     "Py4XQbjvn4o",
     "ZKR8ODDIWqE",
     "LANPsnGB_yY",
-    "Ky7jN8QmxDo"
+    "Ky7jN8QmxDo",
+    "CP0yk0TVR2Q"
    ],
    "refs": [
     {
@@ -53023,6 +53984,10 @@
     {
      "video_id": "Ky7jN8QmxDo",
      "t": "0:45"
+    },
+    {
+     "video_id": "CP0yk0TVR2Q",
+     "t": "8:18"
     }
    ],
    "covered_by": []
@@ -53056,7 +54021,8 @@
     "E8b_N1RBCxE",
     "CRWBHFIikqc",
     "CwRN2ZVZweA",
-    "sNdpvcQqrP8"
+    "sNdpvcQqrP8",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -53078,6 +54044,10 @@
     {
      "video_id": "sNdpvcQqrP8",
      "t": "2:01"
+    },
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "2:53"
     }
    ],
    "covered_by": []
@@ -53090,7 +54060,8 @@
     "YQbj-HEk1xw",
     "QdveXtMhAnk",
     "HsCHTobiv6Y",
-    "-QIN_4VybDQ"
+    "-QIN_4VybDQ",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -53108,6 +54079,10 @@
     {
      "video_id": "-QIN_4VybDQ",
      "t": "2:31"
+    },
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "2:53"
     }
    ],
    "covered_by": []
@@ -53152,12 +54127,17 @@
    "dst": "tool:Valhalla",
    "type": "part-of",
    "videos": [
-    "E8b_N1RBCxE"
+    "E8b_N1RBCxE",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
      "video_id": "E8b_N1RBCxE",
      "t": "14:50"
+    },
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "2:53"
     }
    ],
    "covered_by": []
@@ -53679,7 +54659,8 @@
    "type": "part-of",
    "videos": [
     "v11TzDYmarQ",
-    "p1-WmITJqBk"
+    "p1-WmITJqBk",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
@@ -53689,6 +54670,10 @@
     {
      "video_id": "p1-WmITJqBk",
      "t": "20:08"
+    },
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "3:05"
     }
    ],
    "covered_by": []
@@ -54669,12 +55654,17 @@
    "dst": "tool:Massive",
    "type": "part-of",
    "videos": [
-    "QdveXtMhAnk"
+    "QdveXtMhAnk",
+    "g11aNq3C7gg"
    ],
    "refs": [
     {
      "video_id": "QdveXtMhAnk",
      "t": "0:00"
+    },
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "2:53"
     }
    ],
    "covered_by": []
@@ -56341,12 +57331,17 @@
    "dst": "value:level=10 db",
    "type": "sets",
    "videos": [
-    "mmn6iSBKdp8"
+    "mmn6iSBKdp8",
+    "zYYtvQayXHc"
    ],
    "refs": [
     {
      "video_id": "mmn6iSBKdp8",
      "t": "15:17"
+    },
+    {
+     "video_id": "zYYtvQayXHc",
+     "t": "5:57"
     }
    ],
    "covered_by": []
@@ -56380,13 +57375,238 @@
     }
    ],
    "covered_by": []
+  },
+  "module:chorus|part-of|tool:Vital": {
+   "src": "module:chorus",
+   "dst": "tool:Vital",
+   "type": "part-of",
+   "videos": [
+    "CP0yk0TVR2Q"
+   ],
+   "refs": [
+    {
+     "video_id": "CP0yk0TVR2Q",
+     "t": "8:45"
+    }
+   ],
+   "covered_by": []
+  },
+  "module:eq|sets|value:eq=60 hz": {
+   "src": "module:eq",
+   "dst": "value:eq=60 hz",
+   "type": "sets",
+   "videos": [
+    "FA2iwomjy8M"
+   ],
+   "refs": [
+    {
+     "video_id": "FA2iwomjy8M",
+     "t": "2:38"
+    }
+   ],
+   "covered_by": []
+  },
+  "module:flanger|part-of|tool:Valhalla": {
+   "src": "module:flanger",
+   "dst": "tool:Valhalla",
+   "type": "part-of",
+   "videos": [
+    "g11aNq3C7gg"
+   ],
+   "refs": [
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "2:53"
+    }
+   ],
+   "covered_by": []
+  },
+  "module:lfo|part-of|tool:Valhalla": {
+   "src": "module:lfo",
+   "dst": "tool:Valhalla",
+   "type": "part-of",
+   "videos": [
+    "g11aNq3C7gg"
+   ],
+   "refs": [
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "2:53"
+    }
+   ],
+   "covered_by": []
+  },
+  "module:chorus|part-of|tool:Valhalla": {
+   "src": "module:chorus",
+   "dst": "tool:Valhalla",
+   "type": "part-of",
+   "videos": [
+    "g11aNq3C7gg"
+   ],
+   "refs": [
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "2:53"
+    }
+   ],
+   "covered_by": []
+  },
+  "module:lfo|part-of|tool:Massive": {
+   "src": "module:lfo",
+   "dst": "tool:Massive",
+   "type": "part-of",
+   "videos": [
+    "g11aNq3C7gg"
+   ],
+   "refs": [
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "2:53"
+    }
+   ],
+   "covered_by": []
+  },
+  "module:chorus|part-of|tool:Massive": {
+   "src": "module:chorus",
+   "dst": "tool:Massive",
+   "type": "part-of",
+   "videos": [
+    "g11aNq3C7gg"
+   ],
+   "refs": [
+    {
+     "video_id": "g11aNq3C7gg",
+     "t": "2:53"
+    }
+   ],
+   "covered_by": []
+  },
+  "param:level|sets|value:level=6.02 db": {
+   "src": "param:level",
+   "dst": "value:level=6.02 db",
+   "type": "sets",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "2:18"
+    }
+   ],
+   "covered_by": []
+  },
+  "param:level|sets|value:level=3 db": {
+   "src": "param:level",
+   "dst": "value:level=3 db",
+   "type": "sets",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "3:56"
+    }
+   ],
+   "covered_by": []
+  },
+  "param:mix|sets|value:mix=6 db": {
+   "src": "param:mix",
+   "dst": "value:mix=6 db",
+   "type": "sets",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "5:20"
+    }
+   ],
+   "covered_by": []
+  },
+  "module:stereo|sets|value:stereo=45 degrees": {
+   "src": "module:stereo",
+   "dst": "value:stereo=45 degrees",
+   "type": "sets",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "10:18"
+    }
+   ],
+   "covered_by": []
+  },
+  "module:stereo|sets|value:stereo=100 %": {
+   "src": "module:stereo",
+   "dst": "value:stereo=100 %",
+   "type": "sets",
+   "videos": [
+    "spaqBr-cCFw"
+   ],
+   "refs": [
+    {
+     "video_id": "spaqBr-cCFw",
+     "t": "14:43"
+    }
+   ],
+   "covered_by": []
+  },
+  "module:eq|sets|value:eq=40 hz": {
+   "src": "module:eq",
+   "dst": "value:eq=40 hz",
+   "type": "sets",
+   "videos": [
+    "zrWA9rglG24"
+   ],
+   "refs": [
+    {
+     "video_id": "zrWA9rglG24",
+     "t": "1:40"
+    }
+   ],
+   "covered_by": []
+  },
+  "module:eq|sets|value:eq=35 hz": {
+   "src": "module:eq",
+   "dst": "value:eq=35 hz",
+   "type": "sets",
+   "videos": [
+    "zrWA9rglG24"
+   ],
+   "refs": [
+    {
+     "video_id": "zrWA9rglG24",
+     "t": "1:40"
+    }
+   ],
+   "covered_by": []
+  },
+  "module:filter|sets|value:filter=300 hz": {
+   "src": "module:filter",
+   "dst": "value:filter=300 hz",
+   "type": "sets",
+   "videos": [
+    "zrWA9rglG24"
+   ],
+   "refs": [
+    {
+     "video_id": "zrWA9rglG24",
+     "t": "1:53"
+    }
+   ],
+   "covered_by": []
   }
  },
  "stats": {
-  "videos": 321,
-  "nodes": 1579,
-  "edges": 439,
+  "videos": 329,
+  "nodes": 1612,
+  "edges": 454,
   "uncovered_nodes": 25,
-  "uncovered_edges": 174
+  "uncovered_edges": 183
  }
 }

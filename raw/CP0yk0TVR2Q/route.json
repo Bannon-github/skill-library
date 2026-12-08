@@ -1,0 +1,180 @@
+{
+ "video_id": "CP0yk0TVR2Q",
+ "started_at": "2026-12-08T16:23:45.688641+00:00",
+ "outcome": "CANDIDATES_READY",
+ "route": "auto-target-original-audio",
+ "language_code": "en",
+ "original_language": "en",
+ "is_generated": true,
+ "translated": false,
+ "translation_method": null,
+ "domain": "synth",
+ "graph": {
+  "video_id": "CP0yk0TVR2Q",
+  "domain": "synth",
+  "out": "/workspace/skill-library/raw/CP0yk0TVR2Q/graph.json",
+  "segments": 283,
+  "windows": 46,
+  "nodes": 44,
+  "edges": 59,
+  "nodes_by_type": {
+   "module": 10,
+   "concept": 11,
+   "step": 13,
+   "technique": 2,
+   "tool": 2,
+   "param": 5,
+   "phrase": 1
+  },
+  "edges_by_type": {
+   "mentions": 39,
+   "precedes": 12,
+   "part-of": 8
+  },
+  "words": 2046
+ },
+ "gaps": {
+  "video_id": "CP0yk0TVR2Q",
+  "graph_nodes": 44,
+  "graph_edges": 59,
+  "terms_checked": 31,
+  "terms_covered": 1,
+  "gap_nodes": 30,
+  "gap_nodes_excl_phrases": 30,
+  "relations_checked": 0,
+  "gap_edges": 0,
+  "candidates": 1,
+  "kg": {
+   "videos": 323,
+   "nodes": 1581,
+   "edges": 440,
+   "uncovered_nodes": 25,
+   "uncovered_edges": 174
+  },
+  "candidate_ids": [
+   "synth-eq-reverb-warmth-1-27"
+  ],
+  "decision": "GAP",
+  "covered_verdict": {
+   "reasons": [
+    "dense gap-step candidates",
+    "uncovered techniques: technique:harmonic_exciter, technique:saturation_devices",
+    "thin procedure evidence (2 items) and best single-skill topic profile 0.0 < 0.8"
+   ],
+   "best_skill": null,
+   "profile_share": 0.0,
+   "best_proc_overlap": 0.0,
+   "specific_items": 2,
+   "uncovered_techniques": [
+    "technique:harmonic_exciter",
+    "technique:saturation_devices"
+   ],
+   "video_novelty": 0.027,
+   "video_novelty_verdict": "NOVEL"
+  }
+ },
+ "decisions": [
+  {
+   "q": "Q0 pipeline env importable?",
+   "a": true
+  },
+  {
+   "q": "Q1 transcript already saved?",
+   "a": false,
+   "then": "fetch via track ladder"
+  },
+  {
+   "q": "Q2 track ladder produced English text?",
+   "a": true,
+   "evidence": "auto-target-original-audio"
+  },
+  {
+   "q": "Q3 transcript usable (>=150 words, not music-only)?",
+   "a": true,
+   "evidence": {
+    "words": 2057,
+    "music_markers": 11
+   }
+  },
+  {
+   "q": "Q4 English text is a translation?",
+   "a": false,
+   "evidence": "direct"
+  },
+  {
+   "q": "Q5 domain lexicon matched (>=8 hits)?",
+   "a": true,
+   "evidence": {
+    "domain": "synth",
+    "scores": {
+     "arrangement": 42,
+     "blender": 2,
+     "crypto": 0,
+     "drone": 2,
+     "sidehustle": 1,
+     "synth": 89
+    }
+   }
+  },
+  {
+   "q": "Q6 term graph built?",
+   "a": true,
+   "evidence": {
+    "nodes": 44,
+    "edges": 59
+   }
+  },
+  {
+   "q": "Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)?",
+   "a": true,
+   "evidence": {
+    "gap_nodes_excl_phrases": 30,
+    "gap_edges": 0,
+    "candidates": 1,
+    "covered_verdict": {
+     "reasons": [
+      "dense gap-step candidates",
+      "uncovered techniques: technique:harmonic_exciter, technique:saturation_devices",
+      "thin procedure evidence (2 items) and best single-skill topic profile 0.0 < 0.8"
+     ],
+     "best_skill": null,
+     "profile_share": 0.0,
+     "best_proc_overlap": 0.0,
+     "specific_items": 2,
+     "uncovered_techniques": [
+      "technique:harmonic_exciter",
+      "technique:saturation_devices"
+     ],
+     "video_novelty": 0.027,
+     "video_novelty_verdict": "NOVEL"
+    }
+   },
+   "then": "NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py"
+  }
+ ],
+ "fetch_decisions": [
+  {
+   "q": "yt-dlp probe ok? (availability + original language)",
+   "a": true,
+   "evidence": "en"
+  },
+  {
+   "q": "transcript tracks listed?",
+   "a": true,
+   "evidence": [
+    "en(auto)"
+   ]
+  },
+  {
+   "q": "track ladder",
+   "a": [
+    "2:auto-target-original-audio:en"
+   ]
+  },
+  {
+   "q": "fetch auto-target-original-audio (en)",
+   "a": true
+  }
+ ],
+ "finished_at": "2026-12-08T16:23:48.721011+00:00"
+}

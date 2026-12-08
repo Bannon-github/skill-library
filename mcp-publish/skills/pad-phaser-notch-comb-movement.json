@@ -86,6 +86,12 @@
         "video_id": "VRq4PzW4ztU",
         "url": "https://www.youtube.com/watch?v=VRq4PzW4ztU",
         "title": "Ableton Live Tutorials: Exploring Ableton Live's Phaser-Flanger"
+      },
+      {
+        "from_skill": "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
+        "video_id": "UC2hLWImUEA",
+        "url": "https://www.youtube.com/watch?v=UC2hLWImUEA",
+        "title": "Cubase Tutorial - Adding movement to a reverb tail using a phaser"
       }
     ]
   },
@@ -361,6 +367,18 @@
         "Enable the envelope follower, add positive depth, slow attack and release so louder pad swells push the notch centre up and it relaxes as the pad fades.",
         "Add warmth (low-pass + light drive) to taste for a vintage, slightly darker tone; check the pad's level after."
       ]
+    },
+    {
+      "from_skill": "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
+      "name": "Phaser on the reverb return: a 100%-wet long reverb with 150 ms pre-delay whose tail alone is phased by a slow, unsynced phaser",
+      "goal": "Add slow spacey movement to the reverb tail of a part (source: a clap) without touching the dry sound: put a reverb on a send/return channel at 100% wet with ~150 ms pre-delay, ~5 s decay and ~80% diffusion, send the part about halfway, then insert a phaser after the reverb on the return only (tempo sync off, rate ~0.2 Hz, mix ~50%, stereo spread ~75%, feedback ~50%), raising feedback for a more exaggerated sweep. Delta vs our phaser cluster: phaser placed post-reverb on the return so only the tail moves.",
+      "steps": [
+        "Create an effect/return channel with a reverb; set mix to 100% wet.",
+        "Reverb settings: pre-delay ~150 ms, decay ~5 s, diffusion ~80% (thickness).",
+        "On the source part, enable a send to the return and set it about halfway; set the return fader to blend wet against dry.",
+        "Insert a phaser after the reverb on the return: tempo sync off, rate ~0.2 Hz, mix ~50%, stereo spread ~75%, feedback ~50%.",
+        "Adjust to taste: more feedback = more exaggerated, resonant sweep; faster rate = quicker sweep; return to a slow rate for pads/ambient."
+      ]
     }
   ],
   "merged_from": [
@@ -376,7 +394,8 @@
     "phaser-pad-four-bar-ramp-inverse-filter-peaks-reverb-mix-counter-automation",
     "phaser-drums-ping-allpass-bank-short-impulse-feedback-ring-poles-sequenced-sweep-and-resonance",
     "phaser-static-notch-tone-shaping-few-notch-slow-swirl-pad-hat-loop-phaser-after-delay-send-section-bus-phaser-variation",
-    "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive"
+    "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
+    "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate"
   ],
   "tags": [
     "allpass",
@@ -427,6 +446,7 @@
     "phaser-pad-four-bar-ramp-inverse-filter-peaks-reverb-mix-counter-automation",
     "phaser-drums-ping-allpass-bank-short-impulse-feedback-ring-poles-sequenced-sweep-and-resonance",
     "phaser-static-notch-tone-shaping-few-notch-slow-swirl-pad-hat-loop-phaser-after-delay-send-section-bus-phaser-variation",
-    "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive"
+    "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
+    "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate"
   ]
 }

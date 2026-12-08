@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
+  "name": "Phaser on the reverb return: a 100%-wet long reverb with 150 ms pre-delay whose tail alone is phased by a slow, unsynced phaser",
+  "goal": "Add slow spacey movement to the reverb tail of a part (source: a clap) without touching the dry sound: put a reverb on a send/return channel at 100% wet with ~150 ms pre-delay, ~5 s decay and ~80% diffusion, send the part about halfway, then insert a phaser after the reverb on the return only (tempo sync off, rate ~0.2 Hz, mix ~50%, stereo spread ~75%, feedback ~50%), raising feedback for a more exaggerated sweep. Delta vs our phaser cluster: phaser placed post-reverb on the return so only the tail moves.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "UC2hLWImUEA",
+    "url": "https://www.youtube.com/watch?v=UC2hLWImUEA",
+    "title": "Cubase Tutorial - Adding movement to a reverb tail using a phaser",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/UC2hLWImUEA/agent-skill-phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate.json",
+    "batch": "2026-12-08-morning-hunt"
+  },
+  "prerequisites": [
+    "DAW or Web Audio graph with send/return (aux) channels and insert chains",
+    "Reverb with pre-delay, decay time and diffusion; phaser with rate, feedback, mix and stereo spread"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "audio/MIDI track",
+      "description": "Dry part to give a moving tail (clap, pad stab, pluck)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "return_channel",
+      "type": "effect chain",
+      "description": "Reverb (100% wet) -> phaser on the return"
+    },
+    {
+      "name": "mix",
+      "type": "stereo audio",
+      "description": "Dry part plus moving tail"
+    }
+  ],
+  "constraints": [
+    "The dry channel stays untouched; only the return carries reverb + phaser.",
+    "Return reverb is 100% wet; balance with the send level and the return fader.",
+    "Pre-delay (~150 ms) leaves space before the tail so the mix is not cloudy.",
+    "Phaser rate slow and unsynced (~0.2 Hz); this moves notches, not pitch, so it stays within the steady-pitch preference; avoid fast rates that sound like wobble.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Create an effect/return channel with a reverb; set mix to 100% wet.",
+      "tool": "Send/return channel",
+      "expect": "Return outputs only wet signal"
+    },
+    {
+      "n": 2,
+      "action": "Reverb settings: pre-delay ~150 ms, decay ~5 s, diffusion ~80% (thickness).",
+      "tool": "Reverb",
+      "expect": "Big, expansive tail starting after a short gap"
+    },
+    {
+      "n": 3,
+      "action": "On the source part, enable a send to the return and set it about halfway; set the return fader to blend wet against dry.",
+      "tool": "Send level + return fader",
+      "expect": "Dry part with a clearly audible tail"
+    },
+    {
+      "n": 4,
+      "action": "Insert a phaser after the reverb on the return: tempo sync off, rate ~0.2 Hz, mix ~50%, stereo spread ~75%, feedback ~50%.",
+      "tool": "Phaser (post-reverb insert)",
+      "expect": "Tail sweeps slowly; dry part unchanged"
+    },
+    {
+      "n": 5,
+      "action": "Adjust to taste: more feedback = more exaggerated, resonant sweep; faster rate = quicker sweep; return to a slow rate for pads/ambient.",
+      "tool": "Phaser feedback/rate",
+      "expect": "Desired amount of spacey motion"
+    }
+  ],
+  "verification": [
+    "Bypassing the phaser changes only the return channel output (dry channel spectrum identical).",
+    "Spectrogram of the tail shows notches moving at roughly 0.1-0.3 Hz.",
+    "Pre-delay: onset of reverb energy ~150 ms after the dry transient.",
+    "Pitch tracker on the tail shows no pitch modulation (notch motion only)."
+  ],
+  "tags": [
+    "phaser",
+    "reverb",
+    "send-return",
+    "movement",
+    "tail",
+    "modulation",
+    "fx-chain",
+    "space",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate"
+}

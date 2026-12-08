@@ -101,3 +101,13 @@ Source: [How to make Ambient Dub Techno like Rhythm & Sound in Ableton with free
 - Bass: a filtered square wave with notes between the kicks; add a kick-keyed compressor so they never overlap.
 - Chords: saw + square an octave below, heavy low-pass with resonance, filter envelope with a little attack and decay under 1 s, velocity to filter (lower velocity = darker); bit-crush instead of distortion, cut lows and crusher highs, phaser, heavy compression so level stays even as the filter opens, then huge reverb; automate delay feedback across the track.
 - Response melody: square + saw an octave higher with a slow LFO on the filter, answering the chords.
+
+### Ambient breakbeat drum bed: simple kick/snare spine, a high-passed break as top loop, end-of-phrase break swaps, saturated drums that enter together with the bass
+Source: [BETTER AMBIENT DNB IN 8 MINUTES | Ableton ambient drum and bass tutorial](https://www.youtube.com/watch?v=g11aNq3C7gg) · was `ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass`
+- Pad foundation: play the chords, move the middle notes up one octave, and add a long, deep reverb so the chords become a pad; optionally layer a contrasting second pad (one bright/shimmery from heavy unison, one clean and melancholic).
+- Spine: program a basic DnB kick and snare structure; make every second snare hit a different sample.
+- Top loop: take a break, cut all lows and mids with EQ so only the percussive top remains, and layer it over the spine.
+- Phrase ends: cut the top loop at the end of each 4- or 8-bar phrase and drop in a completely different break bit; optionally layer a second classic break under the whole pattern.
+- Saturate/distort the drum bus (a heavy crunchy saturation on the highs in the source) for fuller, punchier drums.
+- Melody: a 4-bar call melody fading in and out with half-bar gaps, and a brighter response melody that fills those gaps.
+- Arrange: intro (chords opened up with an LFO/filter or fade, top loop only) -> hook (bass and saturated drums enter together) -> bridge (one melodic instrument, e.g. reverb/delay piano in the same scale) -> second hook -> outro with everything muted except one instrument.

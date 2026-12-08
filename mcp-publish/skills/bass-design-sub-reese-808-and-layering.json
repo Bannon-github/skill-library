@@ -122,6 +122,12 @@
         "video_id": "W7EK9Y7io88",
         "url": "https://www.youtube.com/watch?v=W7EK9Y7io88",
         "title": "10 Must-Know Tricks for Punchy Bass"
+      },
+      {
+        "from_skill": "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
+        "video_id": "FA2iwomjy8M",
+        "url": "https://www.youtube.com/watch?v=FA2iwomjy8M",
+        "title": "The Key To HUGE Bass Every time (EDM Tutorial)"
       }
     ]
   },
@@ -486,6 +492,18 @@
         "Section contrast: for a B section use a comb-filter or notch+LP filter type on the bass (hollow tone) at a fixed setting, or chop a same-key bass sample (repitched by whole semitones, EQ-matched to the main bass, faded) into a gap as a fill.",
         "Final bus: keep the bass mono below ~120 Hz (ours) and add a safety limiter."
       ]
+    },
+    {
+      "from_skill": "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
+      "name": "Two-layer bass built sub-first: chord-root notes, a square through a closed low-pass opened by a filter envelope, tuned to 40-60 Hz, then a unison high layer with the same envelope",
+      "goal": "Build a big bass in two separate synth layers, always sub first: take the lowest note of each chord as the bass line, make the sub from a square wave through a fully closed low-pass whose cutoff is opened by a full-depth filter envelope with low sustain (a plucky sub), move the notes by octaves until the strongest sub energy sits between ~40 and 60 Hz (not 100-200 Hz), then make the high layer from a square with unison and the same closed-filter envelope, opening each filter slightly to show a few more harmonics and low-cutting the high layer to make room for the sub.",
+      "steps": [
+        "Copy the chords and keep only the lowest note of each chord as the bass line on the sub track.",
+        "Sub: initialise a synth, square wave, low-pass filter fully closed, filter envelope routed to cutoff at full depth, sustain turned down.",
+        "With an analyser open, transpose the sub line by octaves until its strongest energy is 40-60 Hz (source: it started at 100-200 Hz, moved down two octaves then up one); move individual notes down where it helps; open the filter slightly to add warmth/harmonics.",
+        "High layer: a second synth, square with unison, low-pass + the same full-depth filter envelope and low sustain (plucked bass); transpose to taste.",
+        "Open the high layer's filter a little to show more harmonics and low-cut it so it does not overlap the sub."
+      ]
     }
   ],
   "merged_from": [
@@ -507,7 +525,8 @@
     "house-organ-bass-sine-sub-unfiltered-plus-square-fifth-two-octaves-up-lp24-keytrack",
     "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
     "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
-    "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone"
+    "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
+    "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer"
   ],
   "tags": [
     "808",
@@ -564,6 +583,7 @@
     "house-organ-bass-sine-sub-unfiltered-plus-square-fifth-two-octaves-up-lp24-keytrack",
     "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
     "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
-    "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone"
+    "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
+    "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer"
   ]
 }

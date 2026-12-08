@@ -147,3 +147,11 @@ Source: [Ableton Live Tutorials: Exploring Ableton Live's Phaser-Flanger](https:
 - With many notches, modulate spread with blend at max so the centre stays still and the notches expand/compress around it (blend at min instead slides the whole set).
 - Enable the envelope follower, add positive depth, slow attack and release so louder pad swells push the notch centre up and it relaxes as the pad fades.
 - Add warmth (low-pass + light drive) to taste for a vintage, slightly darker tone; check the pad's level after.
+
+### Phaser on the reverb return: a 100%-wet long reverb with 150 ms pre-delay whose tail alone is phased by a slow, unsynced phaser
+Source: [Cubase Tutorial - Adding movement to a reverb tail using a phaser](https://www.youtube.com/watch?v=UC2hLWImUEA) · was `phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate`
+- Create an effect/return channel with a reverb; set mix to 100% wet.
+- Reverb settings: pre-delay ~150 ms, decay ~5 s, diffusion ~80% (thickness).
+- On the source part, enable a send to the return and set it about halfway; set the return fader to blend wet against dry.
+- Insert a phaser after the reverb on the return: tempo sync off, rate ~0.2 Hz, mix ~50%, stereo spread ~75%, feedback ~50%.
+- Adjust to taste: more feedback = more exaggerated, resonant sweep; faster rate = quicker sweep; return to a slow rate for pads/ambient.

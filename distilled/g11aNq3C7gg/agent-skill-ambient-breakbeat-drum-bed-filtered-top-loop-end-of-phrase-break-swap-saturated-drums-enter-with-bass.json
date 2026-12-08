@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "id": "ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass",
+  "name": "Ambient breakbeat drum bed: simple kick/snare spine, a high-passed break as top loop, end-of-phrase break swaps, saturated drums that enter together with the bass",
+  "goal": "Build drums for an ambient drum & bass / breakbeat track without reusing one stock loop: program a basic kick-snare structure with every second snare a different sample, take a breakbeat and cut all its lows and mids so it becomes a top loop that leaves room for kick and snare, cut the top loop out at the end of each 4 or 8 bar phrase and drop in a different break instead, optionally layer a second classic break, saturate/distort the drums for fullness and punch, and arrange so the intro's reverb-pad chords open up into the full sound with only the top loop, then bass and saturated drums arrive at the same moment; end with an outro of a single instrument.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "g11aNq3C7gg",
+    "url": "https://www.youtube.com/watch?v=g11aNq3C7gg",
+    "title": "BETTER AMBIENT DNB IN 8 MINUTES | Ableton ambient drum and bass tutorial",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/g11aNq3C7gg/agent-skill-ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass.json",
+    "batch": "2026-12-08-morning-hunt"
+  },
+  "prerequisites": [
+    "DAW with drum sampler/clips, EQ (high-pass/low-cut), saturation/distortion, volume automation",
+    "Breakbeat samples you have rights to, chords on a pad with long reverb"
+  ],
+  "inputs": [
+    {
+      "name": "chords",
+      "type": "MIDI",
+      "description": "Simple progression (source: Gm F Dm F)",
+      "required": true
+    },
+    {
+      "name": "breaks",
+      "type": "audio",
+      "description": "Two or more breakbeats",
+      "required": true
+    },
+    {
+      "name": "tempo_bpm",
+      "type": "number",
+      "description": "DnB tempo (ours: ~170-174)",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "drum_bed",
+      "type": "audio/MIDI tracks",
+      "description": "Spine + filtered top loop + phrase-end swaps, saturated"
+    },
+    {
+      "name": "arrangement",
+      "type": "table",
+      "description": "Intro, hook, bridge, hook, outro with entries"
+    }
+  ],
+  "constraints": [
+    "Top loop: cut all lows and mids from the break (ours: high-pass around 400-600 Hz) so kick and snare own that space.",
+    "Phrase-end variety comes from swapping in a different break for the last part of a 4/8-bar phrase; keep cuts as clean gaps/swaps, not rapid retrigger stutters or ticking glitches (Matt's no-clicks preference).",
+    "Saturation should make drums fuller and punchier, not harsh; check level-matched.",
+    "Pads from chords: move the middle chord notes up an octave for width and add long reverb; melody arps stay on steady pitches (no random notes).",
+    "The source enters full drums after an intro; for Matt, let the kick-snare spine (or at least the top loop) be present by ~bar 8 / ~12 s.",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Pad foundation: play the chords, move the middle notes up one octave, and add a long, deep reverb so the chords become a pad; optionally layer a contrasting second pad (one bright/shimmery from heavy unison, one clean and melancholic).",
+      "tool": "Synth + reverb",
+      "expect": "Wide reverberant pad bed"
+    },
+    {
+      "n": 2,
+      "action": "Spine: program a basic DnB kick and snare structure; make every second snare hit a different sample.",
+      "tool": "Drum sampler",
+      "expect": "Simple spine with alternating snare colour"
+    },
+    {
+      "n": 3,
+      "action": "Top loop: take a break, cut all lows and mids with EQ so only the percussive top remains, and layer it over the spine.",
+      "tool": "EQ high-pass on break",
+      "expect": "Busy top end without fighting kick/snare"
+    },
+    {
+      "n": 4,
+      "action": "Phrase ends: cut the top loop at the end of each 4- or 8-bar phrase and drop in a completely different break bit; optionally layer a second classic break under the whole pattern.",
+      "tool": "Clip edits",
+      "expect": "Variety at every phrase end"
+    },
+    {
+      "n": 5,
+      "action": "Saturate/distort the drum bus (a heavy crunchy saturation on the highs in the source) for fuller, punchier drums.",
+      "tool": "Saturation/distortion",
+      "expect": "Drums fuller and more present at matched level"
+    },
+    {
+      "n": 6,
+      "action": "Melody: a 4-bar call melody fading in and out with half-bar gaps, and a brighter response melody that fills those gaps.",
+      "tool": "MIDI",
+      "expect": "Call-and-response hook"
+    },
+    {
+      "n": 7,
+      "action": "Arrange: intro (chords opened up with an LFO/filter or fade, top loop only) -> hook (bass and saturated drums enter together) -> bridge (one melodic instrument, e.g. reverb/delay piano in the same scale) -> second hook -> outro with everything muted except one instrument.",
+      "tool": "Arrangement",
+      "expect": "Drop lands because bass and drums arrive at the same moment"
+    }
+  ],
+  "verification": [
+    "Top-loop track has < -24 dB energy below ~300 Hz relative to its peak.",
+    "At each 4/8-bar phrase end the top-loop audio differs (break swap present).",
+    "Alternate snare hits use different samples (spectral difference between hits 1 and 2).",
+    "No events with rise < 5 ms above -30 dBFS repeated faster than 20 Hz (no rapid stutter clicks).",
+    "Bass and full drums share the same entry bar."
+  ],
+  "tags": [
+    "drums",
+    "breakbeat",
+    "ambient-dnb",
+    "top-loop",
+    "saturation",
+    "arrangement",
+    "call-and-response",
+    "pads",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass"
+}

@@ -300,3 +300,15 @@ Source: [How to Write Ambient Fantasy Music (Like Skyrim)](https://www.youtube.c
 - Orchestrate: a synth pad plays the key's root + fifth (or the most frequent note) across several octaves through the whole piece, quiet in the back.
 - Phrases 1-2: strings and choir double the lines. Phrase 3: chords + pedal to strings or choir, ostinati to the other (or to solo instruments). Phrase 4: given to the section that did not play the ostinati; the other section's ostinati fade out while the chords continue.
 - Use plenty of reverb on everything for the characteristic wet ambient sound; render and listen through for any phrase that repeats without a change.
+
+### Drumless cinematic arrangement: per-section layer swaps, ambience in/out, reversed bass swells, string reverb swell-outs, and a master that widens and washes in
+Source: [breaking down a cinematic lofi track [track breakdown]](https://www.youtube.com/watch?v=CP0yk0TVR2Q) · was `drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash`
+- Set tempo/metre to suit the melody (source: 87 BPM, 3/4) and keep one chord progression through the track with slight variations at the breaks.
+- Layer two pianos on the motif: piano A with a touch of reverb, a subtle exciter/saturation for warmth, and a high cut; piano B with its own reverb and a low cut, so B provides the top end and A the body.
+- Pads: a main pad playing the same thing throughout (also used alone in the intro); a second, more analog-key pad only in the first section, removed for the second part of the chorus.
+- Second section: bring in a mallet/marimba (light exciter, EQ out the lows) doubling the melody and a guitar part; halfway through, add a quiet clean electric guitar pair, bussed with a glue compressor and panned left/right for that section only.
+- Bass swell: render bass notes to audio (freeze/flatten), reverse them so each swells into the next chord in the verse, and send them to the instrument reverb return.
+- Strings: cello/viola/violin parts kept fairly dry with low-cut EQ only; group the legato strings into one reverb and automate dry down / wet up at phrase ends so they swell out.
+- FX: one one-shot (sweep/rain-stick/ride swell) at each section entry and the chorus end, all routed into shared FX reverb (long tail) and FX delay returns.
+- Ambience: smooth forest/leaf beds under the track, birds added in the second verse for variety; remove all ambience for the final chorus so only instruments remain.
+- Master: bass mono below ~70 Hz; automate stereo width from narrower to full over the intro; volume fade-in at the start and a long tail at the end; automate a master reverb wet up at the intro and outro so the track washes in and out; light tape warmth (noise and wow/flutter down) then a limiter.

@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "id": "three-section-macro-arrangement-16-bar-micro-entries-one-off-fills-ride-through-break",
+  "name": "Three-section macro arrangement with 16-bar micro entries, one-off fills and a ride that carries energy through the break",
+  "goal": "Get a loop past the 8-bar stage by planning the whole track as three big sections (intro, middle, ending; ~2 min / ~64 bars each in a 6-8 min track), adding single elements on 16-bar boundaries inside them, saving the main hook for the middle section, varying it every 8 bars instead of looping it unchanged, keeping the breakdown short (16 bars), using a sustained ride/top layer to hold or remove energy around the break, using a snare roll only once (at the breakdown), and ending on a 16-32 bar outro that mirrors the intro. Delta vs our loop-to-song cluster: macro three-part timing plus 'one-off fill' and 'ride through the break' energy levers.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "5wIcu7h334w",
+    "url": "https://www.youtube.com/watch?v=5wIcu7h334w",
+    "title": "Techno Production: How to think about song structure and arrangements",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/5wIcu7h334w/agent-skill-three-section-macro-arrangement-16-bar-micro-entries-one-off-fills-ride-through-break.json",
+    "batch": "2026-12-08-morning-hunt"
+  },
+  "prerequisites": [
+    "DAW or sequencer with an arrangement timeline, bar numbers and per-track volume/fader automation",
+    "An existing loop with drums, bass, one main hook (keys/chords) and one secondary part (arp)"
+  ],
+  "inputs": [
+    {
+      "name": "loop",
+      "type": "MIDI/audio clips",
+      "description": "The 8-16 bar idea to expand",
+      "required": true
+    },
+    {
+      "name": "tempo_bpm",
+      "type": "number",
+      "description": "Track tempo, to convert bars to minutes",
+      "required": true
+    },
+    {
+      "name": "target_length_min",
+      "type": "number",
+      "description": "Planned length (source: 6-8 min for techno; shorter for ambient)",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "arrangement_map",
+      "type": "table",
+      "description": "Section start bars, which element enters/leaves where, and the energy levers used"
+    },
+    {
+      "name": "arranged_track",
+      "type": "stereo audio",
+      "description": "Full-length arrangement"
+    }
+  ],
+  "constraints": [
+    "Macro form first: intro / middle / ending; intro and ending can be very similar, the middle does the work (hook, breakdown, drop).",
+    "Micro entries land on 16-bar boundaries (source: bass at bar 17, ~30 s in, slightly high-passed; offbeat 8th-note shaker early).",
+    "Never repeat the same build/fill every 8 or 16 bars: the snare roll is used only at the breakdown; claps and vocal snippets are sprinkled sporadically.",
+    "Vary the main hook (a fill at the end of a phrase, a simpler repetitive pass, a fade-in pass) rather than copy-pasting the same loop; 'less is more': parts should complement, not compete.",
+    "Breakdown stays short (source: 16 bars) so momentum is kept; the drop in that genre lands around bar 145-153 (~4.5-5 min); scale these to the track length.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Sketch the macro form: split the target length into three roughly equal sections (source: ~2 min / ~64 bars each) and mark intro, middle and ending on the timeline.",
+      "tool": "Arrangement markers",
+      "expect": "Three labelled sections with start bars"
+    },
+    {
+      "n": 2,
+      "action": "Intro: start from the groove and add one element per 16-bar block (e.g. bass enters at bar 17, slightly high-passed; an offbeat 8th-note shaker or soft noise bed early).",
+      "tool": "Clip arrangement",
+      "expect": "Gradual build with a new element every 16 bars"
+    },
+    {
+      "n": 3,
+      "action": "Middle section (~2 min in): introduce the main hook (keys/chords); fade a secondary arp in and out with its fader so it weaves in and out rather than switching on hard.",
+      "tool": "Clips + volume automation",
+      "expect": "Hook clearly marks the start of the middle"
+    },
+    {
+      "n": 4,
+      "action": "Vary the hook every 8 bars: a fill at the end of a phrase, a simpler repetitive pass, a fade-in pass in the breakdown; avoid the identical loop repeating untouched.",
+      "tool": "MIDI edit",
+      "expect": "No two consecutive 8-bar passes are identical"
+    },
+    {
+      "n": 5,
+      "action": "Energy levers: a sustained ride/top layer builds energy; either keep it running through the break when the kick drops out (holds some energy) or remove it too (drops energy further).",
+      "tool": "Mute/automation",
+      "expect": "Break energy is a deliberate choice, audible on playback"
+    },
+    {
+      "n": 6,
+      "action": "Breakdown: keep it about 16 bars; put the one-and-only snare roll (wet, reverberant) here, then build energy back and drop.",
+      "tool": "Clips",
+      "expect": "Short breakdown, a single unique roll, then the drop"
+    },
+    {
+      "n": 7,
+      "action": "Ending: a 16-32 bar outro (source: bars 201-217) that mirrors the intro, with fades/automation taking elements out.",
+      "tool": "Clips + fades",
+      "expect": "Track resolves the way it began"
+    }
+  ],
+  "verification": [
+    "The arrangement map shows three sections of roughly equal length (each within ±30% of the mean).",
+    "Element entries in the intro fall on bar numbers 1, 17, 33, ... (16-bar grid).",
+    "The snare roll / big fill appears only once (in the breakdown).",
+    "The hook's MIDI differs between at least two consecutive 8-bar passes.",
+    "Breakdown length <= 16 bars (or <= 10% of track length)."
+  ],
+  "tags": [
+    "arrangement",
+    "song-structure",
+    "sections",
+    "build-up",
+    "breakdown",
+    "drop",
+    "outro",
+    "variation",
+    "energy",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://three-section-macro-arrangement-16-bar-micro-entries-one-off-fills-ride-through-break"
+}

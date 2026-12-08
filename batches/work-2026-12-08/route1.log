@@ -1,0 +1,50 @@
+  [5wIcu7h334w] Q0 pipeline env importable? -> yes
+  [5wIcu7h334w] Q1 transcript already saved? -> no  => fetch via track ladder
+  [5wIcu7h334w] Q2 track ladder produced English text? -> yes
+  [5wIcu7h334w] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [5wIcu7h334w] Q4 English text is a translation? -> no
+  [5wIcu7h334w] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [5wIcu7h334w] Q6 term graph built? -> yes
+  [5wIcu7h334w] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [5wIcu7h334w] OUTCOME CANDIDATES_READY
+  [CP0yk0TVR2Q] Q0 pipeline env importable? -> yes
+  [CP0yk0TVR2Q] Q1 transcript already saved? -> no  => fetch via track ladder
+  [CP0yk0TVR2Q] Q2 track ladder produced English text? -> yes
+  [CP0yk0TVR2Q] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [CP0yk0TVR2Q] Q4 English text is a translation? -> no
+  [CP0yk0TVR2Q] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [CP0yk0TVR2Q] Q6 term graph built? -> yes
+  [CP0yk0TVR2Q] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [CP0yk0TVR2Q] OUTCOME CANDIDATES_READY
+  [zYYtvQayXHc] Q0 pipeline env importable? -> yes
+  [zYYtvQayXHc] Q1 transcript already saved? -> no  => fetch via track ladder
+  [zYYtvQayXHc] Q2 track ladder produced English text? -> yes
+  [zYYtvQayXHc] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [zYYtvQayXHc] Q4 English text is a translation? -> no
+  [zYYtvQayXHc] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [zYYtvQayXHc] Q6 term graph built? -> yes
+  [zYYtvQayXHc] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [zYYtvQayXHc] OUTCOME CANDIDATES_READY
+[
+ {
+  "video_id": "5wIcu7h334w",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "arrangement"
+ },
+ {
+  "video_id": "CP0yk0TVR2Q",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "zYYtvQayXHc",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ }
+]

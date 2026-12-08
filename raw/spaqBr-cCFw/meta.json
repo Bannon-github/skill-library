@@ -1,0 +1,48 @@
+{
+  "video_id": "spaqBr-cCFw",
+  "title": "How to Mix in Stereo... Without Sucking in Mono (part 1)",
+  "url": "https://www.youtube.com/watch?v=spaqBr-cCFw",
+  "fetched_at": "2026-12-08T16:24:10.852699+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "FabFilter",
+  "duration": 1016,
+  "ok": true,
+  "cue_count": 207,
+  "route": "manual-target",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": false,
+  "transcript_kind": "manual",
+  "transcript_path": "/workspace/skill-library/raw/spaqBr-cCFw/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/spaqBr-cCFw/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en",
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "1:manual-target:en",
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch manual-target (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

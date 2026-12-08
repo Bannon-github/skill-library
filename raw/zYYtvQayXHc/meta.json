@@ -1,0 +1,46 @@
+{
+  "video_id": "zYYtvQayXHc",
+  "title": "How To Make Binaural Beats [EASY]",
+  "url": "https://www.youtube.com/watch?v=zYYtvQayXHc",
+  "fetched_at": "2026-12-08T16:23:48.721684+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Brain Tune",
+  "duration": 683,
+  "ok": true,
+  "cue_count": 220,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/zYYtvQayXHc/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/zYYtvQayXHc/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

@@ -1,0 +1,569 @@
+{
+  "schema_version": "1.0",
+  "id": "bass-design-sub-reese-808-and-layering",
+  "name": "Bass design: sub, Reese, 808, punchy bass and distortion layering",
+  "goal": "Design basses that translate: clean sine sub split from a distorted mid layer, Reese detuned saws, punchy 808 with pitch envelope, archetype punchy basses, sub drops and cinematic distortion stacks; keep kick/bass relationship clear.",
+  "domain": "music-production",
+  "source": {
+    "kind": "merged-youtube-transcripts",
+    "transcript": "youtube-provided",
+    "merged_at": "2026-11-03T15:01:03.604619+00:00",
+    "sources": [
+      {
+        "from_skill": "brooding-pw-drone-detuned-octave-stack-split-bend",
+        "video_id": "DFLshMLKkHE",
+        "url": "https://www.youtube.com/watch?v=DFLshMLKkHE",
+        "title": "How to create Massive, Brooding, Cinematic Drones in any Synth"
+      },
+      {
+        "from_skill": "cinematic-bass-distortion-stack-pitch-bend-downer",
+        "video_id": "PUBMG__czwg",
+        "url": "https://www.youtube.com/watch?v=PUBMG__czwg",
+        "title": "How To Sound Design Cinematic Basses and Subdrops"
+      },
+      {
+        "from_skill": "four-punchy-bass-archetypes-808-sine-hold-decay-35ms-pitch-env-punch-tube-drive-100hz-lift-attack-delay-vs-kick-pluck-mono-square-lp24-env-plus-wide-pwm-unison-saw-growl-lfo-duck-sub-sine-5ms-attack",
+        "video_id": "H6i55lXAMh0",
+        "url": "https://www.youtube.com/watch?v=H6i55lXAMh0",
+        "title": "Bass Sound Design: 808s, Plucks, Growls and Sub Bass"
+      },
+      {
+        "from_skill": "hybrid-noise-distortion-separate-sub-layer",
+        "video_id": "EWe_Fnjcceo",
+        "url": "https://www.youtube.com/watch?v=EWe_Fnjcceo",
+        "title": "Serum Tutorial: White Noise Bass (Copycatt/Chee)"
+      },
+      {
+        "from_skill": "keysol-helpling-keytrack-bass-split-delay",
+        "video_id": "yJWS77wyVe0",
+        "url": "https://www.youtube.com/watch?v=yJWS77wyVe0",
+        "title": "TRAVELER | Behind the Scenes with David Helpling"
+      },
+      {
+        "from_skill": "keysol-venus-velocity-hybrid-bass-impact",
+        "video_id": "jLGz5wq2CRE",
+        "url": "https://www.youtube.com/watch?v=jLGz5wq2CRE",
+        "title": "TRAVELER Track Walkthrough by Venus Theory"
+      },
+      {
+        "from_skill": "reese-bass-three-saw-octave-down-mixed-unison-fine-detune-mono-legato-glide-softclip-parallel-comp-hpf-automation-mono-below-120",
+        "video_id": "7OatKTrtmJ8",
+        "url": "https://www.youtube.com/watch?v=7OatKTrtmJ8",
+        "title": "How to Make a HUGE Reese Bass in Vital | Deep Dubstep & DnB Sound Design Tutorial"
+      },
+      {
+        "from_skill": "sub-drop-sine-freq-glide-80hz-to-20hz",
+        "video_id": "FULqquC3-Fc",
+        "url": "https://www.youtube.com/watch?v=FULqquC3-Fc",
+        "title": "How to make custom bass drops / sub drops in Cubase (tutorial)"
+      },
+      {
+        "from_skill": "three-bassline-roles-clear-sub-40-80hz-lowcut-others-100-150hz-matching-rhythm-vs-eighth-pluck-pulse-vs-sustained-root-per-bar",
+        "video_id": "Z6IUhXyOvFc",
+        "url": "https://www.youtube.com/watch?v=Z6IUhXyOvFc",
+        "title": "I Fix A Beginner Producer's Weak Bass (in under 15 minutes)"
+      },
+      {
+        "from_skill": "ambient-bass-mono-voice-light-unison-one-slow-master-lfo-4-bars-on-12-targets-wt-cutoff-drive-formant-fm-macro-direct-out-sine-sub-hp-upper-layers-mono-below-100-120hz",
+        "video_id": "MULPJOhSrZ0",
+        "url": "https://www.youtube.com/watch?v=MULPJOhSrZ0",
+        "title": "Get BETTER ambient bass EVERY time"
+      },
+      {
+        "from_skill": "audible-sub-bass-on-phones-sine-sub-20-60hz-plus-harmonics-60-200hz-volume-compensated-hard-clip-overtone-series-octave-fifth-low-mid-scoop-lowpass-plus-2-4-octave-sines-fast-comp-tilt",
+        "video_id": "63FvtgN6Yrc",
+        "url": "https://www.youtube.com/watch?v=63FvtgN6Yrc",
+        "title": "Create \"Audible\" Sub Bass in Ableton Live"
+      },
+      {
+        "from_skill": "parallel-octave-down-bass-from-stereo-mix",
+        "video_id": "eDErfMlnh7c",
+        "url": "https://www.youtube.com/watch?v=eDErfMlnh7c",
+        "title": "Fix a Thin Mix: Easy Parallel Bass Trick for Ambient Music"
+      },
+      {
+        "from_skill": "kick-bass-four-level-lock",
+        "video_id": "UrpnB5YlGL8",
+        "url": "https://www.youtube.com/watch?v=UrpnB5YlGL8",
+        "title": "This Will Change How You Mix Kick And Bass FOREVER"
+      },
+      {
+        "from_skill": "wide-bass-remove-fundamental-add-mono-sine",
+        "video_id": "5oW5Mb-3sF0",
+        "url": "https://www.youtube.com/watch?v=5oW5Mb-3sF0",
+        "title": "How to make any \"WIDE BASS\" mono-compatible!"
+      },
+      {
+        "from_skill": "short-kick-three-sub-layers-hierarchical-ducking",
+        "video_id": "eG0401qU-Pw",
+        "url": "https://www.youtube.com/watch?v=eG0401qU-Pw",
+        "title": "Regent shows how to craft low end: 1 kick and 3 subs"
+      },
+      {
+        "from_skill": "house-organ-bass-sine-sub-unfiltered-plus-square-fifth-two-octaves-up-lp24-keytrack",
+        "video_id": "HnDS1YURJkE",
+        "url": "https://www.youtube.com/watch?v=HnDS1YURJkE",
+        "title": "The one bass every producer should know how to make [Ableton Live tutorial]"
+      },
+      {
+        "from_skill": "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
+        "video_id": "27ewHn5SAiI",
+        "url": "https://www.youtube.com/watch?v=27ewHn5SAiI",
+        "title": "The SCIENCE of Mixing Perfect Kick and Bass"
+      },
+      {
+        "from_skill": "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
+        "video_id": "Pf0at7zMSDw",
+        "url": "https://www.youtube.com/watch?v=Pf0at7zMSDw",
+        "title": "Unlock Punchy Bass in Serum | Mixing Trick for ANY DAW"
+      },
+      {
+        "from_skill": "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
+        "video_id": "W7EK9Y7io88",
+        "url": "https://www.youtube.com/watch?v=W7EK9Y7io88",
+        "title": "10 Must-Know Tricks for Punchy Bass"
+      }
+    ]
+  },
+  "theory": "Fundamental below ~100 Hz must stay mono and clean; harmonics (100 Hz-2 kHz) make bass audible on small speakers. Detuned saws beat to create Reese movement; fast pitch envelopes create punch.",
+  "generator": {
+    "path": "sample-lab/theory/bass_design.py",
+    "python": "/home/box/audio-tools/bin/python",
+    "output": "sample-lab/theory/out/bass_design.wav"
+  },
+  "prerequisites": [
+    "A drum loop with a kick for context",
+    "A synth with envelopes, mod matrix (envelope → pitch), unison, mono mode, LFO shapes",
+    "Any synth with 3 oscillators, unison, mono/legato/glide and an FX rack (the video uses a free wavetable synth), or Web Audio: three detuned OscillatorNode groups → WaveShaper → DynamicsCompressor → BiquadFilter highpass with automated frequency (implementation note)",
+    "DAW automation lanes",
+    "EQ and distortion",
+    "Hybrid synth or Traveler-inspired Web Audio engine with multi-osc, stereo filter, envelopes, LFOs/mod matrix, sequenced control tracks (or automation), and FX (EQ/chorus/delay/reverb)",
+    "Mono-below-frequency utility and sidechain compressors",
+    "Post saturator and EQ with automation",
+    "Reverb and delay with high-/low-pass on repeats",
+    "Sine oscillator or test-tone generator with automatable frequency",
+    "Synth with 3 oscillators offering pulse-width/shape morph, unison, per-osc vibrato routing, LFO, 12 dB low-pass, mod-wheel and pitch-wheel routing",
+    "Synth with key-tracking to oscillator level, and a wettable delay"
+  ],
+  "inputs": [
+    {
+      "name": "key",
+      "type": "string",
+      "description": "Song key/mode",
+      "required": false
+    },
+    {
+      "name": "bpm",
+      "type": "number",
+      "description": "Tempo",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "audio-or-recipe",
+      "description": "Rendered part or recipe following the workflow"
+    }
+  ],
+  "constraints": [
+    "Portable recipe; not affiliated with any vendor; do not copy factory presets or sample packs.",
+    "Numbers in variants come from the source video transcripts; workflow steps are the consolidated mainstream practice.",
+    "Bring drums in early and avoid pitch wobble unless asked (user preferences from daily tests)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Pick the root note and check its Hz (e.g. A1 = 55 Hz); tune 808/kick to the key.",
+      "expect": "Key-locked low end"
+    },
+    {
+      "n": 2,
+      "action": "Sub layer: sine/triangle, mono, low-passed ~100 Hz; never distort it.",
+      "expect": "Solid fundamental"
+    },
+    {
+      "n": 3,
+      "action": "Mid layer: Reese (3 saws, ±10-20 cents, one octave down), or FM/noise grit; high-pass ~100 Hz then distort/saturate; parallel compress.",
+      "expect": "Audible character"
+    },
+    {
+      "n": 4,
+      "action": "808: sine with pitch envelope (+12 st -> 0 in ~35 ms), hold/decay to taste, tube drive for harmonics, glide between notes.",
+      "expect": "Punchy 808"
+    },
+    {
+      "n": 5,
+      "action": "Kick relationship: either the kick owns the transient (delay bass attack ~10-30 ms) or sidechain the bass fully to the kick.",
+      "expect": "Kick and bass do not fight"
+    },
+    {
+      "n": 6,
+      "action": "Sub drop: sine 80 -> 20 Hz over 1/2-2 bars at impacts.",
+      "expect": "Impact low end"
+    },
+    {
+      "n": 7,
+      "action": "Check on small speakers and mono; level bass against a reference.",
+      "expect": "Translating bass"
+    },
+    {
+      "n": 8,
+      "action": "Hear the theory: run `/home/box/audio-tools/bin/python sample-lab/theory/bass_design.py` from the repo root and compare the sections; reuse its functions as a starting point for renders.",
+      "expect": "WAV in sample-lab/theory/out/ demonstrating the principle"
+    }
+  ],
+  "verification": [
+    "Render a short test and A/B against a reference at matched loudness",
+    "Run the generator and confirm it writes a WAV without error",
+    "Check mono compatibility and that no element masks the kick/bass"
+  ],
+  "variants": [
+    {
+      "from_skill": "brooding-pw-drone-detuned-octave-stack-split-bend",
+      "name": "Brooding cinematic drone: three pulse-width-morph oscillators, opposed octave detune, single-osc vibrato, LFO PW breathing and split pitch-bend depths",
+      "goal": "Build a massive, brooding cinematic drone in any capable synth: three pulse-width-morphing square oscillators (two an octave down, one wide 4-voice unison), the two low oscillators nudged slightly sharp and flat around the octave for clash, vibrato on only one oscillator, a slow LFO breathing one oscillator's pulse-width morph, a 12 dB low-pass on the mod wheel, reverb plus filtered delay, and different extra pitch-bend depths per oscillator so bends spread instead of moving in lockstep.",
+      "steps": [
+        "Use three oscillators, all set to a pulse-width-shifting square (a square whose pulse width can morph). Square/odd-harmonic content gives the hollow, brooding foundation.",
+        "Osc 1: move the shape slightly away from pure square for a biting edge, use 2 voices slightly detuned, add a slight vibrato, tune -12 semitones.",
+        "Osc 2: keep a square, tune -12 semitones, 4 unison voices detuned very wide.",
+        "Osc 3: leave at the higher (unshifted) pitch, give it a different pulse shape, 2 voices slightly detuned.",
+        "Amp envelope 'pad treatment': slow attack so the sound creeps in, long tapering release.",
+        "Add drama/clash: nudge the two octave-down oscillators by a small fraction in opposite directions (presenter's display: about -12.10 and -11.90) and offset Osc 3 slightly (~.5 in the synth's fine units).",
+        "Restrict vibrato to one oscillator only; the others get none.",
+        "Set pitch-bend range to +-1 so you can bend up and down by small amounts.",
+        "Assign a slow LFO to Osc 3's waveform/pulse-width morph for a little breathing.",
+        "Add a 12 dB low-pass (cascade-style) to tame harshness and map the mod wheel to cutoff; start notes with the mod wheel up and ride it.",
+        "Global FX: reverb with larger size and more wet so it holds on; then a delay (~140 in the presenter's units) with a little feedback and high-pass/low-pass on the repeats.",
+        "Make bends spread: add a small extra pitch-wheel -> tune amount on Osc 1 (~20) and a larger one on Osc 3 (tried ~75, settled near 60 and then pulled slightly lower) so oscillators bend at slightly different rates."
+      ]
+    },
+    {
+      "from_skill": "cinematic-bass-distortion-stack-pitch-bend-downer",
+      "name": "Cinematic bass FX bed: WT+sub through stacked distortion/compression, then pitch-bend downer",
+      "goal": "Build a full cinematic bass/impact bed by pitching a wavetable osc down an octave with subtle bend-warp and width, stacking multiple distortions and compressors so the WT choice matters less than the grind, pushing a sine sub through the same FX, adding early-chain filter/EQ movement into the grit, then reusing the patch for braams/bends/downers via one-shot pitch curves and asymmetric filter envelopes.",
+      "steps": [
+        "Init WT osc; transpose −12 st. Apply a bend-style warp in small amounts to soften robotic digital WT character. Add modest unison width with reduced detune so it is wide but not chorus-wobbly.",
+        "Stack several distortions and compressors in series. The more extreme the stack, the less the specific WT matters. Use some compressors to bring high-end back; disable multiband modes if the tone goes boxy.",
+        "Place a filter or EQ early in the FX chain and modulate a morph/cutoff with one slow LFO plus a second LFO (different rate, limited depth) so movement is smashed into the distortion.",
+        "Add a second oscillator +12 st with fewer unison voices for air. Keep a sine sub in the patch and intentionally run it through the same FX — bypassing FX shows how much the sub colors the grind; tweak sub pitch for large timbral changes.",
+        "Post: more compression/saturation (soft-clip/inflator-style with low drive), limiter, enable legato/glide. For braams/bends draw a one-shot pitch curve (e.g. 2 bars). For downers invert the pitch gesture and automate filter cutoff with a fast-then-slow asymmetric curve over ~2 bars, optionally keeping lows less affected."
+      ]
+    },
+    {
+      "from_skill": "four-punchy-bass-archetypes-808-sine-hold-decay-35ms-pitch-env-punch-tube-drive-100hz-lift-attack-delay-vs-kick-pluck-mono-square-lp24-env-plus-wide-pwm-unison-saw-growl-lfo-duck-sub-sine-5ms-attack",
+      "name": "Design four bass types from scratch with fit-to-kick rules: a punchy 808 (sine, hold and 1.5 s decay, a 35 ms pitch-envelope punch, tube drive, low boost, attack delayed 80-100 ms when the kick already punches), a pluck bass (mono square through an enveloped 24 dB low-pass plus a wide unison top layer), a sidechained saw growl, and a click-free sine sub",
+      "goal": "Four punchy bass recipes. 808: one sine osc, attack near 0 (raise slightly until the click disappears), hold about 300-400 ms, decay about 1.5 s, sustain 0; a little wavetable bend/warp for character; a second envelope (attack about 0.5 ms, hold 0, decay about 35 ms, sustain 0, release about 15 ms) routed to master tune for a kick-like pitch punch (set amount to the middle); tube distortion with mix pulled back; EQ lift around 100 Hz. If the kick already supplies the punch, raise the 808 attack to about 80-100 ms so it fills in behind the kick instead of sidechaining. Pluck/house bass: mono voice, square wave through a 24 dB low-pass, short attack, no hold, low sustain, some release; the same envelope also drives cutoff for the pluck; drive the filter a little; add a second osc (PWM-type wave, 5-7 unison voices, detuned) for a wide top, keep content below about 100-150 Hz mono, reverb and delay with low cut. Growl bass: saw with a low-pass, second osc with 7-8 unison voices, mono, very short release, an LFO shaped as a sidechain duck on both osc levels, cutoff on a macro, then boost about 140 Hz to keep it a bass. Sub: sine, one voice, mono/legato, attack about 5 ms and a short release to avoid clicks.",
+      "steps": [
+        "808 body: sine osc, attack near 0 then raised just enough to remove the click, hold about 300-400 ms, decay about 1.5 s, sustain 0; add a slight bend/warp to the wave for character.",
+        "808 punch: second envelope (attack about 0.5 ms, hold 0, decay about 35 ms, sustain 0, release about 15 ms) → master/global tune; set the amount between too little and too much.",
+        "808 FX: tube distortion with mix pulled back, EQ lift around 100 Hz. Play with the drums: if both kick and 808 punch, raise the 808 attack to about 80-100 ms so the kick provides the transient.",
+        "Pluck bass: mono voicing, square osc into a 24 dB low-pass; amp envelope with tiny attack, no hold, low sustain, a bit of release; route the same envelope to cutoff and add a little filter drive.",
+        "Pluck top layer: second osc with a PWM-style wave, 5-7 unison voices, detune set for width, through the same filter at lower level; add reverb and delay with their lows cut; keep lows mono below about 100-150 Hz.",
+        "Growl bass: saw + low-pass, second saw osc with 7-8 unison voices, mono, very short release; draw an LFO shaped like a sidechain duck and route it to both osc levels; put cutoff (and optionally reverb/delay mix) on macros; boost around 140 Hz.",
+        "Sub: sine, 1 voice, mono/legato, attack about 5 ms, short-but-not-instant release; play low."
+      ]
+    },
+    {
+      "from_skill": "hybrid-noise-distortion-separate-sub-layer",
+      "name": "Hybrid noise+distortion layer separate from sub/harmonic patch",
+      "goal": "Build a portable hybrid stack: one patch/layer for filtered noise through asymmetric distortion (gritty air/texture) with EQ low-cut and slight top trim, and a separate patch/layer for sub/harmonic tones (e.g. square/WT) so you can retune harmonics or hold a fixed noise pitch without the noise timbre tracking every bass note—then blend; maps to sample/noise + WT + filter hybrid thinking for cinematic beds (not only neuro bass).",
+      "steps": [
+        "Layer A (noise texture): start from a sine (or muted tonal osc), enable noise oscillator/source; set noise level ~50% and adjust noise pitch (~55% in source) to taste.",
+        "Add asymmetric (or similar) distortion ~50% to grit the noise. Filter the noise path (source ~cutoff example in mid-high range) to pull harshness back.",
+        "EQ the noise layer: high-pass/roll off the bottom (Q ~45% to flatten a hump), set HP frequency into the low-mid region so the noise isn’t muddy; optionally trim highs ~−2.5 dB. Mute the tonal osc on this layer if sub will be separate.",
+        "Layer B (harmonics/sub): separate instance/patch for low tones so changing WT/harmonics won’t rewrite the noise timbre. Prefer a harmonically useful wave (transcript favors square) or WT; shape independently.",
+        "Performance trick: hold one noise-layer pitch across moving sub notes so grit stays consistent while bass harmony moves—or map both together if you want noise to track. Blend to taste; for pads, lower distortion and lengthen amps, still keeping noise and WT/filter on independent paths."
+      ]
+    },
+    {
+      "from_skill": "keysol-helpling-keytrack-bass-split-delay",
+      "name": "keytracked low-osc bass split with wet delay",
+      "goal": "Make a simple expressive patch where delay can dominate the mix, and a low oscillator’s level is key-tracked so bass appears mainly in the left-hand/low register while upper notes stay clearer.",
+      "steps": [
+        "Create a simple two-layer patch: mid/high tonal oscillator(s) plus a dedicated low oscillator.",
+        "Modulate the low oscillator’s volume with keyboard tracking so it is strong only in the lower register (left hand / low keys) and fades as you play higher.",
+        "Set delay wet very high (delay almost louder than the dry sound) to showcase modulation/space; filter delay feedback to taste."
+      ]
+    },
+    {
+      "from_skill": "keysol-venus-velocity-hybrid-bass-impact",
+      "name": "velocity-rewarding hybrid bass and impact",
+      "goal": "Design a thunderous hybrid bass/impact that responds exponentially to velocity (louder hits open filter/amp dramatically), usable as deep hits or high atmospheric stabs with HP + long space reverb.",
+      "steps": [
+        "Start with dark hybrid oscillators (saw/pulse + optional WT). Fast amp attack, punchy decay, moderate sustain for bass; shorter for impacts.",
+        "Map velocity strongly (near-exponential) to filter cutoff and/or drive so louder playing blooms dramatically.",
+        "For atmospheric use: apply aggressive high-pass on the mix, play high register with pitch bend, and use a broad smooth space-style reverb so hits become huge pads/stingers.",
+        "For deep bass: keep HP low/off, emphasize transient, optionally underscoring with sub; avoid static sine-only subs — keep some transient character."
+      ]
+    },
+    {
+      "from_skill": "reese-bass-three-saw-octave-down-mixed-unison-fine-detune-mono-legato-glide-softclip-parallel-comp-hpf-automation-mono-below-120",
+      "name": "Reese bass from three octave-down saws (outer two with 3-voice unison at about 10% detune and zero phase randomization, middle one single voice, outer pair fine-tuned slightly up and down), mono legato always-glide, soft-clip drive, half-mix compressor, resonant high-pass, low-cut reverb, soft-clip saturation, high roll-off, automated high-pass movement, mono below 120 Hz and kick/snare sidechain",
+      "goal": "Build a wide, moving Reese bass for dark hybrid cues. Use three saw oscillators all one octave down: oscillators 1 and 3 with 3 unison voices, unison detune around 10% and phase randomization at 0; oscillator 2 a single voice. Fine-tune oscillator 1 slightly up and oscillator 3 slightly down for the slow beating. Set one voice (mono), glide about halfway, always-glide and legato on, and overlap MIDI notes to get slides. In the synth FX: soft-clip distortion at about 9 dB, then a compressor after it at about 50% mix (release ~36%, attack ~56% on its relative scale), an EQ with a slightly resonant high-pass, and a little short reverb with its low end removed. After the synth: soft-clip saturation (drive just over 3 dB, output −2 dB), an EQ rolling off the high end with a small mid dip, automated high-pass cutoff for movement, a slight pitch-wheel drift, mono below 120 Hz, and compressors sidechained to the kick and the snare.",
+      "steps": [
+        "Oscillator 1: basic saw, −12 semitones, unison 3 voices, unison detune ~10%, phase randomization 0. Oscillator 2: saw, −12, one voice. Oscillator 3: same as oscillator 1.",
+        "Fine-tune oscillator 1 slightly up and oscillator 3 slightly down.",
+        "Set voices to 1 (mono), glide about halfway, enable always-glide and legato. Overlap the start of the next MIDI note with the end of the previous one to slide into it; separated notes do not bend.",
+        "Synth FX: distortion in soft-clip mode at about 9 dB drive; compressor placed after the distortion with mix ~50%, release ~36%, attack ~56%.",
+        "Add an EQ with a high-pass filter, a touch of resonance, and the cutoff set into the low-mid. Add a small reverb with its low end removed and a shorter time.",
+        "After the synth: saturator in a soft-sine curve with soft clip on, drive just over 3 dB, output −2 dB. Then an EQ that rolls off the top end and makes a small mid dip.",
+        "Automate the high-pass cutoff so it opens and closes over the phrase, and add a small pitch-wheel drift lane for extra movement. If it sounds muffled, ease the top roll-off back a little.",
+        "Make everything below 120 Hz mono and lower the gain slightly. Add two compressors sidechained to the kick and to the snare so the bass dips on each hit. Optionally resample and chop the result."
+      ]
+    },
+    {
+      "from_skill": "sub-drop-sine-freq-glide-80hz-to-20hz",
+      "name": "Custom sub-drop: automate a sine from ~80 Hz down to ~20 Hz",
+      "goal": "Design original sub/bass drops without sample packs by generating a mono sine (test tone or sine osc), automating frequency from about 80 Hz (or key-matched) down to about 20 Hz over a chosen length (half-bar to multi-bar), bypassing the generator outside that window, and optionally adding bass-harmonic saturation.",
+      "steps": [
+        "Create a mono track and insert a sine test-tone generator (or a sine-only oscillator). Name the track as a sub-drop layer.",
+        "Pick a start frequency near 80 Hz (or look up the Hz for your song's root); set end near 20 Hz for a deep trailer-style drop.",
+        "Draw frequency automation from start_hz to end_hz across the chosen length (e.g. 1 bar). Elongate or shorten the automation for brutal long drops vs fast stabs.",
+        "Automate bypass/mute so the generator is only active during the drop window.",
+        "Optional: add bass-harmonic exciters/saturation (e.g. 'max bass'-style) if you want audible upper harmonics; verify on a spectrum that harmonics appear only when desired. Export several lengths/keys into a personal drop folder."
+      ]
+    },
+    {
+      "from_skill": "three-bassline-roles-clear-sub-40-80hz-lowcut-others-100-150hz-matching-rhythm-vs-eighth-pluck-pulse-vs-sustained-root-per-bar",
+      "name": "Clear-bass workflow: low-cut every other part at 100-150 Hz, keep bass notes at 40-80 Hz, then audition three bass-line roles (matching-rhythm, eighth-note pulsing pluck with saw plus same-octave sine and a duck, sustained root per bar) and pick the one that fits",
+      "goal": "Give a track a clear, satisfying low end by first making room for the bass and then writing the bass line three ways from the chord roots: a matching bass that copies the melody's rhythm, a pulsing eighth-note pluck bass, and a sustained one-note-per-bar bass. Audition all three against the track and keep the one that fits best. The delta against our bass sound-design skills is the bass-line writing roles and the cleanup order, not the patch.",
+      "steps": [
+        "Clean up first: mute or delete the old bass layers, thin out muddy duplicate chord layers, reduce heavy reverb on the lead/piano, and leave small gaps between melody notes so it reads more rhythmic.",
+        "Low-cut every non-bass instrument at a sweet spot between about 100 and 150 Hz. Check the analyzer: nothing else should spill into the sub range.",
+        "Make the bass patch: init synth, shift the octave until the fundamental sits below 100 Hz with notes landing between about 40 and 80 Hz, then use a tight low-pass to focus any waveform toward its lowest frequencies. Try several waveforms; add mid presence by opening the cutoff slightly or with light distortion.",
+        "Option 1, matching bass: copy the chord roots to a new track and cut them to the exact rhythm of the melody, so bass and melody hit together.",
+        "If any bass note gets lost in the chords or piano, move that note down an octave so the two parts sit in separate ranges.",
+        "Option 2, pulsing bass: eighth notes (8 per bar) following the chord roots. Make it a pluck: put a spare envelope on a fully closed cutoff with sustain at zero; use a saw and add a sine at the same octave to thicken it; add a light sidechain-style duck to enhance the pulse.",
+        "Option 3, sustained bass: one bass note per bar on the chord root. If it holds the energy back, try mono with a short glide between notes, or a wider high-unison saw version, optionally with a filter envelope; remember a mono sub sounds more anchored.",
+        "Play the track with each option and pick the one that fits: matching moves the melody along, pulsing gives a tighter foundation, sustained is the calmest."
+      ]
+    },
+    {
+      "from_skill": "ambient-bass-mono-voice-light-unison-one-slow-master-lfo-4-bars-on-12-targets-wt-cutoff-drive-formant-fm-macro-direct-out-sine-sub-hp-upper-layers-mono-below-100-120hz",
+      "name": "Ambient bass with a solid floor: one mono voice with light unison, a single slow retriggered master LFO (about 4 bars) on many timbre targets (wavetable position, both filter cutoffs, drive, formant, FX filter) so everything moves together, an FM macro for grit, and a clean sine sub sent direct-out past the filter while the upper layers are high-passed",
+      "goal": "Make an ambient bass that guides the track with subtle, unified movement but keeps a solid low end: one mono voice, one slow master LFO driving many timbre parameters at once so the motion feels glued, an FM/osc-mix macro for extra character, and a plain sine sub routed around the filter and effects while the moving layers are high-passed above it. Everything below about 100-120 Hz stays mono.",
+      "steps": [
+        "Set the bass to a single voice (mono) and add light unison (the source uses 5 voices on two oscillators) for subtle motion that shows on an oscilloscope without smearing the low end.",
+        "Make one master LFO: retriggered on each note, slow (about 4 bars per cycle), and route it to many destinations at small amounts: wavetable position on both oscillators, filter 1 and filter 2 cutoff, distortion amount, spectral morph/harmonic stretch, a negative formant scale, and the FX distortion's filter and drive.",
+        "Add an FM macro: osc 2 frequency-modulates osc 1 (and vice versa), and the same macro brings in an offset distortion that only starts once FM is applied. Try it an octave up if it is muddy.",
+        "Add an osc-mix macro that fades a third oscillator in from zero.",
+        "For a solid floor, set a sub/extra oscillator to a plain sine with no LFO modulation and route it direct out (past the filter and effects).",
+        "Put a high-pass EQ on the moving layers (or the full patch before the sub joins) so they are cut at the low end and leave room for the sine; balance the sub level by ear.",
+        "Apply bass mono below about 100-120 Hz on the channel (or rely on the single voice), and A/B in the track: the bass should stand out a little and guide the track without dominating."
+      ]
+    },
+    {
+      "from_skill": "audible-sub-bass-on-phones-sine-sub-20-60hz-plus-harmonics-60-200hz-volume-compensated-hard-clip-overtone-series-octave-fifth-low-mid-scoop-lowpass-plus-2-4-octave-sines-fast-comp-tilt",
+      "name": "Make a sine sub audible on phones and laptops: keep the 20-60 Hz fundamental but add pleasing harmonics in the 60-200 Hz bass range with volume-compensated hard clipping (odd harmonics) and/or an added overtone series (octave, fifth, octave), then scoop the honky low mids, low-pass the fizz, optionally add soft sine layers two and four octaves up, and tilt toward the top only if notes are still unclear",
+      "goal": "Turn a pure sine/triangle sub into a bass line whose notes can be heard on small speakers without the listener noticing the distortion. Sub (20-60 Hz) is felt, not heard; consumer speakers reproduce 60-200 Hz, so the recipe adds controlled harmonics there and then cleans up their tone. Portable as a chain of generic processors (clipper, harmonic/octave layers, EQ scoop, low-pass, fast compressor, tilt EQ).",
+      "steps": [
+        "Check the sine sub on an analyzer: only the fundamental shows, inside 20-60 Hz, and the notes are hard to make out on small speakers.",
+        "Add volume-compensated hard clipping and raise it slowly until the bass line becomes audible. It adds odd harmonics (e.g. one at 139 Hz for a low F sharp).",
+        "Alternatively or in addition, add the harmonic overtone series to the sine: an octave, a fifth above that, and the next octave, at low levels.",
+        "Scoop the low mid-range that the harmonics create with a bell cut, which also emphasizes the lows and makes the bass less honky.",
+        "Low-pass the result to tame the upper harmonics and any fizz.",
+        "To keep a subby, 'wumpy' character instead of grit, add soft triangle/sine-like layers two octaves up and four octaves up and set their level with the low-pass. A little saturation on top goes a long way.",
+        "For a thinner, different distortion color, compress the sub with a very fast attack and fast release (multiband if available); low-pass afterwards to clean up the aliasing junk.",
+        "If notes are still unclear, tilt the EQ to favor the top and reduce the sub, re-scoop a little and low-pass again. Check on phone/laptop speakers and on headphones."
+      ]
+    },
+    {
+      "from_skill": "parallel-octave-down-bass-from-stereo-mix",
+      "name": "Parallel octave-down bass for a thin ambient stereo take: duplicate the mix, pitch it down an octave at the same tempo, low-pass it at ~100 Hz (12 dB/oct), high-pass the original at the same point (24 dB/oct), squash the copy with a limiter and blend it in quietly, checking phase correlation",
+      "goal": "Add weight to a thin one-take ambient/modular stereo recording (or a bounced pad/drone stem) without writing a new bass part: derive a sub layer by pitching a copy of the mix down one octave, crossover it against the original at about 100 Hz, remove its dynamics and tuck it underneath. Delta vs our bass-design variants: a sub generated from the existing material by octave transposition plus a complementary crossover, for when there are no multitracks.",
+      "steps": [
+        "Analyse the mix: find where the low end rolls off (e.g. steeply below ~100 Hz).",
+        "Duplicate the track and pitch the copy down one octave while keeping the playback speed (warp/time-stretch). Energy at 100 Hz now appears at 50 Hz.",
+        "Turn the copy well down, then low-pass it gently (12 dB/oct) at about the original's roll-off (~100 Hz).",
+        "High-pass the original (24 dB/oct) at the same point so the two paths do not overlap.",
+        "Check a phase-correlation meter around 100 Hz; adjust the crossover if correlation drops.",
+        "Limit the copy aggressively (several dB of gain reduction, e.g. ~6-7 dB) so its dynamics are flattened, then set its level low and A/B on and off."
+      ]
+    },
+    {
+      "from_skill": "kick-bass-four-level-lock",
+      "name": "Kick+bass punch workflow in four levels: (1) duck the bass to the kick, (2) split sub (<~100-120 Hz, mono, no unison) from mid-bass and duck the sub harder, (3) lock sub phase (fixed oscillator start phase, set by oscilloscope and blind A/B, then micro-delay alignment), (4) light bus glue on kick+bass: subtle subharmonic saturation, ~30 ms-attack glue compressor at 1-2 dB, soft clip",
+      "goal": "Make kick and bass a solid, consistent low-end foundation: measure how the combined level swings when bass notes overlap the kick, then fix it in order: ducking, a separate mono sub with heavier ducking, phase-consistent sub (no random oscillator phase, start phase and a tiny delay chosen to reinforce the kick's fundamental), then gentle kick+bass bus processing. Fills the 'kick+bass punch workflow' gap; delta vs bass/sidechain clusters: oscillator phase lock and sample-level alignment against the kick, checked on an oscilloscope.",
+      "steps": [
+        "Mark bass notes that hit with the kick and those that overlap it. Check level and oscilloscope with kick solo vs kick+bass: overlapping notes make the combined peak swing.",
+        "Level 1: duck the bass on every kick (sidechain compressor or volume shaper). Draw the duck shape by hand if the kick's exact shape is too long, so the bass sits in the pocket.",
+        "Level 2: duplicate the bass into sub and mid-bass. High-pass the mid-bass at about 120 Hz (no fundamental there); low-pass the sub at the same point and turn its unison off so it is mono. Duck the sub fully on the kick and the mid-bass only a little. With one instrument only, use multiband ducking (below ~100 Hz ducked, above not), knowing the unison sub will still phase-cancel.",
+        "Level 3a: on the sub oscillator set phase randomization to 0 so every note starts at the same point in the waveform. Overlay kick and sub on the oscilloscope.",
+        "Level 3b: sweep the sub's fixed start phase while watching the summed waveform and listening; pick the setting where the sum is loudest and steadiest, confirming by blind A/B.",
+        "Level 3c: if the sub's cycles are slightly offset from the kick's, add a tiny track delay (fractions of a ms) to the bass to line the waveforms up; blind A/B.",
+        "Level 4: route kick and all bass layers to one bus. Add a small amount of low-end/subharmonic saturation (easy to overdo), then a glue compressor at about 30 ms attack for 1-2 dB gain reduction with make-up gain, then a soft clip. If more than ~2 dB is needed, fix earlier steps instead."
+      ]
+    },
+    {
+      "from_skill": "wide-bass-remove-fundamental-add-mono-sine",
+      "name": "Mono-compatible wide bass: strip the fundamental from a unison wavetable (FFT/harmonic editor), keep the wide upper harmonics with unison, then add a separate mono sine as the fundamental with phase-randomize at 0",
+      "goal": "Keep a wide Reese-style bass powerful in mono and easier to phase-align with the kick: remove the first harmonic (fundamental) from the unison oscillator so unison only widens the overtones, then restore power with a second oscillator that is a clean sine (no unison). Delta vs bass cluster / kick-bass-four-level-lock: the fundamental is edited out of the wavetable itself before unison, rather than only EQ-splitting a full-spectrum voice into sub vs mid after the fact; also shows why zeroing phase-random on a normal unison Reese creates a laser-sweep artifact, so the clean sine must be the separate voice.",
+      "steps": [
+        "Start from a saw (or similarly bright) wavetable. Optionally add a gentle low-pass so the raw tone is easier on the ears.",
+        "Open the wavetable / FFT / harmonic editor. Identify the first harmonic (fundamental) and remove or zero it so the table is overtones only. Solo A/B: the tone should sound thinner and weaker.",
+        "Enable unison on that weakened oscillator (e.g. 5 voices) with a small detune (source default ~0.25). This widens only the overtones.",
+        "Enable a second oscillator as a pure sine at the same pitch. Leave its unison off. This sine is the new fundamental.",
+        "Set the sine oscillator's phase-randomize / rand to 0 so every note starts at the same phase (stable for kick alignment). Do not zero rand on a normal full-spectrum unison Reese — that creates a sweeping laser artifact and still collapses in mono.",
+        "A/B the patch in mono: the fundamental-stripped+sine version keeps power; a normal unison Reese pumps and thins. Optionally check an oscilloscope against the kick."
+      ]
+    },
+    {
+      "from_skill": "short-kick-three-sub-layers-hierarchical-ducking",
+      "name": "Low end from one short transient kick + three band-focused sub layers in a ducking hierarchy (sub2 ducks to sub1; sub3 ducks to sub1 and sub2; all duck to a ghost kick), glued with tape saturation, 550 Hz mud cut, mono",
+      "goal": "Build a moving, glued low end where the kick supplies only the downbeat transient and low-mid punch, and three sub layers (a sine sub sample, a sub tail cut from a bass drum, a long generated sine sub) play groovy patterns in the gaps. Each sub is EQ'd to its own band, driven for warmth, made mono and ducked in a strict hierarchy: all to a ghost kick, sub 2 to sub 1, sub 3 to subs 1 and 2. The sub group and the kick+sub bus are then glued with tape saturation, cut around 550 Hz and made mono. Delta vs bass cluster kick-bass-four-level-lock (one kick, one bass, level matching) and sidechain cluster (per-element duck shapes): this adds a multi-sub priority chain so several subs can overlap rhythmically without stacking.",
+      "steps": [
+        "Kick: keep it short so it leaves room for the subs. Compress lightly for level control, cut around 550 Hz, boost the lows a little, add overdrive in the mid-highs for crunch, a little drive, and make it mono.",
+        "Create a muted ghost kick on every kick hit and use it as the sidechain key for all ducking (so the audible kick can change without breaking the ducking).",
+        "Sub 1 (master sub): a sine-like sub sample. Remove mids and highs, dip the extreme lows below about 20 Hz, keep roughly 30–100 Hz with a slope after. Add overdrive, drive and tape-style compression for harmonic warmth, make it mono, duck it to the ghost kick, then a final low-pass around 130 Hz.",
+        "Sub 2 (secondary): cut the sub tail from a bass-drum hit and program a denser, groovier rhythm. Same chain (mid/high cut, overdrive, drive, tape comp, mono), duck to the ghost kick AND to sub 1, add a little make-up gain, then low-pass.",
+        "Sub 3 (warmth/flow): a long sustained sine sub from a generator. EQ it to focus a little higher, around 130 Hz, clearing room for the other subs. Duck it to the ghost kick, then to sub 1 and to sub 2, so it is lowest in the hierarchy.",
+        "Sub group: cut around 550 Hz, give the sub band a small boost (the source says \"around the 25 zone\", which reads as about 25 Hz), and keep a little noise/grit if it adds colour. Optionally test a 100% wet tempo delay to find a better sub rhythm, then remove it if it doesn't help. Duck the whole group to the ghost kick with fast attack and a fairly short release so it stays punchy. Make it mono.",
+        "Kick+sub bus: add tape saturation to glue kick and subs into one tight sound, cut around 550 Hz again after saturation, and make it mono.",
+        "Listen to kick + subs alone: you should already hear a groove, with each sub covering a slightly different part of the low band. Adjust patterns before adding percussion."
+      ]
+    },
+    {
+      "from_skill": "house-organ-bass-sine-sub-unfiltered-plus-square-fifth-two-octaves-up-lp24-keytrack",
+      "name": "Classic house organ bass: unfiltered sine two octaves down for the sub, plus a square two octaves and a fifth above it (+7 st) through a key-tracked LP24 at 30 Hz with 50% envelope, mono, an optional ~8 ms noise transient, and bass-mono below 120 Hz",
+      "goal": "Build the classic house/garage organ bass (the 'Show Me Love' type) from two oscillators. The sub body is a sine two octaves below the played note (A2 sounds as A0) that bypasses the filter. The overtones come from a square two octaves and a perfect fifth above it (+7 semitones), mixed about 3 dB under, through a 24 dB low-pass with 100% key tracking, cutoff at about 30 Hz and envelope 1 at 50% (sustain about 75%), in mono. Add bite with a very short noise burst driven by envelope 2 (sustain 0, about 3.5 dB decaying to nothing in about 8 ms) instead of turning the square up. Keep the low end mono below about 120 Hz. Delta vs bass cluster (808/sine-hold, Reese, sub/mid split, four punchy archetypes): the defining trait is the fifth-interval overtone oscillator on its own filter over a clean, unfiltered sine sub.",
+      "steps": [
+        "Osc 1: sine, octave -2, mixer at 0 dB, routed around the filter (filter bypassed for osc 1). A note played at A2 now sounds at A0, the bottom of the sub range.",
+        "Osc 2: square, octave 0, detune/transpose +7 semitones, so it sits a perfect fifth and two octaves above osc 1. Mix it at about -3 dB.",
+        "Give the whole filter to osc 2: 24 dB/oct low-pass, key tracking 100%, cutoff very low (about 30 Hz), envelope 1 to cutoff at 50%. Set envelope 1 sustain to about 75% and the voice mode to mono.",
+        "For more top-end bite, raise the cutoff a little and balance by lowering osc 2. Stop before it just sounds like a square wave.",
+        "Optional transient: route envelope 2 to noise gain at 100%, with sustain 0 and a very fast attack/decay (the source's burst falls from about 3.5 dB to nothing in about 7.7 ms). This adds bite without making the square louder.",
+        "Variations: add shape to osc 1 or switch it to triangle for a few bridging harmonics; route envelope 2 to the filter with a slow attack for a flute-like tone. Finish with a bass-mono utility so everything under about 120 Hz stays mono while the top stays wide."
+      ]
+    },
+    {
+      "from_skill": "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
+      "name": "Interval-aware kick + bass low end: pick bass notes that avoid semitone-adjacent clashes with the kick fundamental (move the bass up an octave), EQ out kick overtones that crowd the bass fundamental, saturate the kick so its harmonics land on octaves, then exciter and a mild transient expander to separate both in the mids",
+      "goal": "Make kick and bass distinct by combining composition and processing, based on the physics that low notes are only a few Hz apart (E1 41.2 Hz vs F1 43.6 Hz, ~6% steps) so near-neighbour low notes beat and phase-cancel. Delta vs bass cluster (four-level kick+bass lock, short kick + 3 ducked subs): this one chooses bass pitches against the kick's tuned fundamental and overtones and shapes kick harmonics to octaves rather than relying on ducking.",
+      "steps": [
+        "Find the kick's fundamental note (e.g. E1 = 41.2 Hz) with an analyser and note its main overtones (e.g. F#2).",
+        "Check where bass notes land on kick hits. If a bass note is a semitone or tone from the kick fundamental in the same octave (e.g. kick E1, bass F1), move the bass up an octave (F2) or re-voice it so it isn't adjacent.",
+        "If a kick overtone sits next to the bass fundamental (kick F#2 vs bass F2), cut that overtone on the kick with a narrow EQ bell.",
+        "Add a saturator to the kick so new harmonics are multiples of its fundamental (e.g. E3 above E1). These are more musical and clash less with the bass than the original stray overtone.",
+        "Put an exciter on kick and on bass to add higher-order harmonics, lifting both into the mids and high mids where notes are far apart and phase cancellation is minor.",
+        "Add a mild transient expander to kick and bass to emphasise the overtones in the first ~50 ms (attack/decay).",
+        "A/B the low end in solo and in the mix; listen for periodic beating (the binaural-beat-like wobble) on simultaneous hits."
+      ]
+    },
+    {
+      "from_skill": "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
+      "name": "Punchy 808 from the source: start with a sine and set character with the 2nd and 3rd harmonic partials (additive/wavetable editor) before any distortion; add punch with a subtle envelope on coarse tune in unipolar mode so the dive ends exactly on the note; design in the key where it sounds best (not forced to C); shape the decay curve (concave = kick-like and dynamic, convex = long sustained 808); add filter drive or tube warp, an FM-from-sine layer at ratio 0.5 (bubbly) or higher (metallic) with its own short envelope for a transient, two soft clippers in series and a limiter; print it and trim/fade to a zero crossing",
+      "goal": "Make a punchy, controllable 808/sub one-shot. Delta vs bass cluster (four bass types incl. punchy 808 with 35 ms pitch punch, interval-aware low end, short kick + ducked subs): harmonic-partial voicing as the main character control, a unipolar endpoint-targeted pitch dive, decay-curve shape as a punch control, and an FM-ratio transient instead of a pitch dive.",
+      "steps": [
+        "Initialise a patch to a sine; play the bass line an octave down.",
+        "Open the harmonic/partials editor and raise or lower the 2nd and 3rd harmonics until the 808 has the wanted character (bubbly vs round).",
+        "Assign a mod envelope (sustain 0, short decay) to coarse tune, with a gentle curve and small amount; set the routing unipolar so the dive ends exactly on the played note.",
+        "Pick the key where the 808 sounds best and design there, then print in that key.",
+        "Shape the amp decay curve: concave for a dynamic kick-like 808, convex for a long sustained one; adjust sustain curve so the tail rings out naturally.",
+        "Add saturation: filter drive or a tube warp/distortion mode (one stage at a time), matching level when comparing.",
+        "Optional transient: enable an FM-from-sine source at ratio 0.5 (lower = bubbly, higher = metallic) with its own short envelope on FM amount, then low-pass to tame highs.",
+        "Chain two soft clippers (post-gain of the first drives the second), a light EQ and a limiter with saturation off to square off the peak.",
+        "Print/record it, fade out the tail, and set any loop or edit points on zero crossings so it doesn't click; save at 32-bit stereo."
+      ]
+    },
+    {
+      "from_skill": "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
+      "name": "Punchy, audible bass in a full mix: filter-envelope punch on the attack, a high-passed parallel distorted duplicate faded up only until just audible, a kick-keyed dynamic EQ dip at the kick fundamental instead of full sidechain ducking, a low/top split where only the top is saturated and given a short reverb, multiband distortion per band, and a fixed in-key ring-mod tone at low mix",
+      "goal": "Make a bass punchy and audible in a mix without louder lows: (1) add harmonics at the source (sine -> triangle/square, or saturation/drive) and low-pass the harsh highs; (2) punch = a fast filter envelope (short peak) that opens and closes the cutoff on every note, like a kick attack; (3) parallel harmonic distortion: duplicate the bass, saturate hard (drive ~5-7 dB, hard clip), high-pass away all lows (optionally low-pass the original so they don't overlap), then raise the duplicate from silence until it is JUST audible (a bit more for phone/laptop playback) so the listener hears distortion while the sub stays clean; (4) kick/bass clash: an envelope follower on the kick drives the gain of ONE EQ band on the bass at the kick's fundamental centre (kick 41-190 Hz -> ~79 Hz), moderate Q/depth, so only that band dips when the kick hits instead of ducking the whole bass; (5) split rack: lows untouched, mids/highs copy -> saturator (hard clip) -> short reverb (<1 s decay) on the top only; (6) multiband distortion: distort lows/mids/highs separately with different shapes (diode clip on highs), output limited; (7) ring modulator at a fixed in-key note frequency (e.g. E = 164.81 -> 165 Hz in G minor, or 220 Hz), mix ~45%, changing the frequency only at section/loop boundaries; (8) section contrast: comb/notch+LP filter types on the bass for a B part; chop in a same-key bass sample for a fill. Delta vs existing bass variants: just-audible parallel HP distortion method, kick-keyed single-band dynamic EQ dip, top-only short reverb, in-key fixed ring-mod tone.",
+      "steps": [
+        "Start from a sine bass; add harmonics so it survives the mix: blend in triangle (softer) or square (brighter, more aggressive), or saturate/drive the sine; low-pass to shave the harshest highs. Watch a spectrum analyser for added harmonic lines.",
+        "Punch: route a filter envelope with a very short attack/decay (fast peak, ours ~5-40 ms decay) to cutoff so each note opens and quickly closes the filter.",
+        "Parallel harmonic distortion: duplicate the bass; on the copy add a saturator at the end with drive ~5-7 dB (custom waveshape or hard clip, output not exceeding 0 dB).",
+        "High-pass the copy to remove all lows (ours ~150-250 Hz); optionally low-pass the original at the same point so the two don't overlap.",
+        "Mute nothing: set the copy fully down, listen to the original, then raise the copy until it is just audible; bump slightly for laptop/phone playback. A/B on and off in the full mix.",
+        "Kick/bass clash: put an envelope follower on the kick (min 50% = EQ zero line, max 0% = full cut). Find the kick fundamental range on an analyser (example 41-190 Hz) and take its centre (~79 Hz).",
+        "On the bass, enable one EQ band at that centre, map its gain to the follower, dial Q (wider/narrower) and depth to taste; disable neighbouring bands.",
+        "Split rack: group the bass, duplicate into 'bottom' (EQ keeps lows only, untouched) and 'top' (EQ keeps mids+highs).",
+        "On the top chain: saturator BEFORE the band EQ, drive up with hard clip; then a short reverb after the saturator (decay just under 1 s), mix raised to taste.",
+        "Multiband distortion (optional): distort low/mid/high bands separately with their own amount and bias; use a different curve on highs (e.g. diode clip, softened); limit the output so level stays steady.",
+        "In-key ring-mod tone: pick a note that works as a pedal over the key (example G minor -> E). Convert to Hz with a note-frequency chart (E3 = 164.81 -> 165 Hz; A3 = 220 Hz), set the ring modulator frequency to it and bring mix down to ~45%.",
+        "If the loop needs two ring-mod notes, switch frequency only at fixed loop points (example 165 Hz first half, 220 Hz second half) as step automation.",
+        "Section contrast: for a B section use a comb-filter or notch+LP filter type on the bass (hollow tone) at a fixed setting, or chop a same-key bass sample (repitched by whole semitones, EQ-matched to the main bass, faded) into a gap as a fill.",
+        "Final bus: keep the bass mono below ~120 Hz (ours) and add a safety limiter."
+      ]
+    }
+  ],
+  "merged_from": [
+    "brooding-pw-drone-detuned-octave-stack-split-bend",
+    "cinematic-bass-distortion-stack-pitch-bend-downer",
+    "four-punchy-bass-archetypes-808-sine-hold-decay-35ms-pitch-env-punch-tube-drive-100hz-lift-attack-delay-vs-kick-pluck-mono-square-lp24-env-plus-wide-pwm-unison-saw-growl-lfo-duck-sub-sine-5ms-attack",
+    "hybrid-noise-distortion-separate-sub-layer",
+    "keysol-helpling-keytrack-bass-split-delay",
+    "keysol-venus-velocity-hybrid-bass-impact",
+    "reese-bass-three-saw-octave-down-mixed-unison-fine-detune-mono-legato-glide-softclip-parallel-comp-hpf-automation-mono-below-120",
+    "sub-drop-sine-freq-glide-80hz-to-20hz",
+    "three-bassline-roles-clear-sub-40-80hz-lowcut-others-100-150hz-matching-rhythm-vs-eighth-pluck-pulse-vs-sustained-root-per-bar",
+    "ambient-bass-mono-voice-light-unison-one-slow-master-lfo-4-bars-on-12-targets-wt-cutoff-drive-formant-fm-macro-direct-out-sine-sub-hp-upper-layers-mono-below-100-120hz",
+    "audible-sub-bass-on-phones-sine-sub-20-60hz-plus-harmonics-60-200hz-volume-compensated-hard-clip-overtone-series-octave-fifth-low-mid-scoop-lowpass-plus-2-4-octave-sines-fast-comp-tilt",
+    "parallel-octave-down-bass-from-stereo-mix",
+    "kick-bass-four-level-lock",
+    "wide-bass-remove-fundamental-add-mono-sine",
+    "short-kick-three-sub-layers-hierarchical-ducking",
+    "house-organ-bass-sine-sub-unfiltered-plus-square-fifth-two-octaves-up-lp24-keytrack",
+    "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
+    "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
+    "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone"
+  ],
+  "tags": [
+    "808",
+    "bass",
+    "bass-drop",
+    "braam-bed",
+    "cinematic",
+    "cinematic-bass",
+    "cinematic-synth",
+    "dark",
+    "dark-bass",
+    "delay",
+    "detune",
+    "distortion",
+    "distortion-stack",
+    "downer",
+    "drone",
+    "filter",
+    "from-youtube",
+    "glide",
+    "helpling",
+    "hybrid",
+    "impact",
+    "keytrack",
+    "layers",
+    "mono-low-end",
+    "music-production",
+    "noise",
+    "pads",
+    "pitch-bend",
+    "pitch-envelope",
+    "pluck-bass"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://bass-design-sub-reese-808-and-layering",
+  "aliases": [
+    "brooding-pw-drone-detuned-octave-stack-split-bend",
+    "cinematic-bass-distortion-stack-pitch-bend-downer",
+    "four-punchy-bass-archetypes-808-sine-hold-decay-35ms-pitch-env-punch-tube-drive-100hz-lift-attack-delay-vs-kick-pluck-mono-square-lp24-env-plus-wide-pwm-unison-saw-growl-lfo-duck-sub-sine-5ms-attack",
+    "hybrid-noise-distortion-separate-sub-layer",
+    "keysol-helpling-keytrack-bass-split-delay",
+    "keysol-venus-velocity-hybrid-bass-impact",
+    "reese-bass-three-saw-octave-down-mixed-unison-fine-detune-mono-legato-glide-softclip-parallel-comp-hpf-automation-mono-below-120",
+    "sub-drop-sine-freq-glide-80hz-to-20hz",
+    "three-bassline-roles-clear-sub-40-80hz-lowcut-others-100-150hz-matching-rhythm-vs-eighth-pluck-pulse-vs-sustained-root-per-bar",
+    "ambient-bass-mono-voice-light-unison-one-slow-master-lfo-4-bars-on-12-targets-wt-cutoff-drive-formant-fm-macro-direct-out-sine-sub-hp-upper-layers-mono-below-100-120hz",
+    "audible-sub-bass-on-phones-sine-sub-20-60hz-plus-harmonics-60-200hz-volume-compensated-hard-clip-overtone-series-octave-fifth-low-mid-scoop-lowpass-plus-2-4-octave-sines-fast-comp-tilt",
+    "parallel-octave-down-bass-from-stereo-mix",
+    "kick-bass-four-level-lock",
+    "wide-bass-remove-fundamental-add-mono-sine",
+    "short-kick-three-sub-layers-hierarchical-ducking",
+    "house-organ-bass-sine-sub-unfiltered-plus-square-fifth-two-octaves-up-lp24-keytrack",
+    "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
+    "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
+    "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone"
+  ]
+}

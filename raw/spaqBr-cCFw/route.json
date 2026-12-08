@@ -1,0 +1,181 @@
+{
+ "video_id": "spaqBr-cCFw",
+ "started_at": "2026-12-08T16:24:10.852570+00:00",
+ "outcome": "CANDIDATES_READY",
+ "route": "manual-target",
+ "language_code": "en",
+ "original_language": "en",
+ "is_generated": false,
+ "translated": false,
+ "translation_method": null,
+ "domain": "synth",
+ "graph": {
+  "video_id": "spaqBr-cCFw",
+  "domain": "synth",
+  "out": "/workspace/skill-library/raw/spaqBr-cCFw/graph.json",
+  "segments": 207,
+  "windows": 106,
+  "nodes": 78,
+  "edges": 128,
+  "nodes_by_type": {
+   "module": 9,
+   "param": 6,
+   "step": 34,
+   "concept": 5,
+   "value": 6,
+   "technique": 2,
+   "phrase": 16
+  },
+  "edges_by_type": {
+   "part-of": 6,
+   "mentions": 83,
+   "precedes": 33,
+   "sets": 6
+  },
+  "words": 2545
+ },
+ "gaps": {
+  "video_id": "spaqBr-cCFw",
+  "graph_nodes": 78,
+  "graph_edges": 128,
+  "terms_checked": 38,
+  "terms_covered": 7,
+  "gap_nodes": 31,
+  "gap_nodes_excl_phrases": 22,
+  "relations_checked": 6,
+  "gap_edges": 6,
+  "candidates": 1,
+  "kg": {
+   "videos": 328,
+   "nodes": 1608,
+   "edges": 451,
+   "uncovered_nodes": 25,
+   "uncovered_edges": 180
+  },
+  "candidate_ids": [
+   "synth-stereo-level-mix-0-33"
+  ],
+  "decision": "GAP",
+  "covered_verdict": {
+   "reasons": [
+    "dense gap-step candidates",
+    "uncovered techniques: technique:asymmetric_stereo",
+    "best single-skill procedure overlap 0.0 < 0.5"
+   ],
+   "best_skill": null,
+   "profile_share": 0.0,
+   "best_proc_overlap": 0.0,
+   "specific_items": 8,
+   "uncovered_techniques": [
+    "technique:asymmetric_stereo"
+   ],
+   "video_novelty": 0.032,
+   "video_novelty_verdict": "NOVEL"
+  }
+ },
+ "decisions": [
+  {
+   "q": "Q0 pipeline env importable?",
+   "a": true
+  },
+  {
+   "q": "Q1 transcript already saved?",
+   "a": false,
+   "then": "fetch via track ladder"
+  },
+  {
+   "q": "Q2 track ladder produced English text?",
+   "a": true,
+   "evidence": "manual-target"
+  },
+  {
+   "q": "Q3 transcript usable (>=150 words, not music-only)?",
+   "a": true,
+   "evidence": {
+    "words": 2545,
+    "music_markers": 0
+   }
+  },
+  {
+   "q": "Q4 English text is a translation?",
+   "a": false,
+   "evidence": "direct"
+  },
+  {
+   "q": "Q5 domain lexicon matched (>=8 hits)?",
+   "a": true,
+   "evidence": {
+    "domain": "synth",
+    "scores": {
+     "arrangement": 11,
+     "blender": 4,
+     "crypto": 0,
+     "drone": 0,
+     "sidehustle": 0,
+     "synth": 201
+    }
+   }
+  },
+  {
+   "q": "Q6 term graph built?",
+   "a": true,
+   "evidence": {
+    "nodes": 78,
+    "edges": 128
+   }
+  },
+  {
+   "q": "Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)?",
+   "a": true,
+   "evidence": {
+    "gap_nodes_excl_phrases": 22,
+    "gap_edges": 6,
+    "candidates": 1,
+    "covered_verdict": {
+     "reasons": [
+      "dense gap-step candidates",
+      "uncovered techniques: technique:asymmetric_stereo",
+      "best single-skill procedure overlap 0.0 < 0.5"
+     ],
+     "best_skill": null,
+     "profile_share": 0.0,
+     "best_proc_overlap": 0.0,
+     "specific_items": 8,
+     "uncovered_techniques": [
+      "technique:asymmetric_stereo"
+     ],
+     "video_novelty": 0.032,
+     "video_novelty_verdict": "NOVEL"
+    }
+   },
+   "then": "NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py"
+  }
+ ],
+ "fetch_decisions": [
+  {
+   "q": "yt-dlp probe ok? (availability + original language)",
+   "a": true,
+   "evidence": "en"
+  },
+  {
+   "q": "transcript tracks listed?",
+   "a": true,
+   "evidence": [
+    "en",
+    "en(auto)"
+   ]
+  },
+  {
+   "q": "track ladder",
+   "a": [
+    "1:manual-target:en",
+    "2:auto-target-original-audio:en"
+   ]
+  },
+  {
+   "q": "fetch manual-target (en)",
+   "a": true
+  }
+ ],
+ "finished_at": "2026-12-08T16:24:14.171656+00:00"
+}

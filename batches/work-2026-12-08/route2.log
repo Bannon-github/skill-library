@@ -1,0 +1,94 @@
+  [UC2hLWImUEA] Q0 pipeline env importable? -> yes
+  [UC2hLWImUEA] Q1 transcript already saved? -> no  => fetch via track ladder
+  [UC2hLWImUEA] Q2 track ladder produced English text? -> yes
+  [UC2hLWImUEA] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [UC2hLWImUEA] Q4 English text is a translation? -> no
+  [UC2hLWImUEA] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [UC2hLWImUEA] Q6 term graph built? -> yes
+  [UC2hLWImUEA] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [UC2hLWImUEA] OUTCOME CANDIDATES_READY
+  [FA2iwomjy8M] Q0 pipeline env importable? -> yes
+  [FA2iwomjy8M] Q1 transcript already saved? -> no  => fetch via track ladder
+  [FA2iwomjy8M] Q2 track ladder produced English text? -> yes
+  [FA2iwomjy8M] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [FA2iwomjy8M] Q4 English text is a translation? -> no
+  [FA2iwomjy8M] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [FA2iwomjy8M] Q6 term graph built? -> yes
+  [FA2iwomjy8M] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [FA2iwomjy8M] OUTCOME CANDIDATES_READY
+  [g11aNq3C7gg] Q0 pipeline env importable? -> yes
+  [g11aNq3C7gg] Q1 transcript already saved? -> no  => fetch via track ladder
+  [g11aNq3C7gg] Q2 track ladder produced English text? -> yes
+  [g11aNq3C7gg] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [g11aNq3C7gg] Q4 English text is a translation? -> no
+  [g11aNq3C7gg] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [g11aNq3C7gg] Q6 term graph built? -> yes
+  [g11aNq3C7gg] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [g11aNq3C7gg] OUTCOME CANDIDATES_READY
+  [wC7rc_53NiM] Q0 pipeline env importable? -> yes
+  [wC7rc_53NiM] Q1 transcript already saved? -> no  => fetch via track ladder
+  [wC7rc_53NiM] Q2 track ladder produced English text? -> no
+  [wC7rc_53NiM] Q2c no transcript track at all? -> yes  => STOP; flag ASR/Whisper as last resort - only if Matt explicitly asks
+  [wC7rc_53NiM] OUTCOME STOP_no_transcript_asr_flagged
+  [spaqBr-cCFw] Q0 pipeline env importable? -> yes
+  [spaqBr-cCFw] Q1 transcript already saved? -> no  => fetch via track ladder
+  [spaqBr-cCFw] Q2 track ladder produced English text? -> yes
+  [spaqBr-cCFw] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [spaqBr-cCFw] Q4 English text is a translation? -> no
+  [spaqBr-cCFw] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [spaqBr-cCFw] Q6 term graph built? -> yes
+  [spaqBr-cCFw] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [spaqBr-cCFw] OUTCOME CANDIDATES_READY
+  [zrWA9rglG24] Q0 pipeline env importable? -> yes
+  [zrWA9rglG24] Q1 transcript already saved? -> no  => fetch via track ladder
+  [zrWA9rglG24] Q2 track ladder produced English text? -> yes
+  [zrWA9rglG24] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [zrWA9rglG24] Q4 English text is a translation? -> no
+  [zrWA9rglG24] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [zrWA9rglG24] Q6 term graph built? -> yes
+  [zrWA9rglG24] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [zrWA9rglG24] OUTCOME CANDIDATES_READY
+[
+ {
+  "video_id": "UC2hLWImUEA",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "FA2iwomjy8M",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "g11aNq3C7gg",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "wC7rc_53NiM",
+  "outcome": "STOP_no_transcript_asr_flagged",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "spaqBr-cCFw",
+  "outcome": "CANDIDATES_READY",
+  "route": "manual-target",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "zrWA9rglG24",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ }
+]

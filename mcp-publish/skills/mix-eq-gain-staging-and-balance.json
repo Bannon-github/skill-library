@@ -68,6 +68,12 @@
         "video_id": "pYHFKgJSkeQ",
         "url": "https://www.youtube.com/watch?v=pYHFKgJSkeQ",
         "title": "How to Mix & Process Pads, Strings, and Similar Sounds"
+      },
+      {
+        "from_skill": "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
+        "video_id": "zrWA9rglG24",
+        "url": "https://www.youtube.com/watch?v=zrWA9rglG24",
+        "title": "Andy Wallace Bass EQ Trick | Get Huge, Tight Bass In Your Mix"
       }
     ]
   },
@@ -297,6 +303,19 @@
         "Stereo: widen pads/strings moderately (wider = more forward, keep clear of leads); place similar-range layers on opposite sides like orchestral seating (e.g. violins L / brass R, horns L / cellos R); keep orchestral layouts authentic.",
         "Optional: light saturation to brighten pads/strings; A/B in the mix."
       ]
+    },
+    {
+      "from_skill": "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
+      "name": "Huge but tight bass: a maximum low boost near the 40 Hz fundamental first, then a high-pass near 40 Hz, a small 240 Hz cut and 4:1 compression",
+      "goal": "Get a big yet controlled low end on a bass bus (source: bass DI + amp; applies to a synth bass bus) with two EQ stages in series: first a character EQ whose lowest band sits as close to the bass fundamental (~40 Hz; 35 Hz on that EQ) as possible and is boosted all the way, then a channel-strip stage that high-pass filters up to about 40 Hz, trims some top end, does most of its work in the 200-300 Hz low mids (source: -1.6 dB at 240 Hz), and compresses at 4:1 to rein in the boosted low end.",
+      "steps": [
+        "Route the bass sources (e.g. DI and amp, or sub and mid layers) to one bus.",
+        "First EQ on the bus: lowest band as close to the bass fundamental as it allows (~40 Hz; 35 Hz on that EQ); boost it all the way.",
+        "Second EQ after it: high-pass filter up to around 40 Hz and low-pass some of the top end.",
+        "Low-mid work: cut a little around 240 Hz (source: -1.6 dB), sweeping 200-300 Hz for the best spot; optional small upper-mid lift for amp/harmonic character.",
+        "Compress the bus at 4:1 (threshold so it acts on the boosted lows; release to taste).",
+        "A/B against the unprocessed bass at matched loudness."
+      ]
     }
   ],
   "merged_from": [
@@ -309,7 +328,8 @@
     "dynamics-restoring-saturation",
     "cloakroom-check-lpf-shelf-low-end-balance",
     "pad-vs-drone-roles-aux-verb-as-cohesion-layer-ensemble-split-octave-displace-tuned-field-drone-octave-copy-top-down-mix-drone-last",
-    "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan"
+    "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
+    "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression"
   ],
   "tags": [
     "balance",
@@ -357,6 +377,7 @@
     "dynamics-restoring-saturation",
     "cloakroom-check-lpf-shelf-low-end-balance",
     "pad-vs-drone-roles-aux-verb-as-cohesion-layer-ensemble-split-octave-displace-tuned-field-drone-octave-copy-top-down-mix-drone-last",
-    "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan"
+    "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
+    "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression"
   ]
 }

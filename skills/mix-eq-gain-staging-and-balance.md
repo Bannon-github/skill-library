@@ -114,3 +114,12 @@ Source: [How to Mix & Process Pads, Strings, and Similar Sounds](https://www.you
 - Alternatively duck only the pad's lows on each kick (band-limited sidechain / dynamic EQ on the low band).
 - Stereo: widen pads/strings moderately (wider = more forward, keep clear of leads); place similar-range layers on opposite sides like orchestral seating (e.g. violins L / brass R, horns L / cellos R); keep orchestral layouts authentic.
 - Optional: light saturation to brighten pads/strings; A/B in the mix.
+
+### Huge but tight bass: a maximum low boost near the 40 Hz fundamental first, then a high-pass near 40 Hz, a small 240 Hz cut and 4:1 compression
+Source: [Andy Wallace Bass EQ Trick | Get Huge, Tight Bass In Your Mix](https://www.youtube.com/watch?v=zrWA9rglG24) · was `huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression`
+- Route the bass sources (e.g. DI and amp, or sub and mid layers) to one bus.
+- First EQ on the bus: lowest band as close to the bass fundamental as it allows (~40 Hz; 35 Hz on that EQ); boost it all the way.
+- Second EQ after it: high-pass filter up to around 40 Hz and low-pass some of the top end.
+- Low-mid work: cut a little around 240 Hz (source: -1.6 dB), sweeping 200-300 Hz for the best spot; optional small upper-mid lift for amp/harmonic character.
+- Compress the bus at 4:1 (threshold so it acts on the boosted lows; release to taste).
+- A/B against the unprocessed bass at matched loudness.

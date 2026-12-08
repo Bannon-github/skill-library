@@ -1,0 +1,46 @@
+{
+  "video_id": "UC2hLWImUEA",
+  "title": "Cubase Tutorial - Adding movement to a reverb tail using a phaser",
+  "url": "https://www.youtube.com/watch?v=UC2hLWImUEA",
+  "fetched_at": "2026-12-08T16:23:55.789017+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "Music Production Tutorials with Danny J Lewis",
+  "duration": 314,
+  "ok": true,
+  "cue_count": 121,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/UC2hLWImUEA/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/UC2hLWImUEA/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}
