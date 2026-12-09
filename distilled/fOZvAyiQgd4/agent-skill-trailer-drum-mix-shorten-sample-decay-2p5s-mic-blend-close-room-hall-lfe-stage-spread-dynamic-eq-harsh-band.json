@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "id": "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band",
+  "name": "Trailer drum mix: shorten long low-drum sample decays (~2.5 s) to open gaps, blend close/room/hall/LFE mic channels per drum, spread drums on the stereo stage, tame a harsh band with dynamic EQ",
+  "goal": "Clean up a big trailer-style ensemble drum arrangement by treating the drums' own decay as a low-frequency bass line: shorten the per-drum decay (source: from ~7 s down to ~2.5 s, not below ~1 s) so silence returns between hits without losing impact; blend the separate mic channels (close = impact/definition, room = less definition, hall = washy, LFE = low sub) instead of using one, lowering LFE on drums whose lows are already covered by the low drums; spread drums across the stereo stage for left/right space; and find a harsh band by soloing/listening to a narrow EQ band for a few bars, then use a dynamic EQ cut there (source: ~1.5 dB default, ~3-4 dB when loud). Delta vs our epic-percussion role-stack and industrial drum-loop variants: mix-space decisions (sample decay, mic-channel blend, stage position, dynamic EQ on a harsh band).",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "fOZvAyiQgd4",
+    "url": "https://www.youtube.com/watch?v=fOZvAyiQgd4",
+    "title": "Cinematic Percussion Mix Techniques in Logic Pro12",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/fOZvAyiQgd4/agent-skill-trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band.json",
+    "batch": "2026-12-09-morning-hunt"
+  },
+  "prerequisites": [
+    "Drum/percussion library or sampler with per-drum decay control and multiple mic channels (close, room, hall, LFE) or equivalent layered recordings",
+    "Dynamic EQ (band that cuts more when that band is loud) with a band-solo/listen function",
+    "Stereo panning / stage-position control"
+  ],
+  "inputs": [
+    {
+      "name": "drum_tracks",
+      "type": "audio/MIDI",
+      "description": "Trailer-style drum parts from low to high (low ensemble toms, mid, bright, high rim hits)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "mixed_drums",
+      "type": "stereo audio",
+      "description": "Drum mix with space between hits, controlled lows, balanced mics and tamed harshness"
+    }
+  ],
+  "constraints": [
+    "A long low-drum decay (source: ~7 s, low content around 86 Hz) acts like a sustained bass line filling the gaps; shortening it brings back mix space.",
+    "Do not shorten too far: under ~1 s it 'doesn't really sound like a drum'; source lands around 2.5 s.",
+    "Mic channels: close = impact of the skin, dry/defined; room = less definition; hall = swimming-pool wash; LFE = low sub content. Maximum control comes from blending them.",
+    "If the low drums already supply the low end, back down the LFE of the higher drums.",
+    "Stage position: spreading drums left/right increases the sense of space.",
+    "Dynamic EQ: set the band to drop a little by default (source: ~1.5 dB) and more when that band gets loud (overall ~3-4 dB drop).",
+    "Context matters: if the drums are the brightest element, you may want that harsh band; judge against strings/synths.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Listen to the low ensemble drums and check how long each hit sustains (source: ~7 s) and where the sustain lives in frequency (source: ~86 Hz).",
+      "tool": "Spectrum analyser",
+      "expect": "Sustained low 'bass line' identified"
+    },
+    {
+      "n": 2,
+      "action": "Shorten the per-drum decay (library setting or sampler amp-envelope decay) to about 2.5 s; avoid going below ~1 s.",
+      "tool": "Sampler decay / envelope",
+      "expect": "Gaps of silence between hits; impact kept"
+    },
+    {
+      "n": 3,
+      "action": "Solo each mic channel of an ensemble drum (close, room, hall, LFE) to hear its role.",
+      "tool": "Mic channel solo",
+      "expect": "Role of each channel known"
+    },
+    {
+      "n": 4,
+      "action": "Blend the mic channels: keep close for definition, some hall for epicness, less room; lower LFE if the low drums cover the lows.",
+      "tool": "Mic channel levels",
+      "expect": "Balanced blend"
+    },
+    {
+      "n": 5,
+      "action": "Spread drums across the stereo stage using their position controls/panning.",
+      "tool": "Pan / stage position",
+      "expect": "Wider left/right spread"
+    },
+    {
+      "n": 6,
+      "action": "On the drum bus, sweep a narrow EQ band and solo/listen to it for ~4 bars to find a harsh band; release and notice it in context.",
+      "tool": "EQ band solo",
+      "expect": "Harsh band located"
+    },
+    {
+      "n": 7,
+      "action": "Make that band dynamic and cut slightly (source: ~1.5 dB default, ~3-4 dB when loud); compare bypassed/active.",
+      "tool": "Dynamic EQ",
+      "expect": "Harsh 'thwack' reduced, low resonance kept"
+    }
+  ],
+  "verification": [
+    "Gaps between low-drum hits are audible (decay shortened) while hits still sound big.",
+    "Low end is not doubled by LFE channels of higher drums.",
+    "Harsh band reduced on loud hits only (dynamic EQ active)."
+  ],
+  "tags": [
+    "drums",
+    "cinematic",
+    "trailer",
+    "percussion",
+    "mixing",
+    "decay",
+    "mic-blend",
+    "dynamic-eq",
+    "stereo",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band"
+}

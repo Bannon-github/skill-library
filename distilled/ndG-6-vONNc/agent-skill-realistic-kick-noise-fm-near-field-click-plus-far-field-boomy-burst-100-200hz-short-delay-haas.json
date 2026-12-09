@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas",
+  "name": "Realistic synthesized kick from two noise-FM parts: a near-field falling-sine thump with a very short noise-FM click, and a far-field 100-200 Hz decaying sine FM'd by noise into a boomy burst, slightly delayed and widened",
+  "goal": "Synthesize a kick that sounds like a recorded kit rather than an 808/909 falling sine alone by building the two perspectives of a kick recording: (A) near-field (mic inside the drum): a very short falling sine (batter-head thump) frequency-modulated by the noise source with a very short FM-amount envelope (instant attack, ~1 ms hold, ~2-10 ms decay) so click and thump come from one source, then EQ (scoop mids, small bass boost, big high boost for click) and a narrow high-Q bass boost around 60-80 Hz for the resonant-head sustain; (B) far-field (room/overheads, listener perspective): a sine tuned in the 100-200 Hz boomy range with a decaying amp envelope, FM'd by white noise with a slower FM envelope (a burst, not a click), FM amount set to a sweet spot between boom and burst, then EQ (bass bump, roll off subs, optional mid scoop, small high boost); trigger both together, delay the far-field part slightly (further mic) and add a little Haas widening; mix quietly. Delta vs our kick variants (falling-sine sweeps, noise/sample click layers, compression punch): the click is produced by noise FM on the same sine, plus a separate far-field noise-FM boom layer.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "ndG-6-vONNc",
+    "url": "https://www.youtube.com/watch?v=ndG-6-vONNc",
+    "title": "Synthesize Kick drums that sound REAL using the power of FM",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/ndG-6-vONNc/agent-skill-realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas.json",
+    "batch": "2026-12-09-morning-hunt"
+  },
+  "prerequisites": [
+    "Synth with FM between a noise source (or a noisy oscillator) and a sine oscillator, per-oscillator pitch envelopes, envelopes routable to FM amount, and a noise oscillator",
+    "EQ with a narrow high-Q bell",
+    "Short delay and a Haas/stereo-delay widener (for the far-field part)"
+  ],
+  "inputs": [
+    {
+      "name": "kick_midi",
+      "type": "MIDI",
+      "description": "Kick pattern / single hits to audition",
+      "required": true
+    },
+    {
+      "name": "key_root",
+      "type": "note",
+      "description": "Track root, to tune the sine bodies",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "near_field_kick",
+      "type": "audio",
+      "description": "Close-mic-style thump with click"
+    },
+    {
+      "name": "far_field_kick",
+      "type": "audio",
+      "description": "Room-style boomy burst"
+    },
+    {
+      "name": "combined_kick",
+      "type": "audio",
+      "description": "Layered realistic kick"
+    }
+  ],
+  "constraints": [
+    "Near-field: the falling sine is very short; the FM-amount envelope is very short (source: instant attack, maybe 1 ms hold, ~2-10 ms decay) so it reads as a click.",
+    "The click should come from the same source as the thump: FM the sine with noise instead of layering separate noise/foley. If noise cannot be an FM source, FM with another oscillator using a chaotic/noisy waveform and adjust its pitch.",
+    "Reso-head sustain: narrow high-Q boost around 60-80 Hz; tune it relative to the sine (batter head), e.g. slightly higher.",
+    "Velocity: map velocity to the FM amount of the envelope and optionally to its decay.",
+    "Lengthening the kick gives a dubstep-style kick.",
+    "Far-field: sine pitch within 100-200 Hz; slower FM envelope = burst; FM amount has a sweet spot (min/max both wrong). Karplus-Strong is not suited to kicks (too low/undefined pitch).",
+    "Far-field EQ: bass bump, roll off subs (kicks are not very subby from far away), optional mid scoop, small high boost.",
+    "Combine: trigger both together; tiny delay on the far-field part; a little Haas widening on it; mix the far-field quietly.",
+    "Keep pitch steady: the pitch drop is the designed envelope of the kick, not random wobble; avoid rapid clicking textures beyond the single kick click.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Near-field body: make a falling sine wave and shorten it so it is a quick low impulse (batter-head thump).",
+      "tool": "Synth: sine + pitch envelope",
+      "expect": "Short subby thump"
+    },
+    {
+      "n": 2,
+      "action": "Route the noise oscillator as FM modulator of that sine; put a very short envelope on the FM amount (instant attack, ~1 ms hold, ~2-10 ms decay).",
+      "tool": "FM + envelope",
+      "expect": "Click fused with the thump"
+    },
+    {
+      "n": 3,
+      "action": "EQ the near-field part: scoop the mids, boost the bass a little, boost the highs a lot for click; add a narrow high-Q boost at 60-80 Hz for reso-head sustain.",
+      "tool": "EQ",
+      "expect": "Close-mic-style kick"
+    },
+    {
+      "n": 4,
+      "action": "Optional: change the noise modulator (or use a noisy oscillator) to change the attack character; map velocity to FM amount/decay.",
+      "tool": "Noise source + mod routing",
+      "expect": "Attack character and velocity response controllable"
+    },
+    {
+      "n": 5,
+      "action": "Far-field body: new sine with a decaying amp envelope, tuned within 100-200 Hz.",
+      "tool": "Synth: sine + amp envelope",
+      "expect": "Boomy decaying sine"
+    },
+    {
+      "n": 6,
+      "action": "FM that sine with white noise using a slower FM envelope (burst); adjust FM amount to the sweet spot between boom and burst.",
+      "tool": "FM + envelope",
+      "expect": "Boomy burst of noise"
+    },
+    {
+      "n": 7,
+      "action": "EQ the far-field part: bump the bass, roll off subs, optional mid scoop, small high boost.",
+      "tool": "EQ",
+      "expect": "Far-field tone shaped"
+    },
+    {
+      "n": 8,
+      "action": "Trigger both parts together; add a tiny delay and a little Haas widening to the far-field part; mix it in quietly and compare with/without.",
+      "tool": "Delay + Haas + mixer",
+      "expect": "Combined kick sounds big and roomy"
+    }
+  ],
+  "verification": [
+    "Near-field part alone: short thump with a click that is part of the same sound (no separate click layer).",
+    "Far-field part alone: boomy burst, energy around 100-200 Hz, little sub.",
+    "Combined kick: adding the quiet far-field part audibly increases size/room without muddying the sub."
+  ],
+  "tags": [
+    "drums",
+    "kick",
+    "fm",
+    "noise-fm",
+    "realistic",
+    "punchy",
+    "layering",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas"
+}

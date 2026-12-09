@@ -122,6 +122,18 @@
         "video_id": "kI4m5UBaeC8",
         "url": "https://www.youtube.com/watch?v=kI4m5UBaeC8",
         "title": "7+ Ways to Create Cinematic Pulses and Rhythms (Synths, Drums and More)"
+      },
+      {
+        "from_skill": "realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas",
+        "video_id": "ndG-6-vONNc",
+        "url": "https://www.youtube.com/watch?v=ndG-6-vONNc",
+        "title": "Synthesize Kick drums that sound REAL using the power of FM"
+      },
+      {
+        "from_skill": "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band",
+        "video_id": "fOZvAyiQgd4",
+        "url": "https://www.youtube.com/watch?v=fOZvAyiQgd4",
+        "title": "Cinematic Percussion Mix Techniques in Logic Pro12"
       }
     ]
   },
@@ -499,6 +511,35 @@
         "Simple kick on a sparse pattern with low-mids EQ'd out; enters early.",
         "Balance all layers, then scale intensity by muting: light/stealthy = remove bass elements; subtle = bass elements only; full = all."
       ]
+    },
+    {
+      "from_skill": "realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas",
+      "name": "Realistic synthesized kick from two noise-FM parts: a near-field falling-sine thump with a very short noise-FM click, and a far-field 100-200 Hz decaying sine FM'd by noise into a boomy burst, slightly delayed and widened",
+      "goal": "Synthesize a kick that sounds like a recorded kit rather than an 808/909 falling sine alone by building the two perspectives of a kick recording: (A) near-field (mic inside the drum): a very short falling sine (batter-head thump) frequency-modulated by the noise source with a very short FM-amount envelope (instant attack, ~1 ms hold, ~2-10 ms decay) so click and thump come from one source, then EQ (scoop mids, small bass boost, big high boost for click) and a narrow high-Q bass boost around 60-80 Hz for the resonant-head sustain; (B) far-field (room/overheads, listener perspective): a sine tuned in the 100-200 Hz boomy range with a decaying amp envelope, FM'd by white noise with a slower FM envelope (a burst, not a click), FM amount set to a sweet spot between boom and burst, then EQ (bass bump, roll off subs, optional mid scoop, small high boost); trigger both together, delay the far-field part slightly (further mic) and add a little Haas widening; mix quietly. Delta vs our kick variants (falling-sine sweeps, noise/sample click layers, compression punch): the click is produced by noise FM on the same sine, plus a separate far-field noise-FM boom layer.",
+      "steps": [
+        "Near-field body: make a falling sine wave and shorten it so it is a quick low impulse (batter-head thump).",
+        "Route the noise oscillator as FM modulator of that sine; put a very short envelope on the FM amount (instant attack, ~1 ms hold, ~2-10 ms decay).",
+        "EQ the near-field part: scoop the mids, boost the bass a little, boost the highs a lot for click; add a narrow high-Q boost at 60-80 Hz for reso-head sustain.",
+        "Optional: change the noise modulator (or use a noisy oscillator) to change the attack character; map velocity to FM amount/decay.",
+        "Far-field body: new sine with a decaying amp envelope, tuned within 100-200 Hz.",
+        "FM that sine with white noise using a slower FM envelope (burst); adjust FM amount to the sweet spot between boom and burst.",
+        "EQ the far-field part: bump the bass, roll off subs, optional mid scoop, small high boost.",
+        "Trigger both parts together; add a tiny delay and a little Haas widening to the far-field part; mix it in quietly and compare with/without."
+      ]
+    },
+    {
+      "from_skill": "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band",
+      "name": "Trailer drum mix: shorten long low-drum sample decays (~2.5 s) to open gaps, blend close/room/hall/LFE mic channels per drum, spread drums on the stereo stage, tame a harsh band with dynamic EQ",
+      "goal": "Clean up a big trailer-style ensemble drum arrangement by treating the drums' own decay as a low-frequency bass line: shorten the per-drum decay (source: from ~7 s down to ~2.5 s, not below ~1 s) so silence returns between hits without losing impact; blend the separate mic channels (close = impact/definition, room = less definition, hall = washy, LFE = low sub) instead of using one, lowering LFE on drums whose lows are already covered by the low drums; spread drums across the stereo stage for left/right space; and find a harsh band by soloing/listening to a narrow EQ band for a few bars, then use a dynamic EQ cut there (source: ~1.5 dB default, ~3-4 dB when loud). Delta vs our epic-percussion role-stack and industrial drum-loop variants: mix-space decisions (sample decay, mic-channel blend, stage position, dynamic EQ on a harsh band).",
+      "steps": [
+        "Listen to the low ensemble drums and check how long each hit sustains (source: ~7 s) and where the sustain lives in frequency (source: ~86 Hz).",
+        "Shorten the per-drum decay (library setting or sampler amp-envelope decay) to about 2.5 s; avoid going below ~1 s.",
+        "Solo each mic channel of an ensemble drum (close, room, hall, LFE) to hear its role.",
+        "Blend the mic channels: keep close for definition, some hall for epicness, less room; lower LFE if the low drums cover the lows.",
+        "Spread drums across the stereo stage using their position controls/panning.",
+        "On the drum bus, sweep a narrow EQ band and solo/listen to it for ~4 bars to find a harsh band; release and notice it in context.",
+        "Make that band dynamic and cut slightly (source: ~1.5 dB default, ~3-4 dB when loud); compare bypassed/active."
+      ]
     }
   ],
   "merged_from": [
@@ -520,7 +561,9 @@
     "kick-punch-compression-threshold-on-top-section-3-to-1-slow-40ms-attack-keeps-transient-200ms-release-makeup-gain",
     "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser",
     "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
-    "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity"
+    "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity",
+    "realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas",
+    "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band"
   ],
   "tags": [
     "808",
@@ -577,6 +620,8 @@
     "kick-punch-compression-threshold-on-top-section-3-to-1-slow-40ms-attack-keeps-transient-200ms-release-makeup-gain",
     "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser",
     "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
-    "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity"
+    "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity",
+    "realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas",
+    "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band"
   ]
 }

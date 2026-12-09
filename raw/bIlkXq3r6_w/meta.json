@@ -1,0 +1,46 @@
+{
+  "video_id": "bIlkXq3r6_w",
+  "title": "5 Ways to Make Perfect Loops for Video Game Music | Adam Morton",
+  "url": "https://www.youtube.com/watch?v=bIlkXq3r6_w",
+  "fetched_at": "2026-12-09T16:24:26.659734+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "Adam Morton",
+  "duration": 974,
+  "ok": true,
+  "cue_count": 338,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/bIlkXq3r6_w/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/bIlkXq3r6_w/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

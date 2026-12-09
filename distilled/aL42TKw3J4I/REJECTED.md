@@ -1,0 +1,2 @@
+# Rejected 2026-12-09 (morning hunt) [rejected-covered]
+aL42TKw3J4I 'SYLENTH: Design a Spacey, Lush Pad' (1269 words): two parts of detuned unison saws with different envelopes; part A low-pass closing via envelope, part B high-pass opening via envelope, LFO on A/B mix as tremolo, chorus/reverb; phaser only mentioned as an optional slow add-on at the end. Generic two-layer pad covered by pad-supersaw/modulation clusters.

@@ -1,0 +1,53 @@
+{
+  "video_id": "Xg5VrhX4K6k",
+  "title": "How to Write a Dark Ambient Cue That Leaves Room for Dialogue | Emergence Audio",
+  "url": "https://www.youtube.com/watch?v=Xg5VrhX4K6k",
+  "fetched_at": "2026-12-09T16:27:23.787657+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Emergence Audio",
+  "duration": 662,
+  "ok": true,
+  "cue_count": 216,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/Xg5VrhX4K6k/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/Xg5VrhX4K6k/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)",
+        "fr(auto)",
+        "de(auto)",
+        "hi(auto)",
+        "id(auto)",
+        "it(auto)",
+        "pt(auto)",
+        "es(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

@@ -1,0 +1,18 @@
+  [5e0zB8jhYxw] Q0 pipeline env importable? -> yes
+  [5e0zB8jhYxw] Q1 transcript already saved? -> no  => fetch via track ladder
+  [5e0zB8jhYxw] Q2 track ladder produced English text? -> yes
+  [5e0zB8jhYxw] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [5e0zB8jhYxw] Q4 English text is a translation? -> no
+  [5e0zB8jhYxw] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [5e0zB8jhYxw] Q6 term graph built? -> yes
+  [5e0zB8jhYxw] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [5e0zB8jhYxw] OUTCOME CANDIDATES_READY
+[
+ {
+  "video_id": "5e0zB8jhYxw",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "arrangement"
+ }
+]

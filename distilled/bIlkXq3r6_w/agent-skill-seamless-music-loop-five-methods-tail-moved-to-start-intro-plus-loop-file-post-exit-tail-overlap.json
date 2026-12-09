@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "id": "seamless-music-loop-five-methods-tail-moved-to-start-intro-plus-loop-file-post-exit-tail-overlap",
+  "name": "Seamless music loops, five methods: dry one-file loop, end tail moved to the start, first-playthrough + infinite-loop files, short intro + loop, and post-exit overlapping restart",
+  "goal": "Make a composed track loop without a cut-off reverb/cymbal tail or an unnatural crash at the start, choosing one of five methods: (1) one file that loops as-is if it has no tail and no silence at start/end; (2) cut the end tail (source: a cymbal swell) off and place it at the start of the same file so the loop wraps; (3) two files: a normal first playthrough and a separate infinite-loop file with the tail baked in; (4) a short custom intro file that ends the same way the loop ends (same swell), followed by the looping file; (5) a game-audio engine / playback system that keeps playing the tail past the loop's exit point while restarting the same file, overlapping itself, so one file works with a unique clean start. Delta vs our 'seamless soundscape loop' (overdub into an empty counted loop) and 'blur pad middle-pass' variants: explicit intro/loop file split and post-exit tail overlap for composed music with end swells.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "bIlkXq3r6_w",
+    "url": "https://www.youtube.com/watch?v=bIlkXq3r6_w",
+    "title": "5 Ways to Make Perfect Loops for Video Game Music",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/bIlkXq3r6_w/agent-skill-seamless-music-loop-five-methods-tail-moved-to-start-intro-plus-loop-file-post-exit-tail-overlap.json",
+    "batch": "2026-12-09-morning-hunt"
+  },
+  "prerequisites": [
+    "DAW with sample-accurate trimming, render/export to audio, and a timeline where clips can be moved",
+    "A finished track (MIDI or audio) whose end has a reverb/cymbal tail",
+    "Optional: a game-audio engine or any looper that supports loop start/exit points with tails playing past the exit"
+  ],
+  "inputs": [
+    {
+      "name": "track",
+      "type": "audio/MIDI",
+      "description": "The music to loop",
+      "required": true
+    },
+    {
+      "name": "tempo_bpm",
+      "type": "number",
+      "description": "Track tempo, needed to align loop points to bars",
+      "required": true
+    },
+    {
+      "name": "needs_unique_start",
+      "type": "bool",
+      "description": "Whether the first playthrough must start clean without the end tail",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "loop_files",
+      "type": "audio files",
+      "description": "One or two exported files (intro/loop) in WAV or another lossless format"
+    },
+    {
+      "name": "loop_points",
+      "type": "markers",
+      "description": "Loop start / exit positions"
+    }
+  ],
+  "constraints": [
+    "Method 1 only works if nothing carries past the end and there is no silence at the start or end.",
+    "When the end tail is moved to the start, the first playback begins with that tail (e.g. a cymbal crash from nowhere); use a separate intro/first-playthrough when that is unwanted.",
+    "Two near-identical full files (method 3) doubles storage; a short intro (method 4) avoids that.",
+    "For the short-intro method, the intro must end the same way the loop ends (same swell), otherwise the wrap is unnatural.",
+    "Post-exit overlap (method 5) needs tempo/time signature set to match the file and loop entry/exit markers in the engine; in a DAW it can be imitated by overlapping a second copy of the file starting at the exit point (ours: imitation, not stated by the source).",
+    "Export loop files as WAV/lossless (ours): lossy MP3 encoding adds padding at start/end and breaks sample-accurate loops (seen in a related loop tutorial, not stated in this source).",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Render the track and listen across the loop point (duplicate the file back-to-back). If nothing carries past the end and there is no silence, use method 1.",
+      "tool": "Render + duplicate",
+      "expect": "Loop point judged clean or not"
+    },
+    {
+      "n": 2,
+      "action": "If a tail is cut off: cut the end tail and move it to the beginning of the file (method 2); audition the wrap.",
+      "tool": "Audio edit",
+      "expect": "Tail continues across the loop point"
+    },
+    {
+      "n": 3,
+      "action": "If the start must be clean: render a normal first playthrough file and a separate infinite-loop file with the tail at its start (method 3).",
+      "tool": "Export x2",
+      "expect": "Clean start, seamless repeats"
+    },
+    {
+      "n": 4,
+      "action": "To save space: make a short custom intro that ends the same way as the loop ends, then the looping file (method 4).",
+      "tool": "Audio edit + export",
+      "expect": "Short intro + loop file"
+    },
+    {
+      "n": 5,
+      "action": "If a game-audio engine is available: put the file in a music playlist/segment, set tempo and time signature to match, set the entry cue at the start and the exit cue where the loop should restart; the engine plays the tail while restarting the file (method 5).",
+      "tool": "Game-audio engine",
+      "expect": "Tail overlaps the restart"
+    },
+    {
+      "n": 6,
+      "action": "Audition the whole chain several times (start, first wrap, later wraps) and pick the method that gives a unique natural start and an inaudible wrap.",
+      "tool": "Playback",
+      "expect": "No cut-off tail, no crash from nowhere"
+    }
+  ],
+  "verification": [
+    "Looping the exported file back-to-back shows no cut-off tail and no click at the seam.",
+    "First playback starts naturally (no end-swell crash) when a unique start is required.",
+    "Loop points sit on bar boundaries for the track tempo."
+  ],
+  "tags": [
+    "loops",
+    "seamless-loop",
+    "reverb-tail",
+    "intro-loop",
+    "game-music",
+    "arrangement",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://seamless-music-loop-five-methods-tail-moved-to-start-intro-plus-loop-file-post-exit-tail-overlap"
+}

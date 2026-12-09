@@ -157,3 +157,23 @@ Source: [How To Create Detailed Ambiance Beds In Games & Films](https://www.yout
 - Life layer: a generic stereo bird track, plus one single distant call (source: a crow) panned to one side with a lot of reverb and a fair amount of delay for a sense of space.
 - Climate cue: one small sound that conveys temperature (source: a grasshopper for a warm day) panned slightly mid-left, kept barely audible; for us use a sustained, non-clicking insect hiss/tone.
 - Play 15+ s uninterrupted under the music; mute layers one at a time to confirm each adds something and nothing pulls focus.
+
+### Seamless music loops, five methods: dry one-file loop, end tail moved to the start, first-playthrough + infinite-loop files, short intro + loop, and post-exit overlapping restart
+Source: [5 Ways to Make Perfect Loops for Video Game Music](https://www.youtube.com/watch?v=bIlkXq3r6_w) · was `seamless-music-loop-five-methods-tail-moved-to-start-intro-plus-loop-file-post-exit-tail-overlap`
+- Render the track and listen across the loop point (duplicate the file back-to-back). If nothing carries past the end and there is no silence, use method 1.
+- If a tail is cut off: cut the end tail and move it to the beginning of the file (method 2); audition the wrap.
+- If the start must be clean: render a normal first playthrough file and a separate infinite-loop file with the tail at its start (method 3).
+- To save space: make a short custom intro that ends the same way as the loop ends, then the looping file (method 4).
+- If a game-audio engine is available: put the file in a music playlist/segment, set tempo and time signature to match, set the entry cue at the start and the exit cue where the loop should restart; the engine plays the tail while restarting the file (method 5).
+- Audition the whole chain several times (start, first wrap, later wraps) and pick the method that gives a unique natural start and an inaudible wrap.
+
+### Ambience loop from a longer recording: zero-crossing start on both channels, muted guide copy, reclaim the audio before the start, crossfade, trim at the guide, test the seam, export and test in the target engine
+Source: [Pro Tools | Sound Design Tutorial: Creating Ambient Loops](https://www.youtube.com/watch?v=MImRVsZqRjk) · was `ambience-loop-zero-crossing-start-guide-copy-reclaim-preceding-audio-crossfade-seam-test-in-engine`
+- Audition the loop boundary by duplicating the file and listening across the join; note any click and any shift in texture.
+- Zoom in and move the start to a zero crossing close on both channels.
+- Duplicate the file and put a copy on an adjacent track, muted: a guide marking the zero-crossing start.
+- Place another copy of the file after the first; with the trim tool reclaim audio before its start (dragging its start earlier) so the later copy's earlier material flows into the first copy's beginning.
+- Add a crossfade across the overlap; adjust its length by ear.
+- Using the muted guide copy, find the original zero-crossing start position and trim the later copy there, so the loop end corresponds to the start.
+- Test the seam: duplicate the result and listen across the boundary, or scrub around the crossfade and boundary.
+- Consolidate and export the loop (WAV); load it in the target engine as a repeating loop and listen to several repeats.

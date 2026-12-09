@@ -1,0 +1,2 @@
+# Rejected 2026-12-09 (morning hunt) [rejected-covered]
+C3xRCSp6P2E 'Writing Transitions Is Fun! (no really)' (997 words): list the differences between two sections, class each as gradual or binary, introduce changes one at a time around the cadence, sneak strings in softly and crescendo, connect registers with a pickup. Covered by arrangement-ambient-cinematic-score variant 'Seamless transition between two contrasting themes' (difference table incl. register/timbre/dynamics, hybrid timbre, register walk).

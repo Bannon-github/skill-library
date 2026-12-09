@@ -222,3 +222,24 @@ Source: [7+ Ways to Create Cinematic Pulses and Rhythms (Synths, Drums and More)
 - Texture: pick a complex wavetable; one very long envelope scans the wavetable position from the top down over the phrase; slow manual automation on a warp/bend control; gentle low-pass, lows cut, delay.
 - Simple kick on a sparse pattern with low-mids EQ'd out; enters early.
 - Balance all layers, then scale intensity by muting: light/stealthy = remove bass elements; subtle = bass elements only; full = all.
+
+### Realistic synthesized kick from two noise-FM parts: a near-field falling-sine thump with a very short noise-FM click, and a far-field 100-200 Hz decaying sine FM'd by noise into a boomy burst, slightly delayed and widened
+Source: [Synthesize Kick drums that sound REAL using the power of FM](https://www.youtube.com/watch?v=ndG-6-vONNc) · was `realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas`
+- Near-field body: make a falling sine wave and shorten it so it is a quick low impulse (batter-head thump).
+- Route the noise oscillator as FM modulator of that sine; put a very short envelope on the FM amount (instant attack, ~1 ms hold, ~2-10 ms decay).
+- EQ the near-field part: scoop the mids, boost the bass a little, boost the highs a lot for click; add a narrow high-Q boost at 60-80 Hz for reso-head sustain.
+- Optional: change the noise modulator (or use a noisy oscillator) to change the attack character; map velocity to FM amount/decay.
+- Far-field body: new sine with a decaying amp envelope, tuned within 100-200 Hz.
+- FM that sine with white noise using a slower FM envelope (burst); adjust FM amount to the sweet spot between boom and burst.
+- EQ the far-field part: bump the bass, roll off subs, optional mid scoop, small high boost.
+- Trigger both parts together; add a tiny delay and a little Haas widening to the far-field part; mix it in quietly and compare with/without.
+
+### Trailer drum mix: shorten long low-drum sample decays (~2.5 s) to open gaps, blend close/room/hall/LFE mic channels per drum, spread drums on the stereo stage, tame a harsh band with dynamic EQ
+Source: [Cinematic Percussion Mix Techniques in Logic Pro12](https://www.youtube.com/watch?v=fOZvAyiQgd4) · was `trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band`
+- Listen to the low ensemble drums and check how long each hit sustains (source: ~7 s) and where the sustain lives in frequency (source: ~86 Hz).
+- Shorten the per-drum decay (library setting or sampler amp-envelope decay) to about 2.5 s; avoid going below ~1 s.
+- Solo each mic channel of an ensemble drum (close, room, hall, LFE) to hear its role.
+- Blend the mic channels: keep close for definition, some hall for epicness, less room; lower LFE if the low drums cover the lows.
+- Spread drums across the stereo stage using their position controls/panning.
+- On the drum bus, sweep a narrow EQ band and solo/listen to it for ~4 bars to find a harsh band; release and notice it in context.
+- Make that band dynamic and cut slightly (source: ~1.5 dB default, ~3-4 dB when loud); compare bypassed/active.

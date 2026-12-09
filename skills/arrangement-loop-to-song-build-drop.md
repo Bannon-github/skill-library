@@ -169,3 +169,15 @@ Source: [Techno Production: How to think about song structure and arrangements](
 - Energy levers: a sustained ride/top layer builds energy; either keep it running through the break when the kick drops out (holds some energy) or remove it too (drops energy further).
 - Breakdown: keep it about 16 bars; put the one-and-only snare roll (wet, reverberant) here, then build energy back and drop.
 - Ending: a 16-32 bar outro (source: bars 201-217) that mirrors the intro, with fades/automation taking elements out.
+
+### Melody-first arrangement blueprint: 8-bar intro, 16-bar hook (builds in its second half), 16-bar verse (thins in its second half), 8-bar drumless bridge, chops at section edges, melody-only outro
+Source: [How To ARRANGE BEATS (STEP BY STEP)](https://www.youtube.com/watch?v=VE_QE5D291s) · was `melody-first-beat-arrangement-intro8-hook16-verse16-bridge8-density-arc-drumless-bridge-slice-chops-at-section-edges`
+- Label every melody layer and drum sound (helps mixing/stems); order drum tracks (e.g. 808 on top, then snare, clap, open hats, percussion).
+- Copy the melody across the timeline; dedicate the first 8 bars to the intro using the most interesting part of the sample.
+- Hook (next 16 bars): keep the strongest layer (piano) throughout; add a layer not used in the intro (violin) in the first 8; add more layers (high piano, flute, strings, bell accent) in the second 8.
+- Verse (16 bars): busier first 8 (add high piano notes, strings), only the main piano in the last 8.
+- Bridge (8 bars): remove drums; keep piano, bring strings and flute, leave violin out so it returns in the next hook.
+- Duplicate the blueprint to reach the target length (~2:15).
+- Arrange drums top to bottom: simple 808 where melody is busy, switch 808 pattern where melody is sparse; hats and snare through hook and verse; extra open hat and counter-snare only in the second half of the hook.
+- Slice/chop patterns at section edges (cut hats/808/snare near the end of the hook, at the start of the verse) to announce transitions.
+- Outro (last 8 bars): melody only (piano + strings), calm, fade out; optional risers/tape stops at other transitions.

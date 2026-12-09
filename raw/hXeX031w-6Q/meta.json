@@ -1,0 +1,48 @@
+{
+  "video_id": "hXeX031w-6Q",
+  "title": "Creating Tension and Release in Music - Music Composition",
+  "url": "https://www.youtube.com/watch?v=hXeX031w-6Q",
+  "fetched_at": "2026-12-09T16:23:57.983732+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Music Matters",
+  "duration": 877,
+  "ok": true,
+  "cue_count": 272,
+  "route": "manual-target",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": false,
+  "transcript_kind": "manual",
+  "transcript_path": "/workspace/skill-library/raw/hXeX031w-6Q/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/hXeX031w-6Q/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en",
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "1:manual-target:en",
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch manual-target (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

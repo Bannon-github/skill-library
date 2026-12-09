@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "id": "melody-first-beat-arrangement-intro8-hook16-verse16-bridge8-density-arc-drumless-bridge-slice-chops-at-section-edges",
+  "name": "Melody-first arrangement blueprint: 8-bar intro, 16-bar hook (builds in its second half), 16-bar verse (thins in its second half), 8-bar drumless bridge, chops at section edges, melody-only outro",
+  "goal": "Arrange a sample/loop-based beat by arranging the melody layers before adding drums: label every layer, lay out intro (8 bars, with the most interesting part of the melody so listeners don't click off), hook (16 bars: strongest layer throughout, new layer in its first half, more layers in its second half to build), verse (16 bars: opposite density, busier first half, only the main layer in the last 8 bars to leave space), and an 8-bar bridge with no drums where everything slows down before the hook returns (hold back a layer so it returns as new in the hook); then arrange drums top to bottom (keep the 808 simple where the melody is busy, switch 808 pattern where the melody is sparse, keep hats/snare through hook and verse, add extra open hats/counter-snares only in the busiest hook half); then slice/chop patterns (cut hats, 808 or snare at the ends of sections) to signal transitions instead of risers, repeat to the target length (~2:15) and end with a calm melody-only outro. Delta vs our loop-to-song cluster: inverse density arc between hook and verse, drumless 8-bar bridge, and slice-chops as section-edge transitions.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "VE_QE5D291s",
+    "url": "https://www.youtube.com/watch?v=VE_QE5D291s",
+    "title": "How To ARRANGE BEATS (STEP BY STEP)",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/VE_QE5D291s/agent-skill-melody-first-beat-arrangement-intro8-hook16-verse16-bridge8-density-arc-drumless-bridge-slice-chops-at-section-edges.json",
+    "batch": "2026-12-09-morning-hunt"
+  },
+  "prerequisites": [
+    "DAW with a playlist/arrangement view, track naming, and a slice tool",
+    "A multi-layer melody/sample (source: vintage piano, high piano notes, violin, flute, strings, bell accent)",
+    "Drum sounds (808, snare, clap, hats, percussion)"
+  ],
+  "inputs": [
+    {
+      "name": "melody_layers",
+      "type": "audio/MIDI",
+      "description": "Separated melody layers",
+      "required": true
+    },
+    {
+      "name": "drum_sounds",
+      "type": "audio",
+      "description": "808/kick, snare, hats, percussion",
+      "required": false
+    },
+    {
+      "name": "target_length",
+      "type": "time",
+      "description": "Final length (source: ~2:15; avoid > 3 min for beats)",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "arrangement_map",
+      "type": "table",
+      "description": "Sections with bar ranges and which melody/drum layers play"
+    },
+    {
+      "name": "arranged_beat",
+      "type": "stereo audio",
+      "description": "Full beat arrangement"
+    }
+  ],
+  "constraints": [
+    "Arrange the melody first, then the drums: it gives a better picture of the beat.",
+    "Intro: 8 bars (16 possible); put the most interesting part of the melody there; if the intro is 16 bars a sub-bass can enter in its second half.",
+    "Hook: 16 bars (two copies of the intro); strongest layer throughout; introduce a new layer in the first 8, more in the second 8; don't overcrowd if the melody has no gaps ('pockets').",
+    "Verse: 16 bars; opposite of the hook: busier first 8, sparser last 8 (main layer only).",
+    "Bridge: 8 bars, no drums, melody only; leave out a layer so it comes back as something new in the next hook.",
+    "Section lengths are guidelines, not rules (lyrical artist = longer verse, melodic artist = longer hook).",
+    "Drums: keep hats and snare through hook and verse; keep the 808 simple where the melody is busy; make the hook the busiest drum part and the verse the least busy.",
+    "Transitions: slicing/chopping patterns (cutting out hats/808/snare at section ends) signals a coming transition; risers/tape stops optional.",
+    "Outro: last 8 bars, calm, melody (e.g. piano + strings) by itself, faded out.",
+    "Drums in the final track: the drumless bridge is a mid-track break; drums should still enter early at the start (~count of 8 / 10-12 s) if used (Matt's preference).",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Label every melody layer and drum sound (helps mixing/stems); order drum tracks (e.g. 808 on top, then snare, clap, open hats, percussion).",
+      "tool": "Track naming",
+      "expect": "Organised tracks"
+    },
+    {
+      "n": 2,
+      "action": "Copy the melody across the timeline; dedicate the first 8 bars to the intro using the most interesting part of the sample.",
+      "tool": "Clip arrangement",
+      "expect": "Intro catches attention"
+    },
+    {
+      "n": 3,
+      "action": "Hook (next 16 bars): keep the strongest layer (piano) throughout; add a layer not used in the intro (violin) in the first 8; add more layers (high piano, flute, strings, bell accent) in the second 8.",
+      "tool": "Clip arrangement",
+      "expect": "Hook builds toward its second half"
+    },
+    {
+      "n": 4,
+      "action": "Verse (16 bars): busier first 8 (add high piano notes, strings), only the main piano in the last 8.",
+      "tool": "Clip arrangement",
+      "expect": "Verse leaves space"
+    },
+    {
+      "n": 5,
+      "action": "Bridge (8 bars): remove drums; keep piano, bring strings and flute, leave violin out so it returns in the next hook.",
+      "tool": "Clip arrangement",
+      "expect": "Drumless breather before the hook"
+    },
+    {
+      "n": 6,
+      "action": "Duplicate the blueprint to reach the target length (~2:15).",
+      "tool": "Duplicate",
+      "expect": "Full-length skeleton"
+    },
+    {
+      "n": 7,
+      "action": "Arrange drums top to bottom: simple 808 where melody is busy, switch 808 pattern where melody is sparse; hats and snare through hook and verse; extra open hat and counter-snare only in the second half of the hook.",
+      "tool": "Drum arrangement",
+      "expect": "Hook busiest, verse least busy"
+    },
+    {
+      "n": 8,
+      "action": "Slice/chop patterns at section edges (cut hats/808/snare near the end of the hook, at the start of the verse) to announce transitions.",
+      "tool": "Slice tool",
+      "expect": "Chops mark transitions"
+    },
+    {
+      "n": 9,
+      "action": "Outro (last 8 bars): melody only (piano + strings), calm, fade out; optional risers/tape stops at other transitions.",
+      "tool": "Clip edit + fades",
+      "expect": "Calm ending"
+    }
+  ],
+  "verification": [
+    "Section order and lengths roughly intro 8 / hook 16 / verse 16 / bridge 8 (bars) repeated.",
+    "Hook is denser than verse; bridge has no drums.",
+    "At least one section edge uses a chop/cut instead of only a riser.",
+    "If drums are used at the start, they enter by ~10-12 s."
+  ],
+  "tags": [
+    "arrangement",
+    "song-structure",
+    "beat",
+    "intro",
+    "hook",
+    "verse",
+    "bridge",
+    "breakdown",
+    "transitions",
+    "chops",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://melody-first-beat-arrangement-intro8-hook16-verse16-bridge8-density-arc-drumless-bridge-slice-chops-at-section-edges"
+}

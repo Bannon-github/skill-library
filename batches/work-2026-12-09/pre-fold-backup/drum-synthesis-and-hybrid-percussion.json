@@ -1,0 +1,582 @@
+{
+  "schema_version": "1.0",
+  "id": "drum-synthesis-and-hybrid-percussion",
+  "name": "Drum synthesis and hybrid percussion (kick, snare, clap, hats, taiko, epic hits)",
+  "goal": "Synthesize a complete kit and cinematic percussion from oscillators and noise: kick pitch envelope, snare body + noise, 3-burst clap, hats, toms/taiko from noise with resonant filters, layered epic hybrid hits, ensemble multiplication, resampled velocity layers, and drive to cut through.",
+  "domain": "music-production",
+  "source": {
+    "kind": "merged-youtube-transcripts",
+    "transcript": "youtube-provided",
+    "merged_at": "2026-11-03T15:01:03.604619+00:00",
+    "sources": [
+      {
+        "from_skill": "cinematic-taiko-ensemble-drums-from-white-noise-velocity-to-amp-decay-and-filter-env-resonant-hp-60hz-low-boost-tanh-softclip-limiter-before-convolution-hall-plus-detuned-sine-fm-sub-random-sample-layers",
+        "video_id": "6CWmImkHDgs",
+        "url": "https://www.youtube.com/watch?v=6CWmImkHDgs",
+        "title": "EPIC Cinematic Drums from White Noise | A Sound Design Tutorial"
+      },
+      {
+        "from_skill": "distant-explosion-boom-from-synth-tom-sub-enhance-6db-lp-reverb-lowcut-100hz-stereo-offset-quarter-delay-env-delayed-tremolo-autopan-low-comb-metal-drop",
+        "video_id": "ZYn08bUlmG0",
+        "url": "https://www.youtube.com/watch?v=ZYn08bUlmG0",
+        "title": "Epic Drums 2 - Sound design tutorial"
+      },
+      {
+        "from_skill": "drone-to-percussion-transient-gated-warp-mid-harmonic-eq-texture-layer-parallel-room",
+        "video_id": "EwxNeZttFEA",
+        "url": "https://www.youtube.com/watch?v=EwxNeZttFEA",
+        "title": "Crazy Percussions Out of a Pad in Serum 2"
+      },
+      {
+        "from_skill": "drum-cut-through-band-passed-overdrive-locate-band-push-drive-too-far-then-back-off-tone-as-top-cut-dynamics-low-for-tight-punch-dry-wet-parallel-level-matched",
+        "video_id": "oc5YQf_Xy14",
+        "url": "https://www.youtube.com/watch?v=oc5YQf_Xy14",
+        "title": "Ableton Sound Design Tutorial - Drums That Cut Through The Mix"
+      },
+      {
+        "from_skill": "epic-hybrid-drum-four-channel-synth-hit-parallel-pitch-drops-plus5-plus29-st-curved-fast-envelopes-noise-bursts-fm-tube-layered-with-acoustic-bleed-mics-scooped-eq-multiband-upward-comp",
+        "video_id": "B75uC7h8bBo",
+        "url": "https://www.youtube.com/watch?v=B75uC7h8bBo",
+        "title": "How to Make Your Own Epic Hybrid Drums WITHOUT Buying New Sounds (Tutorial)"
+      },
+      {
+        "from_skill": "resample-synth-epic-drums-to-sampler-8-velocity-layers-vs-round-robin-anti-machine-gun-velocity-to-lowpass-1-5khz-start-jitter-ensemble-bounce",
+        "video_id": "w8cSlVZ2KbI",
+        "url": "https://www.youtube.com/watch?v=w8cSlVZ2KbI",
+        "title": "Epic Drums 4 - Sound design tutorial"
+      },
+      {
+        "from_skill": "synth-drum-ensemble-four-instances-same-midi-per-hit-random-env-delay-0-22ms-decay-snap-eq-pan-plus-minus-40-step-seq-filter-rhythm",
+        "video_id": "ALHZHHPAdI0",
+        "url": "https://www.youtube.com/watch?v=ALHZHHPAdI0",
+        "title": "Epic Drums 3 - Sound design tutorial"
+      },
+      {
+        "from_skill": "synth-drum-kit-from-scratch-808-sine-45hz-saw-noise-transient-gentle-20hz-hp-narrow-78hz-dip-kick-fast-pitch-env-clap-three-noise-bursts-1k-6k-snare-octave-sines-noise-hats-test-in-context",
+        "video_id": "xlBInB7BOzE",
+        "url": "https://www.youtube.com/watch?v=xlBInB7BOzE",
+        "title": "The VITAL Drum Sound Design Tutorial!! (FREE PLUGIN)"
+      },
+      {
+        "from_skill": "atmospheric-liquid-dnb-break-layering",
+        "video_id": "xeuYUFZpOdA",
+        "url": "https://www.youtube.com/watch?v=xeuYUFZpOdA",
+        "title": "How to make Atmospheric Liquid DNB Drums Step by Step [Beginner Tutorial]"
+      },
+      {
+        "from_skill": "dark-short-kick-behind-busy-bass-transient-body-tail-73hz-start-eighth-note-length",
+        "video_id": "N60Jcn9zfBo",
+        "url": "https://www.youtube.com/watch?v=N60Jcn9zfBo",
+        "title": "Disclosure's Signature Kick (How To Make It & Why It Sounds So Good)"
+      },
+      {
+        "from_skill": "reverb-rumble-kick-parallel-aux-ny-comp-release-between-16th-8th-drive-short-verb-ducked-by-kick-synced-lowpass",
+        "video_id": "q6TxzspNL9Q",
+        "url": "https://www.youtube.com/watch?v=q6TxzspNL9Q",
+        "title": "Music Production Tips and Tricks - Making a Techno Reverb Kick"
+      },
+      {
+        "from_skill": "kick-heart-sine-sweep-goldilocks-sweep-time-not-clicky-not-laser-decay-leaves-silence-for-bass-low-start-freq-55hz-end-reference-clean-heart-parallel-saturation-layered-transient",
+        "video_id": "0IgwdHg0ZwM",
+        "url": "https://www.youtube.com/watch?v=0IgwdHg0ZwM",
+        "title": "How to not screw up your kickdrums!"
+      },
+      {
+        "from_skill": "acoustic-style-kick-four-layers-sine-body-pitch-env-phase-offset-transient-osc-faded-in-sample-layer-hp-filtered-short-pink-noise-tail",
+        "video_id": "oRhBZ6L9rU8",
+        "url": "https://www.youtube.com/watch?v=oRhBZ6L9rU8",
+        "title": "Make Acoustic-Sounding Kick Drums in Serum 2 (Realistic & Punchy)"
+      },
+      {
+        "from_skill": "punchy-deep-kick-tuned-to-track-root-sine-sub-hold-decay-unipolar-pitch-env-driven-lp-filter-env-noise-attack-eq-transient-compression",
+        "video_id": "JhZU6JGvoHw",
+        "url": "https://www.youtube.com/watch?v=JhZU6JGvoHw",
+        "title": "Make Your Own Kick Drums - Punchy and Deep Kicks"
+      },
+      {
+        "from_skill": "soft-felt-to-punchy-kick-dial-attack-vs-tone-pitch-env-amount-x-time-separate-attack-layer-saw-or-bandpass-noise-fm-body",
+        "video_id": "8eAQ0VdW0Cw",
+        "url": "https://www.youtube.com/watch?v=8eAQ0VdW0Cw",
+        "title": "How To Kick (a discussion of kick drum synthesis)"
+      },
+      {
+        "from_skill": "kick-punch-compression-threshold-on-top-section-3-to-1-slow-40ms-attack-keeps-transient-200ms-release-makeup-gain",
+        "video_id": "mxUQyUs1eGo",
+        "url": "https://www.youtube.com/watch?v=mxUQyUs1eGo",
+        "title": "How to add PUNCH to your KICKS using Compression (3 SIMPLE STEPS)"
+      },
+      {
+        "from_skill": "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser",
+        "video_id": "vLwPvaG1_xo",
+        "url": "https://www.youtube.com/watch?v=vLwPvaG1_xo",
+        "title": "How to Make EPIC Drums like Hans Zimmer"
+      },
+      {
+        "from_skill": "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
+        "video_id": "VP3OmHcvMew",
+        "url": "https://www.youtube.com/watch?v=VP3OmHcvMew",
+        "title": "Industrial Cinematic drums that ROAR!"
+      },
+      {
+        "from_skill": "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity",
+        "video_id": "kI4m5UBaeC8",
+        "url": "https://www.youtube.com/watch?v=kI4m5UBaeC8",
+        "title": "7+ Ways to Create Cinematic Pulses and Rhythms (Synths, Drums and More)"
+      }
+    ]
+  },
+  "theory": "Drums are short envelopes on simple sources: kick = sine with fast pitch drop; snare = tuned body + noise; clap = repeated noise bursts; hats = high-passed noise. Layering + micro-timing (0-22 ms) creates ensemble size.",
+  "generator": {
+    "path": "sample-lab/theory/drums_synthesis.py",
+    "python": "/home/box/audio-tools/bin/python",
+    "output": "sample-lab/theory/out/drums_synthesis.wav"
+  },
+  "prerequisites": [
+    "A DAW piano roll for programming the capture notes",
+    "A DAW that can duplicate tracks and MIDI",
+    "A DAW to render and test the sounds in a beat",
+    "A parallel bus or split-lane routing",
+    "A sampler or drum sampler that can auto-record input into layers, with velocity split and round-robin modes, a velocity-modulated filter and humanize/random start",
+    "A spectrum analyser",
+    "A synth drum patch (epic hybrid / ensemble drum skills)",
+    "A synth or host with macros, per-note random modulation and a tempo-synced step-sequencer LFO",
+    "A synth with several oscillators, noise sources, pitch and filter envelopes with adjustable curve, distortion and filters",
+    "A synth with sine/saw oscillators, white noise, drawable envelopes or multi-stage LFOs in envelope mode, two filters and basic FX",
+    "A synthesized drum hit (noise + oscillator with fast pitch/filter envelopes) or a tom sample",
+    "A synthesized drum patch (noise/oscillator hit with amp and filter envelopes; see the epic hybrid drum skill)"
+  ],
+  "inputs": [
+    {
+      "name": "key",
+      "type": "string",
+      "description": "Song key/mode",
+      "required": false
+    },
+    {
+      "name": "bpm",
+      "type": "number",
+      "description": "Tempo",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "audio-or-recipe",
+      "description": "Rendered part or recipe following the workflow"
+    }
+  ],
+  "constraints": [
+    "Portable recipe; not affiliated with any vendor; do not copy factory presets or sample packs.",
+    "Numbers in variants come from the source video transcripts; workflow steps are the consolidated mainstream practice.",
+    "Bring drums in early and avoid pitch wobble unless asked (user preferences from daily tests)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Kick: sine, pitch env 150 -> 45 Hz in ~35 ms, amp decay 200-400 ms, short click/noise transient; HP ~20 Hz, notch boxiness ~78 Hz if needed.",
+      "expect": "Punchy kick"
+    },
+    {
+      "n": 2,
+      "action": "Snare: two sines (~180/330 Hz) + band-passed noise 1.5-9 kHz, decay 60-150 ms.",
+      "expect": "Snare"
+    },
+    {
+      "n": 3,
+      "action": "Clap: three noise bursts ~10 ms apart + tail, band 1-6 kHz; hats: noise HP >7 kHz, closed 20-40 ms, open 200-300 ms.",
+      "expect": "Clap and hats"
+    },
+    {
+      "n": 4,
+      "action": "Toms/taiko: noise or sine through resonant HP/BP, velocity -> decay and filter, soft-clip + hall.",
+      "expect": "Cinematic drums"
+    },
+    {
+      "n": 5,
+      "action": "Epic hit: 4 parallel layers with pitch drops (+5/+29 st), noise burst, curved fast envelopes; distant boom = tom + sub + 6 dB LP + big reverb low-cut 100 Hz.",
+      "expect": "Impact"
+    },
+    {
+      "n": 6,
+      "action": "Ensemble: duplicate hits 4x with random 0-22 ms delays, ±40 pan, varied decay; resample to 8 velocity layers / round robins to avoid machine-gun.",
+      "expect": "Big, human ensemble"
+    },
+    {
+      "n": 7,
+      "action": "Cut-through: band-pass a copy, overdrive it, blend parallel level-matched.",
+      "expect": "Drums audible in a dense mix"
+    },
+    {
+      "n": 8,
+      "action": "Hear the theory: run `/home/box/audio-tools/bin/python sample-lab/theory/drums_synthesis.py` from the repo root and compare the sections; reuse its functions as a starting point for renders.",
+      "expect": "WAV in sample-lab/theory/out/ demonstrating the principle"
+    }
+  ],
+  "verification": [
+    "Render a short test and A/B against a reference at matched loudness",
+    "Run the generator and confirm it writes a WAV without error",
+    "Check mono compatibility and that no element masks the kick/bass"
+  ],
+  "variants": [
+    {
+      "from_skill": "cinematic-taiko-ensemble-drums-from-white-noise-velocity-to-amp-decay-and-filter-env-resonant-hp-60hz-low-boost-tanh-softclip-limiter-before-convolution-hall-plus-detuned-sine-fm-sub-random-sample-layers",
+      "name": "Cinematic taiko-style ensemble drums from white noise: velocity sets the amp and filter decay, a resonant 60 Hz high-pass plus low boost adds weight, a tanh soft clip and limiter go before a large-hall convolution reverb, with optional detuned sine, FM sub and round-robin sample layers",
+      "goal": "Make big cinematic ensemble drums (taiko-like) with no recordings, using any synth with a noise oscillator, a filter, two envelopes and velocity sensitivity. Think in four categories: frequency, amplitude, time and timbre. Start with white noise; amp envelope with no sustain and a short decay, with velocity routed to decay (soft hits short, hard hits long and ringing) and a wide velocity-to-level range. Add a low-pass filter (about 1 kHz) with its own short envelope on cutoff, also scaled by velocity, so each hit starts bright and closes darker; add a little filter drive. EQ: resonant high-pass at about 60 Hz plus a low bell boost for weight, a mud cut, presence, a slight high shelf; add a little release so hits breathe. Soft clip (tanh waveshaper) driven a little by that low boost to mimic an overloaded ensemble, trim the output and the extreme sub. Put a limiter or maximizer, then a convolution reverb with a cathedral or large-hall impulse (shortened, low end tamed, highs damped, about 5 kHz lifted). Layers: several detuned sines with a pitch envelope for tone, an FM sub at 20-50 Hz, and a round-robin layer of rattly found-object hits with slight random pitch to avoid machine-gunning.",
+      "steps": [
+        "Load white noise in a fresh patch; set the amp envelope to sustain 0 and a short decay; widen the velocity-to-level range.",
+        "Route velocity to amp decay so soft hits are short and hard hits ring out long.",
+        "Add a low-pass (about 1 kHz) and a second envelope on cutoff with a short decay, opening bright at the attack and closing darker; scale its amount or decay by velocity and add a little filter drive.",
+        "EQ for weight: resonant high-pass at about 60 Hz plus a low bell boost; cut mud, add some presence and a slight high shelf; add a little amp release.",
+        "Soft clip with a tanh waveshaper (small drive), trim the output, filter a little extreme sub.",
+        "Add a limiter, THEN a convolution reverb with a cathedral or large-hall impulse; shorten the decay, tame the low end, damp the highs and lift about 5 kHz.",
+        "Optional layers: 3 detuned sines with a pitch-drop envelope (tone), an FM or sine sub at 20-50 Hz, and a round-robin layer of found-object or rattle hits with slight random pitch."
+      ]
+    },
+    {
+      "from_skill": "distant-explosion-boom-from-synth-tom-sub-enhance-6db-lp-reverb-lowcut-100hz-stereo-offset-quarter-delay-env-delayed-tremolo-autopan-low-comb-metal-drop",
+      "name": "Turn a synth tom-style epic drum hit into a distant low explosion / drop boom: harmonic bass enhance plus an octave-down sub, a 6 dB/oct low-pass instead of an attack boost, reverb low-cut around 100 Hz at 24 dB/oct, a band-limited quarter-note delay with about 7 ms early/late L/R offsets, a parallel tremolo or auto-pan tail whose depth is faded in by a delayed envelope, and an optional low comb filter (about 14-40 Hz) for a modern metallic drop",
+      "goal": "Make a far-away 'whoa, what happened' cinematic boom for drops and section hits, starting from a synthesized drum hit (see the epic hybrid drum / taiko-from-noise skills for building the hit itself). This skill adds the distance, sub and tail processing: a rumbling, darker boom with a moving stereo tail.",
+      "steps": [
+        "Play the hit lower on the keyboard so it sounds less like a tom. Reshape the body with filter-envelope decay, cutoff, resonance and noise amount.",
+        "Add harmonic bass enhancement plus a sub oscillator one octave down (two octaves only if needed). Move the low-cut EQ from about 83 Hz down to about 50 Hz and steepen it from 24 to 36 dB/oct.",
+        "Remove any attack/snap boost band and replace it with a gentle 6 dB/oct low-pass.",
+        "Reverb: low-cut the reverb itself at about 100 Hz with a 24 dB/oct slope (by ear), choose a large impulse and set the mix to about 40%.",
+        "Optional: add a tempo-synced quarter-note delay with resonance off, high-pass the delay at about 90 Hz and low-pass it at about 4 kHz, and lower its level. Offset the left repeat about 7.3 ms early and the right about 7.3 ms late.",
+        "Optional parallel tail: split the signal after the reverb into a parallel lane with a tremolo (rectangle, eighth notes, depth up, blend about 50%). Drive the tremolo depth with an envelope: delay about 140 ms, decay about 2 s (match the reverb length), sustain 0.",
+        "Alternative tail: replace the tremolo with a quarter-note auto-pan using the same envelope on depth, or put distortion or other modulation on the parallel lane.",
+        "Optional modern 'deep metal' drop: add a comb filter on the lane, tuned low, about 14-40 Hz (12 Hz is too low), with feedback about 50% and max frequency reduced to tame the highs. Blend it with the split ratio, and you can add the delay after it."
+      ]
+    },
+    {
+      "from_skill": "drone-to-percussion-transient-gated-warp-mid-harmonic-eq-texture-layer-parallel-room",
+      "name": "Turn a flat sustained drone into rolling shaker-style percussion: loop and crossfade a stable bar, re-envelope it into rhythmic hits with a transient-preserving time-stretch gate at a fast note rate, then low-cut, boost one tuned mid harmonic, layer an organic shaker texture, snap it with a transient shaper and add a short parallel bright room",
+      "goal": "Recycle a pad/drone into tuned percussion without a drum source. Pick the steadiest, least peaky bar of the drone, loop it with short crossfades to avoid clicks, consolidate, then use a transient-preserving warp/stretch mode with a fast transient rate (the presenter starts at a 1/60-type rate for shaker speed) and reduce the per-transient sustain/envelope so each grid step becomes a hit. Add a fade-in, consolidate again, high-pass the lows, boost the strongest mid harmonic so the hit is in key (the presenter's was G#), layer a shaker/tambourine texture (less hold, more attack, a little decay, slight pitch, denser), add a transient shaper (attack up, sustain way down), tidy with EQ and finish with a short, bright, no-pre-delay room in parallel (~22 ms, mixed under the dry).",
+      "steps": [
+        "Find the most stable, least peaky bar of the drone and loop it. Crossfade at each loop join so there are no clicks, then consolidate to one file.",
+        "Set a transient-preserving stretch mode with linear behaviour, choose a fast transient rate for shaker speed, then reduce the transient sustain/envelope until each step becomes a short hit. Raise level, add a small fade-in, and consolidate again.",
+        "EQ: high-pass the low frequencies that are not part of the percussion, then boost one or two mid harmonics so the part has a pitch that fits the tune or groove.",
+        "Layer an organic texture (tambourine/shaker-type) with less hold, more attack, a little more decay, slight pitch shift and higher density. EQ the texture to fill what is not poking through and reduce its decay.",
+        "Add a transient shaper: raise attack, remove a lot of sustain, adjust speed so it is snappy but not overdone.",
+        "Final EQ: bring up the gap left by processing, roll off extremes, and let the main harmonic breathe.",
+        "Put a very short bright room (no pre-delay, little depth, ~22 ms) on a parallel chain beside the dry signal and mix it under."
+      ]
+    },
+    {
+      "from_skill": "drum-cut-through-band-passed-overdrive-locate-band-push-drive-too-far-then-back-off-tone-as-top-cut-dynamics-low-for-tight-punch-dry-wet-parallel-level-matched",
+      "name": "Make a weak drum (e.g. a clap) cut through and drive the groove with band-passed overdrive: choose the band that gets distorted, push the drive too far then back off, use tone to tame harsh top, set the dynamics control low for a tight punch, blend dry/wet, and level-match",
+      "goal": "Fix a drum hit that sounds wimpy or sits on top of the mix. On the soloed hit (reverb off, low cut kept so it doesn't fight the kick and bass), insert an overdrive with a band-pass before the distortion stage, inside a group with a gain utility after it for level matching. Sweep the band-pass to find the range you want to emphasize (avoid the thick, murky lows) and narrow the Q roughly. Push the drive hard to hear what it does, then back it off (about 60%) so the brittle upper-mid hiss doesn't dominate. Use the tone control as a top-end cut. Set the dynamics control lower for a tighter, punchier, shorter-feeling hit, or higher for a washed-out, relaxed one (it acts like note length and articulation for the groove). Dial dry/wet (parallel) from about 50 to 100%. Level-match against bypass with the gain utility, then put the reverb back and fine-tune in context, leaving final tweaks for the mixdown.",
+      "steps": [
+        "Solo the hit, bypass its reverb, keep its low-cut EQ.",
+        "Insert band-pass -> overdrive -> gain utility in a group.",
+        "Add a little drive and sweep the band-pass centre to find the range to emphasize; avoid murky lows; narrow the Q roughly.",
+        "Push the drive too far to hear the effect, then back off (about 60%) until the brittle top isn't dominant; lower the tone to cut harsh upper mids if needed.",
+        "Set the dynamics control low (about 20-30) for tight punch, or higher for a looser, washed-out feel.",
+        "Set dry/wet (50-100%) in context with the full mix.",
+        "Level-match with the utility against bypass, restore the reverb (adjust decay), and leave final tweaks to the mixdown."
+      ]
+    },
+    {
+      "from_skill": "epic-hybrid-drum-four-channel-synth-hit-parallel-pitch-drops-plus5-plus29-st-curved-fast-envelopes-noise-bursts-fm-tube-layered-with-acoustic-bleed-mics-scooped-eq-multiband-upward-comp",
+      "name": "Epic trailer-style hybrid drum built from a four-layer synth hit (pitched additive and FM oscillators with very fast exponential pitch drops, e.g. +5 and +29 semitones, plus filtered white and pink noise bursts with overload, tube drive, MS-20-style low-pass and a high-pass) layered with any three acoustic drum samples including bleed/ambient mics, then glued with a scooped EQ, sub trim, multiband compression and gentle upward (OTT-style) compression",
+      "goal": "Make big hybrid drums from tools you already have. Synth drum (one patch, four channels): (1) a simple additive/harmonic oscillator, stereo, with a pitch envelope dropping from about 5 semitones up, plus white noise through a low-pass whose cutoff envelope closes extremely fast with a strong exponential curve (a pitched, roto-tom-like burst); (2) pink noise through an aggressive low-pass with the same envelope, then a second overloaded filter that also takes channel 1's signal for grit; (3) an FM (or simple triangle/square) oscillator with a very fast pitch drop into tube distortion, an MS-20-style low-pass and a high-pass to remove rumble; (4) another additive high-content oscillator whose pitch drop starts about 29 semitones up, giving parallel pitch drops with channel 1. Key: very fast, strongly curved envelopes that hit hard and decay to nothing; play lower or higher on the keyboard for pitch, or several notes for a flam/ensemble. Global: two EQs, compression and reverb. Acoustic layer: any three acoustic drum samples, mixed with room/bleed mics (snare, hats, toms, ambience) so the kick is not dead. Process the combined layers: heavily scooped EQ for a trailer sound, trim the very lowest subs, per-layer EQ (less top on acoustic), multiband compression on the low end letting transients through, and optionally OTT-style compression at low depth with more upward than downward. Render the acoustic element, set its notes to the sample's root pitch and add the same fast envelope in the sampler; add velocity tracking for dynamics.",
+      "steps": [
+        "Channel 1: additive/harmonic oscillator, stereo, with a pitch envelope dropping from about +5 semitones; fast exponential amp envelope.",
+        "Channel 2: white noise into a low-pass whose cutoff envelope closes extremely fast with a strong curve.",
+        "Channel 3: pink noise into an aggressive low-pass using the same envelope, then a second overloaded filter that also receives channel 1.",
+        "Channel 3: FM (or triangle/square) oscillator with a very fast pitch drop into tube distortion, an MS-20-style low-pass, then a high-pass to cut rumble.",
+        "Channel 4: a second additive high-content oscillator whose pitch drop starts about +29 semitones; play with channel 1 for parallel pitch drops.",
+        "Add global EQ (two), compression and reverb; compare a less-curved envelope to confirm the strong curve is needed.",
+        "Layer three acoustic drum samples, bringing up bleed/ambient mics (snare, hats, toms, room) so the low drum has life.",
+        "On the combined layers: heavily scooped EQ, trim the very lowest subs, per-layer EQ (e.g. less top on the acoustic), multiband compression on the low band letting transients through.",
+        "Optionally add OTT-style compression at low depth with more upward than downward; EQ after any extreme multiband effect.",
+        "Render the acoustic element, set its notes to the sample's root pitch, apply the same fast envelope in the sampler and add velocity tracking to both layers."
+      ]
+    },
+    {
+      "from_skill": "resample-synth-epic-drums-to-sampler-8-velocity-layers-vs-round-robin-anti-machine-gun-velocity-to-lowpass-1-5khz-start-jitter-ensemble-bounce",
+      "name": "Resample a synthesized epic drum into a reusable sampler instrument: record 8 spaced hits on a velocity ramp into auto velocity-split layers (soften the velocity-to-amp curve so the softest layer is still audible), or record 8 slightly different hits as round-robins for fast repeats (16ths/32nds without machine-gunning), add velocity-to-low-pass (floor about 1-1.5 kHz) and small start-time jitter, and bounce a panned 4-5 instance ensemble as its own multisample",
+      "goal": "Stop running several synth instances for one drum. Capture the epic drum (see the synth drum ensemble skill for the multi-instance setup) into a sampler with velocity layers or round-robins, so it can be reused across songs, played in fast rolls, and loaded into a Web Audio sample player for Polyrhythm Studio.",
+      "steps": [
+        "Set the sampler to record its input (external/aux input) with auto-advance to the next layer per hit. Turn off per-instance random envelope delay on the synth for a single-instance capture.",
+        "Program 8 capture notes spaced far enough apart to decay fully (no dense 16ths), alternating a little for variation. For velocity mode, scale the velocities as a ramp from low (not too low) to high.",
+        "Arm and play. For velocity mode, set the layer mode to auto velocity-split and reduce the velocity-to-amplitude amount so the softest layer is still audible.",
+        "For repeated hits or rolls, instead record 8 hits at slightly different velocities (and random settings) and set the layer mode to round-robin.",
+        "Add velocity to low-pass cutoff (floor about 1-1.5 kHz, harder hits open it) so soft hits sound softer even in round-robin mode. Optionally add start-time (pre-delay) jitter, a little under about 9 ms.",
+        "Ensemble bounce: copy the MIDI to 4-5 synth instances with different pan (about 85 L/R and 46 L/R), randomness, pitch offset, snap frequency, decay and velocity curve. Sum them to one bus and capture that bus into the sampler the same way.",
+        "Save the instrument with a clear name, for example 'big tom drum synth'."
+      ]
+    },
+    {
+      "from_skill": "synth-drum-ensemble-four-instances-same-midi-per-hit-random-env-delay-0-22ms-decay-snap-eq-pan-plus-minus-40-step-seq-filter-rhythm",
+      "name": "Make one synth epic-drum patch sound like an ensemble of drummers: copy it to about four instances on the same MIDI, give each a different global decay, snap-EQ frequency and pan (about ±40), and add per-note random envelope delay (about 0-22 ms, tighten to about 7 ms, too loose at 65 ms) so the hits flam naturally. Optionally drive a filter with a tempo-synced step sequencer for rhythmic patterns",
+      "goal": "Layer synthesized epic drums into a big, human-feeling ensemble quickly. Copying the same patch and MIDI usually just sounds like one louder hit. Put a few macro controls on the patch (global decay, snap frequency, global pitch, timing randomness) so each copy differs with a few slider moves, instead of editing each synth and the MIDI by hand.",
+      "steps": [
+        "Add macros to the patch: global decay (amp-env and filter-env decay together), snap frequency (a peaking EQ band on the attack), global pitch in semitones (about ±4) and randomness depth.",
+        "Add a per-note random modulator (new value on every MIDI note) on the amp-envelope delay and filter-envelope delay. Range about 0-22 ms at 50% randomness; 100% gives about 0-65 ms (too loose), and about 9% gives about 7 ms (tight).",
+        "Write a simple pattern on instance 1, then duplicate the instance and its MIDI about three times.",
+        "On each copy, move the macros differently: decay up or down, snap frequency up or down, randomness slightly different, small fixed pitch offset. Pan pairs about 39-40 left and right.",
+        "Listen and tighten: if a layer is too loose, lower its randomness (for example 86 to 68, 90 to 60).",
+        "Optional rhythmic variant: an arpeggiator on eighth notes or a tempo-synced step-sequencer LFO driving the filter cutoff range. Change the step pattern or rate (8 to 16 steps, double speed) for new grooves. Lengthen the attack to turn hits into reverse-drum or noise-sweep textures."
+      ]
+    },
+    {
+      "from_skill": "synth-drum-kit-from-scratch-808-sine-45hz-saw-noise-transient-gentle-20hz-hp-narrow-78hz-dip-kick-fast-pitch-env-clap-three-noise-bursts-1k-6k-snare-octave-sines-noise-hats-test-in-context",
+      "name": "Synthesize a whole drum kit (808, kick, clap, snare, closed and open hat) from a basic synth: sine and noise sources, envelope-drawn transients, fast pitch envelopes, and targeted EQ, then test and re-tweak each sound inside a real beat",
+      "goal": "Build six drum sounds in one synth with no samples. 808: sine tuned so its fundamental sits around 45 Hz (an octave below where it first lands), plus a saw and white noise whose levels follow a drawn envelope with a quick dip for the transient; low-pass the saw; boost mids a little, soft-clip, use a very gentle high-pass around 20 Hz (a steep one sounds bad), and a narrow bell cut around 78 Hz; optional parallel copy with reverb faded in and kept to the sides. Kick: sine pitched down, very short amp envelope, a very fast pitch envelope (about 0.07 s) on pitch, soft clip, light bit-crush, multiband drive, cut boxy mids around 400 Hz, high-pass. Clap: white noise whose level envelope has three quick transients then one longer decay (about 0.085 s spacing on a 9-step grid), band-limited (energy above about 600 Hz, key areas about 1 kHz and 6 kHz), high end added with bells not shelves, a little chorus and very short delays for width, compression, reduce side highs. Snare: two or three sines in octaves (the reference showed tones at about 240, 484 and 1 kHz), noise with two quick transients, one shared filter, a very short pitch envelope on all tones, distortion; optionally layer the clap. Closed hat: white noise, about 0.22 s envelope, band/high-pass that keeps some mids. Open hat: longer noise envelope with a second transient, low-cut reverb, very short (1/64) ping-pong delay, shorten decay to taste. Render each and tweak inside a beat (e.g. re-export pitched up a few semitones).",
+      "steps": [
+        "808: sine osc tuned so the fundamental reads about 45 Hz on an analyser; add a saw and white noise whose levels follow a drawn envelope (quick dip at the start for a transient, then decay, about 1.6 s overall); low-pass the saw.",
+        "808 processing: small mid boost, soft distortion with modest drive, very gentle high-pass near 20 Hz (not steep), narrow bell cut around 78 Hz; optional parallel copy with reverb faded in, kept to the sides, then a limiter on the pair.",
+        "Kick: sine pitched down an octave, very short amp envelope, a very fast envelope (about 0.07 s) routed to pitch, soft clip; then light bit-crush, multiband drive, a cut around 400 Hz for boxiness and a high-pass.",
+        "Clap: white noise with a level envelope of three quick transients then one longer decay (grid of about 9 steps, about 0.085 s); band-pass it so energy sits above about 600 Hz with emphasis near 1 kHz and 6 kHz; add highs with bells not shelves and avoid much content above about 11 kHz.",
+        "Clap finishing: a little chorus and very short delays for stereo, compression, then turn down side highs.",
+        "Snare: two or three sines an octave apart (reference tones about 240 Hz, 484 Hz, 1 kHz), white noise with two quick transients, all through one filter; route a very short envelope to the pitch of every tone; add distortion; optionally layer the clap and blend.",
+        "Closed hat: white noise with a very short envelope (about 0.22 s), filter to a tick, high-pass but keep some mids. Open hat: same noise, longer envelope with a second small transient, low-cut reverb and a 1/64 ping-pong delay, then shorten the decay.",
+        "Render all pieces, build a short beat, and adjust each sound in context (EQ, decay, pitch shift a few semitones and re-export) until they sit together."
+      ]
+    },
+    {
+      "from_skill": "atmospheric-liquid-dnb-break-layering",
+      "name": "Atmospheric liquid DnB break: 4-bar two-step kick/snare loop with the second kick quieter, kick EQ by dipping mids (not boosting lows/highs), one-shots tightened by shortening decay, a high-passed sliced break and percussive tops grouped and ducked to kick/snare, transient shaper + low-cut on tops, light glue compression into a soft clipper, and a very short no-pre-delay drum room",
+      "goal": "Build an atmospheric drum & bass drum layer from a kick, a snare, percussive one-shots and a sliced break, so the break adds constant movement without clashing with the kick and snare, and peaks stay controlled for an easy loud master. Delta vs drum clusters: sample/break layering and bus processing (mid-dip kick focus, decay-shortened one-shots, tops ducked to kick/snare, soft-clipped glue bus, tiny drum room) rather than synthesis or pure programming.",
+      "steps": [
+        "Program a 4-bar two-step kick/snare loop; lower the second kick in each bar slightly so beat 1 is the strongest hit.",
+        "EQ the kick by dipping the mids (focuses the low and top without boosting), tame its top a little, and cut any low noise bump.",
+        "Tighten percussive one-shots and the shaker by pitching where useful and shortening their decay (one-shot/gate mode), since reverb is added later.",
+        "Bring in a break: tighten its decay, slice it, rearrange slices to fit the kick/snare rhythm, and high-pass it so it only adds top-end movement.",
+        "Group all top elements (break, percs, shaker). Duck the group on kick and snare (utility gain automation or sidechain) so tops never clash with the focal transients.",
+        "On the tops group: a transient shaper, then an EQ that removes any low bleed and rolls off harsh highs.",
+        "Drum bus: glue compressor with light compression and soft clip on, driving into the clipper so no spiky transient peaks too hard; then balance kick, snare and tops (levels change the compression).",
+        "Send to a very short drum-room reverb with no pre-delay and short decay."
+      ]
+    },
+    {
+      "from_skill": "dark-short-kick-behind-busy-bass-transient-body-tail-73hz-start-eighth-note-length",
+      "name": "Dark, short house kick that sits behind a busy bassline: think in transient / body / tail, keep the transient dark (not clicky), start the body pitch near 73 Hz and fall to the sub, cut the tail to an eighth (or sixteenth) note, tune to the key, layer only what's missing, and mix the kick a few dB lower than the bass",
+      "goal": "Synthesize and place a kick in the Disclosure style (pop-leaning house mix) so the bass carries the groove. Delta vs drum-synthesis cluster (synth kit from basic synth, trailer hits, taiko noise): this is a kick-length/level/darkness recipe for leaving room for a busy bass, and a reference-curve check; it also suits softer, less clicky kicks.",
+      "steps": [
+        "Split the kick into three parts: transient (the tiny start), body (the chest punch) and tail (the sub). Judge and fix each part separately.",
+        "Synthesize the kick: a sine body tuned to the song key, with a pitch envelope starting higher, around 73 Hz, and falling to a lower sub note. Add a short pitch-envelope punch (around 100 Hz) for pop if needed.",
+        "Keep the transient dark: low-pass or choose a soft attack rather than a bright click.",
+        "Set decay so the whole kick lasts about an eighth note (sometimes a sixteenth) at the song tempo, leaving space for the bassline.",
+        "Layer only if something is missing: e.g. a sub layer for the felt low end, a body layer with its sub removed for punch, and a quiet top layer. Check for phase issues after layering.",
+        "Mix the kick a few dB lower than a typical melodic-house kick so the bass is the focus, with the kick still audible.",
+        "Make a frequency guide from reference records: compare the kick and sub curve on an analyser and EQ the kick (e.g. trim excess around 50 Hz or deep sub) toward the reference."
+      ]
+    },
+    {
+      "from_skill": "reverb-rumble-kick-parallel-aux-ny-comp-release-between-16th-8th-drive-short-verb-ducked-by-kick-synced-lowpass",
+      "name": "Reverb/rumble kick: feed a kick into three parallel returns (New York compression with release between a 1/16 and 1/8 note at the tempo, a 100% wet drive, and a 100% wet short, high-cut reverb), duck the reverb return with a sidechain compressor keyed by the kick, then low-pass the tail with a tempo-synced LFO and finish with a low-end enhancer",
+      "goal": "Make a kick with a dark sub 'rumble' tail between hits. Delta vs drum-synthesis cluster (synthesized kicks, dark short kick, hybrid hits): a processing chain that turns any existing kick into a kick-plus-rumble bed, built on parallel returns. For ambient use, keep the drive and reverb level low so the rumble works as a soft sub bed under pads.",
+      "steps": [
+        "Program a 4/4 kick; lower velocity on the weak beats (~80) and the medium beat (~90). Pull the kick level down to leave headroom.",
+        "Return A: compressor (sidechain EQ letting only lows trigger), threshold low, high ratio for ~10 dB gain reduction, fast-ish attack that still lets the transient through, release between a 1/16 and 1/8 note. Add EQ low and high shelf boosts after it. Blend under the dry kick.",
+        "Return B: a drive/distortion at 100% wet, amount low (below ~20%), letting lows through.",
+        "Return C: reverb at 100% wet, small size, high cut on, decay turned up so it rattles.",
+        "Put a compressor after the reverb with external sidechain from the kick; set release to control how long the rumble swells back between hits.",
+        "Add a low-pass filter after that to remove high frequencies; modulate cutoff with an LFO synced between 1/8 and 1/16, then optionally a slow LFO on cutoff with low depth for long-term movement.",
+        "Optionally send some reverb into the drive return, then put a low-end enhancer/drum-bus device on the kick for sub weight with light drive."
+      ]
+    },
+    {
+      "from_skill": "kick-heart-sine-sweep-goldilocks-sweep-time-not-clicky-not-laser-decay-leaves-silence-for-bass-low-start-freq-55hz-end-reference-clean-heart-parallel-saturation-layered-transient",
+      "name": "Kick 'heart' sweep rules: a pitch-swept sine whose sweep time is just right (too short = disconnected click, too long = laser), whose decay leaves silence for the bass, whose start frequency stays modest and whose end frequency is set against a ~55 Hz reference; keep the heart clean, then add saturation in parallel and an optional layered transient",
+      "goal": "Synthesize the core of a kick drum (its 'heart') as a sine wave that starts high, sweeps quickly down and settles at a resting frequency, and tune it by ear with four rules. (1) Decay: long enough to thump but short enough to leave some silence before the next hit, where the bass/rumble lives. (2) Sweep time: Goldilocks. Too short and you hear a mid click plus a separate sub tone that don't connect. Too long and it sounds like a 'pew' laser. Just right gives one coherent knock. (3) Start frequency: brightness comes from it, but the heart doesn't need to reach several kHz, because saturation and layers carry the top. (4) End frequency: the perceived pitch. Use a 909-style ~55 Hz as a reference and go slightly lower for a modern feel, but not so low that small systems lose it. Keep the heart clean and undistorted, then blend saturation in parallel and optionally layer a short transient sample for 'something to hang on to' up to ~9-10 kHz. Delta vs the drum-synthesis cluster's kick variants: an explicit sweep-time diagnostic (click vs laser vs connected knock) and decay-silence rule, which are also the main levers for a softer, non-clicky kick.",
+      "steps": [
+        "Start from a plain sine oscillator with a pitch envelope rather than a 909-style preset, and watch it on a spectrum analyser.",
+        "Set the amp decay so the kick thumps but leaves some silence before the next hit at your tempo, the space where the bassline or rumble will sit.",
+        "Adjust the sweep time (time to reach the resting frequency) by ear. If you hear a mid click and a separate sub tone, lengthen it. If it sounds like a 'pew' laser, shorten it. Stop where it feels like one connected knock.",
+        "Set the start frequency only as high as needed; very high starts (toward 5 kHz) don't add bang. Leave the brightness to saturation and layers, then re-check sweep and decay.",
+        "Set the end (resting) frequency, i.e. the perceived kick pitch. Use ~55 Hz (909 reference) as a starting point, go a little lower for a modern feel, and check it is still audible on small speakers.",
+        "Blend saturation in parallel (not hard in series) to add harmonics, keeping the clean heart intact.",
+        "Optionally layer a short transient/top sample so the ear has something up to ~9-10 kHz in a busy mix. Balance levels so the thump stays dominant. Then keep refining end frequency and decay against the full mix."
+      ]
+    },
+    {
+      "from_skill": "acoustic-style-kick-four-layers-sine-body-pitch-env-phase-offset-transient-osc-faded-in-sample-layer-hp-filtered-short-pink-noise-tail",
+      "name": "Acoustic-sounding punchy kick from one three-oscillator synth: sine body with level and pitch envelopes, a tiny high-pitched transient oscillator offset in phase, a one-shot acoustic sample layer faded in after the transient and high-passed, and a short quiet pink-noise tail, then low/mid EQ and fast-attack compression",
+      "goal": "Build a realistic acoustic-style kick in any synth with three oscillators plus noise: osc A = sine body (random phase 0, phase 90 deg) with a level envelope and a bipolar pitch envelope of about +12 to +24 semitones, tuned down a few semitones; osc B = very short, very high-tuned transient 'click' on the same pitch-envelope shape with phase about 95 deg so it does not stack with the body; osc C = a one-shot acoustic kick sample whose level envelope fades in after the transient and is high-passed on its own filter; plus a gentle, short pink-noise tail; finish with a low-end and top/mid EQ boost and single-band fast-attack compression.",
+      "steps": [
+        "Osc A body: basic sine, random phase 0, phase 90. Assign envelope 1 to level with a short body decay; assign envelope 2 bipolar to coarse pitch at about +12 to +24 st with a fast drop; tune down a couple of semitones for weight.",
+        "Osc B transient: same sine, random phase 0, phase about 95 so the two oscillators do not line up; a very short level envelope, the same pitch-envelope source tuned very high, and the shortest envelope you can draw.",
+        "Osc C texture: one-shot acoustic kick sample. Pick a pleasing scan/start point, give it a level envelope with a short fade-in so its attack is skipped, and route it alone through a high-pass filter to roll off its lows.",
+        "Balance the layers: bring the sample layer down until the kick sounds clean, then retune the body pitch and reshape body/transient envelopes to taste (higher body = thumpier).",
+        "Noise tail: short envelope on a pink stereo noise oscillator, low level and short decay, like a faint top on the hit.",
+        "FX: EQ boost on the lows (raise Q a little) and on the top/mids; single-band compressor with fast attack at about half amount, then make up gain."
+      ]
+    },
+    {
+      "from_skill": "punchy-deep-kick-tuned-to-track-root-sine-sub-hold-decay-unipolar-pitch-env-driven-lp-filter-env-noise-attack-eq-transient-compression",
+      "name": "Punchy, deep kick in one synth tuned to the track's root: sine sub, hold+decay amp envelope, a unipolar pitch envelope that falls onto the note, the same envelope on a driven low-pass, a low-level one-shot noise attack, then EQ / transient / compression shaping",
+      "goal": "Synthesize a punchy deep kick from scratch in three parts (sub, harmonic body, attack): mono, max oscillator quality; sine 2 octaves down tuned to the track's fundamental; amp envelope hold ~100 ms, decay ~100 ms, sustain -inf; a second envelope (sustain 0) routed UNIPOLAR to coarse pitch so it starts high and falls exactly onto the note (steeper = punchier, more amount = pitchier); the same envelope on a low-pass cutoff that clears the mids, with the filter driven for harmonics; a one-shot noise attack layer mixed low; then lengthen/shorten with hold+decay against the snare and hats, low boost, cut 300-400 Hz mud, transient shaper for more/less attack, heavy compression with make-up gain (slower attack keeps the transient, faster attack fattens).",
+      "steps": [
+        "Init the synth; set oscillator quality to max and voice mode to mono (no overlapping kicks).",
+        "Osc 1 = sine, transposed down 2 octaves; play the track's root (e.g. F#) so the kick is tuned to the song's fundamental.",
+        "Amp envelope: attack 0, hold ~100 ms, decay ~100 ms, sustain -inf. Adjust hold/decay for length; extend the MIDI note so it doesn't cut the tail.",
+        "Envelope 2 (attack 0, short decay, sustain 0) -> osc coarse pitch, set unipolar so it starts high and falls onto the note; steepen the curve. Less amount/slower = more body; more/faster = more attack and pitchiness.",
+        "Route the same envelope (unipolar) to a low-pass cutoff so mids/highs sweep away quickly; lower master level and drive the filter for extra harmonics.",
+        "Add a noise oscillator in one-shot mode (an attack/kick-noise sample, or a layered click sample if the synth has no noise) through the filter; raise it only until the start feels consistent.",
+        "Play against snare and hats; fine-tune hold, decay and pitch-envelope amount so the kick fits the groove.",
+        "Mixer: boost low end if needed, cut around 300-400 Hz to clear mud, optional high boost for more attack.",
+        "Optional light overdrive/clipping for grit; transient shaper attack up/down to dial the click.",
+        "Compress the kick fairly hard with make-up gain: slower attack keeps the transient, faster attack trades click for fatness. Check on speakers and headphones."
+      ]
+    },
+    {
+      "from_skill": "soft-felt-to-punchy-kick-dial-attack-vs-tone-pitch-env-amount-x-time-separate-attack-layer-saw-or-bandpass-noise-fm-body",
+      "name": "Soft/felt-to-punchy kick dial: treat the kick as attack + tone, set character with pitch-envelope amount x time, then soften the body and give the attack its own blendable layer (short pitch-dropped saw or short band-passed noise)",
+      "goal": "Delta over the punchy/acoustic kick variants: one map for the whole soft-to-punchy range. Kick = attack (beater on skin) + tone (sustaining body). Character comes from balancing pitch-envelope AMOUNT against its decay TIME: big amount + slow = tom/zap, big + very fast = click, moderate + slower with a softened amp attack = soft/felt kick, zero = tubby sine. For a felt kick, make the body layer soft (small, slower pitch drop, amp attack softened, shorter decay) and add the attack on a SECOND layer whose tone and level are independent: a very short saw with a fast pitch drop, or very short band-passed noise whose pitch knob sets the band centre; combining both feels more acoustic. The body layer can be swapped for FM, and drive/wavefold/bit-reduction add grit.",
+      "steps": [
+        "Layer 1 only: sine body, linear or exponential attack-decay envelope, short decay, pitched low. Note a near-zero amp attack already gives an implied click.",
+        "Add a pitch envelope (attack-decay) to layer 1 and sweep its amount and time: large + slow = tom/zap, large + very fast = a click, moderate = punch. Pick the balance for the target character.",
+        "Soft/felt: lower the amount, slow the drop (40-80 ms, ours), soften the amp attack (2-5 ms, ours) and shorten the decay so the front is no longer clicky.",
+        "Layer 2 attack option A: sawtooth with a high, very fast pitch drop and a very short decay; set its level and tone independently of the body (pitch higher = pingier, lower = scratchier).",
+        "Layer 2 attack option B: band-passed noise with a very short decay; the noise 'pitch' moves the band centre. Works best when the body is short too.",
+        "Optionally combine A on layer 1's pitch drop with B noise on layer 2 for a classic sine kick plus noise punch.",
+        "Optional colour: swap the body to fast FM, or add gentle drive / wavefold / bit reduction for higher harmonics."
+      ]
+    },
+    {
+      "from_skill": "kick-punch-compression-threshold-on-top-section-3-to-1-slow-40ms-attack-keeps-transient-200ms-release-makeup-gain",
+      "name": "Kick punch by compression: threshold catches only the upper part of the kick, 3:1 ratio, slow ~40 ms attack lets the transient through, ~200 ms release returns before the tail sinks, then make-up gain so the transient stands taller than the sloped tail",
+      "goal": "Add punch and depth to a dull, thuddy kick with one compressor: set the threshold so only the top section of the kick exceeds it (about -10.5 dB in the source; -2 dB does nothing), ratio 3:1 (2-3:1 moderate, 5:1 strong, 10:1+ limiting), attack ~40 ms so the initial transient passes uncompressed and the body after it is pulled down, release ~200 ms so gain recovers without dragging the tail under the threshold, then make-up gain (~+2.3 dB) and A/B at matched loudness. Result: higher relative transient and a sloped tail that cuts through the mix. Complements the synthesized punchy/felt kick variants (use after synthesis).",
+      "steps": [
+        "Solo the kick in a basic loop; note the dry waveform (small transient, flat body).",
+        "Lower the threshold until only the upper section of each kick crosses it (about -10.5 dB in the source).",
+        "Set ratio about 3:1 (2-3:1 moderate, 5:1 strong, 10:1+ acts like a limiter).",
+        "Raise attack to about 40 ms so the initial transient passes before gain reduction starts.",
+        "Set release about 200 ms so it affects only the upper section and recovers before the next hit.",
+        "Add make-up gain (~+2.3 dB) and A/B against the dry kick at equal loudness; compare waveforms."
+      ]
+    },
+    {
+      "from_skill": "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser",
+      "name": "Epic cinematic/trailer percussion as a stack of roles added one at a time: a close, dry low ensemble driver with lows cut and highs boosted (the bass owns the lows), a pair of woody high layers panned apart on different rhythms, big boom-hits with a short pre-swell on every other downbeat, a topper loop with transient boost, high EQ and saturation, a hard-compressed ensemble layer, compressed and distorted cymbal swells tuned deeper, and long 12-beat risers with lows cut",
+      "goal": "Make cinematic percussion sound big in context by stacking roles: (1) low ensemble (taiko) plays the track's rhythmic pulse, with a closer/drier mic (big rooms slosh in a dense track), low end trimmed and high end boosted hard because energy and excitement come from the top; (2) two high woody layers, one per side, each with a different sound and a different rhythm; (3) big hits that act as boom + hit, with a short lead-in, on the downbeat every other bar, timed so the hit lands exactly on the beat; (4) a topper loop in the track's meter (example 6/8) with transient shaper, high EQ boost and a little saturation, judged only in context; (5) an ethnic ensemble compressed very hard so it sounds less transparent, used sparingly; (6) cymbal swells (rise and fall) compressed hard, distorted and tuned deeper; (7) long risers (12 beats) only before intense sections, lows rolled off and highs boosted; (8) a final trailer-drum kit tuned to the track. Portable: each library role maps to a synthesized source in this cluster (noise+sine taiko, band-passed noise/modal 'wood', noise swells, sine-sweep risers).",
+      "steps": [
+        "Low driver: play the cue's rhythmic pulse on a low ensemble drum (taiko-like). Make it close and dry (reduce room/reverb), cut some lows (ours HP ~40-60 Hz plus a gentle low-shelf cut) and boost highs strongly (ours +4-6 dB shelf above ~3 kHz).",
+        "High pair: two woody high-frequency percussion layers, one panned left and one right (ours +/-40-60%), each with a different sound and a different rhythm that fits the driver.",
+        "Big hits: a boom+hit one-shot with a short lead-in on the downbeat of every other bar; nudge timing so the hit (not the lead-in) lands on the beat.",
+        "Toppers: a busy high percussion loop in the track's meter (example 6/8); add a transient shaper (more attack), a high EQ boost and a little saturation; check in the full mix.",
+        "Ensemble/ethnic layer: compress it very hard so it sounds less transparent, and use it sparingly where it has cymbal-like content.",
+        "Cymbal swells (sounds with a rise and fall): compress hard, add distortion, tune a bit deeper, place before downbeats/sections.",
+        "Long risers before intense sections: lifter-type riser spanning 12 beats; roll off the lows and boost the highs hard so it doesn't eat tonal space.",
+        "Final layer: a trailer drum kit tuned to the track's key, then listen to the full drum stack alone and in context.",
+        "Synth mapping (ours): low driver = noise burst + sine body from this cluster's taiko recipe; woody = band-passed noise (~800 Hz-2 kHz) or modal resonator; swells = reversed noise with LP opening; risers = filtered noise + sine sweep."
+      ]
+    },
+    {
+      "from_skill": "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
+      "name": "Industrial cinematic drum loop from three plain hits: hits pitched down 24 semitones with long fades and varied velocities, key-tuned boom on the kick, 3-band multiband distortion (lows < ~136 Hz / band-pass ~746 Hz / highs > ~2.23 kHz) driving only mids and highs per hit, a pipe-type resonator tuned to the key on the snare, then a bus chain: very long convolution-style reverb at ~7% wet, bus multiband drive including the lows, upward/downward multiband compression, parallel compression at ~31% mix, EQ, glue with soft clip, and a render to audio",
+      "goal": "Turn three simple drum sounds (kick, 808-style snare, bongo/hand-drum hit) into a crushing industrial cinematic loop: (1) program a loop with varied velocities; (2) lengthen every hit's fade-out; snare and bongo transposed -24 semitones, bongo level well down (source ~-19.7 dB vs ~-12 dB default); (3) kick: drum-bus style drive + crunch, damping ~2 kHz, sub 'boom' tuned to the song's root (source G, decay ~62%); 3-band multiband distortion with crossovers ~136 Hz / ~746 Hz / ~2.23 kHz, distortion only on mids (polynomial-type, ~77%) and highs (shard/foldback-type, ~21%), lows clean; feedback delay inside the distortion (dotted 1/8, ~41% feedback, ~78% wet); multiband upward/downward compression ~37%; EQ push ~200 Hz, trim lows, low-pass the highs; glue comp with soft clip, threshold ~-4.3 dB, makeup ~+3.2 dB; (4) bongo: drive/crunch/compression, distortion on mids (fractal-type) and highs (shard-type), glue with soft clip ~-5.9 dB; (5) snare: resonator (pipe model) subtle, tuned to the key (source G, ~96 Hz), mids distortion (polynomial ~76%) + highs shard, ~1.5 s mid-band-only reverb at ~39% wet, EQ mids up / highs down, glue + soft clip, makeup ~+3.65 dB; (6) drum bus: hybrid reverb (80% convolution cave IR / 20% dark-hall algorithm, decay ~12.8 s, only ~7.1% wet), multiband drive with lows boosted (soft shaper, +5.3 dB), mids noise-type shaper, highs soft shaper ~36%; multiband compression mostly on mids and lows (tames the boom), parallel compression (threshold ~-42 dB, 6:1, output pushed, ~31% wet), EQ, glue; (7) render/resample to audio so delay/reverb tails do not keep ringing. Delta vs existing drum variants: per-band distortion as the core sound, key-tuned boom and resonator, -24 st repitching, bus-level drive including lows after a long low-wet reverb.",
+      "steps": [
+        "Program a simple loop from three hits (kick, 808-style snare, bongo/hand drum) and vary velocities so hits are not all the same loudness.",
+        "On each hit lengthen the fade-out so sounds don't stop abruptly. Transpose snare and hand drum -24 semitones; turn the hand drum well down (source ~-19.7 dB; others at default).",
+        "Kick: drum-bus style drive and crunch, damping down to ~2 kHz; set the boom (tuned sub) to the song's root (source G0) with decay ~62% so the kick blooms in key.",
+        "Kick: 3-band multiband distortion: lows low-pass ~136 Hz, mids band-pass centred ~746 Hz, highs high-pass ~2.23 kHz (save the split as a preset). Distort only mids (polynomial-type shaper ~77%, bias ~-0.86) and highs (shard/foldback-type ~21%); lows stay clean.",
+        "Optional: feedback delay in the distortion at dotted 1/8, feedback ~41%, dry/wet ~78%, its filter limiting the delayed band (ours: low-pass feedback <= 4 kHz).",
+        "Kick: multiband upward/downward compression ~37% amount, time ~143%; EQ: push ~200 Hz, cut lows below the boom, low-pass the highs; glue compressor with soft clip, threshold ~-4.3 dB, makeup ~+3.2 dB to even out velocities.",
+        "Hand drum (-24 st): drum-bus drive/crunch/compression; multiband distortion on mids (fractal-type) and highs (shard-type); glue comp with soft clip, threshold ~-5.9 dB.",
+        "Snare (-24 st): resonator using a pipe model (alternatives tube/membrane/plate), subtle mix, tuned to the key (source G, ~96 Hz); then mids distortion (polynomial ~76%) and highs (shard).",
+        "Snare: ~1.5 s reverb filtered to the mid band (lows and highs cut), dry/wet ~39%; EQ mids up, highs down; glue comp + soft clip, makeup ~+3.65 dB.",
+        "Drum bus: hybrid reverb 80% convolution (cave-type IR) / 20% dark-hall algorithm, decay ~12.8 s, dry/wet only ~7.1%: subtle background information for the next stage to push.",
+        "Drum bus: multiband distortion again: lows soft shaper boosted +5.3 dB, mids noise-type shaper boosted, highs soft shaper ~36%.",
+        "Drum bus: multiband upward/downward compression mostly on mids and lows (only a touch on highs) to refine the boom; parallel compressor threshold ~-42.4 dB, 6:1, output pushed high, mix ~31%; EQ to shape mids; glue compressor.",
+        "Render/resample the finished loop to an audio file so delay/reverb tails do not ring on after stop; A/B against the unprocessed loop."
+      ]
+    },
+    {
+      "from_skill": "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity",
+      "name": "Cinematic pulse/rhythm bed that drives a cue without being in your face: low muted-drum loop with highs cut and tape-style saturation, hand-perc loop squashed by heavy compression then band-passed with an automated sweep and a dotted-1/8 delay, a 16th-note near-sine tonal pulse plus a percussive-envelope unison saw (filter env + slow cutoff automation) over a clean same-pitch sub, a slowly decaying wavetable-scan texture, and a low-mid-cut kick; layers removed to match scene intensity",
+      "goal": "Build a driving but unobtrusive cinematic pulse bed from scratch, portable to any percussion library and synth: (1) unpitched low layer: a muted bass-drum loop with most highs EQ'd out and dense tape-style saturation for body; (2) filtered percussion layer: compress hard first (even dynamics, otherwise a filtered rhythm disappears in the mix), then an EQ/filter acting as a band-pass (lows and highs cut) whose centre frequency is automated across the loop, then a dotted-1/8 delay with some cut-off and panning (short 1/16 delays also suit filtered rhythms); (3) tonal pulse: a 16th-note almost-sine with a percussive envelope (exponential-curve decay), optionally gated shorter so it becomes a percussive sub; (4) unison saw at the same notes with a percussive amp envelope, a low-pass with an envelope on cutoff plus slow cutoff automation (sweep or saw-shaped), lows cut, and a clean sub at the same pitch underneath because a heavily detuned unison does not collapse to a solid mono sub; (5) texture: a complex wavetable whose position is scanned top-to-bottom by one very long envelope plus slow manual automation of a warp/bend control, gentle low-pass, lows cut, delay; (6) a simple kick sample with low-mids cut; (7) scale intensity by removing layers (stealthy/light: drop the bass elements; subtle: bass elements only). Delta vs existing drum-synthesis variants: a sustained pulse bed for underscore rather than hits, with compress-before-filter and same-pitch clean-sub rules.",
+      "steps": [
+        "Low unpitched layer: muted bass-drum loop, EQ most highs out (ours: low-pass ~2-4 kHz), dense tape-style saturation kept subtle in context.",
+        "Filtered percussion: hand-perc loop -> hard compression (squash dynamics) -> EQ as band-pass (cut lows and highs) with the centre frequency automated across the loop -> dotted-1/8 delay with cut-off and slight pan (or 1/16 delay).",
+        "Tonal pulse: 16th-note near-sine on the root with a percussive amp envelope (exponential decay curve); optionally gate each note shorter to turn it into a percussive sub (soft gate edges).",
+        "Unison saw on the same notes: add unison voices and detune, percussive amp envelope, low-pass with envelope -> cutoff, plus slow cutoff automation (sweep, or saw-shaped ramps per phrase); cut its lows.",
+        "Clean sub: a sine at the same pitch as the unison saw, mono, carrying the lows the detuned saw cannot.",
+        "Texture: pick a complex wavetable; one very long envelope scans the wavetable position from the top down over the phrase; slow manual automation on a warp/bend control; gentle low-pass, lows cut, delay.",
+        "Simple kick on a sparse pattern with low-mids EQ'd out; enters early.",
+        "Balance all layers, then scale intensity by muting: light/stealthy = remove bass elements; subtle = bass elements only; full = all."
+      ]
+    }
+  ],
+  "merged_from": [
+    "cinematic-taiko-ensemble-drums-from-white-noise-velocity-to-amp-decay-and-filter-env-resonant-hp-60hz-low-boost-tanh-softclip-limiter-before-convolution-hall-plus-detuned-sine-fm-sub-random-sample-layers",
+    "distant-explosion-boom-from-synth-tom-sub-enhance-6db-lp-reverb-lowcut-100hz-stereo-offset-quarter-delay-env-delayed-tremolo-autopan-low-comb-metal-drop",
+    "drone-to-percussion-transient-gated-warp-mid-harmonic-eq-texture-layer-parallel-room",
+    "drum-cut-through-band-passed-overdrive-locate-band-push-drive-too-far-then-back-off-tone-as-top-cut-dynamics-low-for-tight-punch-dry-wet-parallel-level-matched",
+    "epic-hybrid-drum-four-channel-synth-hit-parallel-pitch-drops-plus5-plus29-st-curved-fast-envelopes-noise-bursts-fm-tube-layered-with-acoustic-bleed-mics-scooped-eq-multiband-upward-comp",
+    "resample-synth-epic-drums-to-sampler-8-velocity-layers-vs-round-robin-anti-machine-gun-velocity-to-lowpass-1-5khz-start-jitter-ensemble-bounce",
+    "synth-drum-ensemble-four-instances-same-midi-per-hit-random-env-delay-0-22ms-decay-snap-eq-pan-plus-minus-40-step-seq-filter-rhythm",
+    "synth-drum-kit-from-scratch-808-sine-45hz-saw-noise-transient-gentle-20hz-hp-narrow-78hz-dip-kick-fast-pitch-env-clap-three-noise-bursts-1k-6k-snare-octave-sines-noise-hats-test-in-context",
+    "atmospheric-liquid-dnb-break-layering",
+    "dark-short-kick-behind-busy-bass-transient-body-tail-73hz-start-eighth-note-length",
+    "reverb-rumble-kick-parallel-aux-ny-comp-release-between-16th-8th-drive-short-verb-ducked-by-kick-synced-lowpass",
+    "kick-heart-sine-sweep-goldilocks-sweep-time-not-clicky-not-laser-decay-leaves-silence-for-bass-low-start-freq-55hz-end-reference-clean-heart-parallel-saturation-layered-transient",
+    "acoustic-style-kick-four-layers-sine-body-pitch-env-phase-offset-transient-osc-faded-in-sample-layer-hp-filtered-short-pink-noise-tail",
+    "punchy-deep-kick-tuned-to-track-root-sine-sub-hold-decay-unipolar-pitch-env-driven-lp-filter-env-noise-attack-eq-transient-compression",
+    "soft-felt-to-punchy-kick-dial-attack-vs-tone-pitch-env-amount-x-time-separate-attack-layer-saw-or-bandpass-noise-fm-body",
+    "kick-punch-compression-threshold-on-top-section-3-to-1-slow-40ms-attack-keeps-transient-200ms-release-makeup-gain",
+    "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser",
+    "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
+    "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity"
+  ],
+  "tags": [
+    "808",
+    "boom",
+    "cinematic",
+    "cinematic-percussion",
+    "cinematic-synth",
+    "clap",
+    "comb-filter",
+    "convolution-reverb",
+    "distortion",
+    "drone",
+    "drum",
+    "drum-synthesis",
+    "drums",
+    "ensemble",
+    "epic-percussion",
+    "hi-hat",
+    "humanize",
+    "hybrid-drums",
+    "hybrid-score",
+    "impacts",
+    "kick",
+    "layering",
+    "mixing",
+    "multiband-compression",
+    "music-production",
+    "noise",
+    "noise-synthesis",
+    "overdrive",
+    "parallel-processing",
+    "parallel-reverb"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://drum-synthesis-and-hybrid-percussion",
+  "aliases": [
+    "cinematic-taiko-ensemble-drums-from-white-noise-velocity-to-amp-decay-and-filter-env-resonant-hp-60hz-low-boost-tanh-softclip-limiter-before-convolution-hall-plus-detuned-sine-fm-sub-random-sample-layers",
+    "distant-explosion-boom-from-synth-tom-sub-enhance-6db-lp-reverb-lowcut-100hz-stereo-offset-quarter-delay-env-delayed-tremolo-autopan-low-comb-metal-drop",
+    "drone-to-percussion-transient-gated-warp-mid-harmonic-eq-texture-layer-parallel-room",
+    "drum-cut-through-band-passed-overdrive-locate-band-push-drive-too-far-then-back-off-tone-as-top-cut-dynamics-low-for-tight-punch-dry-wet-parallel-level-matched",
+    "epic-hybrid-drum-four-channel-synth-hit-parallel-pitch-drops-plus5-plus29-st-curved-fast-envelopes-noise-bursts-fm-tube-layered-with-acoustic-bleed-mics-scooped-eq-multiband-upward-comp",
+    "resample-synth-epic-drums-to-sampler-8-velocity-layers-vs-round-robin-anti-machine-gun-velocity-to-lowpass-1-5khz-start-jitter-ensemble-bounce",
+    "synth-drum-ensemble-four-instances-same-midi-per-hit-random-env-delay-0-22ms-decay-snap-eq-pan-plus-minus-40-step-seq-filter-rhythm",
+    "synth-drum-kit-from-scratch-808-sine-45hz-saw-noise-transient-gentle-20hz-hp-narrow-78hz-dip-kick-fast-pitch-env-clap-three-noise-bursts-1k-6k-snare-octave-sines-noise-hats-test-in-context",
+    "atmospheric-liquid-dnb-break-layering",
+    "dark-short-kick-behind-busy-bass-transient-body-tail-73hz-start-eighth-note-length",
+    "reverb-rumble-kick-parallel-aux-ny-comp-release-between-16th-8th-drive-short-verb-ducked-by-kick-synced-lowpass",
+    "kick-heart-sine-sweep-goldilocks-sweep-time-not-clicky-not-laser-decay-leaves-silence-for-bass-low-start-freq-55hz-end-reference-clean-heart-parallel-saturation-layered-transient",
+    "acoustic-style-kick-four-layers-sine-body-pitch-env-phase-offset-transient-osc-faded-in-sample-layer-hp-filtered-short-pink-noise-tail",
+    "punchy-deep-kick-tuned-to-track-root-sine-sub-hold-decay-unipolar-pitch-env-driven-lp-filter-env-noise-attack-eq-transient-compression",
+    "soft-felt-to-punchy-kick-dial-attack-vs-tone-pitch-env-amount-x-time-separate-attack-layer-saw-or-bandpass-noise-fm-body",
+    "kick-punch-compression-threshold-on-top-section-3-to-1-slow-40ms-attack-keeps-transient-200ms-release-makeup-gain",
+    "trailer-percussion-role-stack-close-low-ensemble-driver-low-cut-high-boost-panned-woody-high-pair-different-rhythms-big-hits-every-other-downbeat-toppers-transient-sat-hard-comp-ethnic-cymbal-swells-12-beat-riser",
+    "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
+    "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity"
+  ]
+}

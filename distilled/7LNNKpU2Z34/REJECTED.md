@@ -1,0 +1,2 @@
+# Rejected 2026-12-09 (morning hunt) [rejected-covered]
+7LNNKpU2Z34 'Creating Binaural Beats with Ableton Live' (1257 words): instrument rack with left/right chains, fixed-frequency oscillators 220/220 then +10 Hz, macro-mapped frequencies, breakpoint automation trick, frequency-shifter fallback. Covered by brainwave-binaural-isochronic-layers (hard-panned fixed sine pair). Mentions 'isotonic' only as a paid pack pitch.

@@ -1,0 +1,48 @@
+{
+  "video_id": "TKU2sYP4DKE",
+  "title": "How to Come Up With a Motif - Music Composition",
+  "url": "https://www.youtube.com/watch?v=TKU2sYP4DKE",
+  "fetched_at": "2026-12-09T16:24:04.046315+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Music Matters",
+  "duration": 903,
+  "ok": true,
+  "cue_count": 279,
+  "route": "manual-target",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": false,
+  "transcript_kind": "manual",
+  "transcript_path": "/workspace/skill-library/raw/TKU2sYP4DKE/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/TKU2sYP4DKE/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en",
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "1:manual-target:en",
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch manual-target (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

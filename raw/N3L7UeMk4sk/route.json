@@ -1,0 +1,187 @@
+{
+ "video_id": "N3L7UeMk4sk",
+ "started_at": "2026-12-09T16:27:19.377034+00:00",
+ "outcome": "CANDIDATES_READY",
+ "route": "auto-target-original-audio",
+ "language_code": "en",
+ "original_language": "en-US",
+ "is_generated": true,
+ "translated": false,
+ "translation_method": null,
+ "domain": "synth",
+ "graph": {
+  "video_id": "N3L7UeMk4sk",
+  "domain": "synth",
+  "out": "/workspace/skill-library/raw/N3L7UeMk4sk/graph.json",
+  "segments": 616,
+  "windows": 150,
+  "nodes": 56,
+  "edges": 34,
+  "nodes_by_type": {
+   "concept": 9,
+   "module": 11,
+   "step": 11,
+   "param": 7,
+   "tool": 1,
+   "value": 1,
+   "phrase": 16
+  },
+  "edges_by_type": {
+   "mentions": 16,
+   "precedes": 10,
+   "part-of": 7,
+   "sets": 1
+  },
+  "words": 4084
+ },
+ "gaps": {
+  "video_id": "N3L7UeMk4sk",
+  "graph_nodes": 56,
+  "graph_edges": 34,
+  "terms_checked": 44,
+  "terms_covered": 5,
+  "gap_nodes": 39,
+  "gap_nodes_excl_phrases": 28,
+  "relations_checked": 1,
+  "gap_edges": 1,
+  "candidates": 1,
+  "kg": {
+   "videos": 357,
+   "nodes": 1757,
+   "edges": 478,
+   "uncovered_nodes": 25,
+   "uncovered_edges": 207
+  },
+  "candidate_ids": [
+   "synth-bass-strings-eq-1-28"
+  ],
+  "decision": "GAP",
+  "covered_verdict": {
+   "reasons": [
+    "dense gap-step candidates",
+    "thin procedure evidence (2 items) and best single-skill topic profile 0.0 < 0.8"
+   ],
+   "best_skill": null,
+   "profile_share": 0.0,
+   "best_proc_overlap": 0.0,
+   "specific_items": 2,
+   "uncovered_techniques": [],
+   "video_novelty": 0.029,
+   "video_novelty_verdict": "NOVEL"
+  }
+ },
+ "decisions": [
+  {
+   "q": "Q0 pipeline env importable?",
+   "a": true
+  },
+  {
+   "q": "Q1 transcript already saved?",
+   "a": false,
+   "then": "fetch via track ladder"
+  },
+  {
+   "q": "Q2 track ladder produced English text?",
+   "a": true,
+   "evidence": "auto-target-original-audio"
+  },
+  {
+   "q": "Q3 transcript usable (>=150 words, not music-only)?",
+   "a": true,
+   "evidence": {
+    "words": 4137,
+    "music_markers": 53
+   }
+  },
+  {
+   "q": "Q4 English text is a translation?",
+   "a": false,
+   "evidence": "direct"
+  },
+  {
+   "q": "Q5 domain lexicon matched (>=8 hits)?",
+   "a": true,
+   "evidence": {
+    "domain": "synth",
+    "scores": {
+     "arrangement": 12,
+     "blender": 8,
+     "crypto": 0,
+     "drone": 6,
+     "sidehustle": 3,
+     "synth": 54
+    }
+   }
+  },
+  {
+   "q": "Q6 term graph built?",
+   "a": true,
+   "evidence": {
+    "nodes": 56,
+    "edges": 34
+   }
+  },
+  {
+   "q": "Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)?",
+   "a": true,
+   "evidence": {
+    "gap_nodes_excl_phrases": 28,
+    "gap_edges": 1,
+    "candidates": 1,
+    "covered_verdict": {
+     "reasons": [
+      "dense gap-step candidates",
+      "thin procedure evidence (2 items) and best single-skill topic profile 0.0 < 0.8"
+     ],
+     "best_skill": null,
+     "profile_share": 0.0,
+     "best_proc_overlap": 0.0,
+     "specific_items": 2,
+     "uncovered_techniques": [],
+     "video_novelty": 0.029,
+     "video_novelty_verdict": "NOVEL"
+    }
+   },
+   "then": "NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py"
+  }
+ ],
+ "fetch_decisions": [
+  {
+   "q": "yt-dlp probe ok? (availability + original language)",
+   "a": true,
+   "evidence": "en-US"
+  },
+  {
+   "q": "transcript tracks listed?",
+   "a": true,
+   "evidence": [
+    "ar(auto)",
+    "bn(auto)",
+    "nl-NL(auto)",
+    "en(auto)",
+    "iw(auto)",
+    "it(auto)",
+    "ja(auto)",
+    "ko(auto)",
+    "ml(auto)",
+    "pl(auto)",
+    "pa(auto)",
+    "ru(auto)",
+    "ta(auto)",
+    "te(auto)",
+    "uk(auto)"
+   ]
+  },
+  {
+   "q": "track ladder",
+   "a": [
+    "2:auto-target-original-audio:en"
+   ]
+  },
+  {
+   "q": "fetch auto-target-original-audio (en)",
+   "a": true
+  }
+ ],
+ "finished_at": "2026-12-09T16:27:23.786924+00:00"
+}

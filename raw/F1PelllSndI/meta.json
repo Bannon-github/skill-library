@@ -1,0 +1,46 @@
+{
+  "video_id": "F1PelllSndI",
+  "title": "How to create evolving pads with the best free VST synths (Video 5)",
+  "url": "https://www.youtube.com/watch?v=F1PelllSndI",
+  "fetched_at": "2026-12-09T16:24:13.182138+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "Ryan M - Northern Sounds",
+  "duration": 627,
+  "ok": true,
+  "cue_count": 211,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/F1PelllSndI/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/F1PelllSndI/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

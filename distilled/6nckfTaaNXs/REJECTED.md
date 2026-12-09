@@ -1,0 +1,2 @@
+# Rejected 2026-12-09 (morning hunt) [rejected-thin]
+6nckfTaaNXs 'How To Create SEAMLESS LOOPS From Tricky Audio Files | Sound Design' (2134 words): choose a region without repeated 'plops', check by looping with eyes closed, cut at zero crossings, prefer >=4 s atmospheres, record more than needed. Mostly selection mindset; overlaps the ambience-loop skill folded today (MImRVsZqRjk) and our seamless-loop variants.

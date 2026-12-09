@@ -164,6 +164,12 @@
         "video_id": "CP0yk0TVR2Q",
         "url": "https://www.youtube.com/watch?v=CP0yk0TVR2Q",
         "title": "breaking down a cinematic lofi track [track breakdown]"
+      },
+      {
+        "from_skill": "mood-transition-staggered-overlap-texture-continued-swell-mask-transposed-motif-free-time-ritardando-held-pedal-note-safe-place",
+        "video_id": "5e0zB8jhYxw",
+        "url": "https://www.youtube.com/watch?v=5e0zB8jhYxw",
+        "title": "The Secret to Successful Musical Transitions"
       }
     ]
   },
@@ -663,6 +669,24 @@
         "Ambience: smooth forest/leaf beds under the track, birds added in the second verse for variety; remove all ambience for the final chorus so only instruments remain.",
         "Master: bass mono below ~70 Hz; automate stereo width from narrower to full over the intro; volume fade-in at the start and a long tail at the end; automate a master reverb wet up at the intro and outro so the track washes in and out; light tape warmth (noise and wow/flutter down) then a limiter."
       ]
+    },
+    {
+      "from_skill": "mood-transition-staggered-overlap-texture-continued-swell-mask-transposed-motif-free-time-ritardando-held-pedal-note-safe-place",
+      "name": "Mood-to-mood transition by staggered overlap, texture carried on, a swell that masks the change, a motif restated in the new mode, a ritardando into free time, and a held pedal note as a 'safe place' to exit into any mood",
+      "goal": "Move between contrasting moods (e.g. happy -> scary -> sad -> comedic) subtly instead of 'crash bang wallop': never change everything at once; keep one layer going, bring the new sound in and take an old one out so the two overlap and the rhythm/texture thins gradually; use dynamic swells (cymbal/string swells) to pull attention away from what is changing; carry a strong melodic motif across the join, restated in the new mode (source: a slightly modal/Lydian tune moved to minor); be careful with tempo and key changes (use a ritardando and drop to free time; move through related keys on the circle of fifths, e.g. a mediant shift); and, like a film cut via a common object or fade to black, retreat to a held pedal note that fits the current context and lets you come out in almost any key or mood. Delta vs our 'seamless transition between two themes' variant (difference table + 8-bar sentence + half cadence): this is a layer-by-layer stagger, swell masking, and the held-pedal-note exit.",
+      "steps": [
+        "Write the first mood as a short sequence (source: 4 bars) from a few layers; quantise it if the timing is off.",
+        "Plan the join: list what to keep going, what to bring in, and what to take out.",
+        "Bring in the new-mood sound first (source: a high string or synth, turned up a bit).",
+        "Take out old layers one at a time (source: the low cello part, then the pizzicato), overlapping with new material as the build proceeds so the rhythm changes bit by bit.",
+        "Place a dynamic swell (cymbal or string swell, stretched longer if needed) across the change to mask it.",
+        "Continue the texture/timbre but simplify the notes, making it quieter while introducing the more suspenseful new layer, so the two overlap.",
+        "If there is a strong motif, restate it across the join in the new mode (source: modal/Lydian tune to minor) to bind the parts.",
+        "Tempo: before a sad/slow mood, use a ritardando and switch to free timing (click off) instead of a sudden tempo jump.",
+        "Key: if the key changes, plan the path on the circle of fifths (e.g. a mediant shift) rather than leaping to a distant key.",
+        "Safe-place exit: hold one long pedal note that fits the current harmony; from it, enter the next mood (source: out of a held G into the comedic section; he then tries the idea on staccato strings).",
+        "Review each join: leave something the same, change other bits, overlap, use swells/dynamics; re-place swells if needed (source: moves a cymbal swell back)."
+      ]
     }
   ],
   "merged_from": [
@@ -691,7 +715,8 @@
     "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx",
     "ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow",
     "ambient-fantasy-aaabaa-incremental-complexity-6-phrase-template-2-3-voice-open-start-voices-added-every-2-bars-pedal-ostinati-theme-b-wide-voicing-reverse-drop-out-pad-crossfade",
-    "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash"
+    "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash",
+    "mood-transition-staggered-overlap-texture-continued-swell-mask-transposed-motif-free-time-ritardando-held-pedal-note-safe-place"
   ],
   "tags": [
     "ambient",
@@ -755,6 +780,7 @@
     "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx",
     "ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow",
     "ambient-fantasy-aaabaa-incremental-complexity-6-phrase-template-2-3-voice-open-start-voices-added-every-2-bars-pedal-ostinati-theme-b-wide-voicing-reverse-drop-out-pad-crossfade",
-    "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash"
+    "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash",
+    "mood-transition-staggered-overlap-texture-continued-swell-mask-transposed-motif-free-time-ritardando-held-pedal-note-safe-place"
   ]
 }

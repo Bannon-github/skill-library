@@ -1,0 +1,2 @@
+# Rejected 2026-12-09 (morning hunt) [rejected-advice-only]
+hXeX031w-6Q 'Creating Tension and Release in Music - Music Composition' (2067 words): five general levers (rhythmic activity, tempo/accelerando, dynamics, texture thickness, harmony/modulation). Advice-level with no concrete settings or ordered build; overlaps our arrangement tension/build variants and the 5e0zB8jhYxw transition skill (ritardando, dynamics).

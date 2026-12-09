@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-08T16:27:24.356565+00:00",
-  "entry_count": 337,
+  "updated_at": "2026-12-09T16:30:43.347965+00:00",
+  "entry_count": 343,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -4824,6 +4824,84 @@
       "skills": [
         "mix-eq-gain-staging-and-balance"
       ]
+    },
+    {
+      "id": "cinematic-synth-5e0zB8jhYxw",
+      "video_id": "5e0zB8jhYxw",
+      "url": "https://www.youtube.com/watch?v=5e0zB8jhYxw",
+      "title": "The Secret to Successful Musical Transitions",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/5e0zB8jhYxw/raw.txt",
+      "summary": "Skills: mood-transition-staggered-overlap-texture-continued-swell-mask-transposed-motif-free-time-ritardando-held-pedal-note-safe-place (folded into arrangement-ambient-cinematic-score)",
+      "skills": [
+        "arrangement-ambient-cinematic-score"
+      ]
+    },
+    {
+      "id": "cinematic-synth-VE_QE5D291s",
+      "video_id": "VE_QE5D291s",
+      "url": "https://www.youtube.com/watch?v=VE_QE5D291s",
+      "title": "How To ARRANGE BEATS (STEP BY STEP)",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/VE_QE5D291s/raw.txt",
+      "summary": "Skills: melody-first-beat-arrangement-intro8-hook16-verse16-bridge8-density-arc-drumless-bridge-slice-chops-at-section-edges (folded into arrangement-loop-to-song-build-drop)",
+      "skills": [
+        "arrangement-loop-to-song-build-drop"
+      ]
+    },
+    {
+      "id": "cinematic-synth-bIlkXq3r6_w",
+      "video_id": "bIlkXq3r6_w",
+      "url": "https://www.youtube.com/watch?v=bIlkXq3r6_w",
+      "title": "5 Ways to Make Perfect Loops for Video Game Music",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/bIlkXq3r6_w/raw.txt",
+      "summary": "Skills: seamless-music-loop-five-methods-tail-moved-to-start-intro-plus-loop-file-post-exit-tail-overlap (folded into generative-ambient-drones-and-soundscapes)",
+      "skills": [
+        "generative-ambient-drones-and-soundscapes"
+      ]
+    },
+    {
+      "id": "cinematic-synth-MImRVsZqRjk",
+      "video_id": "MImRVsZqRjk",
+      "url": "https://www.youtube.com/watch?v=MImRVsZqRjk",
+      "title": "Pro Tools | Sound Design Tutorial: Creating Ambient Loops",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/MImRVsZqRjk/raw.txt",
+      "summary": "Skills: ambience-loop-zero-crossing-start-guide-copy-reclaim-preceding-audio-crossfade-seam-test-in-engine (folded into generative-ambient-drones-and-soundscapes)",
+      "skills": [
+        "generative-ambient-drones-and-soundscapes"
+      ]
+    },
+    {
+      "id": "cinematic-synth-ndG-6-vONNc",
+      "video_id": "ndG-6-vONNc",
+      "url": "https://www.youtube.com/watch?v=ndG-6-vONNc",
+      "title": "Synthesize Kick drums that sound REAL using the power of FM",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/ndG-6-vONNc/raw.txt",
+      "summary": "Skills: realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas (folded into drum-synthesis-and-hybrid-percussion)",
+      "skills": [
+        "drum-synthesis-and-hybrid-percussion"
+      ]
+    },
+    {
+      "id": "cinematic-synth-fOZvAyiQgd4",
+      "video_id": "fOZvAyiQgd4",
+      "url": "https://www.youtube.com/watch?v=fOZvAyiQgd4",
+      "title": "Cinematic Percussion Mix Techniques in Logic Pro12",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/fOZvAyiQgd4/raw.txt",
+      "summary": "Skills: trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band (folded into drum-synthesis-and-hybrid-percussion)",
+      "skills": [
+        "drum-synthesis-and-hybrid-percussion"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -5924,6 +6002,42 @@
           "video_id": "zrWA9rglG24",
           "skill": "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
           "cluster": "mix-eq-gain-staging-and-balance"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-09T16:30:43.347965+00:00",
+      "batch": "2026-12-09-morning-hunt",
+      "folded": [
+        {
+          "video_id": "5e0zB8jhYxw",
+          "skill": "mood-transition-staggered-overlap-texture-continued-swell-mask-transposed-motif-free-time-ritardando-held-pedal-note-safe-place",
+          "cluster": "arrangement-ambient-cinematic-score"
+        },
+        {
+          "video_id": "VE_QE5D291s",
+          "skill": "melody-first-beat-arrangement-intro8-hook16-verse16-bridge8-density-arc-drumless-bridge-slice-chops-at-section-edges",
+          "cluster": "arrangement-loop-to-song-build-drop"
+        },
+        {
+          "video_id": "bIlkXq3r6_w",
+          "skill": "seamless-music-loop-five-methods-tail-moved-to-start-intro-plus-loop-file-post-exit-tail-overlap",
+          "cluster": "generative-ambient-drones-and-soundscapes"
+        },
+        {
+          "video_id": "MImRVsZqRjk",
+          "skill": "ambience-loop-zero-crossing-start-guide-copy-reclaim-preceding-audio-crossfade-seam-test-in-engine",
+          "cluster": "generative-ambient-drones-and-soundscapes"
+        },
+        {
+          "video_id": "ndG-6-vONNc",
+          "skill": "realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas",
+          "cluster": "drum-synthesis-and-hybrid-percussion"
+        },
+        {
+          "video_id": "fOZvAyiQgd4",
+          "skill": "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band",
+          "cluster": "drum-synthesis-and-hybrid-percussion"
         }
       ]
     }

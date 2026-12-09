@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "id": "ambience-loop-zero-crossing-start-guide-copy-reclaim-preceding-audio-crossfade-seam-test-in-engine",
+  "name": "Ambience loop from a longer recording: zero-crossing start on both channels, muted guide copy, reclaim the audio before the start, crossfade, trim at the guide, test the seam, export and test in the target engine",
+  "goal": "Turn an ambience recording into a loop whose seam neither clicks nor audibly changes character: find the loop-start zero crossing (both channels), keep a muted duplicate as a guide marking that start, place a copy of the file after it, reclaim audio from before the start of the later copy (or the end) so it naturally flows into the start, crossfade the overlap, then trim the later copy at the guide copy's start so the end matches the beginning; audition the seam (duplicate or scrub around it), consolidate/export, and test the loop repeating in the target playback engine. Delta vs our loop variants: the muted guide-copy trick that keeps the original zero-crossing start as a reference while the end is rebuilt.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "MImRVsZqRjk",
+    "url": "https://www.youtube.com/watch?v=MImRVsZqRjk",
+    "title": "Pro Tools | Sound Design Tutorial: Creating Ambient Loops",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/MImRVsZqRjk/agent-skill-ambience-loop-zero-crossing-start-guide-copy-reclaim-preceding-audio-crossfade-seam-test-in-engine.json",
+    "batch": "2026-12-09-morning-hunt"
+  },
+  "prerequisites": [
+    "Audio editor/DAW with zoom to sample level, trimming that can reclaim trimmed audio, crossfades, consolidate/bounce",
+    "An ambience/texture recording longer than the needed loop (source rule: create 8-10x more material than needed, e.g. a minute for a 10 s ambience)",
+    "Optional: a game-audio engine to test looping"
+  ],
+  "inputs": [
+    {
+      "name": "ambience",
+      "type": "audio",
+      "description": "Longer ambience/texture recording",
+      "required": true
+    },
+    {
+      "name": "target_length_s",
+      "type": "number",
+      "description": "Desired loop length",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "loop_file",
+      "type": "audio (WAV)",
+      "description": "Seamless ambience loop"
+    },
+    {
+      "name": "seam_check",
+      "type": "notes",
+      "description": "Result of auditioning the seam and repeated playback"
+    }
+  ],
+  "constraints": [
+    "Two loop giveaways: a click at the seam (waveform interrupted) and a change in the audio's character/tonal texture between end and start. Zero crossings fix only the click.",
+    "Find a start zero crossing that is close on both left and right channels; an exact match on both may be tedious, 'close' can be enough if it does not click.",
+    "This method needs a zero crossing only at the start, not the end; the end is rebuilt to flow into the start.",
+    "Work on copies and keep a breadcrumb trail (projects get revised).",
+    "Record/keep 8-10x more material than the needed loop.",
+    "Do not trust the editor alone; test the exported loop repeating in the target engine.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Audition the loop boundary by duplicating the file and listening across the join; note any click and any shift in texture.",
+      "tool": "Duplicate + playback",
+      "expect": "Problems identified"
+    },
+    {
+      "n": 2,
+      "action": "Zoom in and move the start to a zero crossing close on both channels.",
+      "tool": "Sample-level edit",
+      "expect": "Start at zero crossing; no click from the start"
+    },
+    {
+      "n": 3,
+      "action": "Duplicate the file and put a copy on an adjacent track, muted: a guide marking the zero-crossing start.",
+      "tool": "Track copy (muted)",
+      "expect": "Guide copy in place"
+    },
+    {
+      "n": 4,
+      "action": "Place another copy of the file after the first; with the trim tool reclaim audio before its start (dragging its start earlier) so the later copy's earlier material flows into the first copy's beginning.",
+      "tool": "Trim (reclaim)",
+      "expect": "Overlap region created"
+    },
+    {
+      "n": 5,
+      "action": "Add a crossfade across the overlap; adjust its length by ear.",
+      "tool": "Crossfade",
+      "expect": "Overlap blends smoothly"
+    },
+    {
+      "n": 6,
+      "action": "Using the muted guide copy, find the original zero-crossing start position and trim the later copy there, so the loop end corresponds to the start.",
+      "tool": "Trim to guide",
+      "expect": "End matches beginning"
+    },
+    {
+      "n": 7,
+      "action": "Test the seam: duplicate the result and listen across the boundary, or scrub around the crossfade and boundary.",
+      "tool": "Playback",
+      "expect": "No click, no texture jump"
+    },
+    {
+      "n": 8,
+      "action": "Consolidate and export the loop (WAV); load it in the target engine as a repeating loop and listen to several repeats.",
+      "tool": "Export + engine test",
+      "expect": "Loop repeats seamlessly"
+    }
+  ],
+  "verification": [
+    "Seam has no click when looped repeatedly.",
+    "Texture/character at the end matches the beginning (no audible shift).",
+    "Start is at (or very close to) a zero crossing on both channels."
+  ],
+  "tags": [
+    "loops",
+    "ambience",
+    "seamless-loop",
+    "zero-crossing",
+    "crossfade",
+    "sound-design",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://ambience-loop-zero-crossing-start-guide-copy-reclaim-preceding-audio-crossfade-seam-test-in-engine"
+}

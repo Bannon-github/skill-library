@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "id": "mood-transition-staggered-overlap-texture-continued-swell-mask-transposed-motif-free-time-ritardando-held-pedal-note-safe-place",
+  "name": "Mood-to-mood transition by staggered overlap, texture carried on, a swell that masks the change, a motif restated in the new mode, a ritardando into free time, and a held pedal note as a 'safe place' to exit into any mood",
+  "goal": "Move between contrasting moods (e.g. happy -> scary -> sad -> comedic) subtly instead of 'crash bang wallop': never change everything at once; keep one layer going, bring the new sound in and take an old one out so the two overlap and the rhythm/texture thins gradually; use dynamic swells (cymbal/string swells) to pull attention away from what is changing; carry a strong melodic motif across the join, restated in the new mode (source: a slightly modal/Lydian tune moved to minor); be careful with tempo and key changes (use a ritardando and drop to free time; move through related keys on the circle of fifths, e.g. a mediant shift); and, like a film cut via a common object or fade to black, retreat to a held pedal note that fits the current context and lets you come out in almost any key or mood. Delta vs our 'seamless transition between two themes' variant (difference table + 8-bar sentence + half cadence): this is a layer-by-layer stagger, swell masking, and the held-pedal-note exit.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "5e0zB8jhYxw",
+    "url": "https://www.youtube.com/watch?v=5e0zB8jhYxw",
+    "title": "The Secret to Successful Musical Transitions",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/5e0zB8jhYxw/agent-skill-mood-transition-staggered-overlap-texture-continued-swell-mask-transposed-motif-free-time-ritardando-held-pedal-note-safe-place.json",
+    "batch": "2026-12-09-morning-hunt"
+  },
+  "prerequisites": [
+    "DAW with an arrangement timeline, clip editing and volume/automation",
+    "A first 4-bar mood idea built from a few layers (source: vibraphone, cello, piano)",
+    "New-mood material (e.g. a synth or low string layer for 'scary', a tensive sustained layer)",
+    "Swell sounds (cymbal or string swell) as an optional transition FX"
+  ],
+  "inputs": [
+    {
+      "name": "mood_a_layers",
+      "type": "MIDI/audio",
+      "description": "Layers of the outgoing mood",
+      "required": true
+    },
+    {
+      "name": "mood_b_layers",
+      "type": "MIDI/audio",
+      "description": "Layers of the incoming mood",
+      "required": true
+    },
+    {
+      "name": "motif",
+      "type": "MIDI",
+      "description": "Short melodic tune that can be restated in another mode",
+      "required": false
+    },
+    {
+      "name": "held_pedal_note",
+      "type": "MIDI",
+      "description": "One long note that fits the current harmony and can lead anywhere",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "transition_plan",
+      "type": "table",
+      "description": "For each join: which layer is kept, which enters, which leaves, where the swell/held note sits, tempo/key handling"
+    },
+    {
+      "name": "arranged_cue",
+      "type": "stereo audio",
+      "description": "Cue that passes through several moods without abrupt jumps"
+    }
+  ],
+  "constraints": [
+    "Core rule: don't change everything at once. A hard cut can be used for deliberate drama, but subtle transitions keep something, bring something in and take something out.",
+    "Overlap is the mechanism: outgoing and incoming material sound together for a while; simplify/quiet the old texture while the new one enters.",
+    "Continue texture and timbre while changing the actual notes, so the part 'keeps going' but gets simpler/quieter.",
+    "Dynamic sounds (cymbal or string swells) give movement and draw the ear away from the change.",
+    "A strong melodic motif helps bind two parts; restating it in the new mode (source: modal/Lydian to minor) ties them together.",
+    "Tempo/key: don't jump suddenly (the source mentions a sudden jump to 150 BPM or halving the tempo); a ritardando builds tension and eases the change; the source turns the click off for free timing. When changing key, move through the circle of fifths rather than leaping across it (source: a mediant shift, e.g. C minor toward A flat minor).",
+    "Held pedal note = 'place of safety' (film analogy: a common object, fade to black/white): hold a note that makes sense now and come out of it wherever you want.",
+    "Source example length: four moods in 35 bars; the summary says four moods in ~60 s needs careful work.",
+    "Cymbal/string swells are sustained, not clicking; do not add ticking/clicking transition textures.",
+    "If drums are used in the track, kick enters early (~bar 8 / ~10-12 s); only pad/drone before that (Matt's preference).",
+    "Values marked (ours) are starting points added by us; the source gives no number for them.",
+    "Original synthesis/processing recipe; not affiliated with Ableton, Reason, Bitwig, Soundtoys, FabFilter, Eventide or any vendor. Map product devices to generic modules (sampler, noise osc, filter, envelope, LFO, EQ, saturator, compressor, delay, reverb) in any DAW, hardware or Web Audio.",
+    "Steady pitch: no random pitch wobble or randomised notes; no rapid clicking textures (Matt's preference)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Write the first mood as a short sequence (source: 4 bars) from a few layers; quantise it if the timing is off.",
+      "tool": "MIDI/arrangement",
+      "expect": "A clear starting mood"
+    },
+    {
+      "n": 2,
+      "action": "Plan the join: list what to keep going, what to bring in, and what to take out.",
+      "tool": "Planning",
+      "expect": "Three lists for the join"
+    },
+    {
+      "n": 3,
+      "action": "Bring in the new-mood sound first (source: a high string or synth, turned up a bit).",
+      "tool": "Clip entry",
+      "expect": "New colour appears while the old mood still plays"
+    },
+    {
+      "n": 4,
+      "action": "Take out old layers one at a time (source: the low cello part, then the pizzicato), overlapping with new material as the build proceeds so the rhythm changes bit by bit.",
+      "tool": "Clip edit",
+      "expect": "Old layers thin gradually; overlap audible"
+    },
+    {
+      "n": 5,
+      "action": "Place a dynamic swell (cymbal or string swell, stretched longer if needed) across the change to mask it.",
+      "tool": "FX one-shot",
+      "expect": "Attention drawn to the swell, not the swap"
+    },
+    {
+      "n": 6,
+      "action": "Continue the texture/timbre but simplify the notes, making it quieter while introducing the more suspenseful new layer, so the two overlap.",
+      "tool": "MIDI edit + layer entry",
+      "expect": "Texture continues, content changes"
+    },
+    {
+      "n": 7,
+      "action": "If there is a strong motif, restate it across the join in the new mode (source: modal/Lydian tune to minor) to bind the parts.",
+      "tool": "Melody edit",
+      "expect": "Motif links both moods"
+    },
+    {
+      "n": 8,
+      "action": "Tempo: before a sad/slow mood, use a ritardando and switch to free timing (click off) instead of a sudden tempo jump.",
+      "tool": "Tempo automation",
+      "expect": "Tempo eases down smoothly"
+    },
+    {
+      "n": 9,
+      "action": "Key: if the key changes, plan the path on the circle of fifths (e.g. a mediant shift) rather than leaping to a distant key.",
+      "tool": "Harmony planning",
+      "expect": "Key change prepared"
+    },
+    {
+      "n": 10,
+      "action": "Safe-place exit: hold one long pedal note that fits the current harmony; from it, enter the next mood (source: out of a held G into the comedic section; he then tries the idea on staccato strings).",
+      "tool": "MIDI (held note)",
+      "expect": "Next mood emerges from the held note"
+    },
+    {
+      "n": 11,
+      "action": "Review each join: leave something the same, change other bits, overlap, use swells/dynamics; re-place swells if needed (source: moves a cymbal swell back).",
+      "tool": "Playback review",
+      "expect": "Each join sounds deliberate, not abrupt"
+    }
+  ],
+  "verification": [
+    "For every mood join, at least one layer from the outgoing mood continues into the incoming mood (overlap present in the timeline).",
+    "No join changes instrumentation, key and tempo all at the same moment unless a deliberate hard cut is wanted.",
+    "Tempo changes into slower moods are ramps (ritardando) or free-time, not instant jumps.",
+    "Held-note exits: the held note belongs to the harmony before it and to the harmony after it.",
+    "No rapid clicking textures; melodic parts keep steady pitch."
+  ],
+  "tags": [
+    "arrangement",
+    "transition",
+    "mood-change",
+    "staggered-entry",
+    "overlap",
+    "swell",
+    "pedal-note",
+    "ritardando",
+    "cinematic",
+    "song-structure",
+    "portable",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://mood-transition-staggered-overlap-texture-continued-swell-mask-transposed-motif-free-time-ritardando-held-pedal-note-safe-place"
+}
