@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-09T16:30:43.347965+00:00",
-  "entry_count": 343,
+  "updated_at": "2026-12-10T16:28:12.357241+00:00",
+  "entry_count": 344,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -4902,6 +4902,19 @@
       "skills": [
         "drum-synthesis-and-hybrid-percussion"
       ]
+    },
+    {
+      "id": "cinematic-synth-N3L7UeMk4sk",
+      "video_id": "N3L7UeMk4sk",
+      "url": "https://www.youtube.com/watch?v=N3L7UeMk4sk",
+      "title": "How to Write EPIC Cinematic Percussion (like Hans Zimmer)",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/N3L7UeMk4sk/raw.txt",
+      "summary": "Skills: cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay (folded into drum-groove-programming-swing-and-ghosts)",
+      "skills": [
+        "drum-groove-programming-swing-and-ghosts"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -6038,6 +6051,17 @@
           "video_id": "fOZvAyiQgd4",
           "skill": "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band",
           "cluster": "drum-synthesis-and-hybrid-percussion"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-10T16:28:12.357241+00:00",
+      "batch": "2026-12-10-morning-hunt",
+      "folded": [
+        {
+          "video_id": "N3L7UeMk4sk",
+          "skill": "cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay",
+          "cluster": "drum-groove-programming-swing-and-ghosts"
         }
       ]
     }

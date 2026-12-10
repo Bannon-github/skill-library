@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Recipe for 2026-12-10 'Upbeat Lantern' (E minor, 80 BPM, 26 bars).
+Skills: N3L7UeMk4sk epic cinematic percussion by register (newest hunt, 2026-12-10), zrWA9rglG24 huge-but-tight bass EQ/compression,
+spaqBr-cCFw mono-compatible wide mix."""
+import json, sys
+EM = {"Em": [52, 55, 59, 64], "C": [48, 52, 55, 60], "G": [55, 59, 62, 67], "D": [50, 54, 57, 62]}
+ROOT = {"Em": 28, "C": 36, "G": 31, "D": 38}
+R = {"name": "Upbeat Lantern", "seed": 1210, "bpm": 80, "bars": 26, "tailSec": 4.0, "category": "pad", "key": "E minor (Em-C-G-D, 2 bars each)",
+     "drumsIn": 3,
+     "harm": [[0, 2, "Em"], [2, 4, "C"], [4, 6, "G"], [6, 8, "D"], [8, 10, "Em"], [10, 12, "C"], [12, 14, "G"], [14, 16, "D"],
+              [16, 18, "Em"], [18, 20, "C"], [20, 22, "G"], [22, 24, "D"], [24, 26, "Em"]],
+     "sections": [{"n": "intro pad", "b": [0, 3]}, {"n": "A perc rep 1", "b": [3, 7]}, {"n": "A perc rep 2 (+darbuka)", "b": [7, 11]},
+                  {"n": "space (melody, main accents only)", "b": [11, 14]}, {"n": "upbeat bar", "b": [14, 15]},
+                  {"n": "B peak", "b": [15, 22]}, {"n": "outro", "b": [22, 26]}],
+     "pad": {"tones": EM, "voices": 3, "detune": 0.05, "centreMix": 0.6, "lp": 3800, "hp": 130, "verbRt": 5.0, "verbMix": 0.4, "openBars": 2.0, "overlapSec": 1.6},
+     "melody": {"atk": 0.06, "dec": 1.1, "lp": 3200,
+                "notes": [[11, 0, 76, 2], [11, 2, 74, 2], [12, 0, 71, 3], [12, 3, 74, 1], [13, 0, 76, 2], [13, 2, 78, 2],
+                          [15, 0, 76, 2], [15, 2, 79, 2], [16, 0, 76, 3], [16, 3, 74, 1], [17, 0, 72, 2], [17, 2, 74, 2],
+                          [18, 0, 76, 4], [19, 0, 74, 2], [19, 2, 71, 2], [20, 0, 74, 2], [20, 2, 76, 2], [21, 0, 78, 4]],
+                "delayBeats": 0.75, "delayFb": 0.35, "delayHp": 300, "delayLp": 4000},
+     "perc": {"humanizeMs": 5, "velSoft": [56, 68],
+              "low": {"sub": {"f": 38, "atkMs": 30, "dec": 0.5, "levelDb": -16, "trackDelayMs": -20},
+                      "kick": {"fStart": 120, "fEnd": 45, "pdec": 0.035, "adec": 0.32, "atkMs": 2.0, "lp": 2500},
+                      "hits": [[0, 0.0, 127]], "period": 1},
+              "mid": {"drums": [{"n": "tomL", "f0": 98, "pan": -0.35}, {"n": "tomR", "f0": 131, "pan": 0.35}],
+                      "dec": 0.45, "atkMs": 6,
+                      "hits": [[0, 1.5, 62, 0], [0, 3.0, 60, 1], [1, 2.5, 64, 1], [2, 1.5, 58, 0], [2, 3.5, 66, 1], [3, 2.0, 60, 0], [3, 3.0, 127, 1]],
+                      "period": 4},
+              "high": {"focus": "sticks", "f1": 950, "f2": 1520, "dec": 0.07, "atkMs": 9, "pan": 0.2,
+                       "hits": [[0, 0.0, 127], [0, 0.5, 60], [0, 1.0, 64], [0, 1.5, 58], [0, 2.0, 66], [0, 2.5, 60], [0, 3.0, 62], [0, 3.5, 56],
+                                [1, 0.0, 127], [1, 0.5, 58], [1, 1.5, 62], [1, 2.0, 66], [1, 2.5, 57], [1, 3.5, 60],
+                                [2, 0.0, 127], [2, 0.5, 61], [2, 1.0, 58], [2, 1.5, 64], [2, 2.5, 60], [2, 3.0, 66], [2, 3.5, 57],
+                                [3, 0.0, 127], [3, 0.5, 60], [3, 1.0, 63], [3, 2.0, 58], [3, 2.5, 65], [3, 3.0, 60], [3, 3.5, 127]],
+                       "period": 4},
+              "darbuka": {"f1": 240, "f2": 380, "dec": 0.18, "atkMs": 5, "pan": -0.25,
+                          "hits": [[0, 0.75, 64], [0, 1.75, 58], [1, 2.25, 66], [1, 3.25, 60], [2, 0.75, 62], [2, 2.75, 58], [3, 1.25, 64], [3, 3.25, 127]],
+                          "period": 4},
+              "upbeats": {"bar": 14, "eighths": [0.5, 1.5], "triplets": [2.0, 2.3333, 2.6667, 3.0, 3.3333, 3.6667], "velStart": 56, "velEnd": 110},
+              "active": {"low": [[3, 24]], "mid": [[3, 11], [15, 22]], "high": [[3, 11], [15, 22]], "darbuka": [[7, 11], [15, 22]]},
+              "spaceBars": [11, 14],
+              "verbRt": 2.8, "verbMix": 0.18},
+     "bass": {"roots": ROOT, "subLevel": 0.8, "midLevel": 0.45, "midLp": 900, "noteAtk": 0.05, "overlapSec": 0.25,
+              "boostF": 40, "boostDb": 12, "boostQ": 0.8, "hp": 36, "lp": 1800, "cutF": 240, "cutDb": -1.6, "cutQ": 1.0,
+              "comp": {"ratio": 4.0, "threshPct": 70, "threshOffsetDb": 0.0, "attMs": 15, "relMs": 180}, "in": 3, "out": [22, 24.5]},
+     "width": {"textureSideGainDb": 4.0, "delayPan": -0.8, "reverbWidth": 0.6},
+     "levels": {"pad": 0.5, "melody": 0.2, "bass": 0.2, "low": 0.5, "mid": 0.22, "high": 0.16, "darbuka": 0.16},
+     "master": {"targetLufs": -17.0, "tpCeil": -1.5, "sideHp": 200, "fadeInSec": 0.08, "fadeOutSec": 3.0, "air": {"gain": 1.0, "hz": 5000, "lp": 10000}}}
+json.dump(R, open(sys.argv[1] if len(sys.argv) > 1 else "recipe.json", "w"), indent=1)

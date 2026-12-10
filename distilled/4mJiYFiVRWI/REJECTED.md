@@ -1,0 +1,2 @@
+# Rejected 2026-12-10 (morning hunt) [rejected-vague / covered]
+4mJiYFiVRWI 'Equator2 OneSound: Adding transient layers to sub bass' (835 words, ROLI): sine sub; envelope 2 drives a wavefolder used in the filter slot for a distorted attack; pink-noise level on the same envelope with a very short envelope on noise-filter cutoff; centre the noise; second method loads sampler 'bounce base' down 12 semitones and envelope-modulates SV LP24 cutoff. Amounts are 'about here'. Punchy-bass cluster already has filter-envelope attack punch and short noise transients. Product demo.

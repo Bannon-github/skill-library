@@ -1,0 +1,143 @@
+{
+ "video_id": "un9HdSAoZrY",
+ "started_at": "2026-12-10T16:23:25.455033+00:00",
+ "outcome": "CANDIDATES_READY",
+ "route": "yt-dlp-en-orig-captions",
+ "language_code": null,
+ "original_language": null,
+ "is_generated": null,
+ "translated": false,
+ "translation_method": null,
+ "domain": "synth",
+ "graph": {
+  "video_id": "un9HdSAoZrY",
+  "domain": "synth",
+  "out": "/workspace/skill-library/raw/un9HdSAoZrY/graph.json",
+  "segments": 176,
+  "windows": 38,
+  "nodes": 33,
+  "edges": 43,
+  "nodes_by_type": {
+   "module": 11,
+   "param": 13,
+   "step": 1,
+   "value": 2,
+   "concept": 3,
+   "tool": 1,
+   "phrase": 2
+  },
+  "edges_by_type": {
+   "part-of": 13,
+   "mentions": 24,
+   "affects": 4,
+   "sets": 2
+  },
+  "words": 1235
+ },
+ "gaps": {
+  "video_id": "un9HdSAoZrY",
+  "graph_nodes": 33,
+  "graph_edges": 43,
+  "terms_checked": 30,
+  "terms_covered": 1,
+  "gap_nodes": 29,
+  "gap_nodes_excl_phrases": 28,
+  "relations_checked": 6,
+  "gap_edges": 6,
+  "candidates": 1,
+  "kg": {
+   "videos": 363,
+   "nodes": 1763,
+   "edges": 479,
+   "uncovered_nodes": 25,
+   "uncovered_edges": 208
+  },
+  "candidate_ids": [
+   "synth-procedure-whole-video"
+  ],
+  "decision": "GAP",
+  "covered_verdict": {
+   "reasons": [
+    "best single-skill procedure overlap 0.0 < 0.5"
+   ],
+   "best_skill": null,
+   "profile_share": 0.0,
+   "best_proc_overlap": 0.0,
+   "specific_items": 8,
+   "uncovered_techniques": [],
+   "video_novelty": 0.047,
+   "video_novelty_verdict": "NOVEL"
+  }
+ },
+ "decisions": [
+  {
+   "q": "Q0 pipeline env importable?",
+   "a": true
+  },
+  {
+   "q": "Q1 transcript already saved?",
+   "a": true,
+   "evidence": "yt-dlp-en-orig-captions",
+   "then": "reuse saved transcript"
+  },
+  {
+   "q": "Q3 transcript usable (>=150 words, not music-only)?",
+   "a": true,
+   "evidence": {
+    "words": 1239,
+    "music_markers": 4
+   }
+  },
+  {
+   "q": "Q4 English text is a translation?",
+   "a": false,
+   "evidence": "direct"
+  },
+  {
+   "q": "Q5 domain lexicon matched (>=8 hits)?",
+   "a": true,
+   "evidence": {
+    "domain": "synth",
+    "scores": {
+     "arrangement": 8,
+     "blender": 4,
+     "crypto": 0,
+     "drone": 0,
+     "sidehustle": 8,
+     "synth": 86
+    }
+   }
+  },
+  {
+   "q": "Q6 term graph built?",
+   "a": true,
+   "evidence": {
+    "nodes": 33,
+    "edges": 43
+   }
+  },
+  {
+   "q": "Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)?",
+   "a": true,
+   "evidence": {
+    "gap_nodes_excl_phrases": 28,
+    "gap_edges": 6,
+    "candidates": 1,
+    "covered_verdict": {
+     "reasons": [
+      "best single-skill procedure overlap 0.0 < 0.5"
+     ],
+     "best_skill": null,
+     "profile_share": 0.0,
+     "best_proc_overlap": 0.0,
+     "specific_items": 8,
+     "uncovered_techniques": [],
+     "video_novelty": 0.047,
+     "video_novelty_verdict": "NOVEL"
+    }
+   },
+   "then": "NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py"
+  }
+ ],
+ "finished_at": "2026-12-10T16:23:25.836015+00:00"
+}

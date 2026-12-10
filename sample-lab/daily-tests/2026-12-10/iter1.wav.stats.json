@@ -1,0 +1,127 @@
+{
+ "values": {
+  "M1": -17.0,
+  "M2": 0.3629,
+  "M3": 0.9152,
+  "M4": 0.2104,
+  "M5": -35.1997,
+  "M6": -5.8566,
+  "M7": 7.6224,
+  "M8": 0.9457,
+  "M9": -18.5679,
+  "M12": -61.0604,
+  "M10": 0.8394,
+  "M11": 0.1792,
+  "M13": 0.0,
+  "M14": 0.0
+ },
+ "subs": {
+  "M1": 1.0,
+  "M2": 1.0,
+  "M3": 0.949,
+  "M4": 0.868,
+  "M5": 1.0,
+  "M6": 1.0,
+  "M7": 1.0,
+  "M8": 1.0,
+  "M9": 1.0,
+  "M12": 1.0,
+  "M10": 1.0,
+  "M11": 1.0,
+  "M13": 1.0,
+  "M14": 1.0
+ },
+ "gates": {
+  "G7_finite": true,
+  "G1_true_peak": true,
+  "G2_no_clip": true,
+  "G3_dc": true,
+  "G5_tail_or_loopclick": true,
+  "G6_start": true
+ },
+ "extra": {
+  "true_peak_dbtp": -2.4701,
+  "clipped": 0,
+  "dc": 0.0,
+  "tail_rms_db": -240.0,
+  "start_first_samples": 0.0
+ },
+ "score": 98.8,
+ "pass": true,
+ "lengthSec": 82.0,
+ "lufs": -17.0,
+ "drumsInSec": 9.0,
+ "checks": {
+  "side_below_120Hz_db": -42.5,
+  "click_scan_times_s": [],
+  "click_scan_n": 0,
+  "section_lufs": [
+   -22.4,
+   -16.4,
+   -16.7,
+   -16.1,
+   -15.9,
+   -16.1,
+   -19.1
+  ],
+  "section_centroid_hz": [
+   580,
+   162,
+   154,
+   176,
+   176,
+   174,
+   629
+  ],
+  "centroid_span_oct": 2.03,
+  "info": {
+   "percHits": {
+    "low": 21,
+    "mid": 26,
+    "high": 108,
+    "darbuka": 22,
+    "upbeats": 8
+   },
+   "bassAB_matched": {
+    "20-35": {
+     "raw": -56.0,
+     "processed": -53.6
+    },
+    "35-50": {
+     "raw": -12.2,
+     "processed": -11.6
+    },
+    "50-120": {
+     "raw": -12.2,
+     "processed": -12.6
+    },
+    "200-300": {
+     "raw": -30.2,
+     "processed": -38.0
+    },
+    "300-800": {
+     "raw": -30.1,
+     "processed": -37.7
+    }
+   },
+   "bassCompGRdB_max": 21.93,
+   "monoFoldPerStemDb": {
+    "pad": -1.27,
+    "melody": 0.0,
+    "melDelay": -1.84,
+    "bass": 0.0,
+    "perc": -0.01,
+    "percRev": -1.51
+   },
+   "sectionStartSec": [
+    0.0,
+    9.0,
+    21.0,
+    33.0,
+    42.0,
+    45.0,
+    66.0
+   ]
+  }
+ }
+}

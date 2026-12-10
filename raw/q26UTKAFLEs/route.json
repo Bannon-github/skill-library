@@ -1,0 +1,150 @@
+{
+ "video_id": "q26UTKAFLEs",
+ "started_at": "2026-12-10T16:23:26.578791+00:00",
+ "outcome": "CANDIDATES_READY",
+ "route": "yt-dlp-en-orig-captions",
+ "language_code": null,
+ "original_language": null,
+ "is_generated": null,
+ "translated": false,
+ "translation_method": null,
+ "domain": "synth",
+ "graph": {
+  "video_id": "q26UTKAFLEs",
+  "domain": "synth",
+  "out": "/workspace/skill-library/raw/q26UTKAFLEs/graph.json",
+  "segments": 606,
+  "windows": 171,
+  "nodes": 60,
+  "edges": 65,
+  "nodes_by_type": {
+   "concept": 12,
+   "tool": 3,
+   "module": 15,
+   "step": 1,
+   "param": 14,
+   "value": 8,
+   "technique": 1,
+   "phrase": 6
+  },
+  "edges_by_type": {
+   "part-of": 21,
+   "mentions": 34,
+   "sets": 8,
+   "affects": 2
+  },
+  "words": 4183
+ },
+ "gaps": {
+  "video_id": "q26UTKAFLEs",
+  "graph_nodes": 60,
+  "graph_edges": 65,
+  "terms_checked": 51,
+  "terms_covered": 2,
+  "gap_nodes": 49,
+  "gap_nodes_excl_phrases": 45,
+  "relations_checked": 10,
+  "gap_edges": 10,
+  "candidates": 1,
+  "kg": {
+   "videos": 366,
+   "nodes": 1798,
+   "edges": 490,
+   "uncovered_nodes": 25,
+   "uncovered_edges": 219
+  },
+  "candidate_ids": [
+   "synth-saturation-devices-whole-video"
+  ],
+  "decision": "GAP",
+  "covered_verdict": {
+   "reasons": [
+    "uncovered techniques: technique:saturation_devices",
+    "best single-skill procedure overlap 0.0 < 0.5"
+   ],
+   "best_skill": null,
+   "profile_share": 0.0,
+   "best_proc_overlap": 0.0,
+   "specific_items": 12,
+   "uncovered_techniques": [
+    "technique:saturation_devices"
+   ],
+   "video_novelty": 0.026,
+   "video_novelty_verdict": "NOVEL"
+  }
+ },
+ "decisions": [
+  {
+   "q": "Q0 pipeline env importable?",
+   "a": true
+  },
+  {
+   "q": "Q1 transcript already saved?",
+   "a": true,
+   "evidence": "yt-dlp-en-orig-captions",
+   "then": "reuse saved transcript"
+  },
+  {
+   "q": "Q3 transcript usable (>=150 words, not music-only)?",
+   "a": true,
+   "evidence": {
+    "words": 4229,
+    "music_markers": 46
+   }
+  },
+  {
+   "q": "Q4 English text is a translation?",
+   "a": false,
+   "evidence": "direct"
+  },
+  {
+   "q": "Q5 domain lexicon matched (>=8 hits)?",
+   "a": true,
+   "evidence": {
+    "domain": "synth",
+    "scores": {
+     "arrangement": 6,
+     "blender": 21,
+     "crypto": 0,
+     "drone": 2,
+     "sidehustle": 5,
+     "synth": 233
+    }
+   }
+  },
+  {
+   "q": "Q6 term graph built?",
+   "a": true,
+   "evidence": {
+    "nodes": 60,
+    "edges": 65
+   }
+  },
+  {
+   "q": "Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)?",
+   "a": true,
+   "evidence": {
+    "gap_nodes_excl_phrases": 45,
+    "gap_edges": 10,
+    "candidates": 1,
+    "covered_verdict": {
+     "reasons": [
+      "uncovered techniques: technique:saturation_devices",
+      "best single-skill procedure overlap 0.0 < 0.5"
+     ],
+     "best_skill": null,
+     "profile_share": 0.0,
+     "best_proc_overlap": 0.0,
+     "specific_items": 12,
+     "uncovered_techniques": [
+      "technique:saturation_devices"
+     ],
+     "video_novelty": 0.026,
+     "video_novelty_verdict": "NOVEL"
+    }
+   },
+   "then": "NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py"
+  }
+ ],
+ "finished_at": "2026-12-10T16:23:26.910084+00:00"
+}

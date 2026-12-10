@@ -1,0 +1,2 @@
+# Rejected 2026-12-10 (morning hunt) [rejected-covered]
+8UdKu8P2EPU 'Ableton's Wavetable makes the most threatening synth sound I know' (1593 words): braam from two saws + sub, low-pass 1 kHz, osc2 detune 10 cents, unison noise mode, pitch envelope +12 semitones (attack 450 ms, decay 1500 ms, sustain 90, slopes), OTT 60%, multiband distortion, shimmer reverb. Covered by risers-impacts 'Cinematic braam: sine sub + two light-unison saws, curved pitch envelope'.

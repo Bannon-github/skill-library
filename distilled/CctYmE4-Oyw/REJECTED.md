@@ -1,0 +1,2 @@
+# Rejected 2026-12-10 (morning hunt) [rejected-product-specific]
+CctYmE4-Oyw 'Tutorial: Prophet Rev2 pad with shifting rhythmic pattern' (4003 words): per-voice LFOs, reverse-saw LFO 1 on cutoff (frequency around 60), LFO 2 triangle on LFO 1 frequency (around 20), key-sync so chord voices drift out of sync and realign. Alternative uses repeating envelope 3 decay. Prophet Rev2 button paths; LFO frequency units unspecified; presenter says he is not happy with the envelope alternative. Nested LFO-rate modulation already in modulation cluster. Not folded.

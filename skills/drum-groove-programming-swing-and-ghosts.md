@@ -111,3 +111,21 @@ Source: [BETTER AMBIENT DNB IN 8 MINUTES | Ableton ambient drum and bass tutoria
 - Saturate/distort the drum bus (a heavy crunchy saturation on the highs in the source) for fuller, punchier drums.
 - Melody: a 4-bar call melody fading in and out with half-bar gaps, and a brighter response melody that fills those gaps.
 - Arrange: intro (chords opened up with an LFO/filter or fade, top loop only) -> hook (bass and saturated drums enter together) -> bridge (one melodic instrument, e.g. reverb/delay piano in the same scale) -> second hook -> outro with everything muted except one instrument.
+
+### Write epic cinematic percussion by register: sparse low accents, denser high rhythms that land on the same accents, each part programmed separately, wide velocity contrast, one focus instrument, and upbeats into the accents
+Source: [How to Write EPIC Cinematic Percussion (like Hans Zimmer)](https://www.youtube.com/watch?v=N3L7UeMk4sk) · was `cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay`
+- Split the percussion into low, mid and high registers and treat the pattern as an arrangement across those registers, not as one rhythm copied everywhere.
+- Program or play each part on its own. Do not copy the bass-drum performance onto the toms and other parts, even when they play similar figures.
+- If a part was entered on the grid, humanize timing only: apply a small relative position random (source: between -5 and +5) and apply it again if more deviation is needed. Do not randomize pitch.
+- Write sparse accents in the low register, often on the first beat of each bar. Use a sub bass drum that is almost non-hearable just to anchor that first beat, and combine it with a more aggressive bass drum.
+- Write denser rhythms and between-hits in the mid and high registers (rototoms, higher toms, sticks). Avoid putting those fast dense rhythms in the low register.
+- Line up the denser high-register hits so their accents coincide with the sparse low accents, rather than playing against them.
+- Increase velocity contrast: put accents at 127 and the softer notes around 56-68, instead of keeping velocities close together.
+- Layer more percussion instruments than you think for an epic action pattern (source compares rototoms plus one tom with rototoms plus three toms).
+- Choose one clear focus instrument for the pattern (source: sticks). Let the other parts support it.
+- When the pattern needs high-frequency information, add a high-frequency instrument such as sticks or piccolo-snare brushes rather than boosting the low drums.
+- On the second repetition of a repeating pattern, bring in something new that is rhythmically a little different (source: thunder toms, an additional bass drum, darbuka).
+- Add upbeats that lead into the big accents to build energy and groove, including a full bar of upbeats and switching between eighth notes and triplet notes.
+- If an instrument has a long attack, set a small track delay (source: 20 ms) so its hit point, the loudest point of the attack, lands on the beat. Confirm the sign by ear because the transcript does not say negative or positive.
+- When a melody or picture moment needs space, leave out the in-between percussion and keep the main accents.
+- Optional feel: use a triplet grid when the cue wants a floaty, bigger-than-life landscape feel; keep a binary grid for the straighter driving patterns.

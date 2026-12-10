@@ -1,0 +1,2 @@
+# Rejected 2026-12-10 (morning hunt) [rejected-vague]
+_S3Orvch2Kg 'How to Make a Stabby FM Bass for Drum & Bass' (1413 words): Vital triangles, phase 0, levels controlled by a drawn 1-bar LFO, sub down an octave, one osc +7 semitones, FM from osc 2, white noise +7, second LFO on FM-carrier coarse pitch, distortion/comp/EQ. Many actions are pointing at the screen ('around there'). Pitch LFO conflicts with steady pitch. DnB stab, not a new punchy-bass delta over existing punchy-bass variants.

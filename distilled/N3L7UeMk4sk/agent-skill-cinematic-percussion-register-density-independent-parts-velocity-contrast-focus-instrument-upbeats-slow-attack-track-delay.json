@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "id": "cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay",
+  "name": "Write epic cinematic percussion by register: sparse low accents, denser high rhythms that land on the same accents, each part programmed separately, wide velocity contrast, one focus instrument, and upbeats into the accents",
+  "goal": "Write a cinematic orchestral percussion pattern as an arrangement across low, mid and high registers rather than one copied rhythm. Program or play each part separately so similar parts are not identical copies; if the part is on the grid, add only a small timing deviation (source: relative position random between -5 and +5, applied again if more is needed) and do not randomize pitch. Put sparse accents in the low register (a sub bass drum that is almost non-hearable, anchoring the first beat of each bar) and denser rhythms in the higher registers, and line those denser high rhythms up with the low accents so they reinforce rather than fight. Use wider velocity contrast than beginners usually do (source: accents at 127, softer hits around 56-68), layer more percussion instruments than you think, and give the pattern one clear focus instrument. On a second repetition, bring in a new layer that is rhythmically a little different. Use upbeats (eighths, or a bar of upbeats switching between eighths and triplets) to build energy toward the accents, and thin the in-between percussion when a melody or picture moment needs space. If an instrument has a long attack, use a small track delay (source: 20 ms) so its hit point, the loudest point, lands on the beat. Delta vs our epic-percussion role-stack and trailer-drum-mix variants: those are sound and mix roles; this is how the pattern itself is written across registers.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "N3L7UeMk4sk",
+    "url": "https://www.youtube.com/watch?v=N3L7UeMk4sk",
+    "title": "How to Write EPIC Cinematic Percussion (like Hans Zimmer)",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/N3L7UeMk4sk/agent-skill-cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay.json",
+    "batch": "2026-12-10-morning-hunt"
+  },
+  "prerequisites": [
+    "A DAW with a piano-roll or drum editor, velocity editing, and a track-delay control",
+    "Several percussion parts across low, mid and high registers (bass drum, sub bass drum, toms, rototoms, sticks or brushes) from a library or synthesized equivalents",
+    "Optional timing humanizer that shifts note position only"
+  ],
+  "inputs": [
+    {
+      "name": "percussion_parts",
+      "type": "MIDI",
+      "description": "Separate low, mid and high percussion parts to arrange as one pattern",
+      "required": true
+    },
+    {
+      "name": "tempo_and_meter",
+      "type": "number/string",
+      "description": "Project tempo and meter; the source also uses a triplet grid and a 7/4 groove",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "percussion_pattern",
+      "type": "MIDI arrangement",
+      "description": "A cinematic percussion pattern with sparse low accents, denser aligned high rhythms, velocity contrast and one focus instrument"
+    }
+  ],
+  "constraints": [
+    "Do not copy one programmed part onto the other percussion parts; replay or reprogram each part so similar figures differ slightly (tip 1).",
+    "Timing humanize is position-only. Source randomizer: relative position between -5 and +5; apply again for more deviation. Do not randomize pitch (Matt prefers steady pitch).",
+    "Register logic: less dense rhythms in the low register, denser rhythms in the higher registers. Dense fast rhythms in the lows force heavy mixing (tip 10).",
+    "Combine the low-density low accents with the higher-density high accents so they play together, not against each other (tip 11).",
+    "Velocity: accents at 127, softer notes around 56, 60, 68 (tip 4).",
+    "Sub bass drum role: almost non-hearable; it anchors and emphasizes the first beat of each bar (tip 7).",
+    "One clear focus instrument; the others support it (tip 8). Source focus: sticks.",
+    "High-frequency information comes from high-frequency instruments (sticks, piccolo-snare brushes), not from brightening low drums (tip 12).",
+    "Track delay for a slow-attack instrument: source says a 20 millisecond track delay so the hit point lands on the beat. The transcript does not state whether the delay is negative (advance) or positive; set the sign so the loudest point lands on the beat, and do not invent a sign.",
+    "Upbeats build energy toward accents, including switching between eighth notes and triplet notes (tip 19).",
+    "Leave space: when a big melody or picture moment needs focus, drop in-between percussion and keep the accents (tip 18).",
+    "Second repetition: introduce a new layer that is rhythmically a little different.",
+    "Triplet feeling is described as floaty, for a big landscape; binary is the straighter feel.",
+    "If drums are used, they enter early (about a count of 8, about 12 seconds); only pad before that (Matt's preference).",
+    "No rapid clicking textures (Matt's preference).",
+    "Skip sponsor, course and PDF pitches in the video; they are not part of the procedure.",
+    "Original writing recipe; not affiliated with VSL, Cubase or any vendor. Use any percussion library or synthesized drums and any DAW track-delay / humanize tool.",
+    "Values marked (source) are from the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Split the percussion into low, mid and high registers and treat the pattern as an arrangement across those registers, not as one rhythm copied everywhere.",
+      "tool": "Arrangement / MIDI editor",
+      "expect": "Low, mid and high parts are separate tracks"
+    },
+    {
+      "n": 2,
+      "action": "Program or play each part on its own. Do not copy the bass-drum performance onto the toms and other parts, even when they play similar figures.",
+      "tool": "MIDI editor",
+      "expect": "Similar parts differ slightly and sound less mechanical"
+    },
+    {
+      "n": 3,
+      "action": "If a part was entered on the grid, humanize timing only: apply a small relative position random (source: between -5 and +5) and apply it again if more deviation is needed. Do not randomize pitch.",
+      "tool": "Timing humanizer",
+      "expect": "Slight timing deviation from the grid; pitch unchanged"
+    },
+    {
+      "n": 4,
+      "action": "Write sparse accents in the low register, often on the first beat of each bar. Use a sub bass drum that is almost non-hearable just to anchor that first beat, and combine it with a more aggressive bass drum.",
+      "tool": "Low percussion MIDI",
+      "expect": "Low parts accent the bar without a dense low rhythm"
+    },
+    {
+      "n": 5,
+      "action": "Write denser rhythms and between-hits in the mid and high registers (rototoms, higher toms, sticks). Avoid putting those fast dense rhythms in the low register.",
+      "tool": "Mid/high percussion MIDI",
+      "expect": "Density increases as the register rises"
+    },
+    {
+      "n": 6,
+      "action": "Line up the denser high-register hits so their accents coincide with the sparse low accents, rather than playing against them.",
+      "tool": "MIDI editor",
+      "expect": "Low and high accents land together and feel more powerful"
+    },
+    {
+      "n": 7,
+      "action": "Increase velocity contrast: put accents at 127 and the softer notes around 56-68, instead of keeping velocities close together.",
+      "tool": "Velocity lane",
+      "expect": "Clear dynamic difference between accents and soft hits"
+    },
+    {
+      "n": 8,
+      "action": "Layer more percussion instruments than you think for an epic action pattern (source compares rototoms plus one tom with rototoms plus three toms).",
+      "tool": "Additional percussion tracks",
+      "expect": "Denser rhythmic material without copying one part"
+    },
+    {
+      "n": 9,
+      "action": "Choose one clear focus instrument for the pattern (source: sticks). Let the other parts support it.",
+      "tool": "Arrangement",
+      "expect": "One instrument is clearly the focus"
+    },
+    {
+      "n": 10,
+      "action": "When the pattern needs high-frequency information, add a high-frequency instrument such as sticks or piccolo-snare brushes rather than boosting the low drums.",
+      "tool": "High percussion",
+      "expect": "Top end comes from a high percussion part"
+    },
+    {
+      "n": 11,
+      "action": "On the second repetition of a repeating pattern, bring in something new that is rhythmically a little different (source: thunder toms, an additional bass drum, darbuka).",
+      "tool": "Arrangement",
+      "expect": "The repeat is not identical to the first pass"
+    },
+    {
+      "n": 12,
+      "action": "Add upbeats that lead into the big accents to build energy and groove, including a full bar of upbeats and switching between eighth notes and triplet notes.",
+      "tool": "MIDI editor",
+      "expect": "Momentum builds into the accent"
+    },
+    {
+      "n": 13,
+      "action": "If an instrument has a long attack, set a small track delay (source: 20 ms) so its hit point, the loudest point of the attack, lands on the beat. Confirm the sign by ear because the transcript does not say negative or positive.",
+      "tool": "Track delay",
+      "expect": "Slow-attack hit point coincides with the beat"
+    },
+    {
+      "n": 14,
+      "action": "When a melody or picture moment needs space, leave out the in-between percussion and keep the main accents.",
+      "tool": "Arrangement",
+      "expect": "Percussion supports rather than crowds the focal moment"
+    },
+    {
+      "n": 15,
+      "action": "Optional feel: use a triplet grid when the cue wants a floaty, bigger-than-life landscape feel; keep a binary grid for the straighter driving patterns.",
+      "tool": "Grid / meter",
+      "expect": "Grid matches the intended binary or triplet feel"
+    }
+  ],
+  "verification": [
+    "No two percussion parts are identical copies of one performance.",
+    "Low-register parts are sparser than high-register parts, and their accents coincide.",
+    "Accent velocities are much higher than soft-hit velocities (source example: 127 vs about 56-68).",
+    "One focus instrument is identifiable; supporting parts do not compete with it.",
+    "Timing humanization, if used, changes position only, not pitch.",
+    "Slow-attack instruments have their hit point on the beat.",
+    "No rapid clicking textures; drums, if present in the cue, enter early."
+  ],
+  "tags": [
+    "cinematic",
+    "percussion",
+    "drums",
+    "arrangement",
+    "register",
+    "velocity",
+    "upbeats",
+    "accents",
+    "portable",
+    "cinematic-synth",
+    "from-youtube"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay"
+}

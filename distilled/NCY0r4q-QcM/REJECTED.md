@@ -1,0 +1,2 @@
+# Rejected 2026-12-10 (morning hunt) [rejected-advice / promo]
+NCY0r4q-QcM 'The ART of Building & Releasing TENSION in Hypnotic Techno' (1430 words): listening analysis of Setaoc Mass 'Quanta' (echo on riff, background noise, kick removed, high sustained fifth/sixth). Opens with a free workshop signup. Advice/listening guide, not an executable arrangement procedure. Arrangement clusters already cover tension levers.

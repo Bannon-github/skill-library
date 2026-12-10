@@ -56,6 +56,12 @@
         "video_id": "g11aNq3C7gg",
         "url": "https://www.youtube.com/watch?v=g11aNq3C7gg",
         "title": "BETTER AMBIENT DNB IN 8 MINUTES | Ableton ambient drum and bass tutorial"
+      },
+      {
+        "from_skill": "cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay",
+        "video_id": "N3L7UeMk4sk",
+        "url": "https://www.youtube.com/watch?v=N3L7UeMk4sk",
+        "title": "How to Write EPIC Cinematic Percussion (like Hans Zimmer)"
       }
     ]
   },
@@ -266,6 +272,28 @@
         "Melody: a 4-bar call melody fading in and out with half-bar gaps, and a brighter response melody that fills those gaps.",
         "Arrange: intro (chords opened up with an LFO/filter or fade, top loop only) -> hook (bass and saturated drums enter together) -> bridge (one melodic instrument, e.g. reverb/delay piano in the same scale) -> second hook -> outro with everything muted except one instrument."
       ]
+    },
+    {
+      "from_skill": "cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay",
+      "name": "Write epic cinematic percussion by register: sparse low accents, denser high rhythms that land on the same accents, each part programmed separately, wide velocity contrast, one focus instrument, and upbeats into the accents",
+      "goal": "Write a cinematic orchestral percussion pattern as an arrangement across low, mid and high registers rather than one copied rhythm. Program or play each part separately so similar parts are not identical copies; if the part is on the grid, add only a small timing deviation (source: relative position random between -5 and +5, applied again if more is needed) and do not randomize pitch. Put sparse accents in the low register (a sub bass drum that is almost non-hearable, anchoring the first beat of each bar) and denser rhythms in the higher registers, and line those denser high rhythms up with the low accents so they reinforce rather than fight. Use wider velocity contrast than beginners usually do (source: accents at 127, softer hits around 56-68), layer more percussion instruments than you think, and give the pattern one clear focus instrument. On a second repetition, bring in a new layer that is rhythmically a little different. Use upbeats (eighths, or a bar of upbeats switching between eighths and triplets) to build energy toward the accents, and thin the in-between percussion when a melody or picture moment needs space. If an instrument has a long attack, use a small track delay (source: 20 ms) so its hit point, the loudest point, lands on the beat. Delta vs our epic-percussion role-stack and trailer-drum-mix variants: those are sound and mix roles; this is how the pattern itself is written across registers.",
+      "steps": [
+        "Split the percussion into low, mid and high registers and treat the pattern as an arrangement across those registers, not as one rhythm copied everywhere.",
+        "Program or play each part on its own. Do not copy the bass-drum performance onto the toms and other parts, even when they play similar figures.",
+        "If a part was entered on the grid, humanize timing only: apply a small relative position random (source: between -5 and +5) and apply it again if more deviation is needed. Do not randomize pitch.",
+        "Write sparse accents in the low register, often on the first beat of each bar. Use a sub bass drum that is almost non-hearable just to anchor that first beat, and combine it with a more aggressive bass drum.",
+        "Write denser rhythms and between-hits in the mid and high registers (rototoms, higher toms, sticks). Avoid putting those fast dense rhythms in the low register.",
+        "Line up the denser high-register hits so their accents coincide with the sparse low accents, rather than playing against them.",
+        "Increase velocity contrast: put accents at 127 and the softer notes around 56-68, instead of keeping velocities close together.",
+        "Layer more percussion instruments than you think for an epic action pattern (source compares rototoms plus one tom with rototoms plus three toms).",
+        "Choose one clear focus instrument for the pattern (source: sticks). Let the other parts support it.",
+        "When the pattern needs high-frequency information, add a high-frequency instrument such as sticks or piccolo-snare brushes rather than boosting the low drums.",
+        "On the second repetition of a repeating pattern, bring in something new that is rhythmically a little different (source: thunder toms, an additional bass drum, darbuka).",
+        "Add upbeats that lead into the big accents to build energy and groove, including a full bar of upbeats and switching between eighth notes and triplet notes.",
+        "If an instrument has a long attack, set a small track delay (source: 20 ms) so its hit point, the loudest point of the attack, lands on the beat. Confirm the sign by ear because the transcript does not say negative or positive.",
+        "When a melody or picture moment needs space, leave out the in-between percussion and keep the main accents.",
+        "Optional feel: use a triplet grid when the cue wants a floaty, bigger-than-life landscape feel; keep a binary grid for the straighter driving patterns."
+      ]
     }
   ],
   "merged_from": [
@@ -276,7 +304,8 @@
     "organic-downtempo-groove-kick-tom-from-kick-layered-offset-claps-shaker-family-room-sends",
     "filtered-vibey-drum-bus-lowpass-1k-boxy-mid-tube-drive-borrowed-verb-sends-automated-long-plate-throws",
     "ambient-dub-techno-kit-sub-50hz-crushed-kick-pitched-down-rim-clap-phaser-ghosts-hard-pan-dusty-hat-crushed-break-hp-2k",
-    "ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass"
+    "ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass",
+    "cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay"
   ],
   "tags": [
     "ambient",
@@ -310,6 +339,7 @@
     "organic-downtempo-groove-kick-tom-from-kick-layered-offset-claps-shaker-family-room-sends",
     "filtered-vibey-drum-bus-lowpass-1k-boxy-mid-tube-drive-borrowed-verb-sends-automated-long-plate-throws",
     "ambient-dub-techno-kit-sub-50hz-crushed-kick-pitched-down-rim-clap-phaser-ghosts-hard-pan-dusty-hat-crushed-break-hp-2k",
-    "ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass"
+    "ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass",
+    "cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay"
   ]
 }

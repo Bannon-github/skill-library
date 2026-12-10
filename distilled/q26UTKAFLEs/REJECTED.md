@@ -1,0 +1,2 @@
+# Rejected 2026-12-10 (morning hunt) [rejected-covered]
+q26UTKAFLEs 'Wavetable Synthesis for Cinematic Drones in Ableton Live' (4229 words): long amp envelope, very slow LFOs (0.03 Hz and 0.02 Hz) on wavetable position and filter, opposite LFO amounts, LFO 2 modulating LFO 1 rate, split filters, unison noise mode, tiny opposite pitch drift (0.1), hybrid reverb, saturator, tremolo, macros. Same job as 'Evolving cinematic drone: random-modulated LFO rates on WT position and two parallel filters'. Pitch drift conflicts with steady-pitch preference. Free-patch download pitch.

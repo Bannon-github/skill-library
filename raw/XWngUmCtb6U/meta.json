@@ -1,0 +1,51 @@
+{
+  "video_id": "XWngUmCtb6U",
+  "title": "How to EQ Piano and Pad Sounds",
+  "url": "https://www.youtube.com/watch?v=XWngUmCtb6U",
+  "fetched_at": "2026-12-10T16:19:13.296761+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Sunday Sounds",
+  "duration": 1046,
+  "ok": true,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": false,
+      "evidence": "rate_limited_or_ip_blocked"
+    },
+    {
+      "q": "yt-dlp fallback (en.*,en,.*-orig)",
+      "a": false
+    }
+  ],
+  "retries": [
+    {
+      "retry": 1,
+      "reason": "rate_limited_or_ip_blocked",
+      "sleep_s": 5.5
+    },
+    {
+      "retry": 2,
+      "reason": "rate_limited_or_ip_blocked",
+      "sleep_s": 9.2
+    },
+    {
+      "retry": 3,
+      "reason": "rate_limited_or_ip_blocked",
+      "sleep_s": 16.4
+    }
+  ],
+  "route": "yt-dlp-en-orig-captions",
+  "method": "yt-dlp",
+  "transcript_kind": "youtube-provided",
+  "translated": false,
+  "transcript_path": "raw/XWngUmCtb6U/transcript.txt",
+  "prose_path": "raw/XWngUmCtb6U/raw.txt"
+}
