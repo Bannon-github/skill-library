@@ -1,0 +1,54 @@
+{
+  "video_id": "8msUq2njAnI",
+  "title": "How to Write a Character Theme | Film Composer Essentials",
+  "url": "https://www.youtube.com/watch?v=8msUq2njAnI",
+  "fetched_at": "2026-12-11T16:19:55.668215+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Rogier Harkema",
+  "duration": 591,
+  "ok": true,
+  "cue_count": 295,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/8msUq2njAnI/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/8msUq2njAnI/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "nl",
+        "en(auto)",
+        "fr-FR(auto)",
+        "de-DE(auto)",
+        "hi(auto)",
+        "id(auto)",
+        "it(auto)",
+        "pt-BR(auto)",
+        "es-US(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

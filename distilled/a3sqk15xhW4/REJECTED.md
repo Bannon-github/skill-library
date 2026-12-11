@@ -1,0 +1,2 @@
+# Rejected 2026-12-11 (morning hunt) [covered]
+a3sqk15xhW4 'Making Lush, Ambient Pads with Ableton Live Sampler' (489 words): record one piano note (phone, room ambience), sampler sustain loop with crossfade, longer filter/amp attack and release, two reverbs (short colour + long tail), compressor, low cut, auto-filter cutoff on a macro. Covered by the '90s sampler pad' (loop one bounced note in a repitching sampler) and sampled-note-to-synth variants in granular/spectral texture. Not folded.

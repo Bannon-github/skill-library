@@ -1,0 +1,46 @@
+{
+  "video_id": "a3sqk15xhW4",
+  "title": "Making Lush, Ambient Pads with Ableton Live Sampler",
+  "url": "https://www.youtube.com/watch?v=a3sqk15xhW4",
+  "fetched_at": "2026-12-11T16:18:22.162370+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "Tunelab",
+  "duration": 382,
+  "ok": true,
+  "cue_count": 93,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/a3sqk15xhW4/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/a3sqk15xhW4/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

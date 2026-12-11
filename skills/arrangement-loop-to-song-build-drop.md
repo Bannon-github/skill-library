@@ -181,3 +181,17 @@ Source: [How To ARRANGE BEATS (STEP BY STEP)](https://www.youtube.com/watch?v=VE
 - Arrange drums top to bottom: simple 808 where melody is busy, switch 808 pattern where melody is sparse; hats and snare through hook and verse; extra open hat and counter-snare only in the second half of the hook.
 - Slice/chop patterns at section edges (cut hats/808/snare near the end of the hook, at the start of the verse) to announce transitions.
 - Outro (last 8 bars): melody only (piano + strings), calm, fade out; optional risers/tape stops at other transitions.
+
+### Write a 16-bar block as a story: a main bass that leaves gaps, contrasting bass sounds as the responses, a Reese that closes the 8-bar half and the block, percussion thinned for the Reese, and a riser at the block end
+Source: [How to Arrange Drum and Bass Music | Minimal DNB Ableton Tutorial [Part 1]](https://www.youtube.com/watch?v=oxJBrhyQ5jk) · was `sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser`
+- Plan the track in the basic structure: intro, body, break, second body, outro. Treat each body as 1-4 blocks of 16 bars, and focus on writing one 16-bar block that feels complete at its end.
+- Put the drum groove and the main bass into the block and stretch the drums across all 16 bars.
+- Write the main bass with space between its phrases (source: space between each bar) so there is room for a response.
+- Fill the first gap with a contrasting answer bass (source: gnarly bass) and the next gap with a second answer bass (source: noise bass), making a call and response.
+- Copy this 4-bar call-and-response section across the 16-bar block.
+- Break the repetition: place the contrasting ending bass (source: a 2-bar Reese phrase) at the end of the 16-bar block and remove the main bass and noise bass where it plays.
+- Also introduce the ending bass (Reese) at the end of the first 8 bars, so the half-block closes too.
+- Make the Reese stand out: introduce the ride only during the Reese section and remove the shakers there.
+- In the last two bars, remove the shakers and the ride, and add a riser at the end of the 16 bars.
+- Alternate two variations of the answer bass (source: gnarly 1 and gnarly 2) so the repeated cell varies.
+- Listen to the whole block and check that it feels musically complete at the end of the 16 bars; then reuse the block to build the body of the full arrangement.

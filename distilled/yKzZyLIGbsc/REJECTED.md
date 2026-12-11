@@ -1,0 +1,2 @@
+# Rejected 2026-12-11 (morning hunt) [leftover / random / covered]
+yKzZyLIGbsc 'Use LFO's to create movement' (1745 words): evolving minimal bass with four serum LFOs on one low-pass at different rates (1/2 bar free, 1/8 note retriggered pluck, 1/4 bar, 1-bar 16-step pattern), an external random stepped LFO on a second low-pass every 1/8, slow 4-bar phaser, stereo echo, sidechain. Multi-rate LFOs on cutoff are covered by the modulation cluster; the random stepped LFO conflicts with Matt's dislike of random variation. Not folded.

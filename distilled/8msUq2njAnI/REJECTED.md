@@ -1,0 +1,2 @@
+# Rejected 2026-12-11 (morning hunt) [not synth recipe]
+8msUq2njAnI 'How to Write a Character Theme' (1647 words): the 'association game' - list associations for the subject, rank them by emotional/story weight, give the top association the melody and scale, the middle one accompaniment, the lowest one detail/embellishment, then flip the ranking to see how the character changes. A conceptual composition-planning exercise with no sound-design or arrangement parameters for the Traveler-style system. Not folded.

@@ -1,0 +1,2 @@
+# Rejected 2026-12-11 (morning hunt) [leftover / product tour]
+LgST5jK5FBE 'Complete Guide To Master Serum 2 - EP6: LFO Movement Tricks' (4989 words): Serum 2 LFO panel tour (rate modes, shapes, free/retrig/envelope, rise/delay/smooth, path XY, chaos, sample-and-hold) then several jam-style sounds. Product-specific, rambling, includes random/chaos movement and pitch-drift effects that conflict with Matt's steady-pitch preference; general LFO behaviour is covered by the modulation cluster. Not folded.

@@ -1,0 +1,32 @@
+  [H0Qf_TsFh54] Q0 pipeline env importable? -> yes
+  [H0Qf_TsFh54] Q1 transcript already saved? -> yes  => reuse saved transcript
+  [H0Qf_TsFh54] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [H0Qf_TsFh54] Q4 English text is a translation? -> no
+  [H0Qf_TsFh54] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [H0Qf_TsFh54] Q6 term graph built? -> yes
+  [H0Qf_TsFh54] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [H0Qf_TsFh54] OUTCOME CANDIDATES_READY
+  [lvrFgZjJ5wk] Q0 pipeline env importable? -> yes
+  [lvrFgZjJ5wk] Q1 transcript already saved? -> yes  => reuse saved transcript
+  [lvrFgZjJ5wk] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [lvrFgZjJ5wk] Q4 English text is a translation? -> no
+  [lvrFgZjJ5wk] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [lvrFgZjJ5wk] Q6 term graph built? -> yes
+  [lvrFgZjJ5wk] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [lvrFgZjJ5wk] OUTCOME CANDIDATES_READY
+[
+ {
+  "video_id": "H0Qf_TsFh54",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "lvrFgZjJ5wk",
+  "outcome": "CANDIDATES_READY",
+  "route": "manual-target",
+  "translated": false,
+  "domain": "synth"
+ }
+]

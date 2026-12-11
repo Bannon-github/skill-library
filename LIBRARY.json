@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-10T16:28:12.357241+00:00",
-  "entry_count": 344,
+  "updated_at": "2026-12-11T16:21:37.760032+00:00",
+  "entry_count": 345,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -4915,6 +4915,19 @@
       "skills": [
         "drum-groove-programming-swing-and-ghosts"
       ]
+    },
+    {
+      "id": "cinematic-synth-oxJBrhyQ5jk",
+      "video_id": "oxJBrhyQ5jk",
+      "url": "https://www.youtube.com/watch?v=oxJBrhyQ5jk",
+      "title": "How to Arrange Drum and Bass Music | Minimal DNB Ableton Tutorial [Part 1]",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/oxJBrhyQ5jk/raw.txt",
+      "summary": "Skills: sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser (folded into arrangement-loop-to-song-build-drop)",
+      "skills": [
+        "arrangement-loop-to-song-build-drop"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -6062,6 +6075,17 @@
           "video_id": "N3L7UeMk4sk",
           "skill": "cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay",
           "cluster": "drum-groove-programming-swing-and-ghosts"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-11T16:21:37.760032+00:00",
+      "batch": "2026-12-11-morning-hunt",
+      "folded": [
+        {
+          "video_id": "oxJBrhyQ5jk",
+          "skill": "sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser",
+          "cluster": "arrangement-loop-to-song-build-drop"
         }
       ]
     }

@@ -1,0 +1,46 @@
+{
+  "video_id": "2lNftP9Bq7k",
+  "title": "Breaking Down our Best Performing Track | Arrangement & Structure Tips",
+  "url": "https://www.youtube.com/watch?v=2lNftP9Bq7k",
+  "fetched_at": "2026-12-11T16:20:40.229747+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "Evenant",
+  "duration": 2609,
+  "ok": true,
+  "cue_count": 956,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/2lNftP9Bq7k/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/2lNftP9Bq7k/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

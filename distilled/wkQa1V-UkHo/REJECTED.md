@@ -1,0 +1,2 @@
+# Rejected 2026-12-11 (morning hunt) [click-risk / covered]
+wkQa1V-UkHo 'How to Add More Punch to Lead Synths' (1000 words): duplicate the lead in a sampler/synth, load a short attack noise sample (e.g. 'glass lid', 'guitar smack'), keep pitch tracking on so the tick follows the melody, pitch it down an octave, layer it under the lead for a transient 'tick'. Layering a tick/click transient conflicts with Matt's dislike of rapid clicking textures; kick tick/noise-attack layers already exist in drum synthesis and punchy bass. Not folded.

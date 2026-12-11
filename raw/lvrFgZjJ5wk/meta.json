@@ -1,0 +1,57 @@
+{
+  "video_id": "lvrFgZjJ5wk",
+  "title": "How to Make Jungle Drums",
+  "url": "https://www.youtube.com/watch?v=lvrFgZjJ5wk",
+  "fetched_at": "2026-12-11T16:16:28.979893+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "Unders - Warrior Sound",
+  "duration": 418,
+  "ok": true,
+  "cue_count": 66,
+  "route": "manual-target",
+  "method": "youtube-transcript-api",
+  "language_code": "en-GB",
+  "is_generated": false,
+  "transcript_kind": "manual",
+  "transcript_path": "/workspace/skill-library/raw/lvrFgZjJ5wk/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/lvrFgZjJ5wk/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "nl",
+        "en-GB",
+        "fr",
+        "de",
+        "hi",
+        "it",
+        "pt",
+        "ru",
+        "es",
+        "sv",
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "1:manual-target:en-GB",
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch manual-target (en-GB)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

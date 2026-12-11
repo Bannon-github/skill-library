@@ -1,0 +1,31 @@
+{
+  "video_id": "uCKQSyDa8iM",
+  "title": "How To Compose Epic Cinematic Music: A-z Composition Tutorial",
+  "url": "https://www.youtube.com/watch?v=uCKQSyDa8iM",
+  "fetched_at": "2026-12-11T16:19:45.612103+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Samuel Ferraz-Leite",
+  "duration": 1627,
+  "ok": false,
+  "error": "transcripts_disabled",
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": false,
+      "evidence": "transcripts_disabled"
+    },
+    {
+      "q": "yt-dlp fallback (en.*,en,.*-orig)",
+      "a": false
+    }
+  ],
+  "retries": [],
+  "last_resort": "ASR/Whisper on the audio is possible but NOT allowed unless Matt explicitly asks; flagged for review, nothing invented."
+}

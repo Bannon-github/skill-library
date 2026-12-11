@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "id": "sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser",
+  "name": "Write a 16-bar block as a story: a main bass that leaves gaps, contrasting bass sounds as the responses, a Reese that closes the 8-bar half and the block, percussion thinned for the Reese, and a riser at the block end",
+  "goal": "Write one 16-bar block (the unit a body/drop section is built from, usually 1-4 blocks of 16 bars) so it tells a small story and feels musically complete at its end. Write the main bass with space between its phrases so there is room for an answer; fill those gaps with contrasting bass sounds (source: a gnarly bass, then a noise bass) as call and response; repeat that 4-bar call-and-response cell across the 16 bars; then break the repetition by bringing in a contrasting bass (source: a 2-bar Reese phrase) at the end of the first 8 bars and again at the end of the 16-bar block, removing the main and answer basses where it plays. Make the Reese stand out by changing the top percussion there (introduce a ride only in the Reese section, remove the shakers), and in the last two bars remove both shakers and ride, then add a riser at the end of the 16 bars. Alternate two variations of the answer bass (gnarly 1 / gnarly 2) so the repeated cell is not identical. Delta vs the dynamic-interest 16-bar block map (which plans contrast between blocks across a whole track): this writes the inside of one block, with bass call-and-response and an end-of-half / end-of-block Reese ending.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "oxJBrhyQ5jk",
+    "url": "https://www.youtube.com/watch?v=oxJBrhyQ5jk",
+    "title": "How to Arrange Drum and Bass Music | Minimal DNB Ableton Tutorial [Part 1]",
+    "transcript": "youtube-provided",
+    "distilled_path": "distilled/oxJBrhyQ5jk/agent-skill-sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser.json",
+    "batch": "2026-12-11-morning-hunt"
+  },
+  "prerequisites": [
+    "A DAW with an arrangement timeline (source uses Ableton arrangement view and session clips)",
+    "A drum groove (kick, snare, hats, shakers, ride, wood percussion in the source)",
+    "At least three contrasting bass sounds: a main bass, one or two answer basses, and a contrasting ending bass (source: Reese)"
+  ],
+  "inputs": [
+    {
+      "name": "drum_groove",
+      "type": "MIDI/audio loop",
+      "description": "Drum parts stretched across the 16-bar block",
+      "required": true
+    },
+    {
+      "name": "main_bass",
+      "type": "MIDI phrase",
+      "description": "Main bass phrase written with space between phrases for a response",
+      "required": true
+    },
+    {
+      "name": "answer_basses",
+      "type": "MIDI phrases",
+      "description": "Contrasting bass phrases that answer the main bass (source: gnarly bass, noise bass)",
+      "required": true
+    },
+    {
+      "name": "ending_bass",
+      "type": "MIDI phrase",
+      "description": "Contrasting bass that closes the half and the block (source: a 2-bar Reese phrase)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "sixteen_bar_block",
+      "type": "arrangement",
+      "description": "A 16-bar block with bass call-and-response, a Reese ending at bar 8 and bar 16, thinned percussion in the ending, and a riser into the next block"
+    }
+  ],
+  "constraints": [
+    "Macro structure named in the source (basic drum and bass structure): intro, body, break, second body, outro. The intro establishes sounds and builds tension; the body/drop has drums and bass; the break removes drums and bass for release and builds tension into the second body; the outro removes elements (usually the bass) and may be omitted.",
+    "Blocks: a body is made of 1-4 blocks, usually 16 bars each. Get good at writing one 16-bar block first; within a block, smaller phrases make a smaller story.",
+    "Main bass: written with space between each bar/phrase so there is room for the response.",
+    "Call and response: the first response is the gnarly bass, the next response is the noise bass (source). The 4-bar call-and-response section is copied across the 16-bar block.",
+    "Reese: a 2-bar phrase placed at the end of the 16-bar block, with the main bass and noise bass removed there; also introduced at the end of the first 8 bars.",
+    "Percussion in the Reese section: introduce the ride only during the Reese section and remove the shakers; in the last two bars remove the shakers and the ride to emphasize the Reese.",
+    "Riser at the end of the 16 bars to seal the block.",
+    "Alternate between two answer-bass variations (gnarly 1 and gnarly 2) for more variation through the sequence.",
+    "These are tools and guidelines; the source says rules can be bent, and mentions a triple call-and-response and movement within one bass patch as other options (not detailed).",
+    "If drums are used, they enter early (about a count of 8, about 12 seconds); only pad before that (Matt's preference).",
+    "No rapid clicking textures; keep bass pitch steady, no random pitch variation (Matt's preferences).",
+    "Skip the like/subscribe asks and the 'project for free at a thousand likes' pitch; they are not part of the procedure.",
+    "Original arrangement recipe; not affiliated with Ableton or any vendor. Works in any DAW and with any bass sounds that contrast in timbre.",
+    "Steps are grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Plan the track in the basic structure: intro, body, break, second body, outro. Treat each body as 1-4 blocks of 16 bars, and focus on writing one 16-bar block that feels complete at its end.",
+      "tool": "Arrangement markers",
+      "expect": "The 16-bar block is marked on the timeline"
+    },
+    {
+      "n": 2,
+      "action": "Put the drum groove and the main bass into the block and stretch the drums across all 16 bars.",
+      "tool": "Arrangement view",
+      "expect": "Drums run through the whole block"
+    },
+    {
+      "n": 3,
+      "action": "Write the main bass with space between its phrases (source: space between each bar) so there is room for a response.",
+      "tool": "Bass MIDI",
+      "expect": "Gaps between main-bass phrases"
+    },
+    {
+      "n": 4,
+      "action": "Fill the first gap with a contrasting answer bass (source: gnarly bass) and the next gap with a second answer bass (source: noise bass), making a call and response.",
+      "tool": "Bass MIDI",
+      "expect": "Main bass answered by contrasting bass sounds"
+    },
+    {
+      "n": 5,
+      "action": "Copy this 4-bar call-and-response section across the 16-bar block.",
+      "tool": "Clip duplication",
+      "expect": "Four passes of the 4-bar cell"
+    },
+    {
+      "n": 6,
+      "action": "Break the repetition: place the contrasting ending bass (source: a 2-bar Reese phrase) at the end of the 16-bar block and remove the main bass and noise bass where it plays.",
+      "tool": "Arrangement editing",
+      "expect": "The block ends on the Reese"
+    },
+    {
+      "n": 7,
+      "action": "Also introduce the ending bass (Reese) at the end of the first 8 bars, so the half-block closes too.",
+      "tool": "Arrangement editing",
+      "expect": "A Reese close at bar 8 and at bar 16"
+    },
+    {
+      "n": 8,
+      "action": "Make the Reese stand out: introduce the ride only during the Reese section and remove the shakers there.",
+      "tool": "Drum parts",
+      "expect": "Different top-percussion profile under the Reese"
+    },
+    {
+      "n": 9,
+      "action": "In the last two bars, remove the shakers and the ride, and add a riser at the end of the 16 bars.",
+      "tool": "Drum parts / riser",
+      "expect": "Thinned percussion and a riser leading out of the block"
+    },
+    {
+      "n": 10,
+      "action": "Alternate two variations of the answer bass (source: gnarly 1 and gnarly 2) so the repeated cell varies.",
+      "tool": "Bass MIDI",
+      "expect": "The cell is not identical on every pass"
+    },
+    {
+      "n": 11,
+      "action": "Listen to the whole block and check that it feels musically complete at the end of the 16 bars; then reuse the block to build the body of the full arrangement.",
+      "tool": "Playback",
+      "expect": "A strong 16-bar block ready for the arrangement stage"
+    }
+  ],
+  "verification": [
+    "The main bass leaves gaps that are filled by contrasting answer basses (call and response).",
+    "A contrasting ending bass (Reese) appears at the end of the first 8 bars and at the end of the 16-bar block, replacing the main and answer basses there.",
+    "Top percussion changes in the Reese sections (ride only there, no shakers), and the last two bars drop shakers and ride.",
+    "A riser sits at the end of the 16-bar block.",
+    "The answer bass alternates two variations.",
+    "No rapid clicking textures; bass pitch stays steady."
+  ],
+  "tags": [
+    "arrangement",
+    "song-structure",
+    "16-bar-block",
+    "call-and-response",
+    "bass",
+    "drum-and-bass",
+    "reese",
+    "riser",
+    "portable",
+    "cinematic-synth",
+    "from-youtube"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser"
+}

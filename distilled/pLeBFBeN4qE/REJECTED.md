@@ -1,0 +1,2 @@
+# Rejected 2026-12-11 (morning hunt) [stream / thin]
+pLeBFBeN4qE 'How to Make Ambient Film Scores Like Vangelis & Zimmer' (2690 words): live-stream session building a layered electric-piano/pad/arp/beat-texture cue, with much chatter, coffee and template promotion. Arrangement ideas (tease and hold back the big chords, automate a filter/pad open, strip to very little before the main part) are covered by hold-back/intro-first ambient arrangement variants. No concrete, grounded recipe. Not folded.

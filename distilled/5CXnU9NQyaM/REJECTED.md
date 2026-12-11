@@ -1,0 +1,2 @@
+# Rejected 2026-12-11 (morning hunt) [performance demo]
+5CXnU9NQyaM 'How To Develop a Musical Idea From Scratch' (2071 words): improvised piano idea (Ab Lydian chord, pulsing line), answer line in sus2-to-major spread triads, violins in sixths, cello doubling, French-horn swell, volume rides as crescendos into a break; 'never more than three competing elements'. Mostly played demonstration with vague screen references; principles overlap existing cinematic arc / swell-transition variants. Not folded.
