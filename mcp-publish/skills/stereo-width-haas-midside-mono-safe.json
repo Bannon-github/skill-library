@@ -56,6 +56,12 @@
         "video_id": "spaqBr-cCFw",
         "url": "https://www.youtube.com/watch?v=spaqBr-cCFw",
         "title": "How to Mix in Stereo... Without Sucking in Mono (part 1)"
+      },
+      {
+        "from_skill": "cascading-parallel-doubler-width-40-80-120ms",
+        "video_id": "cVdEtw225rA",
+        "url": "https://www.youtube.com/watch?v=cVdEtw225rA",
+        "title": "The Phaser-Flanger Secret Professional Producers Use"
       }
     ]
   },
@@ -254,6 +260,19 @@
         "Reverb returns: either widen the reverb past 100% (more space in stereo, quieter in mono) or narrow it to mono and pan it with or opposite the dry part so the dry/wet balance stays the same in mono for parts whose reverb matters.",
         "A/B stereo vs mono: the mono version should still make musical sense with the backbone intact."
       ]
+    },
+    {
+      "from_skill": "cascading-parallel-doubler-width-40-80-120ms",
+      "name": "Widen a mono source with cascading parallel doublers: 40/80/120 ms copies at -2/-5/-10 dB, all 100% wet, plus an optional parallel chorus and slow modulation rate",
+      "goal": "Make a centred, dry source (source demo: a vocal; same recipe applies to a mono pad or lead) wide and big by running several 100%-wet doubler (short stereo delay with modulation) chains in parallel with the dry signal: first copy at ~40 ms, duplicates at ~80 ms and ~120 ms, each later copy quieter (about -2, -5, -10 dB) so the latest is the quietest, a trim of overall gain to undo the level jump, an optional 100%-wet parallel chorus for shine, and modulation rate in Hz kept around 1-3 with lower amount on the later copies. Delta vs the stereo-width cluster's Haas/mid-side recipes: a multi-tap cascade with level tapering and parallel-chain balancing rather than a single Haas offset.",
+      "steps": [
+        "Insert a doubler (short modulated stereo delay) on the source and set its delay time to ~40 ms (range ~20-40 ms); set amount to taste.",
+        "Put the doubler in a parallel rack/bus and add an empty chain (or keep a dry send) so dry and doubled signals are mixed with chain volume faders; set the doubler 100% wet.",
+        "Duplicate the doubler chain twice and set the copies to ~80 ms and ~120 ms delay.",
+        "Taper the chain levels so the latest is quietest (about -2 dB for 40 ms, -5 dB for 80 ms, -10 dB for 120 ms) and add a utility/trim after the rack to pull overall gain back to the dry level.",
+        "Optionally add a chorus as another 100%-wet parallel chain, turn its amount up and set its chain fader low for extra shine.",
+        "Switch the doubler modulation rate from synced to Hz, set ~1-3 Hz with a lower amount, copy those settings to the other chains, and reduce amount further on the latest copies; A/B against dry."
+      ]
     }
   ],
   "merged_from": [
@@ -264,7 +283,8 @@
     "width-by-juxtaposition-ms-sides-reverb",
     "correlation-meter-widening-haas-comb-fail-stereo-phaser-ms-side-gain-linear-vs-detune-chorus-multiband-width-map",
     "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
-    "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns"
+    "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns",
+    "cascading-parallel-doubler-width-40-80-120ms"
   ],
   "tags": [
     "allpass",
@@ -306,6 +326,7 @@
     "width-by-juxtaposition-ms-sides-reverb",
     "correlation-meter-widening-haas-comb-fail-stereo-phaser-ms-side-gain-linear-vs-detune-chorus-multiband-width-map",
     "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
-    "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns"
+    "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns",
+    "cascading-parallel-doubler-width-40-80-120ms"
   ]
 }

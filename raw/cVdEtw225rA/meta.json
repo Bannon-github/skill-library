@@ -1,0 +1,46 @@
+{
+  "video_id": "cVdEtw225rA",
+  "title": "The Phaser-Flanger Secret Professional Producers Use",
+  "url": "https://www.youtube.com/watch?v=cVdEtw225rA",
+  "fetched_at": "2026-12-14T16:14:24.188460+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Tom Casey Music",
+  "duration": 594,
+  "ok": true,
+  "cue_count": 245,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/cVdEtw225rA/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/cVdEtw225rA/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

@@ -104,6 +104,12 @@
         "video_id": "oxJBrhyQ5jk",
         "url": "https://www.youtube.com/watch?v=oxJBrhyQ5jk",
         "title": "How to Arrange Drum and Bass Music | Minimal DNB Ableton Tutorial [Part 1]"
+      },
+      {
+        "from_skill": "subtractive-breakdown-delay-freeze-build-post-limiter-dip",
+        "video_id": "SSmkACHd67E",
+        "url": "https://www.youtube.com/watch?v=SSmkACHd67E",
+        "title": "Perfecting Arrangement & The Drop - Progressive House from scratch pt.2"
       }
     ]
   },
@@ -446,6 +452,21 @@
         "Alternate two variations of the answer bass (source: gnarly 1 and gnarly 2) so the repeated cell varies.",
         "Listen to the whole block and check that it feels musically complete at the end of the 16 bars; then reuse the block to build the body of the full arrangement."
       ]
+    },
+    {
+      "from_skill": "subtractive-breakdown-delay-freeze-build-post-limiter-dip",
+      "name": "Arrange out of the drop loop by subtraction: strip to a 3-element breakdown, build with a frozen delay tail, keep impacts quiet, dip the breakdown 1.5 dB after the final limiter, and re-drop by muting hats and the lead",
+      "goal": "Turn a finished busiest-section loop (the drop) into a full arrangement by taking elements away rather than adding: duplicate the loop on the arrangement timeline, make the breakdown from only the most interesting melodic parts (no drums, bass or most percussion), build tension into the drop by sending melodies to a delay and freezing it on the last melodic note, use any impact/noise drop sparingly so the drop does not spike 3-4 dB above the rest, dip the end of the breakdown by at most -1.5 dB on the last fader after the final limiter, and create a 'second drop' and renewed interest by muting hats/percussion and the lead and bringing them back. Delta vs the existing loop-to-song build/drop cluster: subtraction-first section design, delay-freeze build instead of white-noise/snare risers, and the post-limiter loudness dip with the impact-peak rule.",
+      "steps": [
+        "Lay the finished drop loop out on a linear arrangement timeline and duplicate it (e.g. 16 s -> 32 s and beyond) so sections can be carved from copies instead of looping clips.",
+        "Optionally add an energy layer to the drop first if the hats sound flat (source adds a classic drum-machine ride on top to add pace and sizzle).",
+        "Design the breakdown that precedes the drop by subtraction: copy the loop, delete drums, bass and most percussion, and keep only the ~3 most interesting melodic parts (source: piano-like pluck, delayed lead, pulsing gated noise).",
+        "Build into the drop with a delay: send the breakdown melodies to a delay return, and on the last melodic note of the breakdown engage the delay's freeze/hold so the tail sustains; automate send amount, dry/wet, return EQ and level up to the drop.",
+        "If an impact or noise drop is needed on the drop downbeat, keep it low in level and optionally route it through the existing effect returns so it blends; check the drop peak is not 3-4 dB above other sections.",
+        "At the end of the breakdown, automate a gain dip of up to -1.5 dB on the final output fader after the last limiter, returning to 0 dB at the drop.",
+        "After the drop has played, mute all hats and percussion for a stretch, then bring them back to create a 'second drop' without adding new material.",
+        "Remove the repeated lead (and other looping melodic parts) for a few bars and reintroduce it so the track stops sounding like a loop."
+      ]
     }
   ],
   "merged_from": [
@@ -464,7 +485,8 @@
     "end-of-bar-dissonant-pad-minor-sixth-over-root-resolve-on-downbeat-early-resolve-for-energy-drop-silence-break-freeze-reverb-size-riser",
     "three-section-macro-arrangement-16-bar-micro-entries-one-off-fills-ride-through-break",
     "melody-first-beat-arrangement-intro8-hook16-verse16-bridge8-density-arc-drumless-bridge-slice-chops-at-section-edges",
-    "sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser"
+    "sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser",
+    "subtractive-breakdown-delay-freeze-build-post-limiter-dip"
   ],
   "tags": [
     "8-bar-phrase",
@@ -518,6 +540,7 @@
     "end-of-bar-dissonant-pad-minor-sixth-over-root-resolve-on-downbeat-early-resolve-for-energy-drop-silence-break-freeze-reverb-size-riser",
     "three-section-macro-arrangement-16-bar-micro-entries-one-off-fills-ride-through-break",
     "melody-first-beat-arrangement-intro8-hook16-verse16-bridge8-density-arc-drumless-bridge-slice-chops-at-section-edges",
-    "sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser"
+    "sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser",
+    "subtractive-breakdown-delay-freeze-build-post-limiter-dip"
   ]
 }

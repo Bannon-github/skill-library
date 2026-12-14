@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "id": "subtractive-breakdown-delay-freeze-build-post-limiter-dip",
+  "name": "Arrange out of the drop loop by subtraction: strip to a 3-element breakdown, build with a frozen delay tail, keep impacts quiet, dip the breakdown 1.5 dB after the final limiter, and re-drop by muting hats and the lead",
+  "goal": "Turn a finished busiest-section loop (the drop) into a full arrangement by taking elements away rather than adding: duplicate the loop on the arrangement timeline, make the breakdown from only the most interesting melodic parts (no drums, bass or most percussion), build tension into the drop by sending melodies to a delay and freezing it on the last melodic note, use any impact/noise drop sparingly so the drop does not spike 3-4 dB above the rest, dip the end of the breakdown by at most -1.5 dB on the last fader after the final limiter, and create a 'second drop' and renewed interest by muting hats/percussion and the lead and bringing them back. Delta vs the existing loop-to-song build/drop cluster: subtraction-first section design, delay-freeze build instead of white-noise/snare risers, and the post-limiter loudness dip with the impact-peak rule.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "SSmkACHd67E",
+    "url": "https://www.youtube.com/watch?v=SSmkACHd67E",
+    "title": "Perfecting Arrangement & The Drop - Progressive House from scratch pt.2",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (original language)",
+    "distilled_path": "distilled/SSmkACHd67E/agent-skill-subtractive-breakdown-delay-freeze-build-post-limiter-dip.json",
+    "batch": "2026-12-14-synth-youtube-skill-hunt"
+  },
+  "prerequisites": [
+    "A DAW with a linear arrangement timeline (source: Ableton arrangement view rather than clip/session view)",
+    "A finished loop of the busiest section with drums, bass, percussion and 2+ melodic parts",
+    "A delay with a freeze/infinite-hold control (any delay with feedback ~100% hold works)",
+    "A master chain ending in a limiter, plus access to the final output fader"
+  ],
+  "inputs": [
+    {
+      "name": "drop_loop",
+      "type": "multitrack loop",
+      "description": "The busiest, most interesting section (about 16 s in the source) with all elements playing",
+      "required": true
+    },
+    {
+      "name": "melodic_parts",
+      "type": "tracks",
+      "description": "Melodic layers to pick the breakdown elements from (source: a piano-like pluck, a lead with delay, a pulsing gated noise)",
+      "required": true
+    },
+    {
+      "name": "impact_sound",
+      "type": "audio",
+      "description": "Optional crash/noise-drop impact for the drop downbeat",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "arrangement",
+      "type": "arrangement",
+      "description": "Breakdown, delay-freeze build, drop, and a 'second drop' section derived from one loop by subtraction"
+    },
+    {
+      "name": "loudness_dip_automation",
+      "type": "automation",
+      "description": "A breakdown-end gain dip of at most -1.5 dB placed after the final limiter"
+    }
+  ],
+  "constraints": [
+    "Treat the loop as the whole track: the work is making it interesting for ~6 minutes by asking what to take away for each section.",
+    "Breakdown: no drums, no bass, little or no percussion; keep the ~3 most interesting melodic parts. A pad or build-up layer can be added later.",
+    "Build: source avoids big white-noise swooshes and sample-pack crashes for a subtle style; uses a delay send frozen on the last melodic note, then rides dry/wet, EQ, send amount and level by automation.",
+    "Impacts: use sparingly, low volume, part of the build not the focal point; the drop must not be 3-4 dB louder than other sections or the master limiter/compressor will squash it.",
+    "Loudness dip: maximum about -1.5 dB, at the end of the breakdown, placed after the final limiter (last fader in the chain), never before the limiter/compressor; source says do it at the mastering stage.",
+    "Fresh-ears check: leave the loop and return later before arranging, and avoid rushing a full sketch before the core sounds are right.",
+    "Portable: freeze = any delay hold/infinite-repeat mode; master 'effect EQ/filter' = any EQ/filter on the master used like a DJ filter. Not affiliated with any vendor; no presets or samples copied.",
+    "If drums are used, they enter early (about a count of 8, about 12 seconds); only pad before that (Matt's preference).",
+    "Keep pitch steady (no random pitch wobble) and avoid rapid clicking textures (Matt's preferences).",
+    "Steps are grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Lay the finished drop loop out on a linear arrangement timeline and duplicate it (e.g. 16 s -> 32 s and beyond) so sections can be carved from copies instead of looping clips.",
+      "tool": "Arrangement view",
+      "expect": "Several back-to-back copies of the full loop on the timeline"
+    },
+    {
+      "n": 2,
+      "action": "Optionally add an energy layer to the drop first if the hats sound flat (source adds a classic drum-machine ride on top to add pace and sizzle).",
+      "tool": "Drum sampler",
+      "expect": "Drop feels faster/more urgent with the ride"
+    },
+    {
+      "n": 3,
+      "action": "Design the breakdown that precedes the drop by subtraction: copy the loop, delete drums, bass and most percussion, and keep only the ~3 most interesting melodic parts (source: piano-like pluck, delayed lead, pulsing gated noise).",
+      "tool": "Arrangement view",
+      "expect": "Breakdown section plays only melodic layers; drums/bass absent"
+    },
+    {
+      "n": 4,
+      "action": "Build into the drop with a delay: send the breakdown melodies to a delay return, and on the last melodic note of the breakdown engage the delay's freeze/hold so the tail sustains; automate send amount, dry/wet, return EQ and level up to the drop.",
+      "tool": "Delay (freeze/hold) on a return",
+      "expect": "A sustained, evolving delay wash rises into the drop without noise sweeps"
+    },
+    {
+      "n": 5,
+      "action": "If an impact or noise drop is needed on the drop downbeat, keep it low in level and optionally route it through the existing effect returns so it blends; check the drop peak is not 3-4 dB above other sections.",
+      "tool": "Sampler, meters",
+      "expect": "Drop downbeat has impact without a large peak spike"
+    },
+    {
+      "n": 6,
+      "action": "At the end of the breakdown, automate a gain dip of up to -1.5 dB on the final output fader after the last limiter, returning to 0 dB at the drop.",
+      "tool": "Master output fader automation",
+      "expect": "Breakdown end is ~1.5 dB quieter; drop feels louder; limiter gain reduction unchanged by the dip"
+    },
+    {
+      "n": 7,
+      "action": "After the drop has played, mute all hats and percussion for a stretch, then bring them back to create a 'second drop' without adding new material.",
+      "tool": "Arrangement view",
+      "expect": "Re-entry of hats/percussion feels like a new lift"
+    },
+    {
+      "n": 8,
+      "action": "Remove the repeated lead (and other looping melodic parts) for a few bars and reintroduce it so the track stops sounding like a loop.",
+      "tool": "Arrangement view",
+      "expect": "Lead's return sounds more interesting than if it had played throughout"
+    }
+  ],
+  "verification": [
+    "Breakdown section contains no drum or bass clips",
+    "A delay return with freeze/hold engaged at the last breakdown note is automated into the drop",
+    "Loudness dip automation exists only after the final limiter and is no deeper than -1.5 dB",
+    "Drop section peak is less than ~3 dB above the loudest other section",
+    "At least one section after the drop mutes hats/percussion and later restores them"
+  ],
+  "tags": [
+    "arrangement",
+    "breakdown",
+    "build-up",
+    "drop",
+    "delay-freeze",
+    "subtractive-arrangement",
+    "loudness",
+    "transitions"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-synth",
+    "curriculum-arrangement"
+  ],
+  "mcp_resource": "skill://subtractive-breakdown-delay-freeze-build-post-limiter-dip"
+}

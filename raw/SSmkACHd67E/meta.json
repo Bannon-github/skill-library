@@ -1,0 +1,46 @@
+{
+  "video_id": "SSmkACHd67E",
+  "title": "Perfecting Arrangement & The Drop - Progressive House from scratch pt.2",
+  "url": "https://www.youtube.com/watch?v=SSmkACHd67E",
+  "fetched_at": "2026-12-14T16:15:05.913030+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "Alfonso Muchacho",
+  "duration": 1921,
+  "ok": true,
+  "cue_count": 590,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/SSmkACHd67E/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/SSmkACHd67E/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

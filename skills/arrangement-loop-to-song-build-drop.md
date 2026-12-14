@@ -195,3 +195,14 @@ Source: [How to Arrange Drum and Bass Music | Minimal DNB Ableton Tutorial [Part
 - In the last two bars, remove the shakers and the ride, and add a riser at the end of the 16 bars.
 - Alternate two variations of the answer bass (source: gnarly 1 and gnarly 2) so the repeated cell varies.
 - Listen to the whole block and check that it feels musically complete at the end of the 16 bars; then reuse the block to build the body of the full arrangement.
+
+### Arrange out of the drop loop by subtraction: strip to a 3-element breakdown, build with a frozen delay tail, keep impacts quiet, dip the breakdown 1.5 dB after the final limiter, and re-drop by muting hats and the lead
+Source: [Perfecting Arrangement & The Drop - Progressive House from scratch pt.2](https://www.youtube.com/watch?v=SSmkACHd67E) · was `subtractive-breakdown-delay-freeze-build-post-limiter-dip`
+- Lay the finished drop loop out on a linear arrangement timeline and duplicate it (e.g. 16 s -> 32 s and beyond) so sections can be carved from copies instead of looping clips.
+- Optionally add an energy layer to the drop first if the hats sound flat (source adds a classic drum-machine ride on top to add pace and sizzle).
+- Design the breakdown that precedes the drop by subtraction: copy the loop, delete drums, bass and most percussion, and keep only the ~3 most interesting melodic parts (source: piano-like pluck, delayed lead, pulsing gated noise).
+- Build into the drop with a delay: send the breakdown melodies to a delay return, and on the last melodic note of the breakdown engage the delay's freeze/hold so the tail sustains; automate send amount, dry/wet, return EQ and level up to the drop.
+- If an impact or noise drop is needed on the drop downbeat, keep it low in level and optionally route it through the existing effect returns so it blends; check the drop peak is not 3-4 dB above other sections.
+- At the end of the breakdown, automate a gain dip of up to -1.5 dB on the final output fader after the last limiter, returning to 0 dB at the drop.
+- After the drop has played, mute all hats and percussion for a stretch, then bring them back to create a 'second drop' without adding new material.
+- Remove the repeated lead (and other looping melodic parts) for a few bars and reintroduce it so the track stops sounding like a loop.

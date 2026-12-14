@@ -99,3 +99,12 @@ Source: [How to Mix in Stereo... Without Sucking in Mono (part 1)](https://www.y
 - Delay returns: feed a mono delay from the part and pan it hard opposite the dry signal (bouncing depth) or hard on the same side (part seems further out; mono version gets drier).
 - Reverb returns: either widen the reverb past 100% (more space in stereo, quieter in mono) or narrow it to mono and pan it with or opposite the dry part so the dry/wet balance stays the same in mono for parts whose reverb matters.
 - A/B stereo vs mono: the mono version should still make musical sense with the backbone intact.
+
+### Widen a mono source with cascading parallel doublers: 40/80/120 ms copies at -2/-5/-10 dB, all 100% wet, plus an optional parallel chorus and slow modulation rate
+Source: [The Phaser-Flanger Secret Professional Producers Use](https://www.youtube.com/watch?v=cVdEtw225rA) · was `cascading-parallel-doubler-width-40-80-120ms`
+- Insert a doubler (short modulated stereo delay) on the source and set its delay time to ~40 ms (range ~20-40 ms); set amount to taste.
+- Put the doubler in a parallel rack/bus and add an empty chain (or keep a dry send) so dry and doubled signals are mixed with chain volume faders; set the doubler 100% wet.
+- Duplicate the doubler chain twice and set the copies to ~80 ms and ~120 ms delay.
+- Taper the chain levels so the latest is quietest (about -2 dB for 40 ms, -5 dB for 80 ms, -10 dB for 120 ms) and add a utility/trim after the rack to pull overall gain back to the dry level.
+- Optionally add a chorus as another 100%-wet parallel chain, turn its amount up and set its chain fader low for extra shine.
+- Switch the doubler modulation rate from synced to Hz, set ~1-3 Hz with a lower amount, copy those settings to the other chains, and reduce amount further on the latest copies; A/B against dry.
