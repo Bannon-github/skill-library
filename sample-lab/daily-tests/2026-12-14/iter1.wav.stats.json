@@ -1,0 +1,99 @@
+{
+ "values": {
+  "M1": -17.0,
+  "M2": 2.5179,
+  "M3": 0.2415,
+  "M4": 0.7819,
+  "M5": -14.0086,
+  "M6": -7.534,
+  "M7": 10.6447,
+  "M8": 2.7275,
+  "M9": -16.5806,
+  "M12": -54.2643,
+  "M10": 0.5607,
+  "M11": 0.2017,
+  "M13": 0.0025,
+  "M14": 0.0
+ },
+ "subs": {
+  "M1": 1.0,
+  "M2": 1.0,
+  "M3": 1.0,
+  "M4": 1.0,
+  "M5": 0.901,
+  "M6": 0.483,
+  "M7": 0.726,
+  "M8": 1.0,
+  "M9": 1.0,
+  "M12": 1.0,
+  "M10": 1.0,
+  "M11": 1.0,
+  "M13": 0.975,
+  "M14": 1.0
+ },
+ "gates": {
+  "G7_finite": true,
+  "G1_true_peak": true,
+  "G2_no_clip": true,
+  "G3_dc": true,
+  "G5_tail_or_loopclick": true,
+  "G6_start": true
+ },
+ "extra": {
+  "true_peak_dbtp": -8.2864,
+  "clipped": 0,
+  "dc": 0.0,
+  "tail_rms_db": -240.0,
+  "start_first_samples": 0.0
+ },
+ "score": 93.71,
+ "pass": false,
+ "lengthSec": 85.0,
+ "lufs": -17.0,
+ "drumsInSec": 11.43,
+ "checks": {
+  "side_below_120Hz_db": -19.9,
+  "click_scan_times_s": [
+   0.5,
+   0.6,
+   11.4,
+   12.1,
+   12.2,
+   13.6,
+   16.4,
+   16.5,
+   35.0
+  ],
+  "click_scan_n": 9,
+  "section_lufs": [
+   -18.3,
+   -16.9,
+   -16.5,
+   -16.7,
+   -17.8
+  ],
+  "section_centroid_hz": [
+   614,
+   323,
+   355,
+   340,
+   580
+  ],
+  "centroid_span_oct": 0.92,
+  "info": {
+   "padLayerRms_db": [
+    -7.1,
+    -19.5,
+    -41.2
+   ],
+   "expLiftDb": [
+    0.56,
+    0.26,
+    1.04
+   ],
+   "leadNotes": 40,
+   "doublerTrimDb": -1.75,
+   "leadMonoMinusStereoDb": -0.67
+  }
+ }
+}
