@@ -1,0 +1,46 @@
+{
+  "video_id": "_8dGQGJf4sg",
+  "title": "The Ambient Dub Techno Tutorial",
+  "url": "https://www.youtube.com/watch?v=_8dGQGJf4sg",
+  "fetched_at": "2026-12-15T16:27:00.964240+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "S1gns Of L1fe",
+  "duration": 2100,
+  "ok": true,
+  "cue_count": 946,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/_8dGQGJf4sg/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/_8dGQGJf4sg/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

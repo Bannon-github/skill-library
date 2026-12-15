@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "id": "rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell",
+  "name": "Rhythmic phaser pad from a custom half-ramp phaser LFO (rise then flat), plus the mirrored shape for a 'going backwards' reverse-swell feel",
+  "goal": "Turn a low-passed saw (or square) pad into a rhythmic, pulsing pad by drawing a custom phaser-modulation shape that ramps up over the first half of each cycle and stays flat for the second half, then set the speed so the pulse sits in the groove; draw the opposite shape to get the nostalgic 'sounds like it is going backwards' reverse-swell effect. Delta vs the phaser-pad cluster: the existing variants use smooth sine/triangle or a slow 4-bar ramp sweep; this adds a drawn asymmetric half-ramp/half-hold LFO that makes the phaser itself the rhythmic element, and its mirrored (reverse) form.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "u2V7FaccThA",
+    "url": "https://www.youtube.com/watch?v=u2V7FaccThA",
+    "title": "Harmor Synth 2: Rhythmic Phaser Pad / Going Backwards Effect",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (original language); carry-over from 2026-12-14 (rate-limited then), fetched 2026-12-15",
+    "distilled_path": "distilled/u2V7FaccThA/agent-skill-rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell.json",
+    "batch": "2026-12-15-synth-youtube-skill-hunt"
+  },
+  "prerequisites": [
+    "A synth or effect whose phaser modulation shape can be drawn (custom LFO/envelope shape), or a phaser whose centre frequency can be modulated by a drawable LFO / automation lane",
+    "A saw or square oscillator and a low-pass filter"
+  ],
+  "inputs": [
+    {"name": "pad_notes", "type": "midi", "description": "Held pad chords/notes", "required": true},
+    {"name": "tempo_bpm", "type": "number", "description": "Song tempo so the drawn cycle can be synced to the groove", "required": false}
+  ],
+  "outputs": [
+    {"name": "rhythmic_phaser_pad", "type": "instrument patch", "description": "Pad whose phaser sweep pulses once per cycle (rise, then hold)"},
+    {"name": "reverse_swell_variant", "type": "instrument patch", "description": "Same pad with the mirrored shape for a 'going backwards' feel"}
+  ],
+  "constraints": [
+    "The transcript gives no numeric rate, depth or filter values; the speed is adjusted by ear ('mess with the speed'). Do not treat any number here as from the source.",
+    "Portable mapping: Harmor 'phaser custom shape' = a drawable LFO driving phaser centre frequency/offset in any synth, or an automation/LFO-tool lane on a phaser insert.",
+    "Matt's taste: a phaser moves notches, not pitch, so pitch stays steady; keep it that way (no pitch-modulating chorus/vibrato added). If the drawn shape has an instant jump at the cycle reset and it ticks, add a few ms of smoothing on the reset so no clicking texture appears.",
+    "If drums are used, they enter early (about a count of 8, about 12 seconds); only pad before that (Matt's preference).",
+    "Original synthesis; not affiliated with Image-Line. Ignore like/subscribe outro.",
+    "Steps are grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {"n": 1, "action": "Start from a default patch with a saw (try a square afterwards for a hollower variant) and put a low-pass filter on it; keep the level modest.", "tool": "Oscillator + low-pass filter", "expect": "Plain, slightly darkened saw pad"},
+    {"n": 2, "action": "Enable the phaser and switch its modulation shape to a custom/drawable shape; reset it to the default shape first.", "tool": "Phaser with custom LFO shape", "expect": "Phaser sweeping with an editable shape"},
+    {"n": 3, "action": "Draw the shape: add one point in the middle and drag the second half all the way down so the curve ramps up over the first half of the cycle and then stays flat for the second half.", "tool": "LFO shape editor", "expect": "Phaser swoops once then rests each cycle, giving a rhythmic pulsing pad"},
+    {"n": 4, "action": "Adjust the phaser speed until the pulse feels rhythmic with the track (sync to tempo if available).", "tool": "Phaser rate", "expect": "Pulse lands in time with the groove"},
+    {"n": 5, "action": "Optional: turn on a harmonizer (added harmonic copies) for a richer, brighter rhythmic pad.", "tool": "Harmonizer / pitch-stacked harmonic layer", "expect": "Thicker pad with the same rhythmic sweep"},
+    {"n": 6, "action": "Reverse-swell variant: draw the opposite (mirrored) shape so the sweep runs the other way; this gives the 'stuff going backwards', looking-back-in-the-past feeling used for nostalgic sections or transitions.", "tool": "LFO shape editor", "expect": "Sweep sounds like reversed audio swelling in"}
+  ],
+  "verification": [
+    "Phaser modulation shape is asymmetric: ramp for the first half of the cycle, flat for the second half",
+    "Listening confirms one audible sweep-then-rest per cycle (rhythmic pulse) at the chosen rate",
+    "The mirrored-shape variant audibly reverses the sweep direction",
+    "Pitch of the pad is unchanged by the effect (no vibrato) and there is no click at the cycle reset"
+  ],
+  "tags": ["phaser", "pads", "lfo-shape", "rhythmic-modulation", "reverse-effect", "harmor", "modulation"],
+  "curriculum_ids": ["curriculum-cinematic-hybrid-synth"],
+  "mcp_resource": "skill://rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell"
+}

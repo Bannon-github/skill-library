@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "id": "breakdown-and-break-root-hold-transform-reprise",
+  "name": "'Breakdown and break' into an airy theme: duplicate time, drop the kick, peel hats/percussion/sub/basses so all stop by the break while a bass pad holds the song's root note, filter the hats out; keep sections in 16/32-bar groups; and a 'transform' reprise transition (first half fades the theme, second half brings the themes back)",
+  "goal": "Replace a harsh cut from a driving section into a pad/piano theme with a 'breakdown and break': duplicate the time before the theme, drop the kick, then peel elements back across the breakdown (filter the hats out, stop hats, percussion, sub bass and basses) so by the break only a bass pad holding the root note of the key remains, then the theme enters; keep all sections as groups of 16 or 32 bars (4x8-bar intro, 4x8-bar exposition) so DJs can mix; reach the recap/reprise with a 'transform' section whose first half stays on the theme while fading it out and whose second half brings the themes back. Delta vs the build/drop cluster: adds the single held root-note pad as the bridge into the theme, the 16/32-bar section-length rule, and the half-fade/half-return reprise transition.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "yQkspYcBuvU",
+    "url": "https://www.youtube.com/watch?v=yQkspYcBuvU",
+    "title": "How to Make Uplifting Trance – EP 10: Breakdown & Transition Design",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (original language)",
+    "distilled_path": "distilled/yQkspYcBuvU/agent-skill-breakdown-and-break-root-hold-transform-reprise.json",
+    "batch": "2026-12-15-synth-youtube-skill-hunt"
+  },
+  "prerequisites": [
+    "An arrangement with a driving section followed by a pad/piano theme and a later reprise",
+    "A DAW with time insert/duplicate and filter automation"
+  ],
+  "inputs": [
+    {"name": "song_key", "type": "string", "description": "Key of the track; the held pad note is its root (source: E minor -> E)", "required": true},
+    {"name": "arrangement", "type": "DAW project", "description": "Sections with a harsh transition into the theme", "required": true}
+  ],
+  "outputs": [
+    {"name": "breakdown_and_break", "type": "arrangement section", "description": "Inserted breakdown that peels to a held root pad, then the theme"},
+    {"name": "transform_reprise", "type": "arrangement section", "description": "Half-fade/half-return transition into the recap"}
+  ],
+  "constraints": [
+    "Section lengths in groups of 16 or 32 bars; avoid odd 8-bar-only transitions in DJ-oriented tracks (source: a DJ refused a track over this). For non-DJ ambient pieces this is a guideline, not a rule.",
+    "Source framework: intro 4 x 8-bar loops, exposition 4 x 8-bar loops (some use 6), then breakdown-and-break into the theme; full structure came out at about 8 minutes, then cut or extend.",
+    "A snare build-up is an optional alternative; this recipe works without one.",
+    "Matt's taste: if drums are used, they enter early (about a count of 8, about 12 s), only pad before that; the held root pad must stay steady in pitch (no wobble).",
+    "Genre example is uplifting trance; mapping to our ambient/cinematic system: driving section -> pulse/drum section, theme -> pad/piano/lead motif.",
+    "Steps are grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {"n": 1, "action": "Listen to the harsh driving-to-theme cut, then insert/duplicate time before the theme to make room for a breakdown (in 16- or 32-bar groups).", "tool": "Insert/duplicate time", "expect": "Empty or duplicated span before the theme, labelled 'breakdown'"},
+    {"n": 2, "action": "In the inserted breakdown drop the kick entirely.", "expect": "Energy drops but groove elements remain"},
+    {"n": 3, "action": "Peel the music back across the breakdown: filter the hi-hats out with filter automation, and stop hats, percussion, sub bass and the other basses so by the break they are all gone.", "tool": "Filter automation, clip edits", "expect": "Gradual clearing of space; nothing rhythmic left at the break"},
+    {"n": 4, "action": "Through the break hold one long bass-pad note on the root of the key (E for E minor).", "tool": "MIDI note", "expect": "Single sustained root bridges into the theme"},
+    {"n": 5, "action": "Bring in the airy theme (pads and piano; optionally a supersaw lead section after it, extending the theme by duplicating time).", "expect": "Smooth arrival of the theme after the root hold"},
+    {"n": 6, "action": "For the move from the main section back to the recap/reprise, add a 'transform' section: in its first half stay on the theme while fading it out; in its second half bring the themes back in.", "tool": "Volume/filter automation", "expect": "Seamless transfer into the reprise rather than a hard cut"}
+  ],
+  "verification": [
+    "All section lengths are multiples of 16 bars (or a stated exception)",
+    "Kick absent in the breakdown; hats, percussion, sub and basses stopped by the break",
+    "A single sustained pad note on the key's root spans the break",
+    "Transform section: theme level falls in its first half and themes return in its second half",
+    "Listening test: no harsh cut into the theme or the reprise"
+  ],
+  "tags": ["arrangement", "breakdown", "transitions", "song-structure", "reprise", "trance", "dj-friendly"],
+  "curriculum_ids": ["curriculum-cinematic-hybrid-synth"],
+  "mcp_resource": "skill://breakdown-and-break-root-hold-transform-reprise"
+}

@@ -1,0 +1,174 @@
+{
+ "video_id": "yQkspYcBuvU",
+ "started_at": "2026-12-15T16:24:09.640910+00:00",
+ "outcome": "CANDIDATES_READY",
+ "route": "auto-target-original-audio",
+ "language_code": "en",
+ "original_language": "en",
+ "is_generated": true,
+ "translated": false,
+ "translation_method": null,
+ "domain": "arrangement",
+ "graph": {
+  "video_id": "yQkspYcBuvU",
+  "domain": "arrangement",
+  "out": "/workspace/skill-library/raw/yQkspYcBuvU/graph.json",
+  "segments": 259,
+  "windows": 67,
+  "nodes": 17,
+  "edges": 19,
+  "nodes_by_type": {
+   "technique": 3,
+   "concept": 5,
+   "step": 8,
+   "phrase": 1
+  },
+  "edges_by_type": {
+   "mentions": 12,
+   "precedes": 7
+  },
+  "words": 1462
+ },
+ "gaps": {
+  "video_id": "yQkspYcBuvU",
+  "graph_nodes": 17,
+  "graph_edges": 19,
+  "terms_checked": 9,
+  "terms_covered": 0,
+  "gap_nodes": 9,
+  "gap_nodes_excl_phrases": 8,
+  "relations_checked": 0,
+  "gap_edges": 0,
+  "candidates": 1,
+  "kg": {
+   "videos": 383,
+   "nodes": 1845,
+   "edges": 492,
+   "uncovered_nodes": 25,
+   "uncovered_edges": 220
+  },
+  "candidate_ids": [
+   "arrangement-section-breakdown-transition-1-00"
+  ],
+  "decision": "GAP",
+  "covered_verdict": {
+   "reasons": [
+    "dense gap-step candidates",
+    "uncovered techniques: technique:transition",
+    "thin procedure evidence (1 items) and best single-skill topic profile 0.0 < 0.8"
+   ],
+   "best_skill": null,
+   "profile_share": 0.0,
+   "best_proc_overlap": 0.0,
+   "specific_items": 1,
+   "uncovered_techniques": [
+    "technique:transition"
+   ],
+   "video_novelty": 0.066,
+   "video_novelty_verdict": "NOVEL"
+  }
+ },
+ "decisions": [
+  {
+   "q": "Q0 pipeline env importable?",
+   "a": true
+  },
+  {
+   "q": "Q1 transcript already saved?",
+   "a": false,
+   "then": "fetch via track ladder"
+  },
+  {
+   "q": "Q2 track ladder produced English text?",
+   "a": true,
+   "evidence": "auto-target-original-audio"
+  },
+  {
+   "q": "Q3 transcript usable (>=150 words, not music-only)?",
+   "a": true,
+   "evidence": {
+    "words": 1468,
+    "music_markers": 6
+   }
+  },
+  {
+   "q": "Q4 English text is a translation?",
+   "a": false,
+   "evidence": "direct"
+  },
+  {
+   "q": "Q5 domain lexicon matched (>=8 hits)?",
+   "a": true,
+   "evidence": {
+    "domain": "arrangement",
+    "scores": {
+     "arrangement": 41,
+     "blender": 0,
+     "crypto": 0,
+     "drone": 0,
+     "sidehustle": 0,
+     "synth": 15
+    }
+   }
+  },
+  {
+   "q": "Q6 term graph built?",
+   "a": true,
+   "evidence": {
+    "nodes": 17,
+    "edges": 19
+   }
+  },
+  {
+   "q": "Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)?",
+   "a": true,
+   "evidence": {
+    "gap_nodes_excl_phrases": 8,
+    "gap_edges": 0,
+    "candidates": 1,
+    "covered_verdict": {
+     "reasons": [
+      "dense gap-step candidates",
+      "uncovered techniques: technique:transition",
+      "thin procedure evidence (1 items) and best single-skill topic profile 0.0 < 0.8"
+     ],
+     "best_skill": null,
+     "profile_share": 0.0,
+     "best_proc_overlap": 0.0,
+     "specific_items": 1,
+     "uncovered_techniques": [
+      "technique:transition"
+     ],
+     "video_novelty": 0.066,
+     "video_novelty_verdict": "NOVEL"
+    }
+   },
+   "then": "NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py"
+  }
+ ],
+ "fetch_decisions": [
+  {
+   "q": "yt-dlp probe ok? (availability + original language)",
+   "a": true,
+   "evidence": "en"
+  },
+  {
+   "q": "transcript tracks listed?",
+   "a": true,
+   "evidence": [
+    "en(auto)"
+   ]
+  },
+  {
+   "q": "track ladder",
+   "a": [
+    "2:auto-target-original-audio:en"
+   ]
+  },
+  {
+   "q": "fetch auto-target-original-audio (en)",
+   "a": true
+  }
+ ],
+ "finished_at": "2026-12-15T16:24:12.293270+00:00"
+}

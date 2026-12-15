@@ -1,0 +1,193 @@
+{
+ "video_id": "ra-mZivYchk",
+ "started_at": "2026-12-15T16:33:10.805876+00:00",
+ "outcome": "CANDIDATES_READY",
+ "route": "auto-target-original-audio",
+ "language_code": "en",
+ "original_language": "en-US",
+ "is_generated": true,
+ "translated": false,
+ "translation_method": null,
+ "domain": "synth",
+ "graph": {
+  "video_id": "ra-mZivYchk",
+  "domain": "synth",
+  "out": "/workspace/skill-library/raw/ra-mZivYchk/graph.json",
+  "segments": 315,
+  "windows": 52,
+  "nodes": 83,
+  "edges": 136,
+  "nodes_by_type": {
+   "tool": 1,
+   "param": 15,
+   "module": 11,
+   "value": 5,
+   "step": 35,
+   "technique": 5,
+   "concept": 5,
+   "phrase": 6
+  },
+  "edges_by_type": {
+   "part-of": 16,
+   "sets": 5,
+   "mentions": 81,
+   "precedes": 34
+  },
+  "words": 2308
+ },
+ "gaps": {
+  "video_id": "ra-mZivYchk",
+  "graph_nodes": 83,
+  "graph_edges": 136,
+  "terms_checked": 43,
+  "terms_covered": 3,
+  "gap_nodes": 40,
+  "gap_nodes_excl_phrases": 37,
+  "relations_checked": 5,
+  "gap_edges": 5,
+  "candidates": 1,
+  "kg": {
+   "videos": 389,
+   "nodes": 1872,
+   "edges": 496,
+   "uncovered_nodes": 25,
+   "uncovered_edges": 224
+  },
+  "candidate_ids": [
+   "synth-attack-decay-time-noise-0-22"
+  ],
+  "decision": "GAP",
+  "covered_verdict": {
+   "reasons": [
+    "dense gap-step candidates",
+    "uncovered techniques: technique:pitch_envelope, technique:saturation_devices, technique:transient_splice, technique:multiband",
+    "best single-skill procedure overlap 0.0 < 0.5"
+   ],
+   "best_skill": null,
+   "profile_share": 0.0,
+   "best_proc_overlap": 0.0,
+   "specific_items": 12,
+   "uncovered_techniques": [
+    "technique:pitch_envelope",
+    "technique:saturation_devices",
+    "technique:transient_splice",
+    "technique:multiband"
+   ],
+   "video_novelty": 0.05,
+   "video_novelty_verdict": "NOVEL"
+  }
+ },
+ "decisions": [
+  {
+   "q": "Q0 pipeline env importable?",
+   "a": true
+  },
+  {
+   "q": "Q1 transcript already saved?",
+   "a": false,
+   "then": "fetch via track ladder"
+  },
+  {
+   "q": "Q2 track ladder produced English text?",
+   "a": true,
+   "evidence": "auto-target-original-audio"
+  },
+  {
+   "q": "Q3 transcript usable (>=150 words, not music-only)?",
+   "a": true,
+   "evidence": {
+    "words": 2320,
+    "music_markers": 12
+   }
+  },
+  {
+   "q": "Q4 English text is a translation?",
+   "a": false,
+   "evidence": "direct"
+  },
+  {
+   "q": "Q5 domain lexicon matched (>=8 hits)?",
+   "a": true,
+   "evidence": {
+    "domain": "synth",
+    "scores": {
+     "arrangement": 11,
+     "blender": 8,
+     "crypto": 2,
+     "drone": 0,
+     "sidehustle": 8,
+     "synth": 128
+    }
+   }
+  },
+  {
+   "q": "Q6 term graph built?",
+   "a": true,
+   "evidence": {
+    "nodes": 83,
+    "edges": 136
+   }
+  },
+  {
+   "q": "Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)?",
+   "a": true,
+   "evidence": {
+    "gap_nodes_excl_phrases": 37,
+    "gap_edges": 5,
+    "candidates": 1,
+    "covered_verdict": {
+     "reasons": [
+      "dense gap-step candidates",
+      "uncovered techniques: technique:pitch_envelope, technique:saturation_devices, technique:transient_splice, technique:multiband",
+      "best single-skill procedure overlap 0.0 < 0.5"
+     ],
+     "best_skill": null,
+     "profile_share": 0.0,
+     "best_proc_overlap": 0.0,
+     "specific_items": 12,
+     "uncovered_techniques": [
+      "technique:pitch_envelope",
+      "technique:saturation_devices",
+      "technique:transient_splice",
+      "technique:multiband"
+     ],
+     "video_novelty": 0.05,
+     "video_novelty_verdict": "NOVEL"
+    }
+   },
+   "then": "NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py"
+  }
+ ],
+ "fetch_decisions": [
+  {
+   "q": "yt-dlp probe ok? (availability + original language)",
+   "a": true,
+   "evidence": "en-US"
+  },
+  {
+   "q": "transcript tracks listed?",
+   "a": true,
+   "evidence": [
+    "en(auto)",
+    "fr-FR(auto)",
+    "de-DE(auto)",
+    "hi(auto)",
+    "id(auto)",
+    "it(auto)",
+    "pt-BR(auto)",
+    "es-US(auto)"
+   ]
+  },
+  {
+   "q": "track ladder",
+   "a": [
+    "2:auto-target-original-audio:en"
+   ]
+  },
+  {
+   "q": "fetch auto-target-original-audio (en)",
+   "a": true
+  }
+ ],
+ "finished_at": "2026-12-15T16:33:14.220460+00:00"
+}

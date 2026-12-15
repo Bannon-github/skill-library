@@ -134,6 +134,12 @@
         "video_id": "fOZvAyiQgd4",
         "url": "https://www.youtube.com/watch?v=fOZvAyiQgd4",
         "title": "Cinematic Percussion Mix Techniques in Logic Pro12"
+      },
+      {
+        "from_skill": "three-part-snare-kick-looped-noise-freqshift-retune",
+        "video_id": "ra-mZivYchk",
+        "url": "https://www.youtube.com/watch?v=ra-mZivYchk",
+        "title": "Punchy Drums with Operator"
       }
     ]
   },
@@ -540,6 +546,22 @@
         "On the drum bus, sweep a narrow EQ band and solo/listen to it for ~4 bars to find a harsh band; release and notice it in context.",
         "Make that band dynamic and cut slightly (source: ~1.5 dB default, ~3-4 dB when loud); compare bypassed/active."
       ]
+    },
+    {
+      "from_skill": "three-part-snare-kick-looped-noise-freqshift-retune",
+      "name": "Punchy snare and kick from four parallel oscillators as transient / body / tail: fixed-pitch 200 Hz body with a 350 ms pitch-envelope sweep, a looped-noise transient (repeatable click, phase picks the flavour), a white-noise tail fading in over ~100 ms, drive + soft-clip glue, an up-sweeping high-pass envelope that strips tail lows, multiband upward compression on the tail, and frequency-shifter retuning that keeps timbre and length",
+      "goal": "Synthesize a snare (and then a kick) by building the three parts of a drum hit on separate parallel oscillators: transient (a few ms), body (a 20-200 ms tone that gives punch) and tail. Snare: body = fixed 200 Hz sine with amp attack ~50 ms / decay ~100 ms and a full-depth pitch envelope with ~350 ms decay; transient = looped noise (identical every hit) fixed at 200 Hz with ~10 ms attack and very short decay, oscillator phase choosing the click; tail = white noise fading in (~100 ms attack) after body and transient. Glue with a drive filter (trim level as drive rises, resonance low), EQ, and a soft-clip compressor; render, edit, add a 100%-wet reverb chain for a gated feel, shape the tail with multiband upward compression/expansion, retune with a frequency shifter instead of transposing. Kick: fixed 60 -> 40 Hz body, attack ~100-150 ms, decay ~100 ms, pitch envelope with curved segments, looped-noise transient at ~300 Hz, EQ cut low-mids and small boost ~100 Hz, soft-clip; optionally splice the snare's transient onto the kick body. Delta vs the drum-synthesis cluster: parallel-oscillator 3-part build with repeatable looped-noise clicks, the fade-in noise tail, freq-shifter retune and multiband tail shaping, plus a filter envelope that sweeps a high-pass up to keep body lows but remove tail lows.",
+      "steps": [
+        "Route the synth's oscillators in parallel so each is independent. Snare body: sine in fixed-frequency mode at 200 Hz, amp initial level up, sustain 0, attack ~50 ms, decay ~100 ms; enable the pitch envelope at full depth with ~350 ms decay for a sweep.",
+        "Transient: second oscillator set to looped noise (repeatable), fixed at 200 Hz, attack ~10 ms, very short decay, sustain 0; change oscillator phase to pick a different click; shorten and raise it to taste.",
+        "Tail: third oscillator white noise with attack ~100 ms (fades in after transient and body), sustain down; balance levels.",
+        "Glue: switch to a drive-capable filter, raise drive while lowering output to compensate, keep resonance low; EQ the noise; soft-clip compressor, lower threshold until the transient snaps, add makeup gain.",
+        "Render to audio; splice out part of the sweep and crossfade for a more natural, less sweepy hit; add a 100%-wet reverb in a parallel chain with lows cut and automate the chain level so the body/transient stay dry and the tail is wide (gated feel).",
+        "Shape the tail with multiband dynamics: set the low band above the body, upward-compress the mid band so the mid noise rings longer, upward-expand the top band to shorten the highest tail; turn off soft knee/RMS; render and fade.",
+        "Retune the drum with a frequency shifter (fine knob) instead of transposition; optionally layer a clap with a fade so the snare transient cuts through, give the clap a 100%-wet reverb plus chorus; fill any amplitude dip by boosting and crossfading, then consolidate.",
+        "In a sampler, high-pass tuned to the fundamental with a little resonance and gentle slope, add drive, and use the filter envelope to sweep the high-pass cutoff upward over the hit so the tail loses lows while transient and body keep them; optionally a very short pitch envelope on the transient.",
+        "Kick: sine fixed at 60 Hz (then lowered to 40 Hz), initial up, sustain 0, attack ~100-150 ms, decay ~100 ms, drive on; pitch envelope initial fully up with attack brought forward and curved segments; looped-noise transient at ~300 Hz; use the global time control to scale all envelope times; EQ: cut low mids, small boost ~100 Hz; soft-clip; optionally splice the snare's transient onto the kick body with crossfades."
+      ]
     }
   ],
   "merged_from": [
@@ -563,7 +585,8 @@
     "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
     "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity",
     "realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas",
-    "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band"
+    "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band",
+    "three-part-snare-kick-looped-noise-freqshift-retune"
   ],
   "tags": [
     "808",
@@ -622,6 +645,7 @@
     "industrial-cinematic-drum-loop-minus-24st-hits-key-tuned-boom-3-band-distortion-mids-highs-pipe-resonator-snare-long-ir-verb-7pct-bus-multiband-drive-ott-parallel-comp-31pct-render",
     "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity",
     "realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas",
-    "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band"
+    "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band",
+    "three-part-snare-kick-looped-noise-freqshift-retune"
   ]
 }

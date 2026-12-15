@@ -155,3 +155,12 @@ Source: [Cubase Tutorial - Adding movement to a reverb tail using a phaser](http
 - On the source part, enable a send to the return and set it about halfway; set the return fader to blend wet against dry.
 - Insert a phaser after the reverb on the return: tempo sync off, rate ~0.2 Hz, mix ~50%, stereo spread ~75%, feedback ~50%.
 - Adjust to taste: more feedback = more exaggerated, resonant sweep; faster rate = quicker sweep; return to a slow rate for pads/ambient.
+
+### Rhythmic phaser pad from a custom half-ramp phaser LFO (rise then flat), plus the mirrored shape for a 'going backwards' reverse-swell feel
+Source: [Harmor Synth 2: Rhythmic Phaser Pad / Going Backwards Effect](https://www.youtube.com/watch?v=u2V7FaccThA) · was `rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell`
+- Start from a default patch with a saw (try a square afterwards for a hollower variant) and put a low-pass filter on it; keep the level modest.
+- Enable the phaser and switch its modulation shape to a custom/drawable shape; reset it to the default shape first.
+- Draw the shape: add one point in the middle and drag the second half all the way down so the curve ramps up over the first half of the cycle and then stays flat for the second half.
+- Adjust the phaser speed until the pulse feels rhythmic with the track (sync to tempo if available).
+- Optional: turn on a harmonizer (added harmonic copies) for a richer, brighter rhythmic pad.
+- Reverse-swell variant: draw the opposite (mirrored) shape so the sweep runs the other way; this gives the 'stuff going backwards', looking-back-in-the-past feeling used for nostalgic sections or transitions.

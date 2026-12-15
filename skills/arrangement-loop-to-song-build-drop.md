@@ -206,3 +206,22 @@ Source: [Perfecting Arrangement & The Drop - Progressive House from scratch pt.2
 - At the end of the breakdown, automate a gain dip of up to -1.5 dB on the final output fader after the last limiter, returning to 0 dB at the drop.
 - After the drop has played, mute all hats and percussion for a stretch, then bring them back to create a 'second drop' without adding new material.
 - Remove the repeated lead (and other looping melodic parts) for a few bars and reintroduce it so the track stops sounding like a loop.
+
+### Smooth transition into a breakdown: fade kick+bass out with a gradual low-pass plus a rising high-pass that converge until the part vanishes into its reverb tail, a filtered white-noise bed ducked ~50% by an LFO-tool sidechain, a quiet faded sub drop, and the same HP+LP pair used in reverse to bring parts 'in from nowhere'
+Source: [How to Transition Into a Breakdown Smoothly (Psytrance Arrangement)](https://www.youtube.com/watch?v=YwfMpeXHotM) · was `smooth-breakdown-entry-converging-hp-lp-noise-bed`
+- Diagnose: if the move into the breakdown feels jarring, check whether the kick and bass stop instantly; that sudden loss of low end is usually the problem, not the parts themselves.
+- Automate a low-pass on the kick+bass so it closes gradually over the end of the section (slower than an instant stop), bringing the high frequencies down at the end.
+- At the same time raise a high-pass on the same group so the high-pass and low-pass converge; when they cross, the sound disappears. Let a short reverb carry a tail past the cut.
+- Optional musical lead-in: where the melody moves across notes before the break, move the bass with it (step the bass up a couple of notes following the melody) instead of holding one note.
+- Add a long filtered white-noise layer across the transition to build tension, and duck it with a volume-shaper/LFO-tool sidechain set to about 50% depth.
+- Optionally place a quiet sub drop (or a small sweep/transition hit with a touch of reverb) at the seam, fading in its first part and EQing it down if it is too aggressive.
+- Reverse use: to bring a new element in (e.g. a break-beat loop under the breakdown for momentum), start with the HP and LP closed on each other and open them over time so it appears 'from nowhere'; also usable for parts leaving the track.
+
+### 'Breakdown and break' into an airy theme: duplicate time, drop the kick, peel hats/percussion/sub/basses so all stop by the break while a bass pad holds the song's root note, filter the hats out; keep sections in 16/32-bar groups; and a 'transform' reprise transition (first half fades the theme, second half brings the themes back)
+Source: [How to Make Uplifting Trance – EP 10: Breakdown & Transition Design](https://www.youtube.com/watch?v=yQkspYcBuvU) · was `breakdown-and-break-root-hold-transform-reprise`
+- Listen to the harsh driving-to-theme cut, then insert/duplicate time before the theme to make room for a breakdown (in 16- or 32-bar groups).
+- In the inserted breakdown drop the kick entirely.
+- Peel the music back across the breakdown: filter the hi-hats out with filter automation, and stop hats, percussion, sub bass and the other basses so by the break they are all gone.
+- Through the break hold one long bass-pad note on the root of the key (E for E minor).
+- Bring in the airy theme (pads and piano; optionally a supersaw lead section after it, extending the theme by duplicating time).
+- For the move from the main section back to the recap/reprise, add a 'transform' section: in its first half stay on the theme while fading it out; in its second half bring the themes back in.

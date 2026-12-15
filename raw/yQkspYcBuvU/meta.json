@@ -1,0 +1,46 @@
+{
+  "video_id": "yQkspYcBuvU",
+  "title": "How to Make Uplifting Trance – EP 10: Breakdown & Transition Design",
+  "url": "https://www.youtube.com/watch?v=yQkspYcBuvU",
+  "fetched_at": "2026-12-15T16:24:09.641079+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "Brandon Beatty Trance",
+  "duration": 843,
+  "ok": true,
+  "cue_count": 285,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/yQkspYcBuvU/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/yQkspYcBuvU/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

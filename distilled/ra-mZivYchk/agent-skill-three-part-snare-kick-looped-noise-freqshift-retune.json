@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "id": "three-part-snare-kick-looped-noise-freqshift-retune",
+  "name": "Punchy snare and kick from four parallel oscillators as transient / body / tail: fixed-pitch 200 Hz body with a 350 ms pitch-envelope sweep, a looped-noise transient (repeatable click, phase picks the flavour), a white-noise tail fading in over ~100 ms, drive + soft-clip glue, an up-sweeping high-pass envelope that strips tail lows, multiband upward compression on the tail, and frequency-shifter retuning that keeps timbre and length",
+  "goal": "Synthesize a snare (and then a kick) by building the three parts of a drum hit on separate parallel oscillators: transient (a few ms), body (a 20-200 ms tone that gives punch) and tail. Snare: body = fixed 200 Hz sine with amp attack ~50 ms / decay ~100 ms and a full-depth pitch envelope with ~350 ms decay; transient = looped noise (identical every hit) fixed at 200 Hz with ~10 ms attack and very short decay, oscillator phase choosing the click; tail = white noise fading in (~100 ms attack) after body and transient. Glue with a drive filter (trim level as drive rises, resonance low), EQ, and a soft-clip compressor; render, edit, add a 100%-wet reverb chain for a gated feel, shape the tail with multiband upward compression/expansion, retune with a frequency shifter instead of transposing. Kick: fixed 60 -> 40 Hz body, attack ~100-150 ms, decay ~100 ms, pitch envelope with curved segments, looped-noise transient at ~300 Hz, EQ cut low-mids and small boost ~100 Hz, soft-clip; optionally splice the snare's transient onto the kick body. Delta vs the drum-synthesis cluster: parallel-oscillator 3-part build with repeatable looped-noise clicks, the fade-in noise tail, freq-shifter retune and multiband tail shaping, plus a filter envelope that sweeps a high-pass up to keep body lows but remove tail lows.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "ra-mZivYchk",
+    "url": "https://www.youtube.com/watch?v=ra-mZivYchk",
+    "title": "Punchy Drums with Operator",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (original language)",
+    "distilled_path": "distilled/ra-mZivYchk/agent-skill-three-part-snare-kick-looped-noise-freqshift-retune.json",
+    "batch": "2026-12-15-synth-youtube-skill-hunt"
+  },
+  "prerequisites": [
+    "An FM/multi-operator synth that can run 3-4 oscillators in parallel (no modulation between them) with fixed-frequency mode, per-osc envelopes, a pitch envelope and noise (looped and white)",
+    "Audio editing (splice/crossfade), reverb, EQ, multiband dynamics, a soft-clip compressor or clipper, a frequency shifter"
+  ],
+  "inputs": [
+    {"name": "target_drum", "type": "string", "description": "snare or kick", "required": true}
+  ],
+  "outputs": [
+    {"name": "rendered_drum_one_shot", "type": "audio", "description": "Consolidated snare/kick sample ready for a drum sampler"}
+  ],
+  "constraints": [
+    "Values from the transcript (Ableton Operator, approximate by ear): anatomy transient = several ms, body = 20-200 ms; snare body fixed 200 Hz, attack 50 ms, decay 100 ms, pitch envelope full up with ~350 ms decay; transient looped noise fixed 200 Hz, attack 10 ms, very short decay; tail white noise attack ~100 ms; kick body fixed 60 Hz then 40 Hz, attack 100 then 150 ms, decay 100 ms; kick transient looped noise at 300 Hz; kick EQ small boost ~100 Hz and a low-mid cut.",
+    "Use looped noise for the transient (same click every hit); use white noise for the tail (looped noise there sounds tonal).",
+    "No gaps or deep amplitude dips inside the hit; boost and crossfade any dip.",
+    "Retune drums with a frequency shifter (fine) rather than transpose, which changes length and timbre.",
+    "Judge transients in context and on more than headphones (headphones exaggerate or hide transients).",
+    "Matt's taste: one clean transient per hit is fine; avoid turning layered metallic Foley/ringers into rapid clicking textures; pitch envelopes are part of the drum's attack, the musical pitch stays steady.",
+    "Portable mapping: Operator parallel algorithm = four independent oscillators summed; PRD filter drive = any drive/saturating filter; Glue soft clip = clipper/limiter with zero attack; Drum Rack = any sampler. Not affiliated with Ableton.",
+    "Steps are grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {"n": 1, "action": "Route the synth's oscillators in parallel so each is independent. Snare body: sine in fixed-frequency mode at 200 Hz, amp initial level up, sustain 0, attack ~50 ms, decay ~100 ms; enable the pitch envelope at full depth with ~350 ms decay for a sweep.", "tool": "Multi-oscillator synth", "expect": "Tonal 'punch' with a downward sweep"},
+    {"n": 2, "action": "Transient: second oscillator set to looped noise (repeatable), fixed at 200 Hz, attack ~10 ms, very short decay, sustain 0; change oscillator phase to pick a different click; shorten and raise it to taste.", "tool": "Noise oscillator", "expect": "Sharp, identical attack click on every hit"},
+    {"n": 3, "action": "Tail: third oscillator white noise with attack ~100 ms (fades in after transient and body), sustain down; balance levels.", "tool": "Noise oscillator", "expect": "Noisy snare tail rising out of the body"},
+    {"n": 4, "action": "Glue: switch to a drive-capable filter, raise drive while lowering output to compensate, keep resonance low; EQ the noise; soft-clip compressor, lower threshold until the transient snaps, add makeup gain.", "tool": "Drive filter, EQ, soft-clip", "expect": "Snappier, glued snare with added harmonics"},
+    {"n": 5, "action": "Render to audio; splice out part of the sweep and crossfade for a more natural, less sweepy hit; add a 100%-wet reverb in a parallel chain with lows cut and automate the chain level so the body/transient stay dry and the tail is wide (gated feel).", "tool": "Audio edit, reverb chain", "expect": "Dry punchy front with a wide short tail"},
+    {"n": 6, "action": "Shape the tail with multiband dynamics: set the low band above the body, upward-compress the mid band so the mid noise rings longer, upward-expand the top band to shorten the highest tail; turn off soft knee/RMS; render and fade.", "tool": "Multiband dynamics", "expect": "Independent control of tail length per band"},
+    {"n": 7, "action": "Retune the drum with a frequency shifter (fine knob) instead of transposition; optionally layer a clap with a fade so the snare transient cuts through, give the clap a 100%-wet reverb plus chorus; fill any amplitude dip by boosting and crossfading, then consolidate.", "tool": "Frequency shifter, layering", "expect": "Tuned snare with timbre and length intact"},
+    {"n": 8, "action": "In a sampler, high-pass tuned to the fundamental with a little resonance and gentle slope, add drive, and use the filter envelope to sweep the high-pass cutoff upward over the hit so the tail loses lows while transient and body keep them; optionally a very short pitch envelope on the transient.", "tool": "Sampler filter + envelope", "expect": "Clean low end after the body"},
+    {"n": 9, "action": "Kick: sine fixed at 60 Hz (then lowered to 40 Hz), initial up, sustain 0, attack ~100-150 ms, decay ~100 ms, drive on; pitch envelope initial fully up with attack brought forward and curved segments; looped-noise transient at ~300 Hz; use the global time control to scale all envelope times; EQ: cut low mids, small boost ~100 Hz; soft-clip; optionally splice the snare's transient onto the kick body with crossfades.", "tool": "Multi-oscillator synth, EQ, soft-clip", "expect": "Punchy, deep kick with a defined click"}
+  ],
+  "verification": [
+    "Snare patch has three independent layers: 200 Hz body with ~350 ms pitch-envelope decay, looped-noise transient (~10 ms attack), white-noise tail with ~100 ms attack",
+    "Rendered hit has no internal amplitude gap",
+    "Retuned versions keep the same length (frequency shifter, not transpose)",
+    "Kick body is fixed at 40-60 Hz with a pitch-envelope punch and a ~300 Hz looped-noise transient",
+    "Spectrogram: lows present during transient/body, reduced in the tail after the high-pass sweep"
+  ],
+  "tags": ["drum-synthesis", "snare", "kick", "transient", "noise", "frequency-shifter", "multiband", "resampling"],
+  "curriculum_ids": ["curriculum-cinematic-hybrid-synth"],
+  "mcp_resource": "skill://three-part-snare-kick-looped-noise-freqshift-retune"
+}

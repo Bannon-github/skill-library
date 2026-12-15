@@ -62,6 +62,12 @@
         "video_id": "cVdEtw225rA",
         "url": "https://www.youtube.com/watch?v=cVdEtw225rA",
         "title": "The Phaser-Flanger Secret Professional Producers Use"
+      },
+      {
+        "from_skill": "haas-split-delay-1ms-15ms-two-chain-setup",
+        "video_id": "gcIE-g8G-cU",
+        "url": "https://www.youtube.com/watch?v=gcIE-g8G-cU",
+        "title": "4 techniques to widen your sound - production tips for more stereo width"
       }
     ]
   },
@@ -273,6 +279,20 @@
         "Optionally add a chorus as another 100%-wet parallel chain, turn its amount up and set its chain fader low for extra shine.",
         "Switch the doubler modulation rate from synced to Hz, set ~1-3 Hz with a lower amount, copy those settings to the other chains, and reduce amount further on the latest copies; A/B against dry."
       ]
+    },
+    {
+      "from_skill": "haas-split-delay-1ms-15ms-two-chain-setup",
+      "name": "Haas widening with explicit L/R offsets: an unlinked time-mode delay delaying one side by ~1 ms (0% feedback, 100% wet, filter off, -1 ms track-delay compensation), or a two-chain rack with a hard-left delay chain at ~15 ms (under the ~40 ms fusion threshold) against a hard-right dry chain, each chain -3 dB, pans narrowed to taste; plus side-only mid/upper boost with low-cut sides",
+      "goal": "Widen a mono-ish keyboard/pad/pluck with the precedence (Haas) effect using concrete L/R offsets: either (A) one delay in time (not synced) mode, unlinked, with one channel at about 1 ms and the other at 0, feedback 0%, 100% wet, filter off, and the track delay set to -1 ms so the undelayed side is truly on time; or (B) a rack with two parallel chains, one with a delay (time mode, 0% feedback, 100% wet, about 15 ms; keep under ~40 ms so the ear fuses it) panned hard left and a dry chain panned hard right, each chain turned down about 3 dB to compensate, then pan both chains narrower and rebalance to taste. Optional companions: mid/side EQ that low-cuts the sides and boosts side mids/highs (stereo sources only). Delta vs the stereo-width cluster: the cluster states Haas limits and mono risk; this adds the exact device setup values (1 ms single-delay and 15 ms two-chain variants, -3 dB per chain, -1 ms compensation).",
+      "steps": [
+        "Method A: insert a delay on the track (before compressors/dynamics), switch from sync to time (ms) mode, feedback 0%, dry/wet 100%, filter off, unlink left/right.",
+        "Set one channel to about 1 ms and leave the other at 0 ms; A/B with bypass; adjust the ms to taste but stay under about 40 ms.",
+        "Set the track's delay compensation to -1 ms so the undelayed channel is truly on time with the rest of the mix.",
+        "Method B: make a rack/bus with two parallel chains: 'delay' and 'dry'. On the delay chain put a delay in time mode, feedback 0%, 100% wet, about 15 ms. Pan the delay chain hard left and the dry chain hard right.",
+        "Turn each chain down about 3 dB to compensate for the summed level, then pan both chains narrower than hard L/R and rebalance their levels to taste.",
+        "Optional for true-stereo sources: mid/side EQ: cut low frequencies on the side channel, boost side mids/highs; solo bands to check.",
+        "Sum to mono and check the part does not thin out or comb-filter; reduce the offset or narrow the pans if it does."
+      ]
     }
   ],
   "merged_from": [
@@ -284,7 +304,8 @@
     "correlation-meter-widening-haas-comb-fail-stereo-phaser-ms-side-gain-linear-vs-detune-chorus-multiband-width-map",
     "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
     "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns",
-    "cascading-parallel-doubler-width-40-80-120ms"
+    "cascading-parallel-doubler-width-40-80-120ms",
+    "haas-split-delay-1ms-15ms-two-chain-setup"
   ],
   "tags": [
     "allpass",
@@ -327,6 +348,7 @@
     "correlation-meter-widening-haas-comb-fail-stereo-phaser-ms-side-gain-linear-vs-detune-chorus-multiband-width-map",
     "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
     "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns",
-    "cascading-parallel-doubler-width-40-80-120ms"
+    "cascading-parallel-doubler-width-40-80-120ms",
+    "haas-split-delay-1ms-15ms-two-chain-setup"
   ]
 }

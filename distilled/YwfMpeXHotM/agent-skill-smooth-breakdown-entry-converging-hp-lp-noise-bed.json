@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "id": "smooth-breakdown-entry-converging-hp-lp-noise-bed",
+  "name": "Smooth transition into a breakdown: fade kick+bass out with a gradual low-pass plus a rising high-pass that converge until the part vanishes into its reverb tail, a filtered white-noise bed ducked ~50% by an LFO-tool sidechain, a quiet faded sub drop, and the same HP+LP pair used in reverse to bring parts 'in from nowhere'",
+  "goal": "Fix a jarring cut from a driving section into a breakdown (the usual cause: kick and bass stop instantly) by low-passing the kick+bass gradually over the last bar(s) while a high-pass rises so the two filters close on each other and the part disappears into a short reverb tail; cover the seam with a long filtered white-noise bed (side-chained with a volume-shaper LFO at about 50% depth) and a quiet sub drop with its start faded; optionally let the bass follow the melody's note changes going into the break; reuse the dual HP+LP pair in reverse to make new elements (e.g. a break-beat loop) fade 'in from the ether'. Delta vs the build/drop cluster: existing variants cover risers, snare rolls and riser-free transitions but not the converging high-pass/low-pass fade-out of the low end, nor the noise-bed + 50% LFO duck glue.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "YwfMpeXHotM",
+    "url": "https://www.youtube.com/watch?v=YwfMpeXHotM",
+    "title": "How to Transition Into a Breakdown Smoothly (Psytrance Arrangement)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (original language); conversational feedback session, recipe extracted from the mentor's spoken steps",
+    "distilled_path": "distilled/YwfMpeXHotM/agent-skill-smooth-breakdown-entry-converging-hp-lp-noise-bed.json",
+    "batch": "2026-12-15-synth-youtube-skill-hunt"
+  },
+  "prerequisites": [
+    "An arrangement with a driving section followed by a breakdown",
+    "A filter with separate high-pass and low-pass (or two filter inserts) whose cutoffs can be automated",
+    "A white-noise source, a volume-shaper/LFO-tool or sidechain compressor, and a reverb"
+  ],
+  "inputs": [
+    {"name": "kick_bass_group", "type": "audio/instrument group", "description": "Kick and bass that currently stop abruptly at the breakdown", "required": true},
+    {"name": "breakdown_start_bar", "type": "number", "description": "Bar where the breakdown begins", "required": true}
+  ],
+  "outputs": [
+    {"name": "smooth_breakdown_transition", "type": "arrangement automation", "description": "Converging filter fade on the low end, noise bed, sub drop and reverb tail across the seam"}
+  ],
+  "constraints": [
+    "The transcript gives few numbers: the only explicit value is the volume-shaper/LFO-tool duck at about 50%; filter fade length is 'a bit slower' than an abrupt stop, judged by ear (start with the last bar or two before the breakdown as an assumption, not from the source).",
+    "Simplicity is fine: a straight cut can work; the fix is mainly to avoid losing the kick/bass filter suddenly.",
+    "Keep the sub drop and transition hits quiet and EQ them down if they are too aggressive for the section.",
+    "Portable mapping: 'LFO tool' = volume-shaping LFO/sidechain shaper; the two-filter plugin = any HP+LP pair or auto-filter; sample-pack sub drops can be replaced by a synthesized sine sub drop (see bass cluster: sine ~80 -> 20 Hz).",
+    "Matt's taste: keep the noise bed smooth (no fast-rate ducking that turns into a clicking texture); bass/melody pitch steady; if drums are used, they enter early (about a count of 8, about 12 s), only pad before that.",
+    "Not affiliated with any vendor or sample store; ignore the store/sample-browser walkthrough.",
+    "Steps are grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {"n": 1, "action": "Diagnose: if the move into the breakdown feels jarring, check whether the kick and bass stop instantly; that sudden loss of low end is usually the problem, not the parts themselves.", "expect": "Identified the abrupt low-end cut as the seam"},
+    {"n": 2, "action": "Automate a low-pass on the kick+bass so it closes gradually over the end of the section (slower than an instant stop), bringing the high frequencies down at the end.", "tool": "Low-pass filter automation", "expect": "Low end darkens smoothly instead of switching off"},
+    {"n": 3, "action": "At the same time raise a high-pass on the same group so the high-pass and low-pass converge; when they cross, the sound disappears. Let a short reverb carry a tail past the cut.", "tool": "High-pass + low-pass pair, reverb", "expect": "Kick+bass narrows to nothing and fades into a tail"},
+    {"n": 4, "action": "Optional musical lead-in: where the melody moves across notes before the break, move the bass with it (step the bass up a couple of notes following the melody) instead of holding one note.", "tool": "MIDI edit", "expect": "Bass and melody move together into the transition"},
+    {"n": 5, "action": "Add a long filtered white-noise layer across the transition to build tension, and duck it with a volume-shaper/LFO-tool sidechain set to about 50% depth.", "tool": "Noise source + filter + LFO volume shaper", "expect": "Smooth tension bed that breathes with the beat and glues the seam"},
+    {"n": 6, "action": "Optionally place a quiet sub drop (or a small sweep/transition hit with a touch of reverb) at the seam, fading in its first part and EQing it down if it is too aggressive.", "tool": "Sub drop / transition FX", "expect": "Subtle downward cue marking the section change"},
+    {"n": 7, "action": "Reverse use: to bring a new element in (e.g. a break-beat loop under the breakdown for momentum), start with the HP and LP closed on each other and open them over time so it appears 'from nowhere'; also usable for parts leaving the track.", "tool": "High-pass + low-pass pair", "expect": "New part fades in gradually rather than popping in"}
+  ],
+  "verification": [
+    "Kick/bass group has LP cutoff automation falling and HP cutoff automation rising over the end of the section, with no instant mute",
+    "A reverb tail continues briefly after the low end vanishes",
+    "Noise bed is present across the seam and its volume-shaper depth is about 50%",
+    "Sub drop/transition hit peaks below the main elements",
+    "Listening test: the move into the breakdown no longer sounds jarring"
+  ],
+  "tags": ["arrangement", "breakdown", "transitions", "filter-automation", "white-noise", "sidechain", "sub-drop"],
+  "curriculum_ids": ["curriculum-cinematic-hybrid-synth"],
+  "mcp_resource": "skill://smooth-breakdown-entry-converging-hp-lp-noise-bed"
+}

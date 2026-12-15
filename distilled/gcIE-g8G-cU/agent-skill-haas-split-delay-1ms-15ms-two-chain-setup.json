@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "id": "haas-split-delay-1ms-15ms-two-chain-setup",
+  "name": "Haas widening with explicit L/R offsets: an unlinked time-mode delay delaying one side by ~1 ms (0% feedback, 100% wet, filter off, -1 ms track-delay compensation), or a two-chain rack with a hard-left delay chain at ~15 ms (under the ~40 ms fusion threshold) against a hard-right dry chain, each chain -3 dB, pans narrowed to taste; plus side-only mid/upper boost with low-cut sides",
+  "goal": "Widen a mono-ish keyboard/pad/pluck with the precedence (Haas) effect using concrete L/R offsets: either (A) one delay in time (not synced) mode, unlinked, with one channel at about 1 ms and the other at 0, feedback 0%, 100% wet, filter off, and the track delay set to -1 ms so the undelayed side is truly on time; or (B) a rack with two parallel chains, one with a delay (time mode, 0% feedback, 100% wet, about 15 ms; keep under ~40 ms so the ear fuses it) panned hard left and a dry chain panned hard right, each chain turned down about 3 dB to compensate, then pan both chains narrower and rebalance to taste. Optional companions: mid/side EQ that low-cuts the sides and boosts side mids/highs (stereo sources only). Delta vs the stereo-width cluster: the cluster states Haas limits and mono risk; this adds the exact device setup values (1 ms single-delay and 15 ms two-chain variants, -3 dB per chain, -1 ms compensation).",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "gcIE-g8G-cU",
+    "url": "https://www.youtube.com/watch?v=gcIE-g8G-cU",
+    "title": "4 techniques to widen your sound - production tips for more stereo width",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (original language)",
+    "distilled_path": "distilled/gcIE-g8G-cU/agent-skill-haas-split-delay-1ms-15ms-two-chain-setup.json",
+    "batch": "2026-12-15-synth-youtube-skill-hunt"
+  },
+  "prerequisites": [
+    "A delay that can run in milliseconds with left/right unlinked, or a parallel rack/bus with panning",
+    "Optional: a mid/side-capable EQ; a correlation meter for the mono check"
+  ],
+  "inputs": [
+    {"name": "source_track", "type": "audio/instrument track", "description": "Keyboard, pad or pluck to widen (mono or narrow stereo)", "required": true}
+  ],
+  "outputs": [
+    {"name": "haas_widened_track", "type": "mix chain", "description": "Source with a 1 ms (A) or 15 ms (B) inter-channel offset"}
+  ],
+  "constraints": [
+    "Numbers from the transcript: fusion threshold around 40 ms or less; method A one channel at 1 ms, feedback 0%, 100% wet, filter off, track delay -1 ms; method B ~15 ms 'sweet spot', 0% feedback, 100% wet, each chain -3 dB, chains panned hard L/R then narrowed to taste.",
+    "Place the Haas delay before dynamics plugins (source).",
+    "Mid/side EQ only works on true stereo material; on a mono track it does nothing. Keep lows out of the sides; boost side mids/highs where direction is perceived.",
+    "Mono check (from the stereo-width cluster, not this source): Haas offsets comb-filter when summed to mono; check mono and narrow the pans or reduce the offset if the part thins or hollows.",
+    "Panning automation (also in the source) suits FX, transition sounds and sound-design features more than primary drums. Matt's taste: keep pan moves slow and smooth (no rapid flicking).",
+    "Haas is a pure time offset, no modulation, so pitch stays steady (Matt's preference).",
+    "Not affiliated with Ableton, Splice or plugin vendors named in the video; plugin recommendations omitted.",
+    "Steps are grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {"n": 1, "action": "Method A: insert a delay on the track (before compressors/dynamics), switch from sync to time (ms) mode, feedback 0%, dry/wet 100%, filter off, unlink left/right.", "tool": "Stereo delay", "expect": "Delay acts as a pure offset, no echoes"},
+    {"n": 2, "action": "Set one channel to about 1 ms and leave the other at 0 ms; A/B with bypass; adjust the ms to taste but stay under about 40 ms.", "tool": "Stereo delay", "expect": "Source feels wider while still one sound"},
+    {"n": 3, "action": "Set the track's delay compensation to -1 ms so the undelayed channel is truly on time with the rest of the mix.", "tool": "Track delay", "expect": "No overall lateness introduced"},
+    {"n": 4, "action": "Method B: make a rack/bus with two parallel chains: 'delay' and 'dry'. On the delay chain put a delay in time mode, feedback 0%, 100% wet, about 15 ms. Pan the delay chain hard left and the dry chain hard right.", "tool": "Effect rack / two buses", "expect": "Strong Haas width"},
+    {"n": 5, "action": "Turn each chain down about 3 dB to compensate for the summed level, then pan both chains narrower than hard L/R and rebalance their levels to taste.", "tool": "Chain volume / pan", "expect": "Controllable width amount and image balance"},
+    {"n": 6, "action": "Optional for true-stereo sources: mid/side EQ: cut low frequencies on the side channel, boost side mids/highs; solo bands to check.", "tool": "Mid/side EQ", "expect": "Perceived extra width without widening the lows"},
+    {"n": 7, "action": "Sum to mono and check the part does not thin out or comb-filter; reduce the offset or narrow the pans if it does.", "tool": "Utility mono / correlation meter", "expect": "Part survives mono playback"}
+  ],
+  "verification": [
+    "Method A: delay feedback 0%, wet 100%, one channel ~1 ms, other 0 ms, track delay -1 ms",
+    "Method B: two chains, delay chain ~15 ms (<40 ms) and dry chain on opposite sides, each about -3 dB",
+    "No audible discrete echo (offset under the fusion threshold)",
+    "Mono sum keeps the part audible without strong hollowness"
+  ],
+  "tags": ["stereo-width", "haas", "precedence-effect", "delay", "mid-side", "panning", "pads"],
+  "curriculum_ids": ["curriculum-cinematic-hybrid-synth"],
+  "mcp_resource": "skill://haas-split-delay-1ms-15ms-two-chain-setup"
+}

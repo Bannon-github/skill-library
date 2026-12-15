@@ -1,0 +1,46 @@
+{
+  "video_id": "gcIE-g8G-cU",
+  "title": "4 techniques to widen your sound - production tips for more stereo width",
+  "url": "https://www.youtube.com/watch?v=gcIE-g8G-cU",
+  "fetched_at": "2026-12-15T16:30:51.309786+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "Splice",
+  "duration": 710,
+  "ok": true,
+  "cue_count": 229,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/gcIE-g8G-cU/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/gcIE-g8G-cU/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

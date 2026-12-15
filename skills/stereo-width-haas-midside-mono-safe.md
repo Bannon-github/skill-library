@@ -108,3 +108,13 @@ Source: [The Phaser-Flanger Secret Professional Producers Use](https://www.youtu
 - Taper the chain levels so the latest is quietest (about -2 dB for 40 ms, -5 dB for 80 ms, -10 dB for 120 ms) and add a utility/trim after the rack to pull overall gain back to the dry level.
 - Optionally add a chorus as another 100%-wet parallel chain, turn its amount up and set its chain fader low for extra shine.
 - Switch the doubler modulation rate from synced to Hz, set ~1-3 Hz with a lower amount, copy those settings to the other chains, and reduce amount further on the latest copies; A/B against dry.
+
+### Haas widening with explicit L/R offsets: an unlinked time-mode delay delaying one side by ~1 ms (0% feedback, 100% wet, filter off, -1 ms track-delay compensation), or a two-chain rack with a hard-left delay chain at ~15 ms (under the ~40 ms fusion threshold) against a hard-right dry chain, each chain -3 dB, pans narrowed to taste; plus side-only mid/upper boost with low-cut sides
+Source: [4 techniques to widen your sound - production tips for more stereo width](https://www.youtube.com/watch?v=gcIE-g8G-cU) · was `haas-split-delay-1ms-15ms-two-chain-setup`
+- Method A: insert a delay on the track (before compressors/dynamics), switch from sync to time (ms) mode, feedback 0%, dry/wet 100%, filter off, unlink left/right.
+- Set one channel to about 1 ms and leave the other at 0 ms; A/B with bypass; adjust the ms to taste but stay under about 40 ms.
+- Set the track's delay compensation to -1 ms so the undelayed channel is truly on time with the rest of the mix.
+- Method B: make a rack/bus with two parallel chains: 'delay' and 'dry'. On the delay chain put a delay in time mode, feedback 0%, 100% wet, about 15 ms. Pan the delay chain hard left and the dry chain hard right.
+- Turn each chain down about 3 dB to compensate for the summed level, then pan both chains narrower than hard L/R and rebalance their levels to taste.
+- Optional for true-stereo sources: mid/side EQ: cut low frequencies on the side channel, boost side mids/highs; solo bands to check.
+- Sum to mono and check the part does not thin out or comb-filter; reduce the offset or narrow the pans if it does.

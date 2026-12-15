@@ -129,3 +129,12 @@ Source: [How to Write EPIC Cinematic Percussion (like Hans Zimmer)](https://www.
 - If an instrument has a long attack, set a small track delay (source: 20 ms) so its hit point, the loudest point of the attack, lands on the beat. Confirm the sign by ear because the transcript does not say negative or positive.
 - When a melody or picture moment needs space, leave out the in-between percussion and keep the main accents.
 - Optional feel: use a triplet grid when the cue wants a floaty, bigger-than-life landscape feel; keep a binary grid for the straighter driving patterns.
+
+### Early-but-subdued drums for atmospheric electronic/post-rock songs: one consistent drum pattern through verse and chorus with a drum-bus filter that removes the highs and some lows in the verse and opens for the chorus, a 100%-wet dark ~1.5 s bus reverb, a 1/16 delay plus short-decay chamber on the snare for a big whoosh that dies fast, and humanized hat velocities and panning
+Source: [The Sound Of: Talos (Drums, Synths, Chords and Arrangement)](https://www.youtube.com/watch?v=rK-LuD36vJQ) · was `filtered-verse-drums-dark-wet-bus-reverb`
+- Program one consistent kick/snare/hat pattern that runs through both the verse and the chorus.
+- Route all drums to a drum bus and automate a filter (low-pass + high-pass or EQ) so in the verse it cuts out the highs and some of the lows, then opens fully in the chorus.
+- Kick: filter it down slightly so it is not abrasive. Hats: clean up slightly.
+- Snare: EQ, then a delay set to 1/16 note (turned up just enough that it sounds like a loose, multi-hit snare), then a chamber reverb with its decay shortened so it behaves like a gated reverb: a big whoosh that dies away quickly. Tweak in context.
+- Send the drum bus to a reverb at 100% wet (no dry), decay about 1.5 s, and EQ off a little of the reverb's high end to keep it dark; enable it in the chorus.
+- Humanize the hats: an occasional roll, varied velocities, and per-hit panning changes; compare against flat velocities/no panning to confirm.

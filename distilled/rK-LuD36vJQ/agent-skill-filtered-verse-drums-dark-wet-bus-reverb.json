@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "id": "filtered-verse-drums-dark-wet-bus-reverb",
+  "name": "Early-but-subdued drums for atmospheric electronic/post-rock songs: one consistent drum pattern through verse and chorus with a drum-bus filter that removes the highs and some lows in the verse and opens for the chorus, a 100%-wet dark ~1.5 s bus reverb, a 1/16 delay plus short-decay chamber on the snare for a big whoosh that dies fast, and humanized hat velocities and panning",
+  "goal": "Keep rhythm present from early in a song without it demanding attention: program one drum pattern that runs through verse and chorus, send all drums to a bus whose filter is automated to cut the highs and some lows in the verse and open fully in the chorus; give the kit an organic, rumbly body with a 100%-wet send reverb of about 1.5 s decay with its top end EQ'd off (dark), on in the chorus; make the snare 'loose' with a 1/16-note repeating delay and a chamber reverb with shortened decay (gated-style whoosh that is gone quickly); filter the kick down slightly so it is not abrasive; and vary hat velocities and per-hit panning so the groove feels live. Delta vs the drum-groove cluster's filtered 'vibey' drum bus: filter as a verse/chorus energy switch on an unchanged pattern, the dark 100%-wet ~1.5 s bus reverb, and the snare 1/16 delay + short chamber combination.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "rK-LuD36vJQ",
+    "url": "https://www.youtube.com/watch?v=rK-LuD36vJQ",
+    "title": "The Sound Of: Talos (Drums, Synths, Chords and Arrangement)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (original language); only the drum/arrangement processing segment is distilled (guitar/vocal/preset parts skipped)",
+    "distilled_path": "distilled/rK-LuD36vJQ/agent-skill-filtered-verse-drums-dark-wet-bus-reverb.json",
+    "batch": "2026-12-15-synth-youtube-skill-hunt"
+  },
+  "prerequisites": [
+    "A DAW with a drum bus, filter automation, sends and EQ",
+    "Kick, snare and hi-hat samples or synthesized drums"
+  ],
+  "inputs": [
+    {"name": "drum_pattern", "type": "midi", "description": "Kick/snare/hat pattern used in both verse and chorus", "required": true},
+    {"name": "section_markers", "type": "list", "description": "Verse and chorus start bars", "required": true}
+  ],
+  "outputs": [
+    {"name": "drum_bus_chain", "type": "mix chain", "description": "Filtered-in-verse drum bus with dark wet reverb send and processed snare"}
+  ],
+  "constraints": [
+    "Numbers from the transcript: snare delay at 1/16 note; drum-bus reverb ~1.5 s decay, 100% wet with no dry, high end EQ'd off; other amounts (filter cutoffs, send levels, chamber decay) are set by ear in context.",
+    "A reverb on the kick/drums makes the kick-bass low end rumblier and less clean; that is intended here for an organic feel. Remove it if a tight low end is needed.",
+    "The verse filter cuts highs and some lows but the rhythm stays audible, so drums can enter early. Matt's taste: drums enter early (about a count of 8, about 12 s), only pad before that; use this filtered state for that early entry.",
+    "Matt's taste: avoid rapid clicking textures: keep hat rolls occasional and the 1/16 snare delay low enough that it reads as a loose snare, not a click train.",
+    "Not affiliated with any plugin or sample vendor; paid samples/presets referenced in the video are not used.",
+    "Steps are grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {"n": 1, "action": "Program one consistent kick/snare/hat pattern that runs through both the verse and the chorus.", "tool": "Piano roll / step sequencer", "expect": "Same groove across sections"},
+    {"n": 2, "action": "Route all drums to a drum bus and automate a filter (low-pass + high-pass or EQ) so in the verse it cuts out the highs and some of the lows, then opens fully in the chorus.", "tool": "Bus filter automation", "expect": "Verse drums sound subdued but rhythmic; the chorus 'opens up' with no pattern change"},
+    {"n": 3, "action": "Kick: filter it down slightly so it is not abrasive. Hats: clean up slightly.", "tool": "Low-pass / EQ", "expect": "Softer, less clicky kick top"},
+    {"n": 4, "action": "Snare: EQ, then a delay set to 1/16 note (turned up just enough that it sounds like a loose, multi-hit snare), then a chamber reverb with its decay shortened so it behaves like a gated reverb: a big whoosh that dies away quickly. Tweak in context.", "tool": "EQ, 1/16 delay, chamber reverb", "expect": "Retro, big-but-short snare that does not linger"},
+    {"n": 5, "action": "Send the drum bus to a reverb at 100% wet (no dry), decay about 1.5 s, and EQ off a little of the reverb's high end to keep it dark; enable it in the chorus.", "tool": "Send reverb + EQ", "expect": "Kick and bass interact with a rumbly, organic body; chorus drums feel bigger"},
+    {"n": 6, "action": "Humanize the hats: an occasional roll, varied velocities, and per-hit panning changes; compare against flat velocities/no panning to confirm.", "tool": "Piano roll velocity + pan automation", "expect": "Drums sound more varied and live, especially on headphones"}
+  ],
+  "verification": [
+    "Drum MIDI pattern is identical in verse and chorus",
+    "Drum-bus filter automation: highs and some lows reduced in verse, fully open in chorus",
+    "Snare chain contains a 1/16-note delay followed by a short-decay chamber reverb",
+    "Drum reverb send is 100% wet, decay ~1.5 s, with high-cut EQ after it",
+    "Hat velocities are not uniform and pan varies per hit"
+  ],
+  "tags": ["drums", "drum-bus", "filter-automation", "reverb", "arrangement", "humanize", "post-rock", "ambient"],
+  "curriculum_ids": ["curriculum-cinematic-hybrid-synth"],
+  "mcp_resource": "skill://filtered-verse-drums-dark-wet-bus-reverb"
+}

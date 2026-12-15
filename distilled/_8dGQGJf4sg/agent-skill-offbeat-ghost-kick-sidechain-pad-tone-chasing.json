@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "id": "offbeat-ghost-kick-sidechain-pad-tone-chasing",
+  "name": "Ambient dub-techno movement: an offbeat silent 'ghost kick' as the sidechain key so a pad ducks between the kicks, a free-running 5-bar synced LFO that drifts against 4-bar phrases, delay feedback set so repeats die just before the next stab, and 'tone chasing' a new pad a fifth (then an octave) above the harmonic heard in the reverb tail",
+  "goal": "Give an ambient dub-techno loop (120-130 BPM, source 126 BPM in B minor) rhythmic and textural movement without extra audible parts: duplicate the kick, set the copy's volume to zero and move its notes to the offbeats, then key a compressor on the pad from that silent track so the pad ducks on the off-intervals; make filter LFOs non-retriggered and synced to an odd length (5 bars) so the motion drifts in and out of the 4-bar phrase; set the chord-stab delay feedback so the echoes nearly die when the next chord arrives; and write a lead/upper pad by 'tone chasing': listen to the fundamental ringing in the reverb tail and start a new pad a fifth above it, then an octave, filling the reverb space with upper harmonics. Delta vs the sidechain cluster (kick-keyed ducking, per-element shapes, trance-gate): offset/offbeat silent key track, plus the odd-length LFO and tone-chasing composition move.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "_8dGQGJf4sg",
+    "url": "https://www.youtube.com/watch?v=_8dGQGJf4sg",
+    "title": "The Ambient Dub Techno Tutorial",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (original language)",
+    "distilled_path": "distilled/_8dGQGJf4sg/agent-skill-offbeat-ghost-kick-sidechain-pad-tone-chasing.json",
+    "batch": "2026-12-15-synth-youtube-skill-hunt"
+  },
+  "prerequisites": [
+    "A DAW with sidechain-capable compressor and MIDI duplication",
+    "A synth with LFO retrigger on/off and tempo sync, a chord generator (or played chords), chorus, delay and reverb"
+  ],
+  "inputs": [
+    {"name": "tempo_bpm", "type": "number", "description": "120-130 BPM (source: 126)", "required": true},
+    {"name": "key", "type": "string", "description": "Song key (source: B minor)", "required": true},
+    {"name": "kick_clip", "type": "midi", "description": "Four-on-the-floor kick clip (with a few ghost notes)", "required": true}
+  ],
+  "outputs": [
+    {"name": "offbeat_ducked_pad", "type": "instrument chain", "description": "Pad compressed by a silent offbeat key track"},
+    {"name": "tone_chased_pad", "type": "instrument track", "description": "Upper pad/lead starting a fifth above the reverb-tail fundamental"}
+  ],
+  "constraints": [
+    "Numbers from the transcript: tempo 120-130 (126 used); chord stab = root +3 +7 semitones (minor triad) from one key; stab synth: saw through a 24 dB low-pass with a little resonance, amp sustain 0 with some decay, played about two octaves down; pad MIDI moved up two octaves (B1 -> B3); filter LFO synced at 5/1 (an odd 5-bar length) with retrigger off; stock delay default dotted 1/8; a very long room reverb (~55 s decay) on the pad. Compressor threshold/ratio are set by ear (not given).",
+    "Delay rule: raise feedback until echoes almost die out as the next chord comes in; too much feedback runs into the next stab.",
+    "Portable mapping: chord MIDI effect = any chord generator or played triads; 'LFO sync 5/1, retrigger off' = free-running clock-synced LFO with 5-bar period.",
+    "Matt's taste: ducking depth moderate and on a slow offbeat interval (not a fast chopping/clicking texture); LFOs move filter only, keep pitch steady; if drums are used they enter early (about a count of 8, about 12 s), only pad before that.",
+    "Not affiliated with Ableton/u-he/Valhalla/Xfer; ignore the Patreon and preset-pack pitches; preset names omitted.",
+    "Steps are grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {"n": 1, "action": "Set tempo 120-130 BPM (e.g. 126) and a key (e.g. B minor). Build the chord stab: saw -> 24 dB low-pass with a little resonance, amp sustain 0 and a little decay, about two octaves down; filter envelope (sustain 0, some decay) on cutoff; a slow free-running LFO (retrigger off) on cutoff at a subtle amount; chord generator +3 and +7 semitones; record a 1-bar rhythm and quantize.", "tool": "Synth + chord generator", "expect": "Deep, moving minor chord stab loop"},
+    {"n": 2, "action": "On the stab add chorus (slow rate, some feedback, low wet for width), then a dotted-1/8 delay whose feedback is raised until echoes almost die out right as the next chord comes, then a reverb in a parallel wet chain (100% wet, longer decay/size, chain level low) blended with the dry; optionally a slow phaser after the reverb at low mix to phase the tail.", "tool": "Chorus, delay, reverb, phaser", "expect": "Echoes fill the gap between stabs without smearing into the next one"},
+    {"n": 3, "action": "Kick: four-on-the-floor over a 4-bar clip with a few ghost kick notes added, low-pass filtered with a touch of resonance.", "tool": "Drum sampler + low-pass", "expect": "Soft, round pulse under the stabs"},
+    {"n": 4, "action": "Pad: unison with detune, 12 dB low-pass with lowered cutoff, slow attack, decay up, sustain lower, long release; a triangle sub osc for weight; filter-envelope movement; same chord generator and the stab MIDI moved up two octaves (B1 -> B3); filter LFO synced to 5/1 (5 bars) with retrigger off so it moves in and out against the 4-bar phrase; very long reverb.", "tool": "Polysynth", "expect": "Slowly evolving pad that never repeats exactly every phrase"},
+    {"n": 5, "action": "Offset ghost-kick key: duplicate the kick track, set its volume to zero, move its notes onto the offbeats, rename it 'offset'. Put a compressor at the end of the pad chain, enable sidechain from 'offset', lower threshold until the pad ducks on those offbeat intervals, add makeup gain.", "tool": "Sidechain compressor + silent key track", "expect": "Pad breathes on the off-intervals (rhythm 'out of nothing'), interacting with the delays; nothing extra is audible"},
+    {"n": 6, "action": "Percussion: a shaker pattern on a duplicated track with extra lower-velocity ghost hits, then an auto-filter whose cutoff is moved by a slow LFO (lower depth, raise offset), plus a chorus and a parallel wet reverb chain.", "tool": "Sampler, auto-filter, LFO", "expect": "Subtle moving top rhythm"},
+    {"n": 7, "action": "Sub bass: square (or sine/triangle) at a low octave, sustain down, 24 dB low-pass with a decaying filter envelope like the stab.", "tool": "Synth", "expect": "Felt-more-than-heard low end grounding the loop"},
+    {"n": 8, "action": "Tone chasing: raise the pad reverb so its tail is clearly audible, identify the fundamental ringing in it, and play a new pad starting a fifth above that harmonic, then an octave, chasing the tail to write the lead line.", "tool": "Second pad synth", "expect": "Upper harmonics that grow out of the reverb space; melody consonant with the tail"}
+  ],
+  "verification": [
+    "A silent (0-volume) duplicate kick track with notes on offbeats exists and is the pad compressor's sidechain source",
+    "Pad gain reduction occurs on offbeats, not on the kick downbeats",
+    "Pad filter LFO period is 5 bars, clock-synced, retrigger off",
+    "Delay echoes of a stab have decayed (near silent) by the next stab",
+    "Tone-chased pad's first note is a fifth above the reverb-tail fundamental"
+  ],
+  "tags": ["sidechain", "ducking", "dub-techno", "ambient", "pads", "lfo", "delay", "melody-writing"],
+  "curriculum_ids": ["curriculum-cinematic-hybrid-synth"],
+  "mcp_resource": "skill://offbeat-ghost-kick-sidechain-pad-tone-chasing"
+}
