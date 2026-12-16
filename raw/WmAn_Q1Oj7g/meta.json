@@ -1,0 +1,46 @@
+{
+  "video_id": "WmAn_Q1Oj7g",
+  "title": "Trifonic: Rhythmic Multi-Band Gating in Logic",
+  "url": "https://www.youtube.com/watch?v=WmAn_Q1Oj7g",
+  "fetched_at": "2026-12-16T16:15:38.368893+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "nextstepaudio",
+  "duration": 589,
+  "ok": true,
+  "cue_count": 173,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/WmAn_Q1Oj7g/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/WmAn_Q1Oj7g/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

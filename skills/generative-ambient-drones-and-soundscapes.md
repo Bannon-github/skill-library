@@ -177,3 +177,13 @@ Source: [Pro Tools | Sound Design Tutorial: Creating Ambient Loops](https://www.
 - Using the muted guide copy, find the original zero-crossing start position and trim the later copy there, so the loop end corresponds to the start.
 - Test the seam: duplicate the result and listen across the boundary, or scrub around the crossfade and boundary.
 - Consolidate and export the loop (WAV); load it in the target engine as a repeating loop and listen to several repeats.
+
+### Self-running ambient set: one-shot one-minute project-level envelope (fired by a dummy note clip) that counter-moves bass vs brightness across tracks, audio-follower swaps (noisy layer arrives -> dry down, reverb up), and an always-on mono drone on an aux
+Source: [Let's build an... Ambient Set](https://www.youtube.com/watch?v=32xOzCW3M78) · was `ambient-set-one-minute-project-macro-and-audio-follower-swaps`
+- Build the bed: an arpeggiated FM/pad part with some velocity sensitivity and a less regular arp pattern, a reverb return, and a granular texture whose grain position, size and pan are randomised per voice (not pitch) so each voice moves on its own.
+- On a track that should respond to the occasional noisy/plucky layer, add an audio sidechain envelope follower listening to that layer, set to slow RMS, and map it to lower the track's dry volume and raise its reverb (pre-fader send or convolution wet).
+- Create an aux/FX track with a synth set to a single always-on mono voice (drone that ignores keys), light unison/stereo beating, a steep low-pass filter, and a slow one-bar-or-longer LFO on cutoff/pulse width at partial depth; optionally a little phase modulation from the sub.
+- Optionally route the arp's audio into the drone aux via a fast (audio-rate, non-averaged) follower, boosted, so the arp's rhythm subtly shapes the drone; also let the noisy-layer follower push the drone level up a little.
+- Add a macro on the drone that moves octave/bass controls and phase-mod amount with different depths so changes arrive at different times; test by setting the macro to an extreme.
+- Add a project-level bipolar MSEG, set its time to about one minute, draw up-then-down-then-back, and map it: + to the drone's bass macro, + to a high-frequency/brightness parameter on the arp, a small detune on one oscillator, and an inverted amount on another oscillator so it swings the opposite way.
+- Make a dummy track with one clip holding a single note, set to launch immediately at transport start; set it as the note source for the project-level modulators; set the envelope to one-shot, no loop.

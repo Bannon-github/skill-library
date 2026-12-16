@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "id": "kick-transient-shaper-and-shaped-high-shelf-punch",
+  "name": "Kick punch with a transient shaper placed after distortion/compression (emphasis ~50%, then length), or a DIY transient shaper: a per-hit drawn envelope/LFO modulating a high-shelf EQ boost so only the attack gets brighter",
+  "goal": "Make a distilled/sustained kick cut through percussion and lead by sculpting only its attack: put a transient shaper after any distortion or compression, start with transient emphasis fully up to hear the length control, set length, then back emphasis down (about 50% was enough on the source kick); if the shaper cannot find the transient on a flat, sustained kick group, apply it to the isolated short punch layer instead, or build a DIY shaper where a drawn per-hit envelope (shaper/MSEG retriggered by each kick) modulates the gain of a high-shelf EQ band whose resting state leaves the sustain untouched. Delta vs the drum-synthesis cluster: mix-stage attack sculpting and shaper-detection pitfalls, not kick synthesis.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "_p4mh5yXGSQ",
+    "url": "https://www.youtube.com/watch?v=_p4mh5yXGSQ",
+    "title": "Punchy Techno Kicks With Transient Shaper (Tutorial)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube manual English track",
+    "distilled_path": "distilled/_p4mh5yXGSQ/agent-skill-kick-transient-shaper-and-shaped-high-shelf-punch.json",
+    "batch": "2026-12-16-synth-youtube-skill-hunt"
+  },
+  "prerequisites": [
+    "A kick (or kick group) already sound-designed, possibly distorted/compressed",
+    "Any transient shaper (attack/emphasis + length/speed + sustain controls), or a drawable envelope/LFO that can retrigger per note plus an EQ with a high-shelf band"
+  ],
+  "inputs": [
+    {"name": "kick_track", "type": "audio/instrument track", "description": "Kick or kick group that is drowning under percussion/lead", "required": true}
+  ],
+  "outputs": [
+    {"name": "punchy_kick", "type": "mix chain", "description": "Kick with an emphasised, length-controlled attack and unchanged sustain"}
+  ],
+  "constraints": [
+    "Order: transient shaper goes AFTER distortion and compression so those stages do not flatten the shaped transient.",
+    "Shapers are easy to overdo; on the source kick ~50% emphasis was the limit before it sounded unnatural.",
+    "Different shapers detect transients differently. A simple 3-knob attack/sustain shaper may not find the transient on a flat, sustained kick group (only its sustain knob works, acting as plain volume); use it on the isolated short punch layer (offbeat/rumble layers muted) instead.",
+    "Frequency-band transient sections act like EQ on the transient only and do nothing when emphasis is 0; optional.",
+    "Judge by ear, not by the visualiser.",
+    "Matt's taste: aim for 'punchy' (slightly longer attack with fade-out), not 'clicky'; avoid stacking very short bright clicks across many drums (no rapid clicking textures).",
+    "Portable recipe; not affiliated with Ableton, Newfangled Audio, Kilohearts or other vendors named in the video; plugin promos and lesson plugs omitted.",
+    "Steps are grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {"n": 1, "action": "Insert a transient shaper on the kick after any distortion/compression in the chain.", "tool": "Transient shaper", "expect": "Shaper sees the final kick waveform"},
+    {"n": 2, "action": "Turn transient emphasis (attack) fully up temporarily so the other controls are easy to hear, then adjust transient length (short vs long attack burst); optionally adjust the adaptive/frequency-weighting control to favour lows or highs of the transient.", "tool": "Transient shaper", "expect": "Audible change in attack length"},
+    {"n": 3, "action": "Bring emphasis back down to the point the kick cuts through without sounding weird (about 50% on the source kick); use input/output and mix to balance.", "tool": "Transient shaper", "expect": "Kick audible over percussion and lead at the same peak level"},
+    {"n": 4, "action": "If using a simple attack/pump/sustain shaper and the knobs do nothing on the full kick group, mute sustained layers (offbeat kick, rumble) and place it on the short punch kick: raise the attack part, lower the sustain part, and tune the speed (overall envelope timing).", "tool": "Simple transient shaper", "expect": "Snappier kick when toggling bypass"},
+    {"n": 5, "action": "DIY alternative: add an EQ with a high-shelf band and a drawable envelope/LFO (shaper/MSEG) retriggered on every kick. Draw a curve that is high at the hit and falls quickly; map it to the high-shelf gain so the resting value (about 50% of the mod range in the source) leaves the sustain un-cut.", "tool": "MSEG/shaper LFO + EQ high shelf", "expect": "Only the first moments of each kick get brighter"},
+    {"n": 6, "action": "Shape it: move the shelf frequency to choose highs only or highs+mids, adjust Q for the filter shape, set the curve length for clicky vs punchy, add more fade-out if the transient cuts off too abruptly, then lower the modulation amount to set emphasis.", "tool": "MSEG/shaper LFO + EQ", "expect": "Punchy attack with smooth decay into the sustain"},
+    {"n": 7, "action": "Play with the full arrangement and A/B the rack bypass.", "tool": "Mixer", "expect": "Kick cuts through without raising its fader"}
+  ],
+  "verification": [
+    "Transient shaper (or DIY rack) sits after distortion/compression in the chain",
+    "Emphasis is below maximum (around half) and the kick does not sound unnatural",
+    "With the DIY rack, the high-shelf gain returns to its rest value between hits (sustain not darkened)",
+    "Bypass A/B in the full mix shows a more audible kick at the same fader level"
+  ],
+  "tags": ["drums", "kick", "transient-shaping", "punch", "eq", "envelope", "mixing"],
+  "curriculum_ids": ["curriculum-cinematic-hybrid-synth"],
+  "mcp_resource": "skill://kick-transient-shaper-and-shaped-high-shelf-punch"
+}

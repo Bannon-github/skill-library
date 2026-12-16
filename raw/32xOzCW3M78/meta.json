@@ -1,0 +1,46 @@
+{
+  "video_id": "32xOzCW3M78",
+  "title": "Let's build an... Ambient Set",
+  "url": "https://www.youtube.com/watch?v=32xOzCW3M78",
+  "fetched_at": "2026-12-16T16:14:28.391446+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Bitwig",
+  "duration": 2609,
+  "ok": true,
+  "cue_count": 274,
+  "route": "manual-target",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": false,
+  "transcript_kind": "manual",
+  "transcript_path": "/workspace/skill-library/raw/32xOzCW3M78/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/32xOzCW3M78/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "1:manual-target:en"
+      ]
+    },
+    {
+      "q": "fetch manual-target (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

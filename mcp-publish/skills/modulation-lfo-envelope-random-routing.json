@@ -80,6 +80,12 @@
         "video_id": "mmn6iSBKdp8",
         "url": "https://www.youtube.com/watch?v=mmn6iSBKdp8",
         "title": "How to Make HUGE Evolving Pads with Ableton Drift"
+      },
+      {
+        "from_skill": "multiband-rhythmic-gating-five-bus-split",
+        "video_id": "WmAn_Q1Oj7g",
+        "url": "https://www.youtube.com/watch?v=WmAn_Q1Oj7g",
+        "title": "Trifonic: Rhythmic Multi-Band Gating in Logic"
       }
     ]
   },
@@ -346,6 +352,19 @@
         "Add a utility after the lanes and pull about 10 dB of gain, then place a large reverb across everything (glue) and an auto-filter low-pass after the whole rack, pulling the cutoff down to taste.",
         "Optional: in an outer rack chain, add a looped smooth foley bed in a sampler (loop on, long crossfade), lightly bit-reduced, mixed low under the pad."
       ]
+    },
+    {
+      "from_skill": "multiband-rhythmic-gating-five-bus-split",
+      "name": "Multiband rhythmic gating: split a sustained source into five overlapping EQ bands on send buses (about 20-166 Hz, 150-500 Hz, 500-1020 Hz, 1040 Hz-3.5 kHz, 3.5-17 kHz, 12 dB/oct slopes), give each band its own tempo-synced gate pattern, delay and pan, then rebalance band levels",
+      "goal": "Turn a stretched organic loop, long guitar/pad note or vocal-sample kit into a rhythmic pad by silencing its direct output, sending it to five band buses built from high/low-pass EQ pairs with slightly overlapping crossovers, and processing each band with a different tempo-synced gate (trance-gate style, or an auto-filter with 100% cutoff modulation at 1/16) followed by a different delay, panning and level, so each frequency region pulses in its own pattern. Delta vs the modulation cluster: frequency-split, per-band gate patterns on shared buses that any track can feed.",
+      "steps": [
+        "Create five buses (low, low-mid, mid, mid-high, high). On each, insert an EQ and set high-pass/low-pass filters at 12 dB/oct for the band edges: <=166 Hz; 150-500 Hz; 500-1020 Hz; 1040 Hz-3.5 kHz; 3.5-17 kHz (small overlaps between neighbours).",
+        "Set the source track's output to none and enable sends from it to all five buses.",
+        "On each bus add a tempo-synced gate after the EQ, each band with a different rhythmic pattern (an auto-filter or volume LFO with 100% depth at a note rate such as 1/16 also works). Optionally put a delay before or after the gate (e.g. tape-style delay into the gate on the low band, a multi-tap delay after the mid band's gate).",
+        "Solo each band to check its pattern, pan some bands off-centre and lower some (e.g. the low-mid) for variety.",
+        "Feed more sources into the same buses (e.g. a drum-synth kit, a long guitar pad note through reverb, a loop time-stretched to several minutes) and add a kick for time reference and contrast.",
+        "Rebalance the five bus faders to set the spectral balance of the rhythmic pad."
+      ]
     }
   ],
   "merged_from": [
@@ -360,7 +379,8 @@
     "sample-hold-random-lfo-pitch-wave-filter-glide-textures",
     "traveler-walkthrough-curved-envelope-evolving-pad",
     "wavefolded-lfo-slew-filter-wobble",
-    "velocity-to-lfo-rate-evolving-pad-smooth-wander-lfo-shape-filter-3-6-50-slow-adsr-parallel-doubler-grain-reverb-lanes-utility-trim-outer-lowpass-glue"
+    "velocity-to-lfo-rate-evolving-pad-smooth-wander-lfo-shape-filter-3-6-50-slow-adsr-parallel-doubler-grain-reverb-lanes-utility-trim-outer-lowpass-glue",
+    "multiband-rhythmic-gating-five-bus-split"
   ],
   "tags": [
     "adbssr",
@@ -410,6 +430,7 @@
     "sample-hold-random-lfo-pitch-wave-filter-glide-textures",
     "traveler-walkthrough-curved-envelope-evolving-pad",
     "wavefolded-lfo-slew-filter-wobble",
-    "velocity-to-lfo-rate-evolving-pad-smooth-wander-lfo-shape-filter-3-6-50-slow-adsr-parallel-doubler-grain-reverb-lanes-utility-trim-outer-lowpass-glue"
+    "velocity-to-lfo-rate-evolving-pad-smooth-wander-lfo-shape-filter-3-6-50-slow-adsr-parallel-doubler-grain-reverb-lanes-utility-trim-outer-lowpass-glue",
+    "multiband-rhythmic-gating-five-bus-split"
   ]
 }

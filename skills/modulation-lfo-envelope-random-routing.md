@@ -139,3 +139,12 @@ Source: [How to Make HUGE Evolving Pads with Ableton Drift](https://www.youtube.
 - Group the synth into a rack and build parallel chains: (a) dry; (b) doubler (phaser/flanger in doubler mode, warmth max, time ~40 ms) for strong stereo sides; (c) grain delay (spray ~260, feedback ~30%, pitch 0); (d) steady large reverb at 100% wet. Balance lanes with the chain faders.
 - Add a utility after the lanes and pull about 10 dB of gain, then place a large reverb across everything (glue) and an auto-filter low-pass after the whole rack, pulling the cutoff down to taste.
 - Optional: in an outer rack chain, add a looped smooth foley bed in a sampler (loop on, long crossfade), lightly bit-reduced, mixed low under the pad.
+
+### Multiband rhythmic gating: split a sustained source into five overlapping EQ bands on send buses (about 20-166 Hz, 150-500 Hz, 500-1020 Hz, 1040 Hz-3.5 kHz, 3.5-17 kHz, 12 dB/oct slopes), give each band its own tempo-synced gate pattern, delay and pan, then rebalance band levels
+Source: [Trifonic: Rhythmic Multi-Band Gating in Logic](https://www.youtube.com/watch?v=WmAn_Q1Oj7g) · was `multiband-rhythmic-gating-five-bus-split`
+- Create five buses (low, low-mid, mid, mid-high, high). On each, insert an EQ and set high-pass/low-pass filters at 12 dB/oct for the band edges: <=166 Hz; 150-500 Hz; 500-1020 Hz; 1040 Hz-3.5 kHz; 3.5-17 kHz (small overlaps between neighbours).
+- Set the source track's output to none and enable sends from it to all five buses.
+- On each bus add a tempo-synced gate after the EQ, each band with a different rhythmic pattern (an auto-filter or volume LFO with 100% depth at a note rate such as 1/16 also works). Optionally put a delay before or after the gate (e.g. tape-style delay into the gate on the low band, a multi-tap delay after the mid band's gate).
+- Solo each band to check its pattern, pan some bands off-centre and lower some (e.g. the low-mid) for variety.
+- Feed more sources into the same buses (e.g. a drum-synth kit, a long guitar pad note through reverb, a loop time-stretched to several minutes) and add a kick for time reference and contrast.
+- Rebalance the five bus faders to set the spectral balance of the rhythmic pad.

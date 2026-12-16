@@ -1,13 +1,45 @@
 {
  "video_id": "FcSg8FZhCHE",
- "started_at": "2026-12-10T16:19:54.519677+00:00",
- "outcome": "DEFER_rate_limited",
+ "started_at": "2026-12-16T16:15:34.538730+00:00",
+ "outcome": "STOP_no_transcript_asr_flagged",
+ "asr_last_resort_flag": true,
  "decisions": [
   {
-   "q": "Q-cool: did an earlier video in this run hit a 429/IP block?",
+   "q": "Q0 pipeline env importable?",
+   "a": true
+  },
+  {
+   "q": "Q1 transcript already saved?",
+   "a": false,
+   "then": "fetch via track ladder"
+  },
+  {
+   "q": "Q2 track ladder produced English text?",
+   "a": false,
+   "evidence": "transcripts_disabled"
+  },
+  {
+   "q": "Q2c no transcript track at all?",
    "a": true,
-   "then": "DEFER without contacting YouTube (more requests extend the block)"
+   "evidence": "transcripts_disabled",
+   "then": "STOP; flag ASR/Whisper as last resort - only if Matt explicitly asks"
   }
  ],
- "finished_at": "2026-12-10T16:19:54.519770+00:00"
+ "fetch_decisions": [
+  {
+   "q": "yt-dlp probe ok? (availability + original language)",
+   "a": true,
+   "evidence": null
+  },
+  {
+   "q": "transcript tracks listed?",
+   "a": false,
+   "evidence": "transcripts_disabled"
+  },
+  {
+   "q": "yt-dlp fallback (en.*,en,.*-orig)",
+   "a": false
+  }
+ ],
+ "finished_at": "2026-12-16T16:15:38.368423+00:00"
 }

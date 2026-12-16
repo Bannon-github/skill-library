@@ -140,6 +140,12 @@
         "video_id": "ra-mZivYchk",
         "url": "https://www.youtube.com/watch?v=ra-mZivYchk",
         "title": "Punchy Drums with Operator"
+      },
+      {
+        "from_skill": "kick-transient-shaper-and-shaped-high-shelf-punch",
+        "video_id": "_p4mh5yXGSQ",
+        "url": "https://www.youtube.com/watch?v=_p4mh5yXGSQ",
+        "title": "Punchy Techno Kicks With Transient Shaper (Tutorial)"
       }
     ]
   },
@@ -562,6 +568,20 @@
         "In a sampler, high-pass tuned to the fundamental with a little resonance and gentle slope, add drive, and use the filter envelope to sweep the high-pass cutoff upward over the hit so the tail loses lows while transient and body keep them; optionally a very short pitch envelope on the transient.",
         "Kick: sine fixed at 60 Hz (then lowered to 40 Hz), initial up, sustain 0, attack ~100-150 ms, decay ~100 ms, drive on; pitch envelope initial fully up with attack brought forward and curved segments; looped-noise transient at ~300 Hz; use the global time control to scale all envelope times; EQ: cut low mids, small boost ~100 Hz; soft-clip; optionally splice the snare's transient onto the kick body with crossfades."
       ]
+    },
+    {
+      "from_skill": "kick-transient-shaper-and-shaped-high-shelf-punch",
+      "name": "Kick punch with a transient shaper placed after distortion/compression (emphasis ~50%, then length), or a DIY transient shaper: a per-hit drawn envelope/LFO modulating a high-shelf EQ boost so only the attack gets brighter",
+      "goal": "Make a distilled/sustained kick cut through percussion and lead by sculpting only its attack: put a transient shaper after any distortion or compression, start with transient emphasis fully up to hear the length control, set length, then back emphasis down (about 50% was enough on the source kick); if the shaper cannot find the transient on a flat, sustained kick group, apply it to the isolated short punch layer instead, or build a DIY shaper where a drawn per-hit envelope (shaper/MSEG retriggered by each kick) modulates the gain of a high-shelf EQ band whose resting state leaves the sustain untouched. Delta vs the drum-synthesis cluster: mix-stage attack sculpting and shaper-detection pitfalls, not kick synthesis.",
+      "steps": [
+        "Insert a transient shaper on the kick after any distortion/compression in the chain.",
+        "Turn transient emphasis (attack) fully up temporarily so the other controls are easy to hear, then adjust transient length (short vs long attack burst); optionally adjust the adaptive/frequency-weighting control to favour lows or highs of the transient.",
+        "Bring emphasis back down to the point the kick cuts through without sounding weird (about 50% on the source kick); use input/output and mix to balance.",
+        "If using a simple attack/pump/sustain shaper and the knobs do nothing on the full kick group, mute sustained layers (offbeat kick, rumble) and place it on the short punch kick: raise the attack part, lower the sustain part, and tune the speed (overall envelope timing).",
+        "DIY alternative: add an EQ with a high-shelf band and a drawable envelope/LFO (shaper/MSEG) retriggered on every kick. Draw a curve that is high at the hit and falls quickly; map it to the high-shelf gain so the resting value (about 50% of the mod range in the source) leaves the sustain un-cut.",
+        "Shape it: move the shelf frequency to choose highs only or highs+mids, adjust Q for the filter shape, set the curve length for clicky vs punchy, add more fade-out if the transient cuts off too abruptly, then lower the modulation amount to set emphasis.",
+        "Play with the full arrangement and A/B the rack bypass."
+      ]
     }
   ],
   "merged_from": [
@@ -586,7 +606,8 @@
     "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity",
     "realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas",
     "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band",
-    "three-part-snare-kick-looped-noise-freqshift-retune"
+    "three-part-snare-kick-looped-noise-freqshift-retune",
+    "kick-transient-shaper-and-shaped-high-shelf-punch"
   ],
   "tags": [
     "808",
@@ -646,6 +667,7 @@
     "cinematic-pulse-bed-squash-then-filter-perc-loops-swept-bandpass-short-delays-tonal-16th-sine-and-unison-saw-with-clean-sub-wt-env-scan-scale-by-intensity",
     "realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas",
     "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band",
-    "three-part-snare-kick-looped-noise-freqshift-retune"
+    "three-part-snare-kick-looped-noise-freqshift-retune",
+    "kick-transient-shaper-and-shaped-high-shelf-punch"
   ]
 }

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "multiband-rhythmic-gating-five-bus-split",
+  "name": "Multiband rhythmic gating: split a sustained source into five overlapping EQ bands on send buses (about 20-166 Hz, 150-500 Hz, 500-1020 Hz, 1040 Hz-3.5 kHz, 3.5-17 kHz, 12 dB/oct slopes), give each band its own tempo-synced gate pattern, delay and pan, then rebalance band levels",
+  "goal": "Turn a stretched organic loop, long guitar/pad note or vocal-sample kit into a rhythmic pad by silencing its direct output, sending it to five band buses built from high/low-pass EQ pairs with slightly overlapping crossovers, and processing each band with a different tempo-synced gate (trance-gate style, or an auto-filter with 100% cutoff modulation at 1/16) followed by a different delay, panning and level, so each frequency region pulses in its own pattern. Delta vs the modulation cluster: frequency-split, per-band gate patterns on shared buses that any track can feed.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "WmAn_Q1Oj7g",
+    "url": "https://www.youtube.com/watch?v=WmAn_Q1Oj7g",
+    "title": "Trifonic: Rhythmic Multi-Band Gating in Logic",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (original language)",
+    "distilled_path": "distilled/WmAn_Q1Oj7g/agent-skill-multiband-rhythmic-gating-five-bus-split.json",
+    "batch": "2026-12-16-synth-youtube-skill-hunt"
+  },
+  "prerequisites": [
+    "A DAW with send buses and an EQ with high-pass and low-pass filters (12 dB/oct)",
+    "Any tempo-synced gate (trance gate / step gate) or an auto-filter/volume LFO; delay plugins"
+  ],
+  "inputs": [
+    {"name": "sustained_source", "type": "audio/instrument track", "description": "Long sustained material: a time-stretched organic loop, a ringing guitar/pad note through reverb, or a vocal-sample kit", "required": true}
+  ],
+  "outputs": [
+    {"name": "band_gated_pad", "type": "bus group", "description": "Five band buses each pulsing in its own rhythm, summing to a rhythmic pad"}
+  ],
+  "constraints": [
+    "Band edges from the transcript: low ~20-166 Hz (low-pass), low-mid ~150-500 Hz, mid ~500-1020 Hz, mid-high ~1040 Hz-3.5 kHz, high ~3.5-17 kHz; HP and LP in each band share a 12 dB/oct slope and neighbouring bands overlap a little.",
+    "Set the source track output to none so only the band sends are heard; any other track can also feed the same buses.",
+    "Organic sounds stretched into long pads work especially well through the gates (source's observation).",
+    "Matt's taste (not from the source): avoid rapid clicking textures. Prefer 1/8 or slower patterns on the high bands or soften gate attack/release edges, and let delays/reverb smooth the gaps; keep a kick or steady pulse in early (~12 s) for time reference.",
+    "Portable recipe; not affiliated with Apple/Logic or the gate plugins named in the video; plugin names replaced by generic modules.",
+    "Steps are grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {"n": 1, "action": "Create five buses (low, low-mid, mid, mid-high, high). On each, insert an EQ and set high-pass/low-pass filters at 12 dB/oct for the band edges: <=166 Hz; 150-500 Hz; 500-1020 Hz; 1040 Hz-3.5 kHz; 3.5-17 kHz (small overlaps between neighbours).", "tool": "EQ on buses", "expect": "Soloing all buses with equal level approximates the full-range source"},
+    {"n": 2, "action": "Set the source track's output to none and enable sends from it to all five buses.", "tool": "Mixer routing", "expect": "Source heard only through the band buses"},
+    {"n": 3, "action": "On each bus add a tempo-synced gate after the EQ, each band with a different rhythmic pattern (an auto-filter or volume LFO with 100% depth at a note rate such as 1/16 also works). Optionally put a delay before or after the gate (e.g. tape-style delay into the gate on the low band, a multi-tap delay after the mid band's gate).", "tool": "Step gate / LFO + delay", "expect": "Each frequency region pulses in its own pattern"},
+    {"n": 4, "action": "Solo each band to check its pattern, pan some bands off-centre and lower some (e.g. the low-mid) for variety.", "tool": "Mixer", "expect": "Distinct per-band rhythm and position"},
+    {"n": 5, "action": "Feed more sources into the same buses (e.g. a drum-synth kit, a long guitar pad note through reverb, a loop time-stretched to several minutes) and add a kick for time reference and contrast.", "tool": "Sends", "expect": "Multiple sounds share the band-gate system"},
+    {"n": 6, "action": "Rebalance the five bus faders to set the spectral balance of the rhythmic pad.", "tool": "Mixer", "expect": "Even, pleasant spectrum with the desired band emphasis"}
+  ],
+  "verification": [
+    "Source output set to none; five buses receive sends",
+    "Each bus has HP/LP filters at the listed edges with 12 dB/oct slopes and slight overlap",
+    "At least three bands use different gate patterns",
+    "No hard, rapid clicking on the high band (edges softened or slower rate)"
+  ],
+  "tags": ["gating", "trance-gate", "multiband", "rhythmic-pad", "modulation", "loops", "delay"],
+  "curriculum_ids": ["curriculum-cinematic-hybrid-synth"],
+  "mcp_resource": "skill://multiband-rhythmic-gating-five-bus-split"
+}

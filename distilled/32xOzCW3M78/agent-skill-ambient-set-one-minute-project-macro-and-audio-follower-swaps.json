@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "ambient-set-one-minute-project-macro-and-audio-follower-swaps",
+  "name": "Self-running ambient set: one-shot one-minute project-level envelope (fired by a dummy note clip) that counter-moves bass vs brightness across tracks, audio-follower swaps (noisy layer arrives -> dry down, reverb up), and an always-on mono drone on an aux",
+  "goal": "Let modulation carry the narrative of a long ambient piece instead of hand-drawn automation: (1) draw a bipolar one-shot curve set to about one minute and route it to several tracks in opposite directions (one drone pushes toward bass while the arp opens its highs, an oscillator detunes slightly), triggered once by a dummy track whose single clip fires a note at transport start; (2) use an envelope follower (RMS, slow) on an occasional noisy layer to duck another track's dry level and raise its reverb send, and to lift a drone's level; (3) run a true-mono, always-on synth voice on an aux as a slow-filtered drone, optionally modulated by the audio of the arp. Delta vs the generative-ambient cluster: project-level one-shot macro envelope and cross-track audio-follower swaps.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "32xOzCW3M78",
+    "url": "https://www.youtube.com/watch?v=32xOzCW3M78",
+    "title": "Let's build an... Ambient Set",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube manual English track",
+    "distilled_path": "distilled/32xOzCW3M78/agent-skill-ambient-set-one-minute-project-macro-and-audio-follower-swaps.json",
+    "batch": "2026-12-16-synth-youtube-skill-hunt"
+  },
+  "prerequisites": [
+    "A DAW or modular host with a drawable multi-segment envelope (MSEG) that can run in seconds/minutes and target parameters on several tracks (or a macro bus)",
+    "An envelope follower / audio sidechain modulator",
+    "A polysynth that can be set to a single always-on (true mono / drone) voice, plus reverb returns"
+  ],
+  "inputs": [
+    {"name": "ambient_tracks", "type": "tracks", "description": "e.g. arpeggiated FM part, granular texture, occasional noisy/plucky layer, pad", "required": true}
+  ],
+  "outputs": [
+    {"name": "self_evolving_set", "type": "project", "description": "Ambient set whose balance, brightness and wetness evolve over minutes without manual automation"}
+  ],
+  "constraints": [
+    "Use slow changes: the source sets the curve to about one minute and the follower to slow RMS; 'it's always the slow changes that make everything interesting'.",
+    "Counter-motion: when one element goes bassier another goes brighter, so the overall balance shifts rather than everything moving in lockstep.",
+    "Envelopes need a note: a dummy track with one clip and one note, set to launch immediately, one-shot, not looping, is the trigger source.",
+    "Matt's taste: keep melodic pitch steady. The source also randomises granular voices and adds a little pitch randomness to the arp; here only position/pan/grain-size randomisation is kept, and detune moves stay tiny and slow.",
+    "When tuning macro ranges, set the macro to an extreme first so the range is audible, then give different targets different depths so they arrive at different times.",
+    "Portable recipe; not affiliated with Bitwig. Product device names are mapped to generic modules (MSEG, envelope follower, mono synth voice).",
+    "Steps are grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {"n": 1, "action": "Build the bed: an arpeggiated FM/pad part with some velocity sensitivity and a less regular arp pattern, a reverb return, and a granular texture whose grain position, size and pan are randomised per voice (not pitch) so each voice moves on its own.", "tool": "Synth + arpeggiator + granular + reverb", "expect": "Rich, non-lockstep texture"},
+    {"n": 2, "action": "On a track that should respond to the occasional noisy/plucky layer, add an audio sidechain envelope follower listening to that layer, set to slow RMS, and map it to lower the track's dry volume and raise its reverb (pre-fader send or convolution wet).", "tool": "Envelope follower", "expect": "When the noisy layer appears, the other part goes wet and distant, then returns to normal"},
+    {"n": 3, "action": "Create an aux/FX track with a synth set to a single always-on mono voice (drone that ignores keys), light unison/stereo beating, a steep low-pass filter, and a slow one-bar-or-longer LFO on cutoff/pulse width at partial depth; optionally a little phase modulation from the sub.", "tool": "Mono synth on aux", "expect": "Continuous drone with gentle motion"},
+    {"n": 4, "action": "Optionally route the arp's audio into the drone aux via a fast (audio-rate, non-averaged) follower, boosted, so the arp's rhythm subtly shapes the drone; also let the noisy-layer follower push the drone level up a little.", "tool": "Aux audio routing + follower", "expect": "Drone breathes with the other parts"},
+    {"n": 5, "action": "Add a macro on the drone that moves octave/bass controls and phase-mod amount with different depths so changes arrive at different times; test by setting the macro to an extreme.", "tool": "Macro", "expect": "One knob pushes the drone bassier in staged steps"},
+    {"n": 6, "action": "Add a project-level bipolar MSEG, set its time to about one minute, draw up-then-down-then-back, and map it: + to the drone's bass macro, + to a high-frequency/brightness parameter on the arp, a small detune on one oscillator, and an inverted amount on another oscillator so it swings the opposite way.", "tool": "Project MSEG / macro bus", "expect": "Over one minute the mix rebalances bass vs brightness"},
+    {"n": 7, "action": "Make a dummy track with one clip holding a single note, set to launch immediately at transport start; set it as the note source for the project-level modulators; set the envelope to one-shot, no loop.", "tool": "Clip launcher / note trigger", "expect": "Pressing play fires the one-minute curve once"}
+  ],
+  "verification": [
+    "Project-level curve duration is in seconds/minutes (about 60 s), one-shot, triggered by the dummy clip",
+    "At least two targets move in opposite directions (bass up vs brightness up / inverted oscillator)",
+    "When the noisy layer plays, the follower-mapped track's dry level drops and its reverb rises, then recovers",
+    "Drone sounds continuously with no notes held",
+    "No randomised melodic pitch on the arp/lead"
+  ],
+  "tags": ["ambient", "generative", "drone", "macro", "mseg", "envelope-follower", "arrangement", "modulation"],
+  "curriculum_ids": ["curriculum-cinematic-hybrid-synth"],
+  "mcp_resource": "skill://ambient-set-one-minute-project-macro-and-audio-follower-swaps"
+}

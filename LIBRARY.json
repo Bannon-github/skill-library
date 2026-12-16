@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-15T16:34:59.133276+00:00",
-  "entry_count": 354,
+  "updated_at": "2026-12-16T16:17:24.819538+00:00",
+  "entry_count": 357,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -5045,6 +5045,45 @@
       "skills": [
         "drum-synthesis-and-hybrid-percussion"
       ]
+    },
+    {
+      "id": "cinematic-synth-_p4mh5yXGSQ",
+      "video_id": "_p4mh5yXGSQ",
+      "url": "https://www.youtube.com/watch?v=_p4mh5yXGSQ",
+      "title": "Punchy Techno Kicks With Transient Shaper (Tutorial)",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/_p4mh5yXGSQ/raw.txt",
+      "summary": "Skills: kick-transient-shaper-and-shaped-high-shelf-punch (folded into drum-synthesis-and-hybrid-percussion)",
+      "skills": [
+        "drum-synthesis-and-hybrid-percussion"
+      ]
+    },
+    {
+      "id": "cinematic-synth-32xOzCW3M78",
+      "video_id": "32xOzCW3M78",
+      "url": "https://www.youtube.com/watch?v=32xOzCW3M78",
+      "title": "Let's build an... Ambient Set",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/32xOzCW3M78/raw.txt",
+      "summary": "Skills: ambient-set-one-minute-project-macro-and-audio-follower-swaps (folded into generative-ambient-drones-and-soundscapes)",
+      "skills": [
+        "generative-ambient-drones-and-soundscapes"
+      ]
+    },
+    {
+      "id": "cinematic-synth-WmAn_Q1Oj7g",
+      "video_id": "WmAn_Q1Oj7g",
+      "url": "https://www.youtube.com/watch?v=WmAn_Q1Oj7g",
+      "title": "Trifonic: Rhythmic Multi-Band Gating in Logic",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/WmAn_Q1Oj7g/raw.txt",
+      "summary": "Skills: multiband-rhythmic-gating-five-bus-split (folded into modulation-lfo-envelope-random-routing)",
+      "skills": [
+        "modulation-lfo-envelope-random-routing"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -6203,6 +6242,27 @@
           "video_id": "oxJBrhyQ5jk",
           "skill": "sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser",
           "cluster": "arrangement-loop-to-song-build-drop"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T16:17:24.819538+00:00",
+      "batch": "2026-12-16-synth-youtube-skill-hunt",
+      "folded": [
+        {
+          "video_id": "_p4mh5yXGSQ",
+          "skill": "kick-transient-shaper-and-shaped-high-shelf-punch",
+          "cluster": "drum-synthesis-and-hybrid-percussion"
+        },
+        {
+          "video_id": "32xOzCW3M78",
+          "skill": "ambient-set-one-minute-project-macro-and-audio-follower-swaps",
+          "cluster": "generative-ambient-drones-and-soundscapes"
+        },
+        {
+          "video_id": "WmAn_Q1Oj7g",
+          "skill": "multiband-rhythmic-gating-five-bus-split",
+          "cluster": "modulation-lfo-envelope-random-routing"
         }
       ]
     }

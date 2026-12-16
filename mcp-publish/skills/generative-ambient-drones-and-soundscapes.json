@@ -98,6 +98,12 @@
         "video_id": "MImRVsZqRjk",
         "url": "https://www.youtube.com/watch?v=MImRVsZqRjk",
         "title": "Pro Tools | Sound Design Tutorial: Creating Ambient Loops"
+      },
+      {
+        "from_skill": "ambient-set-one-minute-project-macro-and-audio-follower-swaps",
+        "video_id": "32xOzCW3M78",
+        "url": "https://www.youtube.com/watch?v=32xOzCW3M78",
+        "title": "Let's build an... Ambient Set"
       }
     ]
   },
@@ -410,6 +416,20 @@
         "Test the seam: duplicate the result and listen across the boundary, or scrub around the crossfade and boundary.",
         "Consolidate and export the loop (WAV); load it in the target engine as a repeating loop and listen to several repeats."
       ]
+    },
+    {
+      "from_skill": "ambient-set-one-minute-project-macro-and-audio-follower-swaps",
+      "name": "Self-running ambient set: one-shot one-minute project-level envelope (fired by a dummy note clip) that counter-moves bass vs brightness across tracks, audio-follower swaps (noisy layer arrives -> dry down, reverb up), and an always-on mono drone on an aux",
+      "goal": "Let modulation carry the narrative of a long ambient piece instead of hand-drawn automation: (1) draw a bipolar one-shot curve set to about one minute and route it to several tracks in opposite directions (one drone pushes toward bass while the arp opens its highs, an oscillator detunes slightly), triggered once by a dummy track whose single clip fires a note at transport start; (2) use an envelope follower (RMS, slow) on an occasional noisy layer to duck another track's dry level and raise its reverb send, and to lift a drone's level; (3) run a true-mono, always-on synth voice on an aux as a slow-filtered drone, optionally modulated by the audio of the arp. Delta vs the generative-ambient cluster: project-level one-shot macro envelope and cross-track audio-follower swaps.",
+      "steps": [
+        "Build the bed: an arpeggiated FM/pad part with some velocity sensitivity and a less regular arp pattern, a reverb return, and a granular texture whose grain position, size and pan are randomised per voice (not pitch) so each voice moves on its own.",
+        "On a track that should respond to the occasional noisy/plucky layer, add an audio sidechain envelope follower listening to that layer, set to slow RMS, and map it to lower the track's dry volume and raise its reverb (pre-fader send or convolution wet).",
+        "Create an aux/FX track with a synth set to a single always-on mono voice (drone that ignores keys), light unison/stereo beating, a steep low-pass filter, and a slow one-bar-or-longer LFO on cutoff/pulse width at partial depth; optionally a little phase modulation from the sub.",
+        "Optionally route the arp's audio into the drone aux via a fast (audio-rate, non-averaged) follower, boosted, so the arp's rhythm subtly shapes the drone; also let the noisy-layer follower push the drone level up a little.",
+        "Add a macro on the drone that moves octave/bass controls and phase-mod amount with different depths so changes arrive at different times; test by setting the macro to an extreme.",
+        "Add a project-level bipolar MSEG, set its time to about one minute, draw up-then-down-then-back, and map it: + to the drone's bass macro, + to a high-frequency/brightness parameter on the arp, a small detune on one oscillator, and an inverted amount on another oscillator so it swings the opposite way.",
+        "Make a dummy track with one clip holding a single note, set to launch immediately at transport start; set it as the note source for the project-level modulators; set the envelope to one-shot, no loop."
+      ]
     }
   ],
   "merged_from": [
@@ -427,7 +447,8 @@
     "ambient-loop-de-sequencing-elements-appear-and-disappear-irregular-placement-frequency-shifter-feedback-found-sound-bed-faded-sections-wall-of-sound-rides-wet-only-guitar-send",
     "scene-ambience-bed-static-beds-plus-panned-point-sources-distance-push-automated-low-wind-roar-subtle-climate-cue",
     "seamless-music-loop-five-methods-tail-moved-to-start-intro-plus-loop-file-post-exit-tail-overlap",
-    "ambience-loop-zero-crossing-start-guide-copy-reclaim-preceding-audio-crossfade-seam-test-in-engine"
+    "ambience-loop-zero-crossing-start-guide-copy-reclaim-preceding-audio-crossfade-seam-test-in-engine",
+    "ambient-set-one-minute-project-macro-and-audio-follower-swaps"
   ],
   "tags": [
     "ambience",
@@ -480,6 +501,7 @@
     "ambient-loop-de-sequencing-elements-appear-and-disappear-irregular-placement-frequency-shifter-feedback-found-sound-bed-faded-sections-wall-of-sound-rides-wet-only-guitar-send",
     "scene-ambience-bed-static-beds-plus-panned-point-sources-distance-push-automated-low-wind-roar-subtle-climate-cue",
     "seamless-music-loop-five-methods-tail-moved-to-start-intro-plus-loop-file-post-exit-tail-overlap",
-    "ambience-loop-zero-crossing-start-guide-copy-reclaim-preceding-audio-crossfade-seam-test-in-engine"
+    "ambience-loop-zero-crossing-start-guide-copy-reclaim-preceding-audio-crossfade-seam-test-in-engine",
+    "ambient-set-one-minute-project-macro-and-audio-follower-swaps"
   ]
 }
