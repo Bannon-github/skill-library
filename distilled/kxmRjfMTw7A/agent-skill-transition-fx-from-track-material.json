@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "id": "transition-fx-from-track-material",
+  "name": "Build transition FX from your own track: reverse-reverb vocal swell, noise splash/crash, reverb percussion hit, filtered noise riser, 5th-stacked pitch-bend riser, frequency-shifted texture riser",
+  "goal": "Make bespoke transitions that fit the track instead of sample-pack FX: (1) reverse-reverb swell from a slice of an existing vocal (reverb ~12 s, 100% wet, freeze, reverse, then echo/reverb tail, overdrive with rising tone); (2) noise splash with gain/filter automation, ping-pong delay and width automated narrow-to-wide; (3) reverb hit from a track clap/percussion (low cut, ~10-11 s decay); (4) noise riser with rising resonant filter, utility-gain swell and reverb; (5) pitch riser: two oscillators a fifth apart (+7 st) on the track key, full pitch-bend sweep, filter LFO whose rate is automated up, delay wet rising; (6) texture riser via frequency shifter sweep. Delta vs the risers cluster: deriving FX from in-track material and automating width/tone with intensity.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "kxmRjfMTw7A",
+    "url": "https://www.youtube.com/watch?v=kxmRjfMTw7A",
+    "title": "Create Transition Effects For Your Tracks - White Noise, Risers, Impacts",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto English track (auto-target-original-audio)",
+    "batch": "2026-12-17-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/kxmRjfMTw7A/agent-skill-transition-fx-from-track-material.json"
+  },
+  "prerequisites": [
+    "DAW with automation, freeze/bounce and reverse",
+    "A simple synth with noise oscillator, 2 oscillators, filter LFO",
+    "Reverb, echo/ping-pong delay, overdrive, auto filter, EQ, utility (gain/width), frequency shifter"
+  ],
+  "inputs": [
+    {
+      "name": "track_material",
+      "type": "audio/MIDI",
+      "description": "A vocal slice, a clap/percussion hit, a texture recording, and the track key",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "transition_fx",
+      "type": "audio clips",
+      "description": "Swell, splash, reverb hit and risers placed into breaks/drops"
+    }
+  ],
+  "constraints": [
+    "Use pieces of sounds already in the track for cohesion (vocal slice, track clap, synth hit).",
+    "Shape volume/filter with automation on external devices (utility gain, auto filter) for visual control.",
+    "Matt's taste: skip or keep slow the fast 1/16 auto-pan jump and tempo-synced gating options from the video (avoid rapid clicking textures); the pitch riser is an intentional sweep, keep oscillators otherwise steady.",
+    "Settings cited (12 s reverb, +7 st, LFO amount 0.7, 48 dB low cut) are from the source; the rest is by ear.",
+    "Portable; not affiliated with Ableton; Patreon/sample-pack promos omitted.",
+    "Steps grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Reverse swell: take only the end slice of an in-track vocal, reverse it, run a reverb at ~12 s decay, 100% wet, high cut off; freeze/bounce the wet tail to a new track and reverse it again; trim.",
+      "tool": "Reverb + freeze + reverse",
+      "expect": "Swell that rises into the downbeat"
+    },
+    {
+      "n": 2,
+      "action": "On the swell: low cut, ping-pong echo (lows cut) and a little reverb so it tails off smoothly; overdrive with its tone automated upward so it brightens as it gets louder; optionally a short section of fast auto-pan switched on by automation only at the end.",
+      "tool": "Echo, reverb, overdrive",
+      "expect": "Brightening, intensifying swell with smooth tail"
+    },
+    {
+      "n": 3,
+      "action": "Noise splash: synth with oscillators off, noise on at full colour, one long legato note; utility gain automation as the volume envelope; auto filter with some resonance automated down; EQ 48 dB low cut automated; ping-pong delay (quarter vs triplet times) and reverb; a utility after the delay with width automated from narrow to wide.",
+      "tool": "Noise synth + auto filter + delay + utility",
+      "expect": "Crash-like splash that starts narrow and expands; shorten the gain curve for a snappier crash"
+    },
+    {
+      "n": 4,
+      "action": "Reverb hit: a single track clap (or timbale/rim/snare) into a reverb with low cut and ~10-11 s decay; for drier percussion add a stereo delay (e.g. 3 vs 4, or 4 vs 6 steps) and overdrive to lift the ambience.",
+      "tool": "Reverb + delay + overdrive",
+      "expect": "Impact with more character than a crash"
+    },
+    {
+      "n": 5,
+      "action": "Noise riser: full-brightness noise, full-sustain amp, low cut, auto filter cutoff automated from low to fully open with a resonance bump near the end (curved), utility gain swell, reverb on the end; optionally a sidechain/LFO-volume effect switched off after the drop.",
+      "tool": "Noise synth + auto filter",
+      "expect": "Smooth rising sweep peaking at the transition"
+    },
+    {
+      "n": 6,
+      "action": "Pitch riser: note on the track key, osc2 +7 semitones, full sustain/short release; draw pitch bend from full down to full up across the clip; filter low cut with gain automated up; reverb; filter LFO amount ~0.7 with the LFO rate automated up then down; unison for spread; delay dry/wet automated rising.",
+      "tool": "2-osc synth + pitch bend + LFO",
+      "expect": "Rising tension into the break"
+    },
+    {
+      "n": 7,
+      "action": "Texture riser: a texture recording (e.g. crowd), lows cut, copy the volume automation, frequency shifter before EQ swept upward (its LFO rate rising then falling), overdrive before it for grit.",
+      "tool": "Frequency shifter",
+      "expect": "Unpitched texture that rises with the build"
+    },
+    {
+      "n": 8,
+      "action": "Place: swell/riser into the break, splash or reverb hit after it; tweak lengths and intensity to fit the section.",
+      "tool": "Arrangement",
+      "expect": "Transitions bridge sections better than the dry version"
+    }
+  ],
+  "verification": [
+    "Each FX is built from in-track material or a basic noise/oscillator source (no sample-pack FX)",
+    "Riser filter/gain automation rises toward the section boundary",
+    "Noise splash width goes narrow -> wide",
+    "Pitch riser oscillators are a fifth apart and the note matches the track key"
+  ],
+  "tags": [
+    "transitions",
+    "risers",
+    "impacts",
+    "reverse-reverb",
+    "noise",
+    "automation",
+    "arrangement"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://transition-fx-from-track-material"
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "id": "granular-atmosphere-separation-and-glue",
+  "name": "Visceral granular atmosphere: two filtered, cross-modulated grain layers glued together + one unfiltered 'surface' grain layer, sub underneath, diode saturation, multiband detail, band-limited hall",
+  "goal": "Build an evolving moody atmosphere you can 'feel' from three granular oscillators by deliberately creating separation and glue: layers A (inharmonic noise) and B (metallic) run forward-reverse grain loops with unison 2, slow free-running (Hz, not tempo-synced) smooth LFOs assigned crosswise so no LFO hits the same parameter on both, and share a low-pass filter; layer C (crunchy/icy noise) bypasses that filter so its clear top end sits on the surface; then add a controlled sub, diode-style saturation to pull elements together, multiband compression to raise detail, and a hall reverb with lows and some highs cut. Delta vs the granular cluster: the separation/glue layering rule (filtered diffuse bed vs unfiltered surface layer) and crosswise LFO assignment.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "B1J1yYjl0n0",
+    "url": "https://www.youtube.com/watch?v=B1J1yYjl0n0",
+    "title": "SERUM 2: Create Cinematic Atmospheres You Can *feel* (Sound Design Tutorial)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto English track (auto-target-original-audio)",
+    "batch": "2026-12-17-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/B1J1yYjl0n0/agent-skill-granular-atmosphere-separation-and-glue.json"
+  },
+  "prerequisites": [
+    "Any synth/sampler with 2-3 granular (or looping sample) oscillators, a filter that can be routed per oscillator, LFOs, and an FX chain with saturation, multiband compression and reverb",
+    "Original/free source samples: an inharmonic noise, a metallic texture, a crunchy/icy noise"
+  ],
+  "inputs": [
+    {
+      "name": "source_textures",
+      "type": "audio samples",
+      "description": "Three contrasting original/free noise textures",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "atmosphere_patch",
+      "type": "synth patch",
+      "description": "Sustained evolving atmosphere with a diffuse bed, clear surface texture and sub weight"
+    }
+  ],
+  "constraints": [
+    "Randomisation here moves grain scan/density/length, not pitch; keep oscillator pitch fixed and LFO shapes smoothed (Matt dislikes wobbly random pitch).",
+    "LFO rates set in Hz and very slow (or very long sync such as 16 bars); an LFO left at 1/4 note is too fast for this.",
+    "Keep grain loop regions small enough that the loop point is not audible.",
+    "High-pass the bed slightly so it does not compete with bass/drones; the sub is added deliberately and controlled.",
+    "No settings values were stated for most knobs in the video ('dial in good starting points'); values are left to taste.",
+    "Preset download / subscribe promos omitted; original synthesis; not affiliated with Xfer Records; recreate in any granular synth.",
+    "Steps grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Osc A: granular oscillator with an inharmonic noise sample; unison 2 for width; play mode forward-reverse loop (not one-shot) so long notes sustain; add a little crossfade and a little randomisation on the grain parameters; give the amp envelope a smooth ease-in/ease-out.",
+      "tool": "Granular osc",
+      "expect": "Moving, sustained noise bed with no abrupt start/stop"
+    },
+    {
+      "n": 2,
+      "action": "Osc B: second granular oscillator with a metallic texture, forward-reverse loop with a small loop region, unison up; high-pass a little of its lows (osc-level filter/warp mode).",
+      "tool": "Granular osc",
+      "expect": "Second layer that does not compete with low-register parts"
+    },
+    {
+      "n": 3,
+      "action": "Create slow smooth LFOs (random-generated or drawn, then smoothed), rate in Hz. LFO1 -> A scan (playback speed/direction) and B density; LFO2 -> A density; LFO3 -> A length and B scan. Keep assignments crosswise so the two oscillators never share the same LFO on the same parameter.",
+      "tool": "LFO / mod matrix",
+      "expect": "Shifting, unpredictable evolution without pitch wobble"
+    },
+    {
+      "n": 4,
+      "action": "Route only A and B into a filter (low-pass) to diffuse and glue them; tighten loop regions if loop points are audible.",
+      "tool": "Filter",
+      "expect": "A and B blend into one darker bed"
+    },
+    {
+      "n": 5,
+      "action": "Osc C: granular crunchy/icy noise, forward-reverse loop, some randomness on its parameters, NOT routed through the filter.",
+      "tool": "Granular osc",
+      "expect": "Clear surface texture occupying the high frequencies the bed lost"
+    },
+    {
+      "n": 6,
+      "action": "Add a controlled sub oscillator to fill the low space left by the high-pass.",
+      "tool": "Sub osc",
+      "expect": "Sense of depth/gravity under the surface noise"
+    },
+    {
+      "n": 7,
+      "action": "FX: diode-type saturation (audition variants, pick the less grumbly one) to add harmonics and pull sub + surface into the body; then multiband compression with threshold raised to bring mids/highs detail up and rein in lows.",
+      "tool": "Distortion + multiband compressor",
+      "expect": "More defined detail, controlled low end"
+    },
+    {
+      "n": 8,
+      "action": "Add a hall reverb with a fair amount of lows and a little of the highs cut in its EQ; optionally assign macros to control several parameters at once.",
+      "tool": "Reverb",
+      "expect": "Space added without muddying the sub; patch playable low (knocks become rumbles)"
+    }
+  ],
+  "verification": [
+    "Only oscillators A and B pass through the shared filter; C is unfiltered",
+    "No LFO is assigned to the same parameter on both A and B",
+    "LFO rates are slow (Hz or >= several bars) and none modulate pitch",
+    "Reverb return has low cut applied",
+    "Sustained note evolves for 30+ s without audible loop points"
+  ],
+  "tags": [
+    "granular",
+    "atmosphere",
+    "texture",
+    "layering",
+    "lfo",
+    "cinematic",
+    "sound-design"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://granular-atmosphere-separation-and-glue"
+}

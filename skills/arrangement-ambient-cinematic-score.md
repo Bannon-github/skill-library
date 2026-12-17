@@ -326,3 +326,18 @@ Source: [The Secret to Successful Musical Transitions](https://www.youtube.com/w
 - Key: if the key changes, plan the path on the circle of fifths (e.g. a mediant shift) rather than leaping to a distant key.
 - Safe-place exit: hold one long pedal note that fits the current harmony; from it, enter the next mood (source: out of a held G into the comedic section; he then tries the idea on staccato strings).
 - Review each join: leave something the same, change other bits, overlap, use swells/dynamics; re-place swells if needed (source: moves a cymbal swell back).
+
+### Long-form ambient (jungle) arrangement map in 4-bar phrases: intro -> atmos -> main -> layer adds -> mini breakdown -> strip-back -> theme change -> melodic build -> 32-bar breakdown -> full main -> two outros
+Source: [How to Arrange a 1990s Ambient Jungle Song - Template and Tutorial](https://www.youtube.com/watch?v=tAHpU-qkAMU) · was `long-form-ambient-arrangement-section-map`
+- Intro, 16 bars: field recording / nature sounds faded in (optional section).
+- Add atmospherics, 32 bars (16 if shortening): long pad sounds over the nature bed.
+- Main 1, 32 bars: bring in the drums/breaks with the pads.
+- 16 bars: add a bounced break layer (hats + snare) plus a hat phrase and a percussion phrase; commit to bounced audio rather than over-editing.
+- 32 bars: add the bass for 24 bars, then an 8-bar mini breakdown/bridge linking to the next change.
+- Strip-back: drums (and optionally bass) with only light FX/nature sounds, to clear everything out and prepare the listener for a change.
+- Theme change, 16 bars: new, shorter pads with stepped filter modulation; fade out the nature sounds; percussion held back; end with a stop then a single clap hit.
+- 16 bars: percussion back plus the clap; next 16 bars: add keys (chord hits).
+- Drop the bass (and clap) for a section to keep variety, then bring the bass back and add a high 'sparkle/swirly' top atmosphere for 16 bars, then add a melodic sequence.
+- 32-bar breakdown: melodic elements only (no drums), add a new string sound; first 16 with bass, second 16 with bass removed.
+- Main 3, 32 bars: everything melodic combined (pads, keys, strings, sequence, clap, bass), percussion/hats optionally held back.
+- Outro 1, 32 bars: drop the strings, keep keys/tops/sequence and bring hats and percussion loop back; Main outro: pads and nature sounds only, then end.

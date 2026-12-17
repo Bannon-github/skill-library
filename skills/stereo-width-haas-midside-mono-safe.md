@@ -118,3 +118,21 @@ Source: [4 techniques to widen your sound - production tips for more stereo widt
 - Turn each chain down about 3 dB to compensate for the summed level, then pan both chains narrower than hard L/R and rebalance their levels to taste.
 - Optional for true-stereo sources: mid/side EQ: cut low frequencies on the side channel, boost side mids/highs; solo bands to check.
 - Sum to mono and check the part does not thin out or comb-filter; reduce the offset or narrow the pans if it does.
+
+### Mono vs stereo audit with a vectorscope + correlation meter (panning a mono source does not make it stereo)
+Source: [Mind-Blowing Mixing Tips - Be Advanced in Stereo Width, Stereo Field, Phase Correlation, Panorama](https://www.youtube.com/watch?v=E3HK05_GhLY) · was `mono-vs-stereo-correlation-meter-audit`
+- Insert a vectorscope + correlation meter plug-in on the master bus (or on individual channels).
+- Solo one source at a time and press play; watch the correlation dot and the vectorscope shape.
+- Classify: narrow vertical line AND correlation dot stuck at +1 without shaking = mono; cloudy/wider shape with the dot moving between 0 and +1 = stereo (it can be very narrow and still stereo).
+- Check channels that look stereo (two waveforms) the same way; if the line is vertical and the dot is pinned at +1, treat it as mono content.
+- Pan a mono source partly or fully left and re-check: the scope line and the +1 dot stay the same, confirming panning only changes L/R loudness, not stereo-ness.
+- Record the map (mono / stereo / panned-mono) and use it to decide which sources need real width treatment later (different phase or frequency content L vs R).
+
+### Mid-side EQ to trim only the stereo (side) content: low-pass harsh side highs, remove side energy below ~150-500 Hz, keep side below mid level, then width ~50% if still wide
+Source: [Art of the Mixdown - Part 007 - Mid-Side EQ](https://www.youtube.com/watch?v=2NESTvG0NQc) · was `midside-eq-stereo-content-trim`
+- Keep any normal stereo low cut as is, leave the width control at 100%, and put an analyser that shows mid and side side by side after the source.
+- Play and look for ranges where side content is excessive (e.g. very top end ~12-13 kHz+ on a drum loop, upper mids from hats).
+- Switch the EQ to mid/side mode, select the side channel, and low-pass the harsh very top of the side only; optionally duck/high-pass side mid-range clutter while keeping some side content.
+- If still too wide for the other drums in the bus, reduce overall width (about 50% on the drum example) so side content concentrates in a sweet spot (6-10 kHz in the example).
+- On a warm mid-range pad: high-pass the mid channel to remove sub, apply a more radical low cut on the side channel, and a gentle side high roll-off to keep warmth; take a touch more width out.
+- Add width back naturally with reverb at the processing stage if needed, then A/B by ear.

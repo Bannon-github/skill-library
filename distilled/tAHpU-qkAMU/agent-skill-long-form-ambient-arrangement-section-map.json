@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "id": "long-form-ambient-arrangement-section-map",
+  "name": "Long-form ambient (jungle) arrangement map in 4-bar phrases: intro -> atmos -> main -> layer adds -> mini breakdown -> strip-back -> theme change -> melodic build -> 32-bar breakdown -> full main -> two outros",
+  "goal": "Arrange a ~9-minute ambient breakbeat track (halve every section for under 5 minutes) by adding/removing one element group per 16/32-bar section: field-recording intro, long pads, drums+pads main, extra break/hat/perc layer, bass with a mini breakdown, drums-only strip-back to clear space for a theme change, then percussion back, keys, a bass-drop section, top 'sparkle' atmos, a melodic sequence, a two-half 32-bar breakdown with new strings, the full combined main, and two outros. Delta vs the arrangement clusters: a concrete bar-count section map with a strip-back -> theme-change pivot for long ambient tracks.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "tAHpU-qkAMU",
+    "url": "https://www.youtube.com/watch?v=tAHpU-qkAMU",
+    "title": "How to Arrange a 1990s Ambient Jungle Song - Template and Tutorial",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto English track (auto-target-original-audio)",
+    "batch": "2026-12-17-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/tAHpU-qkAMU/agent-skill-long-form-ambient-arrangement-section-map.json"
+  },
+  "prerequisites": [
+    "Any DAW/tracker with section markers",
+    "Sound groups ready: nature/field recording, long pads, break/drum loop, hat+snare layer, percussion loop, bass, keys/chords, high 'sparkle' atmos, melodic sequence, strings, clap"
+  ],
+  "inputs": [
+    {
+      "name": "target_length",
+      "type": "string",
+      "description": "~9 min (90s style) or ~4-5 min (halve each section)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "arrangement",
+      "type": "marked timeline",
+      "description": "Labeled sections with bar counts and the element added/removed in each"
+    }
+  ],
+  "constraints": [
+    "Bar counts are from the source track; each grid line = one 4-bar phrase; halve every section for a sub-5-minute version.",
+    "Mark each section with a short note of what is added or removed.",
+    "Keep it simple: letting sections roll is fine; heavy edits/fills are optional.",
+    "Theme change is recommended for long tracks, optional for ~4-minute tracks.",
+    "Matt adaptation (not from the video): his preference is drums by ~12 s, so for his tracks shorten or overlap the field-recording/pad intro (source has 48 bars before drums).",
+    "Portable; not affiliated with the DAW/synth vendors named; the video's project download is not used.",
+    "Steps grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Intro, 16 bars: field recording / nature sounds faded in (optional section).",
+      "expect": "Atmospheric opening"
+    },
+    {
+      "n": 2,
+      "action": "Add atmospherics, 32 bars (16 if shortening): long pad sounds over the nature bed.",
+      "expect": "Pads established"
+    },
+    {
+      "n": 3,
+      "action": "Main 1, 32 bars: bring in the drums/breaks with the pads.",
+      "expect": "Groove starts"
+    },
+    {
+      "n": 4,
+      "action": "16 bars: add a bounced break layer (hats + snare) plus a hat phrase and a percussion phrase; commit to bounced audio rather than over-editing.",
+      "expect": "Denser drums"
+    },
+    {
+      "n": 5,
+      "action": "32 bars: add the bass for 24 bars, then an 8-bar mini breakdown/bridge linking to the next change.",
+      "expect": "Bass section with a short link"
+    },
+    {
+      "n": 6,
+      "action": "Strip-back: drums (and optionally bass) with only light FX/nature sounds, to clear everything out and prepare the listener for a change.",
+      "expect": "Minimal section"
+    },
+    {
+      "n": 7,
+      "action": "Theme change, 16 bars: new, shorter pads with stepped filter modulation; fade out the nature sounds; percussion held back; end with a stop then a single clap hit.",
+      "expect": "Clear new theme"
+    },
+    {
+      "n": 8,
+      "action": "16 bars: percussion back plus the clap; next 16 bars: add keys (chord hits).",
+      "expect": "Rebuilding"
+    },
+    {
+      "n": 9,
+      "action": "Drop the bass (and clap) for a section to keep variety, then bring the bass back and add a high 'sparkle/swirly' top atmosphere for 16 bars, then add a melodic sequence.",
+      "expect": "Elements rotating in/out"
+    },
+    {
+      "n": 10,
+      "action": "32-bar breakdown: melodic elements only (no drums), add a new string sound; first 16 with bass, second 16 with bass removed.",
+      "expect": "Drumless breakdown in two halves"
+    },
+    {
+      "n": 11,
+      "action": "Main 3, 32 bars: everything melodic combined (pads, keys, strings, sequence, clap, bass), percussion/hats optionally held back.",
+      "expect": "Peak section"
+    },
+    {
+      "n": 12,
+      "action": "Outro 1, 32 bars: drop the strings, keep keys/tops/sequence and bring hats and percussion loop back; Main outro: pads and nature sounds only, then end.",
+      "expect": "Gradual ending"
+    }
+  ],
+  "verification": [
+    "Every section has a marker with bar length and the added/removed element",
+    "Section lengths are multiples of 4 bars (16/32), halved consistently for short versions",
+    "A strip-back section precedes the theme change",
+    "Breakdown contains no main drums"
+  ],
+  "tags": [
+    "arrangement",
+    "song-structure",
+    "ambient",
+    "breakdown",
+    "theme-change",
+    "sections",
+    "jungle"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://long-form-ambient-arrangement-section-map"
+}

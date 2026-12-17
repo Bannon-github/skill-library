@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "mono-vs-stereo-correlation-meter-audit",
+  "name": "Mono vs stereo audit with a vectorscope + correlation meter (panning a mono source does not make it stereo)",
+  "goal": "Classify every track/stem as truly mono or stereo before doing any width work: put a free imager/vectorscope with a correlation meter on the master (or the channel), solo each source, and read it — a narrow vertical line with the correlation dot pinned at +1 and not moving means mono (even on a 2-waveform stereo channel or when panned), a cloud with the dot moving below +1 means stereo. Delta vs the stereo-width cluster: a measurement/diagnosis step with a clear rule (same phase+frequency L/R = mono; amplitude difference = panning only), not a widening recipe.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "E3HK05_GhLY",
+    "url": "https://www.youtube.com/watch?v=E3HK05_GhLY",
+    "title": "Mind-Blowing Mixing Tips - Be Advanced in Stereo Width, Stereo Field, Phase Correlation, Panorama",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto English track (auto-target-original-audio)",
+    "batch": "2026-12-17-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/E3HK05_GhLY/agent-skill-mono-vs-stereo-correlation-meter-audit.json"
+  },
+  "prerequisites": [
+    "A mix or set of stems in any DAW",
+    "Any meter showing a vectorscope/goniometer and a correlation meter (-1..0..+1), e.g. a free stereo imager plug-in"
+  ],
+  "inputs": [
+    {
+      "name": "tracks",
+      "type": "audio tracks",
+      "description": "Synths, drums, pads to classify",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "mono_stereo_map",
+      "type": "checklist",
+      "description": "Per-track label: mono / stereo / panned-mono"
+    }
+  ],
+  "constraints": [
+    "Rule from the video: mono = same phase (waveform shape) and same frequency on left and right; amplitude (volume) difference alone is just panning/balance and keeps it mono.",
+    "A stereo channel (two waveforms shown) can still carry a mono sound; do not trust the channel type or eyeballing the waveforms.",
+    "Any small L/R difference in waveform makes it stereo, even if very narrow on the scope.",
+    "The video's phase explanation is a simplification ('phase as the picture of the waveform').",
+    "Course promos and plug-in download instructions omitted; not affiliated with the meter vendor named in the video; any vectorscope/correlation meter works.",
+    "Steps grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Insert a vectorscope + correlation meter plug-in on the master bus (or on individual channels).",
+      "tool": "Stereo imager / correlation meter",
+      "expect": "Scope and correlation readout visible while playing"
+    },
+    {
+      "n": 2,
+      "action": "Solo one source at a time and press play; watch the correlation dot and the vectorscope shape.",
+      "tool": "DAW solo + meter",
+      "expect": "One reading per source"
+    },
+    {
+      "n": 3,
+      "action": "Classify: narrow vertical line AND correlation dot stuck at +1 without shaking = mono; cloudy/wider shape with the dot moving between 0 and +1 = stereo (it can be very narrow and still stereo).",
+      "tool": "Meter",
+      "expect": "Each track labeled mono or stereo"
+    },
+    {
+      "n": 4,
+      "action": "Check channels that look stereo (two waveforms) the same way; if the line is vertical and the dot is pinned at +1, treat it as mono content.",
+      "tool": "Meter",
+      "expect": "Fake-stereo channels identified"
+    },
+    {
+      "n": 5,
+      "action": "Pan a mono source partly or fully left and re-check: the scope line and the +1 dot stay the same, confirming panning only changes L/R loudness, not stereo-ness.",
+      "tool": "Pan knob + meter",
+      "expect": "Panned-mono still reads as mono"
+    },
+    {
+      "n": 6,
+      "action": "Record the map (mono / stereo / panned-mono) and use it to decide which sources need real width treatment later (different phase or frequency content L vs R).",
+      "tool": "Notes",
+      "expect": "Width work targeted only where needed"
+    }
+  ],
+  "verification": [
+    "Every soloed track has a mono/stereo label based on the correlation dot (+1 pinned vs moving)",
+    "At least one panned mono source re-checked and still reads +1",
+    "No source labeled stereo just because its channel shows two waveforms"
+  ],
+  "tags": [
+    "stereo-width",
+    "mono-compatibility",
+    "correlation-meter",
+    "vectorscope",
+    "panning",
+    "mixing"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://mono-vs-stereo-correlation-meter-audit"
+}

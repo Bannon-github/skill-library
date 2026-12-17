@@ -1,0 +1,46 @@
+{
+  "video_id": "B1J1yYjl0n0",
+  "title": "SERUM 2: Create Cinematic Atmospheres You Can *feel* (Sound Design Tutorial) + Free Preset",
+  "url": "https://www.youtube.com/watch?v=B1J1yYjl0n0",
+  "fetched_at": "2026-12-17T16:17:16.656069+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Ghosthack",
+  "duration": 1162,
+  "ok": true,
+  "cue_count": 348,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/B1J1yYjl0n0/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/B1J1yYjl0n0/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

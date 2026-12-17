@@ -198,3 +198,14 @@ Source: [Easy Pads & Atmospheres That Will ALWAYS Fit Your Track | FL Studio & E
 - Layer the pad quietly under the original part, which goes back to its normal octave with its delay restored; check they match.
 - If harmonics collide, re-voice the source to root + fifth + one upper chord tone, re-record, re-blur, trim and fade the same way, and swap it in.
 - Optional: blur a percussion loop the same way and darken it with a high roll-off for an ominous scraping atmosphere (keep it smooth, no ticks).
+
+### Visceral granular atmosphere: two filtered, cross-modulated grain layers glued together + one unfiltered 'surface' grain layer, sub underneath, diode saturation, multiband detail, band-limited hall
+Source: [SERUM 2: Create Cinematic Atmospheres You Can *feel* (Sound Design Tutorial)](https://www.youtube.com/watch?v=B1J1yYjl0n0) · was `granular-atmosphere-separation-and-glue`
+- Osc A: granular oscillator with an inharmonic noise sample; unison 2 for width; play mode forward-reverse loop (not one-shot) so long notes sustain; add a little crossfade and a little randomisation on the grain parameters; give the amp envelope a smooth ease-in/ease-out.
+- Osc B: second granular oscillator with a metallic texture, forward-reverse loop with a small loop region, unison up; high-pass a little of its lows (osc-level filter/warp mode).
+- Create slow smooth LFOs (random-generated or drawn, then smoothed), rate in Hz. LFO1 -> A scan (playback speed/direction) and B density; LFO2 -> A density; LFO3 -> A length and B scan. Keep assignments crosswise so the two oscillators never share the same LFO on the same parameter.
+- Route only A and B into a filter (low-pass) to diffuse and glue them; tighten loop regions if loop points are audible.
+- Osc C: granular crunchy/icy noise, forward-reverse loop, some randomness on its parameters, NOT routed through the filter.
+- Add a controlled sub oscillator to fill the low space left by the high-pass.
+- FX: diode-type saturation (audition variants, pick the less grumbly one) to add harmonics and pull sub + surface into the body; then multiband compression with threshold raised to bring mids/highs detail up and rein in lows.
+- Add a hall reverb with a fair amount of lows and a little of the highs cut in its EQ; optionally assign macros to control several parameters at once.

@@ -165,3 +165,14 @@ Source: [How To Sound Design Explosions (using Vital)](https://www.youtube.com/w
 - Optional: add small organic debris recordings, cut their lows, multiband-compress (OTT) to pull out detail; group and balance under the synth layers.
 - Bounce the whole impact; layer a MONO transient (kick or snare sample, or a short synthesized white-noise hit) at the start so the attack punches through the stereo tail.
 - Variant: cut most of the tail for a short aggressive layer to stack under other sounds.
+
+### Build transition FX from your own track: reverse-reverb vocal swell, noise splash/crash, reverb percussion hit, filtered noise riser, 5th-stacked pitch-bend riser, frequency-shifted texture riser
+Source: [Create Transition Effects For Your Tracks - White Noise, Risers, Impacts](https://www.youtube.com/watch?v=kxmRjfMTw7A) · was `transition-fx-from-track-material`
+- Reverse swell: take only the end slice of an in-track vocal, reverse it, run a reverb at ~12 s decay, 100% wet, high cut off; freeze/bounce the wet tail to a new track and reverse it again; trim.
+- On the swell: low cut, ping-pong echo (lows cut) and a little reverb so it tails off smoothly; overdrive with its tone automated upward so it brightens as it gets louder; optionally a short section of fast auto-pan switched on by automation only at the end.
+- Noise splash: synth with oscillators off, noise on at full colour, one long legato note; utility gain automation as the volume envelope; auto filter with some resonance automated down; EQ 48 dB low cut automated; ping-pong delay (quarter vs triplet times) and reverb; a utility after the delay with width automated from narrow to wide.
+- Reverb hit: a single track clap (or timbale/rim/snare) into a reverb with low cut and ~10-11 s decay; for drier percussion add a stereo delay (e.g. 3 vs 4, or 4 vs 6 steps) and overdrive to lift the ambience.
+- Noise riser: full-brightness noise, full-sustain amp, low cut, auto filter cutoff automated from low to fully open with a resonance bump near the end (curved), utility gain swell, reverb on the end; optionally a sidechain/LFO-volume effect switched off after the drop.
+- Pitch riser: note on the track key, osc2 +7 semitones, full sustain/short release; draw pitch bend from full down to full up across the clip; filter low cut with gain automated up; reverb; filter LFO amount ~0.7 with the LFO rate automated up then down; unison for spread; delay dry/wet automated rising.
+- Texture riser: a texture recording (e.g. crowd), lows cut, copy the volume automation, frequency shifter before EQ swept upward (its LFO rate rising then falling), overdrive before it for grit.
+- Place: swell/riser into the break, splash or reverb hit after it; tweak lengths and intensity to fit the section.

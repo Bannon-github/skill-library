@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "id": "midside-eq-stereo-content-trim",
+  "name": "Mid-side EQ to trim only the stereo (side) content: low-pass harsh side highs, remove side energy below ~150-500 Hz, keep side below mid level, then width ~50% if still wide",
+  "goal": "Tame over-wide drum loops and pads without collapsing their good width: watch mid vs side on a spectrum analyser that shows both, then in an EQ's side-only mode low-pass the harsh very top (around 12-13 kHz up on the drum example) and optionally high-pass side mid-range clutter, high-pass the low end on both mid and side (side more radically) so there is virtually nothing below ~150-200 Hz and little side content below ~500 Hz, gently roll off side highs on warm pads, and only then narrow overall width (~50% on the drum loop) — aiming for side level never exceeding mid level. Delta vs the stereo-width cluster: frequency-selective side trimming instead of global width reduction.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "2NESTvG0NQc",
+    "url": "https://www.youtube.com/watch?v=2NESTvG0NQc",
+    "title": "Art of the Mixdown - Part 007 - Mid-Side EQ",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto English track (auto-target-original-audio)",
+    "batch": "2026-12-17-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/2NESTvG0NQc/agent-skill-midside-eq-stereo-content-trim.json"
+  },
+  "prerequisites": [
+    "An EQ with mid/side mode",
+    "A spectrum analyser that can display mid and side simultaneously",
+    "A width/utility control"
+  ],
+  "inputs": [
+    {
+      "name": "wide_source",
+      "type": "audio track",
+      "description": "Drum loop/hats or beat-free pad with excess stereo content",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "trimmed_source",
+      "type": "mix chain",
+      "description": "Source whose side content is reduced only where it is harsh or low"
+    }
+  ],
+  "constraints": [
+    "Rule of thumb from the video: if stereo (side) level exceeds mono (mid) level the sound feels unnatural, in a single sound and in the track overall.",
+    "The lower the frequency of excess stereo content, the more unnatural it sounds; question any side content below ~500 Hz and keep virtually nothing below ~150-200 Hz.",
+    "Prefer adding natural width later with reverb over forcing in-sample width on pads.",
+    "Frequencies quoted are from the source examples; set by ear—don't be a slave to the analyser (except for inaudible sub content).",
+    "If high-end sparkle is lost, gently shape EQ (slight top boost or upper-mid scoop) later.",
+    "Portable; not affiliated with Ableton or the analyser vendor; channel promos omitted.",
+    "Steps grounded in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Keep any normal stereo low cut as is, leave the width control at 100%, and put an analyser that shows mid and side side by side after the source.",
+      "tool": "Analyser",
+      "expect": "Mid and side spectra visible"
+    },
+    {
+      "n": 2,
+      "action": "Play and look for ranges where side content is excessive (e.g. very top end ~12-13 kHz+ on a drum loop, upper mids from hats).",
+      "tool": "Analyser",
+      "expect": "Offending side ranges identified"
+    },
+    {
+      "n": 3,
+      "action": "Switch the EQ to mid/side mode, select the side channel, and low-pass the harsh very top of the side only; optionally duck/high-pass side mid-range clutter while keeping some side content.",
+      "tool": "EQ (side)",
+      "expect": "Harshness reduced while mid content stays bright"
+    },
+    {
+      "n": 4,
+      "action": "If still too wide for the other drums in the bus, reduce overall width (about 50% on the drum example) so side content concentrates in a sweet spot (6-10 kHz in the example).",
+      "tool": "Width/utility",
+      "expect": "Loop sits with other rhythmic elements; A/B shows the difference"
+    },
+    {
+      "n": 5,
+      "action": "On a warm mid-range pad: high-pass the mid channel to remove sub, apply a more radical low cut on the side channel, and a gentle side high roll-off to keep warmth; take a touch more width out.",
+      "tool": "EQ (mid + side)",
+      "expect": "Nearly no content below ~150-200 Hz and little side below ~500 Hz"
+    },
+    {
+      "n": 6,
+      "action": "Add width back naturally with reverb at the processing stage if needed, then A/B by ear.",
+      "tool": "Reverb send",
+      "expect": "Pad sounds natural and sits in the track"
+    }
+  ],
+  "verification": [
+    "Analyser shows side level at or below mid level across the spectrum",
+    "Side channel has essentially no energy below ~150-200 Hz",
+    "Bypass A/B: harsh top/side clutter reduced without the source going fully mono"
+  ],
+  "tags": [
+    "mid-side",
+    "eq",
+    "stereo-width",
+    "mono-compatibility",
+    "pads",
+    "drums",
+    "mixing"
+  ],
+  "curriculum_ids": [
+    "curriculum-cinematic-hybrid-synth"
+  ],
+  "mcp_resource": "skill://midside-eq-stereo-content-trim"
+}

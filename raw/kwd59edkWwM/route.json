@@ -1,0 +1,13 @@
+{
+ "video_id": "kwd59edkWwM",
+ "started_at": "2026-12-17T16:17:58.526130+00:00",
+ "outcome": "DEFER_rate_limited",
+ "decisions": [
+  {
+   "q": "Q-cool: did an earlier video in this run hit a 429/IP block?",
+   "a": true,
+   "then": "DEFER without contacting YouTube (more requests extend the block)"
+  }
+ ],
+ "finished_at": "2026-12-17T16:17:58.526233+00:00"
+}

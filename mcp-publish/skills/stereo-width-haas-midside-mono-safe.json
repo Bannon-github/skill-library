@@ -68,6 +68,18 @@
         "video_id": "gcIE-g8G-cU",
         "url": "https://www.youtube.com/watch?v=gcIE-g8G-cU",
         "title": "4 techniques to widen your sound - production tips for more stereo width"
+      },
+      {
+        "from_skill": "mono-vs-stereo-correlation-meter-audit",
+        "video_id": "E3HK05_GhLY",
+        "url": "https://www.youtube.com/watch?v=E3HK05_GhLY",
+        "title": "Mind-Blowing Mixing Tips - Be Advanced in Stereo Width, Stereo Field, Phase Correlation, Panorama"
+      },
+      {
+        "from_skill": "midside-eq-stereo-content-trim",
+        "video_id": "2NESTvG0NQc",
+        "url": "https://www.youtube.com/watch?v=2NESTvG0NQc",
+        "title": "Art of the Mixdown - Part 007 - Mid-Side EQ"
       }
     ]
   },
@@ -293,6 +305,32 @@
         "Optional for true-stereo sources: mid/side EQ: cut low frequencies on the side channel, boost side mids/highs; solo bands to check.",
         "Sum to mono and check the part does not thin out or comb-filter; reduce the offset or narrow the pans if it does."
       ]
+    },
+    {
+      "from_skill": "mono-vs-stereo-correlation-meter-audit",
+      "name": "Mono vs stereo audit with a vectorscope + correlation meter (panning a mono source does not make it stereo)",
+      "goal": "Classify every track/stem as truly mono or stereo before doing any width work: put a free imager/vectorscope with a correlation meter on the master (or the channel), solo each source, and read it — a narrow vertical line with the correlation dot pinned at +1 and not moving means mono (even on a 2-waveform stereo channel or when panned), a cloud with the dot moving below +1 means stereo. Delta vs the stereo-width cluster: a measurement/diagnosis step with a clear rule (same phase+frequency L/R = mono; amplitude difference = panning only), not a widening recipe.",
+      "steps": [
+        "Insert a vectorscope + correlation meter plug-in on the master bus (or on individual channels).",
+        "Solo one source at a time and press play; watch the correlation dot and the vectorscope shape.",
+        "Classify: narrow vertical line AND correlation dot stuck at +1 without shaking = mono; cloudy/wider shape with the dot moving between 0 and +1 = stereo (it can be very narrow and still stereo).",
+        "Check channels that look stereo (two waveforms) the same way; if the line is vertical and the dot is pinned at +1, treat it as mono content.",
+        "Pan a mono source partly or fully left and re-check: the scope line and the +1 dot stay the same, confirming panning only changes L/R loudness, not stereo-ness.",
+        "Record the map (mono / stereo / panned-mono) and use it to decide which sources need real width treatment later (different phase or frequency content L vs R)."
+      ]
+    },
+    {
+      "from_skill": "midside-eq-stereo-content-trim",
+      "name": "Mid-side EQ to trim only the stereo (side) content: low-pass harsh side highs, remove side energy below ~150-500 Hz, keep side below mid level, then width ~50% if still wide",
+      "goal": "Tame over-wide drum loops and pads without collapsing their good width: watch mid vs side on a spectrum analyser that shows both, then in an EQ's side-only mode low-pass the harsh very top (around 12-13 kHz up on the drum example) and optionally high-pass side mid-range clutter, high-pass the low end on both mid and side (side more radically) so there is virtually nothing below ~150-200 Hz and little side content below ~500 Hz, gently roll off side highs on warm pads, and only then narrow overall width (~50% on the drum loop) — aiming for side level never exceeding mid level. Delta vs the stereo-width cluster: frequency-selective side trimming instead of global width reduction.",
+      "steps": [
+        "Keep any normal stereo low cut as is, leave the width control at 100%, and put an analyser that shows mid and side side by side after the source.",
+        "Play and look for ranges where side content is excessive (e.g. very top end ~12-13 kHz+ on a drum loop, upper mids from hats).",
+        "Switch the EQ to mid/side mode, select the side channel, and low-pass the harsh very top of the side only; optionally duck/high-pass side mid-range clutter while keeping some side content.",
+        "If still too wide for the other drums in the bus, reduce overall width (about 50% on the drum example) so side content concentrates in a sweet spot (6-10 kHz in the example).",
+        "On a warm mid-range pad: high-pass the mid channel to remove sub, apply a more radical low cut on the side channel, and a gentle side high roll-off to keep warmth; take a touch more width out.",
+        "Add width back naturally with reverb at the processing stage if needed, then A/B by ear."
+      ]
     }
   ],
   "merged_from": [
@@ -305,7 +343,9 @@
     "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
     "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns",
     "cascading-parallel-doubler-width-40-80-120ms",
-    "haas-split-delay-1ms-15ms-two-chain-setup"
+    "haas-split-delay-1ms-15ms-two-chain-setup",
+    "mono-vs-stereo-correlation-meter-audit",
+    "midside-eq-stereo-content-trim"
   ],
   "tags": [
     "allpass",
@@ -349,6 +389,8 @@
     "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
     "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns",
     "cascading-parallel-doubler-width-40-80-120ms",
-    "haas-split-delay-1ms-15ms-two-chain-setup"
+    "haas-split-delay-1ms-15ms-two-chain-setup",
+    "mono-vs-stereo-correlation-meter-audit",
+    "midside-eq-stereo-content-trim"
   ]
 }

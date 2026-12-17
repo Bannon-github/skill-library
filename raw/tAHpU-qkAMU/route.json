@@ -1,8 +1,73 @@
 {
  "video_id": "tAHpU-qkAMU",
- "started_at": "2026-12-16T16:12:26.244892+00:00",
- "outcome": "STOP_no_transcript_asr_flagged",
- "asr_last_resort_flag": true,
+ "started_at": "2026-12-17T16:14:02.132506+00:00",
+ "outcome": "CANDIDATES_READY",
+ "route": "auto-target-original-audio",
+ "language_code": "en",
+ "original_language": "en",
+ "is_generated": true,
+ "translated": false,
+ "translation_method": null,
+ "domain": "arrangement",
+ "graph": {
+  "video_id": "tAHpU-qkAMU",
+  "domain": "arrangement",
+  "out": "/workspace/skill-library/raw/tAHpU-qkAMU/graph.json",
+  "segments": 360,
+  "windows": 59,
+  "nodes": 40,
+  "edges": 54,
+  "nodes_by_type": {
+   "technique": 2,
+   "step": 21,
+   "concept": 9,
+   "phrase": 8
+  },
+  "edges_by_type": {
+   "mentions": 34,
+   "precedes": 20
+  },
+  "words": 2743
+ },
+ "gaps": {
+  "video_id": "tAHpU-qkAMU",
+  "graph_nodes": 40,
+  "graph_edges": 54,
+  "terms_checked": 19,
+  "terms_covered": 3,
+  "gap_nodes": 16,
+  "gap_nodes_excl_phrases": 11,
+  "relations_checked": 0,
+  "gap_edges": 0,
+  "candidates": 1,
+  "kg": {
+   "videos": 394,
+   "nodes": 1904,
+   "edges": 497,
+   "uncovered_nodes": 25,
+   "uncovered_edges": 225
+  },
+  "candidate_ids": [
+   "arrangement-section-phrase-breakdown-0-54"
+  ],
+  "decision": "GAP",
+  "covered_verdict": {
+   "reasons": [
+    "dense gap-step candidates",
+    "uncovered techniques: technique:arrangement",
+    "thin procedure evidence (1 items) and best single-skill topic profile 0.0 < 0.8"
+   ],
+   "best_skill": null,
+   "profile_share": 0.0,
+   "best_proc_overlap": 0.0,
+   "specific_items": 1,
+   "uncovered_techniques": [
+    "technique:arrangement"
+   ],
+   "video_novelty": 0.048,
+   "video_novelty_verdict": "NOVEL"
+  }
+ },
  "decisions": [
   {
    "q": "Q0 pipeline env importable?",
@@ -15,14 +80,70 @@
   },
   {
    "q": "Q2 track ladder produced English text?",
-   "a": false,
-   "evidence": "no_track_fetchable"
+   "a": true,
+   "evidence": "auto-target-original-audio"
   },
   {
-   "q": "Q2c no transcript track at all?",
+   "q": "Q3 transcript usable (>=150 words, not music-only)?",
    "a": true,
-   "evidence": "no_track_fetchable",
-   "then": "STOP; flag ASR/Whisper as last resort - only if Matt explicitly asks"
+   "evidence": {
+    "words": 2761,
+    "music_markers": 17
+   }
+  },
+  {
+   "q": "Q4 English text is a translation?",
+   "a": false,
+   "evidence": "direct"
+  },
+  {
+   "q": "Q5 domain lexicon matched (>=8 hits)?",
+   "a": true,
+   "evidence": {
+    "domain": "arrangement",
+    "scores": {
+     "arrangement": 70,
+     "blender": 0,
+     "crypto": 1,
+     "drone": 0,
+     "sidehustle": 1,
+     "synth": 33
+    }
+   }
+  },
+  {
+   "q": "Q6 term graph built?",
+   "a": true,
+   "evidence": {
+    "nodes": 40,
+    "edges": 54
+   }
+  },
+  {
+   "q": "Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)?",
+   "a": true,
+   "evidence": {
+    "gap_nodes_excl_phrases": 11,
+    "gap_edges": 0,
+    "candidates": 1,
+    "covered_verdict": {
+     "reasons": [
+      "dense gap-step candidates",
+      "uncovered techniques: technique:arrangement",
+      "thin procedure evidence (1 items) and best single-skill topic profile 0.0 < 0.8"
+     ],
+     "best_skill": null,
+     "profile_share": 0.0,
+     "best_proc_overlap": 0.0,
+     "specific_items": 1,
+     "uncovered_techniques": [
+      "technique:arrangement"
+     ],
+     "video_novelty": 0.048,
+     "video_novelty_verdict": "NOVEL"
+    }
+   },
+   "then": "NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py"
   }
  ],
  "fetch_decisions": [
@@ -46,13 +167,8 @@
   },
   {
    "q": "fetch auto-target-original-audio (en)",
-   "a": false,
-   "evidence": "rate_limited_or_ip_blocked"
-  },
-  {
-   "q": "yt-dlp fallback (en.*,en,.*-orig)",
-   "a": false
+   "a": true
   }
  ],
- "finished_at": "2026-12-16T16:13:03.810416+00:00"
+ "finished_at": "2026-12-17T16:14:05.021595+00:00"
 }

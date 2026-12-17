@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-16T16:17:24.819538+00:00",
-  "entry_count": 357,
+  "updated_at": "2026-12-17T16:24:14.095993+00:00",
+  "entry_count": 362,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -5084,6 +5084,71 @@
       "skills": [
         "modulation-lfo-envelope-random-routing"
       ]
+    },
+    {
+      "id": "cinematic-synth-E3HK05_GhLY",
+      "video_id": "E3HK05_GhLY",
+      "url": "https://www.youtube.com/watch?v=E3HK05_GhLY",
+      "title": "Mind-Blowing Mixing Tips - Be Advanced in Stereo Width, Stereo Field, Phase Correlation, Panorama",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/E3HK05_GhLY/raw.txt",
+      "summary": "Skills: mono-vs-stereo-correlation-meter-audit (folded into stereo-width-haas-midside-mono-safe)",
+      "skills": [
+        "stereo-width-haas-midside-mono-safe"
+      ]
+    },
+    {
+      "id": "cinematic-synth-tAHpU-qkAMU",
+      "video_id": "tAHpU-qkAMU",
+      "url": "https://www.youtube.com/watch?v=tAHpU-qkAMU",
+      "title": "How to Arrange a 1990s Ambient Jungle Song - Template and Tutorial",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/tAHpU-qkAMU/raw.txt",
+      "summary": "Skills: long-form-ambient-arrangement-section-map (folded into arrangement-ambient-cinematic-score)",
+      "skills": [
+        "arrangement-ambient-cinematic-score"
+      ]
+    },
+    {
+      "id": "cinematic-synth-B1J1yYjl0n0",
+      "video_id": "B1J1yYjl0n0",
+      "url": "https://www.youtube.com/watch?v=B1J1yYjl0n0",
+      "title": "SERUM 2: Create Cinematic Atmospheres You Can *feel* (Sound Design Tutorial)",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/B1J1yYjl0n0/raw.txt",
+      "summary": "Skills: granular-atmosphere-separation-and-glue (folded into granular-and-spectral-texture-design)",
+      "skills": [
+        "granular-and-spectral-texture-design"
+      ]
+    },
+    {
+      "id": "cinematic-synth-2NESTvG0NQc",
+      "video_id": "2NESTvG0NQc",
+      "url": "https://www.youtube.com/watch?v=2NESTvG0NQc",
+      "title": "Art of the Mixdown - Part 007 - Mid-Side EQ",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/2NESTvG0NQc/raw.txt",
+      "summary": "Skills: midside-eq-stereo-content-trim (folded into stereo-width-haas-midside-mono-safe)",
+      "skills": [
+        "stereo-width-haas-midside-mono-safe"
+      ]
+    },
+    {
+      "id": "cinematic-synth-kxmRjfMTw7A",
+      "video_id": "kxmRjfMTw7A",
+      "url": "https://www.youtube.com/watch?v=kxmRjfMTw7A",
+      "title": "Create Transition Effects For Your Tracks - White Noise, Risers, Impacts",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/kxmRjfMTw7A/raw.txt",
+      "summary": "Skills: transition-fx-from-track-material (folded into risers-impacts-transition-fx)",
+      "skills": [
+        "risers-impacts-transition-fx"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -6263,6 +6328,37 @@
           "video_id": "WmAn_Q1Oj7g",
           "skill": "multiband-rhythmic-gating-five-bus-split",
           "cluster": "modulation-lfo-envelope-random-routing"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T16:24:14.095993+00:00",
+      "batch": "2026-12-17-synth-youtube-skill-hunt",
+      "folded": [
+        {
+          "video_id": "E3HK05_GhLY",
+          "skill": "mono-vs-stereo-correlation-meter-audit",
+          "cluster": "stereo-width-haas-midside-mono-safe"
+        },
+        {
+          "video_id": "tAHpU-qkAMU",
+          "skill": "long-form-ambient-arrangement-section-map",
+          "cluster": "arrangement-ambient-cinematic-score"
+        },
+        {
+          "video_id": "B1J1yYjl0n0",
+          "skill": "granular-atmosphere-separation-and-glue",
+          "cluster": "granular-and-spectral-texture-design"
+        },
+        {
+          "video_id": "2NESTvG0NQc",
+          "skill": "midside-eq-stereo-content-trim",
+          "cluster": "stereo-width-haas-midside-mono-safe"
+        },
+        {
+          "video_id": "kxmRjfMTw7A",
+          "skill": "transition-fx-from-track-material",
+          "cluster": "risers-impacts-transition-fx"
         }
       ]
     }

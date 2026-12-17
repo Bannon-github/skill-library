@@ -110,6 +110,12 @@
         "video_id": "MprrU3QmnuA",
         "url": "https://www.youtube.com/watch?v=MprrU3QmnuA",
         "title": "Easy Pads & Atmospheres That Will ALWAYS Fit Your Track | FL Studio & Edison | Ghosthack"
+      },
+      {
+        "from_skill": "granular-atmosphere-separation-and-glue",
+        "video_id": "B1J1yYjl0n0",
+        "url": "https://www.youtube.com/watch?v=B1J1yYjl0n0",
+        "title": "SERUM 2: Create Cinematic Atmospheres You Can *feel* (Sound Design Tutorial)"
       }
     ]
   },
@@ -455,6 +461,21 @@
         "If harmonics collide, re-voice the source to root + fifth + one upper chord tone, re-record, re-blur, trim and fade the same way, and swap it in.",
         "Optional: blur a percussion loop the same way and darken it with a high roll-off for an ominous scraping atmosphere (keep it smooth, no ticks)."
       ]
+    },
+    {
+      "from_skill": "granular-atmosphere-separation-and-glue",
+      "name": "Visceral granular atmosphere: two filtered, cross-modulated grain layers glued together + one unfiltered 'surface' grain layer, sub underneath, diode saturation, multiband detail, band-limited hall",
+      "goal": "Build an evolving moody atmosphere you can 'feel' from three granular oscillators by deliberately creating separation and glue: layers A (inharmonic noise) and B (metallic) run forward-reverse grain loops with unison 2, slow free-running (Hz, not tempo-synced) smooth LFOs assigned crosswise so no LFO hits the same parameter on both, and share a low-pass filter; layer C (crunchy/icy noise) bypasses that filter so its clear top end sits on the surface; then add a controlled sub, diode-style saturation to pull elements together, multiband compression to raise detail, and a hall reverb with lows and some highs cut. Delta vs the granular cluster: the separation/glue layering rule (filtered diffuse bed vs unfiltered surface layer) and crosswise LFO assignment.",
+      "steps": [
+        "Osc A: granular oscillator with an inharmonic noise sample; unison 2 for width; play mode forward-reverse loop (not one-shot) so long notes sustain; add a little crossfade and a little randomisation on the grain parameters; give the amp envelope a smooth ease-in/ease-out.",
+        "Osc B: second granular oscillator with a metallic texture, forward-reverse loop with a small loop region, unison up; high-pass a little of its lows (osc-level filter/warp mode).",
+        "Create slow smooth LFOs (random-generated or drawn, then smoothed), rate in Hz. LFO1 -> A scan (playback speed/direction) and B density; LFO2 -> A density; LFO3 -> A length and B scan. Keep assignments crosswise so the two oscillators never share the same LFO on the same parameter.",
+        "Route only A and B into a filter (low-pass) to diffuse and glue them; tighten loop regions if loop points are audible.",
+        "Osc C: granular crunchy/icy noise, forward-reverse loop, some randomness on its parameters, NOT routed through the filter.",
+        "Add a controlled sub oscillator to fill the low space left by the high-pass.",
+        "FX: diode-type saturation (audition variants, pick the less grumbly one) to add harmonics and pull sub + surface into the body; then multiband compression with threshold raised to bring mids/highs detail up and rein in lows.",
+        "Add a hall reverb with a fair amount of lows and a little of the highs cut in its EQ; optionally assign macros to control several parameters at once."
+      ]
     }
   ],
   "merged_from": [
@@ -474,7 +495,8 @@
     "arp-smear-pad-grain-delay-resample-stretch-2x-high-wet-echo-spectral-freeze-retrigger-16th-eq-band-plus-feedback-bandpass-loop-motion",
     "orchestral-ostinato-bounce-to-sampler-octave-down-half-speed-pulse-stack-drive-filter-fader-console-shimmer-granular-position-modwheel-scan-remarry-live-orchestra",
     "fifth-varispeed-resample-2-3-time-compress-up-fifth-bounce-unwarped-down-fifth-tape-texture-piano-strings",
-    "track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note"
+    "track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note",
+    "granular-atmosphere-separation-and-glue"
   ],
   "tags": [
     "ambient",
@@ -529,6 +551,7 @@
     "arp-smear-pad-grain-delay-resample-stretch-2x-high-wet-echo-spectral-freeze-retrigger-16th-eq-band-plus-feedback-bandpass-loop-motion",
     "orchestral-ostinato-bounce-to-sampler-octave-down-half-speed-pulse-stack-drive-filter-fader-console-shimmer-granular-position-modwheel-scan-remarry-live-orchestra",
     "fifth-varispeed-resample-2-3-time-compress-up-fifth-bounce-unwarped-down-fifth-tape-texture-piano-strings",
-    "track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note"
+    "track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note",
+    "granular-atmosphere-separation-and-glue"
   ]
 }
