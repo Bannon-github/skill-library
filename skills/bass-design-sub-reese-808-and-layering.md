@@ -217,3 +217,12 @@ Source: [The Key To HUGE Bass Every time (EDM Tutorial)](https://www.youtube.com
 - With an analyser open, transpose the sub line by octaves until its strongest energy is 40-60 Hz (source: it started at 100-200 Hz, moved down two octaves then up one); move individual notes down where it helps; open the filter slightly to add warmth/harmonics.
 - High layer: a second synth, square with unison, low-pass + the same full-depth filter envelope and low sustain (plucked bass); transpose to taste.
 - Open the high layer's filter a little to show more harmonics and low-cut it so it does not overlap the sub.
+
+### Build punchy distorted bass with a 150 Hz clean-sub / distorted-top crossover rack and harmonic-swapped call-and-response layers
+Source: [How to Make Distorted Basses like STVSH (Serum 2 Tutorial)](https://www.youtube.com/watch?v=SibQOU0hInA) · was `sub-crossover-distorted-bass-harmonic-call-response`
+- Initialize a sine wavetable and add a targeted upper harmonic in the harmonic editor (e.g. 18th harmonic at ~35%), add subtle level LFO (up to ~24%) plus a quiet noise layer and an envelope-mode LFO modulating the filter.
+- Inside the synth FX chain, add subtle stereo dimension/chorus, stack overdrive (high mix ~87-98%) to generate rich harmonics, and shape with an EQ dipping around 200 Hz and boosting around 1 kHz.
+- Insert a two-chain parallel effect rack after the synth: on the Sub chain, low-pass at 150 Hz and leave undistorted; on the No-Sub (Top) chain, high-pass at 150 Hz and process with amp + saturator.
+- For call-and-response variations, duplicate the patch and swap the selected upper harmonic (e.g. pull down harmonic 22 and raise harmonic 17) while modulating overdrive drive slightly (~19%) with the trigger-mode LFO.
+- Layer thin harmonic response basses (high-passed below ~300 Hz, boosted around 3 kHz or 12 kHz for presence/air) over a dedicated direct-out sub layer, optionally automating sub LFO rate (e.g. 1/8 to 1/8 triplets).
+- On the response-bass group bus, apply a matching Sub / No-Sub split where the No-Sub chain gets saturator, glue compression, multiband compression (OTT-style), and a ~10 kHz top boost, with sidechain enabled on the drop bus.

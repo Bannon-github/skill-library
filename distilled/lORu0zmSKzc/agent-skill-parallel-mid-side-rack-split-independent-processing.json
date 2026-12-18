@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "parallel-mid-side-rack-split-independent-processing",
+  "name": "Split any stereo pad or bus into parallel Mid and Side FX rack chains for independent saturation, filtering, and complementary EQ",
+  "goal": "Gain full per-chain processing control over Mid and Side components beyond simple stereo-imager width knobs by grouping two parallel utility chains set to 100% Mid and 100% Side (transparent when summed), then inserting standard non-M/S processors independently on each chain—such as side-only high-pass filtering, side saturation for stereo excitement, and complementary EQ (e.g. boost ~1 kHz on Sides while cutting ~1 kHz on Mid)—while checking mono compatibility.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "lORu0zmSKzc",
+    "url": "https://www.youtube.com/watch?v=lORu0zmSKzc",
+    "title": "Ableton Live Utility Plugin Secret Trick to Increase Width",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto English track (auto-target-original-audio)",
+    "batch": "2026-12-18-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/lORu0zmSKzc/agent-skill-parallel-mid-side-rack-split-independent-processing.json"
+  },
+  "prerequisites": [
+    "Stereo pad, instrument bus, or master signal that already contains stereo (L/R difference) information",
+    "DAW parallel effect rack with Mid/Side utility splitter, standard stereo EQ, saturator, and mono-check utility"
+  ],
+  "inputs": [
+    {
+      "name": "stereo_source_track",
+      "type": "audio",
+      "description": "Stereo pad or bus with existing L/R difference content (mono tracks have zero side signal)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "independent_ms_processed_bus",
+      "type": "audio",
+      "description": "Stereo pad or bus with independently saturated/filtered/EQ'd Mid and Side chains"
+    }
+  ],
+  "constraints": [
+    "The source must already be stereo; a pure mono track contains no side information to split or widen.",
+    "Side-only content disappears completely when summed to mono—always check mono compatibility and avoid over-relying on side-only elements for core musical content.",
+    "Use width contrast across the mix (if every track is maximally wide, nothing feels wide).",
+    "Apply very minimally when used on a bus or master.",
+    "Portable signal-flow recipe across Ableton Live or any DAW supporting parallel M/S racks; not affiliated with Ableton or plugin vendors.",
+    "Steps grounded strictly in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Insert a stereo utility plugin on a stereo pad or bus, switch its width control to Mid/Side balance mode, group it into a parallel effect rack, and name the first chain 'Mid' with balance set to 100% Mid.",
+      "tool": "Parallel FX Rack + Utility (100% M)",
+      "expect": "Mid chain isolates only mono/center content common to L and R"
+    },
+    {
+      "n": 2,
+      "action": "Duplicate the chain, name it 'Side', and set its utility balance to 100% Side; bypass/enable the entire rack to verify both chains summed together sound identical to the dry stereo signal.",
+      "tool": "Parallel FX Rack + Utility (100% S)",
+      "expect": "Transparent M/S split with independent level and FX slots for Mid and Side"
+    },
+    {
+      "n": 3,
+      "action": "On the Side chain, insert a standard stereo EQ to high-pass/filter unwanted low-end from the sides, and optionally raise the Side chain level slightly to widen the image.",
+      "tool": "Standard EQ + Gain (Side Chain)",
+      "expect": "Cleaner, wider stereo field without low-end side mud"
+    },
+    {
+      "n": 4,
+      "action": "Insert a saturator on the Side chain (and/or independently on the Mid chain) and add moderate drive for harmonic stereo excitement, optionally placing an EQ after saturation to shape tone.",
+      "tool": "Saturator + Post-EQ (Per Chain)",
+      "expect": "Excited stereo sides or warmer center independently of each other"
+    },
+    {
+      "n": 5,
+      "action": "Optionally apply complementary tonal shaping across chains—such as boosting ~1 kHz on the Side chain while cutting ~1 kHz on the Mid chain—to enhance perceived width through contrast.",
+      "tool": "Complementary Chain EQs",
+      "expect": "Heightened perceived width without relying purely on brute-force widening"
+    },
+    {
+      "n": 6,
+      "action": "Collapse the track or mix briefly to mono after the rack to verify that core musical body remains intact when side information cancels out.",
+      "tool": "Post-Rack Mono Check",
+      "expect": "Mono playback stays balanced and free of severe phase collapse"
+    }
+  ],
+  "verification": [
+    "Enabling the rack with flat chains produces zero audible difference vs bypassed",
+    "Soloing Side chain and collapsing to mono yields silence (confirming pure L-R difference split)",
+    "Post-processing mono check confirms the pad/bus retains solid musical weight"
+  ],
+  "tags": [
+    "mid-side",
+    "parallel-rack",
+    "stereo-width",
+    "saturation",
+    "complementary-eq",
+    "mono-check",
+    "pad"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://parallel-mid-side-rack-split-independent-processing"
+}

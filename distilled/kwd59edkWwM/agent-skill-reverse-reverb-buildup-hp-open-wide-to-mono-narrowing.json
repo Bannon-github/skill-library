@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "id": "reverse-reverb-buildup-hp-open-wide-to-mono-narrowing",
+  "name": "Build high-impact risers via reverse-reverb audio, opening high-pass sweep, and wide-to-mono stereo spread automation before a wide drop",
+  "goal": "Create tension and explosive drop impact without relying purely on volume by reversing a heavily reverbed/flanged audio clip, automating a single-band high-pass EQ downward so lows progressively enter, and automating a stereo-spread/direction-mixer tool from fully wide down to nearly mono right before the drop so the wide stereo drop hits with maximum spatial contrast.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "kwd59edkWwM",
+    "url": "https://www.youtube.com/watch?v=kwd59edkWwM",
+    "title": "How to make Builds and Rises - Creating Tracks",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto English track (ytdlp-target)",
+    "batch": "2026-12-18-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/kwd59edkWwM/agent-skill-reverse-reverb-buildup-hp-open-wide-to-mono-narrowing.json"
+  },
+  "prerequisites": [
+    "DAW with audio reverse, track automation, single-band high-pass EQ, and a stereo-width/direction-mixer plugin"
+  ],
+  "inputs": [
+    {
+      "name": "source_audio_layer",
+      "type": "audio",
+      "description": "Wet reverb/flanger sound or chord tail to convert into a reversed buildup",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "narrowing_riser_clip",
+      "type": "audio",
+      "description": "Reversed-reverb riser that progressively opens in the lows while collapsing from wide stereo to mono into the drop"
+    }
+  ],
+  "constraints": [
+    "Use spatial contrast (wide-to-mono buildup into a wide stereo drop) rather than only pushing loudness.",
+    "Automate stereo spread smoothly from wide (max spread) down toward 0 (mono) right up to the drop downbeat, then let the drop open back out to full stereo.",
+    "Portable across Logic, Ableton, or any DAW with audio reverse, single-band HPF, and stereo-width utility; not affiliated with Creating Tracks.",
+    "Steps grounded strictly in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Print or bounce a sound processed with heavy reverb and modulation (e.g. flanger), then reverse the audio file in the sample editor to form one or more reverse-reverb swell layers.",
+      "tool": "Reverb/Flanger + Audio Reverse",
+      "expect": "Backwards atmospheric swell rising smoothly toward the section boundary"
+    },
+    {
+      "n": 2,
+      "action": "Insert a single-band high-pass (low-cut) EQ on the reversed swell and automate its Frequency parameter downward across the buildup so the sound starts thin/high-passed and progressively lets more lows through.",
+      "tool": "Single-Band High-Pass EQ + Automation",
+      "expect": "Expanding spectral weight as the riser approaches the drop"
+    },
+    {
+      "n": 3,
+      "action": "Insert a stereo-imaging / direction-mixer utility after the EQ and automate its Spread (width) control from maximum stereo width at the start of the build down to near-zero (mono) right before the drop.",
+      "tool": "Stereo Spread / Direction Mixer + Automation",
+      "expect": "Listener perceives the buildup pulling inward toward dead center"
+    },
+    {
+      "n": 4,
+      "action": "Audition on headphones in context with the following wide stereo drop and adjust the riser's mix level so the narrow-to-wide shift creates immediate impact on the downbeat.",
+      "tool": "Headphone Monitoring + Mix Fader",
+      "expect": "Dramatic spatial expansion when the wide drop enters after the collapsed mono buildup"
+    }
+  ],
+  "verification": [
+    "On headphones, the riser audibly narrows from wide stereo to center just before the downbeat",
+    "High-pass automation opens smoothly without sudden clicks or low-end mud",
+    "The following drop feels wider and more impactful by spatial contrast"
+  ],
+  "tags": [
+    "riser",
+    "reverse-reverb",
+    "buildup",
+    "stereo-narrowing",
+    "high-pass",
+    "contrast",
+    "transitions"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://reverse-reverb-buildup-hp-open-wide-to-mono-narrowing"
+}

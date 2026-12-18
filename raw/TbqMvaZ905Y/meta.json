@@ -1,0 +1,48 @@
+{
+  "video_id": "TbqMvaZ905Y",
+  "title": "Phaser Effect Tutorial - (How To Use A Phaser Effect)",
+  "url": "https://www.youtube.com/watch?v=TbqMvaZ905Y",
+  "fetched_at": "2026-12-18T16:24:59.883129+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Transverse Audio",
+  "duration": 231,
+  "ok": true,
+  "cue_count": 57,
+  "route": "manual-target",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": false,
+  "transcript_kind": "manual",
+  "transcript_path": "/workspace/skill-library/raw/TbqMvaZ905Y/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/TbqMvaZ905Y/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en",
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "1:manual-target:en",
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch manual-target (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

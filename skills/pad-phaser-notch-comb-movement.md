@@ -164,3 +164,12 @@ Source: [Harmor Synth 2: Rhythmic Phaser Pad / Going Backwards Effect](https://w
 - Adjust the phaser speed until the pulse feels rhythmic with the track (sync to tempo if available).
 - Optional: turn on a harmonizer (added harmonic copies) for a richer, brighter rhythmic pad.
 - Reverse-swell variant: draw the opposite (mirrored) shape so the sweep runs the other way; this gives the 'stuff going backwards', looking-back-in-the-past feeling used for nostalgic sections or transitions.
+
+### Dial a phaser systematically: stage-to-notch count, center frequency, notch spread, L/R offset, LFO rate/gain, feedback resonance, and dry/wet depth
+Source: [Phaser Effect Tutorial - (How To Use A Phaser Effect)](https://www.youtube.com/watch?v=TbqMvaZ905Y) · was `phaser-parameter-architecture-notch-stereo-control`
+- Insert a phaser on a sustained plain synth sound and set the stage count to choose notch density (expect half as many spectral notches as stages, e.g. 8 stages = 4 notches).
+- Sweep Center Frequency to place the middle of the notch cluster in the target spectral band, shifting all notches up or down together.
+- Adjust Spread to pull the notches closer together for a more obvious phasing character or spread them apart for a gentler spectral sweep.
+- Set L/R Offset (and Width if present) to offset the center frequency between left and right channels, moving the effect from mono to a wide stereo image.
+- Dial LFO Rate (or Sweep Frequency) in the low-frequency range (<10 Hz) to set sweep speed, and raise LFO Gain from 0 (LFO off) upward to control sweep amplitude.
+- Increase Feedback to feed output back into the input for added resonance peaks, then balance Dry/Wet to set final phasing depth against the dry pad.

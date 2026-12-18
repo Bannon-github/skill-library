@@ -98,6 +98,12 @@
         "video_id": "u2V7FaccThA",
         "url": "https://www.youtube.com/watch?v=u2V7FaccThA",
         "title": "Harmor Synth 2: Rhythmic Phaser Pad / Going Backwards Effect"
+      },
+      {
+        "from_skill": "phaser-parameter-architecture-notch-stereo-control",
+        "video_id": "TbqMvaZ905Y",
+        "url": "https://www.youtube.com/watch?v=TbqMvaZ905Y",
+        "title": "Phaser Effect Tutorial - (How To Use A Phaser Effect)"
       }
     ]
   },
@@ -398,6 +404,19 @@
         "Optional: turn on a harmonizer (added harmonic copies) for a richer, brighter rhythmic pad.",
         "Reverse-swell variant: draw the opposite (mirrored) shape so the sweep runs the other way; this gives the 'stuff going backwards', looking-back-in-the-past feeling used for nostalgic sections or transitions."
       ]
+    },
+    {
+      "from_skill": "phaser-parameter-architecture-notch-stereo-control",
+      "name": "Dial a phaser systematically: stage-to-notch count, center frequency, notch spread, L/R offset, LFO rate/gain, feedback resonance, and dry/wet depth",
+      "goal": "Shape controlled, musical phasing on sustained synth pads and textures by understanding and setting each phaser parameter in order: stages (half as many spectral notches as stages, e.g. 8 stages = 4 notches), center frequency (shifts all notches up/down), spread (tightens notches for an obvious sweep or widens them for subtler motion), L/R offset & width (offsets center frequency between left and right channels for stereo widening), LFO rate (<10 Hz sweep speed) and LFO gain (0 = static/off, raised = deeper sweep), feedback (adds resonance peaks), and dry/wet mix (controls overall phasing depth).",
+      "steps": [
+        "Insert a phaser on a sustained plain synth sound and set the stage count to choose notch density (expect half as many spectral notches as stages, e.g. 8 stages = 4 notches).",
+        "Sweep Center Frequency to place the middle of the notch cluster in the target spectral band, shifting all notches up or down together.",
+        "Adjust Spread to pull the notches closer together for a more obvious phasing character or spread them apart for a gentler spectral sweep.",
+        "Set L/R Offset (and Width if present) to offset the center frequency between left and right channels, moving the effect from mono to a wide stereo image.",
+        "Dial LFO Rate (or Sweep Frequency) in the low-frequency range (<10 Hz) to set sweep speed, and raise LFO Gain from 0 (LFO off) upward to control sweep amplitude.",
+        "Increase Feedback to feed output back into the input for added resonance peaks, then balance Dry/Wet to set final phasing depth against the dry pad."
+      ]
     }
   ],
   "merged_from": [
@@ -415,7 +434,8 @@
     "phaser-static-notch-tone-shaping-few-notch-slow-swirl-pad-hat-loop-phaser-after-delay-send-section-bus-phaser-variation",
     "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
     "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
-    "rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell"
+    "rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell",
+    "phaser-parameter-architecture-notch-stereo-control"
   ],
   "tags": [
     "allpass",
@@ -468,6 +488,7 @@
     "phaser-static-notch-tone-shaping-few-notch-slow-swirl-pad-hat-loop-phaser-after-delay-send-section-bus-phaser-variation",
     "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
     "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
-    "rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell"
+    "rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell",
+    "phaser-parameter-architecture-notch-stereo-control"
   ]
 }

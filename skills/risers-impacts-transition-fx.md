@@ -176,3 +176,10 @@ Source: [Create Transition Effects For Your Tracks - White Noise, Risers, Impact
 - Pitch riser: note on the track key, osc2 +7 semitones, full sustain/short release; draw pitch bend from full down to full up across the clip; filter low cut with gain automated up; reverb; filter LFO amount ~0.7 with the LFO rate automated up then down; unison for spread; delay dry/wet automated rising.
 - Texture riser: a texture recording (e.g. crowd), lows cut, copy the volume automation, frequency shifter before EQ swept upward (its LFO rate rising then falling), overdrive before it for grit.
 - Place: swell/riser into the break, splash or reverb hit after it; tweak lengths and intensity to fit the section.
+
+### Build high-impact risers via reverse-reverb audio, opening high-pass sweep, and wide-to-mono stereo spread automation before a wide drop
+Source: [How to make Builds and Rises - Creating Tracks](https://www.youtube.com/watch?v=kwd59edkWwM) · was `reverse-reverb-buildup-hp-open-wide-to-mono-narrowing`
+- Print or bounce a sound processed with heavy reverb and modulation (e.g. flanger), then reverse the audio file in the sample editor to form one or more reverse-reverb swell layers.
+- Insert a single-band high-pass (low-cut) EQ on the reversed swell and automate its Frequency parameter downward across the buildup so the sound starts thin/high-passed and progressively lets more lows through.
+- Insert a stereo-imaging / direction-mixer utility after the EQ and automate its Spread (width) control from maximum stereo width at the start of the build down to near-zero (mono) right before the drop.
+- Audition on headphones in context with the following wide stereo drop and adjust the riser's mix level so the narrow-to-wide shift creates immediate impact on the downbeat.

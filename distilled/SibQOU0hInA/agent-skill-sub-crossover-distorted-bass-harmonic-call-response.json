@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "sub-crossover-distorted-bass-harmonic-call-response",
+  "name": "Build punchy distorted bass with a 150 Hz clean-sub / distorted-top crossover rack and harmonic-swapped call-and-response layers",
+  "goal": "Design heavy, harmonically rich yet sub-clean basslines by starting from a sine oscillator with a single selected upper harmonic (e.g. 18th at ~35%), stacking overdrive + stereo dimension inside the patch, then splitting the output in a parallel 150 Hz crossover rack so only frequencies above 150 Hz receive amp/saturation/multiband compression while sub (<150 Hz) stays clean; create cohesive call-and-response variations by swapping the added harmonic (e.g. 22nd vs 17th) and pairing a high-passed top layer (>300 Hz) over a direct-out sub.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "SibQOU0hInA",
+    "url": "https://www.youtube.com/watch?v=SibQOU0hInA",
+    "title": "How to Make Distorted Basses like STVSH (Serum 2 Tutorial)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto English track (auto-target-original-audio)",
+    "batch": "2026-12-18-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/SibQOU0hInA/agent-skill-sub-crossover-distorted-bass-harmonic-call-response.json"
+  },
+  "prerequisites": [
+    "Wavetable/additive synth with harmonic editor, noise osc, envelope-mode filter LFO, and overdrive/chorus-dimension FX",
+    "DAW parallel effect rack with high-pass/low-pass EQ, amp/saturator, glue compressor, and multiband compressor"
+  ],
+  "inputs": [
+    {
+      "name": "bass_midi_line",
+      "type": "MIDI",
+      "description": "Main bass and call-and-response MIDI phrases (e.g. 140 BPM)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "crossover_processed_bass",
+      "type": "audio",
+      "description": "Punchy, harmonically rich bass with clean undistorted sub below 150 Hz and cohesive call-and-response layers"
+    }
+  ],
+  "constraints": [
+    "Keep the sub crossover complementary (low-pass Sub chain at ~150 Hz, high-pass Top chain at ~150 Hz) so the two chains do not clash.",
+    "Apply amp, saturation, glue compression, and multiband compression only to the >150 Hz chain so the sub remains clean and solid.",
+    "Enable sidechain ducking on the drop bass bus against the kick so low-end punch stays clear.",
+    "Portable signal-flow recipe across Serum/Vital/any DAW; not affiliated with Patreon/sample packs (promos omitted).",
+    "Steps grounded strictly in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Initialize a sine wavetable and add a targeted upper harmonic in the harmonic editor (e.g. 18th harmonic at ~35%), add subtle level LFO (up to ~24%) plus a quiet noise layer and an envelope-mode LFO modulating the filter.",
+      "tool": "Synth Harmonic Editor + Noise + Filter LFO",
+      "expect": "Controlled harmonic seed that stays clean until driven into distortion"
+    },
+    {
+      "n": 2,
+      "action": "Inside the synth FX chain, add subtle stereo dimension/chorus, stack overdrive (high mix ~87-98%) to generate rich harmonics, and shape with an EQ dipping around 200 Hz and boosting around 1 kHz.",
+      "tool": "Synth FX (Dimension, Overdrive, EQ)",
+      "expect": "Harmonically aggressive bass tone without muddy 200 Hz buildup"
+    },
+    {
+      "n": 3,
+      "action": "Insert a two-chain parallel effect rack after the synth: on the Sub chain, low-pass at 150 Hz and leave undistorted; on the No-Sub (Top) chain, high-pass at 150 Hz and process with amp + saturator.",
+      "tool": "Parallel Crossover Rack (150 Hz Split)",
+      "expect": "Heavy mid/top grit paired with a clean, phase-stable sub foundation"
+    },
+    {
+      "n": 4,
+      "action": "For call-and-response variations, duplicate the patch and swap the selected upper harmonic (e.g. pull down harmonic 22 and raise harmonic 17) while modulating overdrive drive slightly (~19%) with the trigger-mode LFO.",
+      "tool": "Harmonic Editor + LFO -> Drive",
+      "expect": "Distinct yet timbrally related response basses"
+    },
+    {
+      "n": 5,
+      "action": "Layer thin harmonic response basses (high-passed below ~300 Hz, boosted around 3 kHz or 12 kHz for presence/air) over a dedicated direct-out sub layer, optionally automating sub LFO rate (e.g. 1/8 to 1/8 triplets).",
+      "tool": "High-Pass EQ + Direct-Out Sub Layer",
+      "expect": "Full, articulated response bass with zero low-end mud"
+    },
+    {
+      "n": 6,
+      "action": "On the response-bass group bus, apply a matching Sub / No-Sub split where the No-Sub chain gets saturator, glue compression, multiband compression (OTT-style), and a ~10 kHz top boost, with sidechain enabled on the drop bus.",
+      "tool": "Group Bus Crossover + Glue/Multiband Comp",
+      "expect": "Cohesive, loud, punchy bass section with clear kick-to-sub separation"
+    }
+  ],
+  "verification": [
+    "Soloing the Sub chain (<150 Hz) reveals a clean, undistorted fundamental with no top-end fizz",
+    "Soloing the Top chain (>150 Hz) carries all amp/saturation/multiband grit with zero sub rumble",
+    "Call-and-response bass layers transition smoothly with clear 200 Hz separation and 1-3 kHz/10-12 kHz articulation"
+  ],
+  "tags": [
+    "bass",
+    "sub-crossover",
+    "distortion",
+    "saturation",
+    "harmonics",
+    "layering",
+    "compression"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://sub-crossover-distorted-bass-harmonic-call-response"
+}

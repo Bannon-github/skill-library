@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "phaser-parameter-architecture-notch-stereo-control",
+  "name": "Dial a phaser systematically: stage-to-notch count, center frequency, notch spread, L/R offset, LFO rate/gain, feedback resonance, and dry/wet depth",
+  "goal": "Shape controlled, musical phasing on sustained synth pads and textures by understanding and setting each phaser parameter in order: stages (half as many spectral notches as stages, e.g. 8 stages = 4 notches), center frequency (shifts all notches up/down), spread (tightens notches for an obvious sweep or widens them for subtler motion), L/R offset & width (offsets center frequency between left and right channels for stereo widening), LFO rate (<10 Hz sweep speed) and LFO gain (0 = static/off, raised = deeper sweep), feedback (adds resonance peaks), and dry/wet mix (controls overall phasing depth).",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "TbqMvaZ905Y",
+    "url": "https://www.youtube.com/watch?v=TbqMvaZ905Y",
+    "title": "Phaser Effect Tutorial - (How To Use A Phaser Effect)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube manual English track (manual-target)",
+    "batch": "2026-12-18-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/TbqMvaZ905Y/agent-skill-phaser-parameter-architecture-notch-stereo-control.json"
+  },
+  "prerequisites": [
+    "A sustained pad, chord, or plain synth sound that benefits from spectral motion",
+    "Any DAW or synth phaser plugin with stage, center frequency, spread, L/R offset/width, LFO rate/gain, feedback, and dry/wet controls"
+  ],
+  "inputs": [
+    {
+      "name": "sustained_pad_signal",
+      "type": "audio",
+      "description": "Longer plain synth pad or sustained harmonic texture to animate",
+      "required": true
+    },
+    {
+      "name": "target_motion_intensity",
+      "type": "string",
+      "description": "Subtle stereo shimmer vs obvious resonant spectral sweep",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "phased_pad_signal",
+      "type": "audio",
+      "description": "Sustained pad with calibrated notch count, stereo offset, resonance, and depth"
+    }
+  ],
+  "constraints": [
+    "A phaser creates spectral notches at half the stage count (e.g. 8 stages produce 4 notches); increase stages only when denser notch comb texture is wanted.",
+    "Keep LFO sweep rate below 10 Hz (sub-audio modulation range) so motion stays smooth rather than buzzing.",
+    "Raise feedback gradually because routing output back to input creates sharp resonance peaks.",
+    "Portable signal-flow recipe across any DAW or synth phaser; not affiliated with Transverse Audio or any plugin vendor.",
+    "Steps grounded strictly in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Insert a phaser on a sustained plain synth sound and set the stage count to choose notch density (expect half as many spectral notches as stages, e.g. 8 stages = 4 notches).",
+      "tool": "Phaser (Stages)",
+      "expect": "Predictable number of moving spectral notches across the pad"
+    },
+    {
+      "n": 2,
+      "action": "Sweep Center Frequency to place the middle of the notch cluster in the target spectral band, shifting all notches up or down together.",
+      "tool": "Phaser (Center Frequency)",
+      "expect": "Notch sweep focused in the warm mids or airy highs as needed"
+    },
+    {
+      "n": 3,
+      "action": "Adjust Spread to pull the notches closer together for a more obvious phasing character or spread them apart for a gentler spectral sweep.",
+      "tool": "Phaser (Spread)",
+      "expect": "Controlled prominence of the notch movement"
+    },
+    {
+      "n": 4,
+      "action": "Set L/R Offset (and Width if present) to offset the center frequency between left and right channels, moving the effect from mono to a wide stereo image.",
+      "tool": "Phaser (L/R Offset / Width)",
+      "expect": "Wide stereo motion from distinct L/R notch positions"
+    },
+    {
+      "n": 5,
+      "action": "Dial LFO Rate (or Sweep Frequency) in the low-frequency range (<10 Hz) to set sweep speed, and raise LFO Gain from 0 (LFO off) upward to control sweep amplitude.",
+      "tool": "Phaser (LFO Rate & LFO Gain)",
+      "expect": "Smooth, deliberate modulation speed and excursion"
+    },
+    {
+      "n": 6,
+      "action": "Increase Feedback to feed output back into the input for added resonance peaks, then balance Dry/Wet to set final phasing depth against the dry pad.",
+      "tool": "Phaser (Feedback & Dry/Wet)",
+      "expect": "Balanced resonant character and depth without overwhelming the dry tone"
+    }
+  ],
+  "verification": [
+    "Stage-to-notch density sounds smooth without unintended metallic ringing",
+    "L/R offset widens the pad in stereo while Dry/Wet preserves core harmonic body",
+    "LFO rate stays slow and musical (<10 Hz) with no unwanted wobble"
+  ],
+  "tags": [
+    "phaser",
+    "pad",
+    "notch-filter",
+    "stereo-width",
+    "lfo",
+    "feedback",
+    "sound-design"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://phaser-parameter-architecture-notch-stereo-control"
+}

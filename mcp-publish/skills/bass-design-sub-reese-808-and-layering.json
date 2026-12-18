@@ -128,6 +128,12 @@
         "video_id": "FA2iwomjy8M",
         "url": "https://www.youtube.com/watch?v=FA2iwomjy8M",
         "title": "The Key To HUGE Bass Every time (EDM Tutorial)"
+      },
+      {
+        "from_skill": "sub-crossover-distorted-bass-harmonic-call-response",
+        "video_id": "SibQOU0hInA",
+        "url": "https://www.youtube.com/watch?v=SibQOU0hInA",
+        "title": "How to Make Distorted Basses like STVSH (Serum 2 Tutorial)"
       }
     ]
   },
@@ -504,6 +510,19 @@
         "High layer: a second synth, square with unison, low-pass + the same full-depth filter envelope and low sustain (plucked bass); transpose to taste.",
         "Open the high layer's filter a little to show more harmonics and low-cut it so it does not overlap the sub."
       ]
+    },
+    {
+      "from_skill": "sub-crossover-distorted-bass-harmonic-call-response",
+      "name": "Build punchy distorted bass with a 150 Hz clean-sub / distorted-top crossover rack and harmonic-swapped call-and-response layers",
+      "goal": "Design heavy, harmonically rich yet sub-clean basslines by starting from a sine oscillator with a single selected upper harmonic (e.g. 18th at ~35%), stacking overdrive + stereo dimension inside the patch, then splitting the output in a parallel 150 Hz crossover rack so only frequencies above 150 Hz receive amp/saturation/multiband compression while sub (<150 Hz) stays clean; create cohesive call-and-response variations by swapping the added harmonic (e.g. 22nd vs 17th) and pairing a high-passed top layer (>300 Hz) over a direct-out sub.",
+      "steps": [
+        "Initialize a sine wavetable and add a targeted upper harmonic in the harmonic editor (e.g. 18th harmonic at ~35%), add subtle level LFO (up to ~24%) plus a quiet noise layer and an envelope-mode LFO modulating the filter.",
+        "Inside the synth FX chain, add subtle stereo dimension/chorus, stack overdrive (high mix ~87-98%) to generate rich harmonics, and shape with an EQ dipping around 200 Hz and boosting around 1 kHz.",
+        "Insert a two-chain parallel effect rack after the synth: on the Sub chain, low-pass at 150 Hz and leave undistorted; on the No-Sub (Top) chain, high-pass at 150 Hz and process with amp + saturator.",
+        "For call-and-response variations, duplicate the patch and swap the selected upper harmonic (e.g. pull down harmonic 22 and raise harmonic 17) while modulating overdrive drive slightly (~19%) with the trigger-mode LFO.",
+        "Layer thin harmonic response basses (high-passed below ~300 Hz, boosted around 3 kHz or 12 kHz for presence/air) over a dedicated direct-out sub layer, optionally automating sub LFO rate (e.g. 1/8 to 1/8 triplets).",
+        "On the response-bass group bus, apply a matching Sub / No-Sub split where the No-Sub chain gets saturator, glue compression, multiband compression (OTT-style), and a ~10 kHz top boost, with sidechain enabled on the drop bus."
+      ]
     }
   ],
   "merged_from": [
@@ -526,7 +545,8 @@
     "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
     "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
     "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
-    "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer"
+    "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
+    "sub-crossover-distorted-bass-harmonic-call-response"
   ],
   "tags": [
     "808",
@@ -584,6 +604,7 @@
     "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
     "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
     "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
-    "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer"
+    "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
+    "sub-crossover-distorted-bass-harmonic-call-response"
   ]
 }

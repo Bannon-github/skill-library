@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "snare-synthesis-envelope-resample-inspect-workflow",
+  "name": "Synthesize a punchy snare with locked-phase sine body, 1/32 pitch transient, 1/8 white-noise spike, and iterative audio resampling",
+  "goal": "Build a clean, punchy synthesized snare from scratch in any wavetable/subtractive synth by routing MIDI (pitched to the target snare fundamental, e.g. F#2) into a dedicated audio-resampling track for visual waveform inspection, then shaping three unsmoothed envelope-mode modulators: locked-phase sine body (1/4 rate), fast pitch-drop transient (1/32 rate, ~65-70% mod depth to avoid synth startup gap), and white-noise transient+tail (1/8 rate).",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "nglKhCUJiJY",
+    "url": "https://www.youtube.com/watch?v=nglKhCUJiJY",
+    "title": "Vital Tutorial: How To Make Snares [Free Preset]",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto English track (auto-target-original-audio)",
+    "batch": "2026-12-18-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/nglKhCUJiJY/agent-skill-snare-synthesis-envelope-resample-inspect-workflow.json"
+  },
+  "prerequisites": [
+    "DAW with MIDI-to-audio resampling track for visual waveform inspection",
+    "Synth with sine oscillator (phase randomization control), noise sampler, and 3 envelope-mode LFOs with smoothing toggle"
+  ],
+  "inputs": [
+    {
+      "name": "target_fundamental_note",
+      "type": "MIDI note",
+      "description": "MIDI pitch matching the target snare fundamental (e.g. F#2)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "synthesized_snare_oneshot",
+      "type": "audio",
+      "description": "Phase-consistent synthesized snare with defined body, pitch transient, and noise tail ready for layering/post-processing"
+    }
+  ],
+  "constraints": [
+    "Set oscillator phase randomization to 0% so every hit has identical phase and transient punch.",
+    "Turn LFO smoothing OFF on all drum envelopes so transients stay sharp.",
+    "Keep pitch-envelope modulation depth around ~65-70% (going higher can introduce a startup gap artifact on some synths).",
+    "Portable signal-flow recipe across Vital, Serum, or any multi-LFO synth; not affiliated with Black Lotus Audio; sample-pack promos omitted.",
+    "Steps grounded strictly in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Set up a MIDI track hosting the synth playing a note at the target snare fundamental (e.g. F#2), routed into an audio track armed to resample its output for visual waveform inspection.",
+      "tool": "DAW MIDI + Audio Resample Track",
+      "expect": "Instant ability to bounce and visually inspect transient/body changes after each tweak"
+    },
+    {
+      "n": 2,
+      "action": "Initialize the synth with a sine wave on Oscillator 1 and turn Phase Randomization all the way down to 0% for consistent per-hit phase.",
+      "tool": "Synth Oscillator 1",
+      "expect": "Identical starting phase on every snare trigger"
+    },
+    {
+      "n": 3,
+      "action": "Assign LFO 1 (Envelope mode, rate 1/4, smoothing OFF) to Oscillator 1 Level at full modulation (0 to 100%) and draw a snare-body decay shape peaking at 100% amplitude and fading into the tail.",
+      "tool": "LFO 1 (Envelope Mode) -> Osc 1 Level",
+      "expect": "Resampled waveform shows immediate 100% amplitude body decaying cleanly into tail"
+    },
+    {
+      "n": 4,
+      "action": "Assign LFO 2 (Envelope mode, rate 1/32, smoothing OFF) to Oscillator 1 Pitch at ~65-70% modulation depth (avoiding extreme depth that can cause a startup gap) to carve the punchy pitch-drop transient.",
+      "tool": "LFO 2 (Envelope Mode) -> Osc 1 Pitch",
+      "expect": "Snappy tonal transient matching the target snare crack"
+    },
+    {
+      "n": 5,
+      "action": "Enable the white-noise sampler with base level at 0%, assign LFO 3 (Envelope mode, rate 1/8, smoothing OFF) to noise level up to 100%, and draw a sharp initial spike followed by a tail.",
+      "tool": "Noise Sampler + LFO 3 (Envelope Mode)",
+      "expect": "Crisp white-noise transient snap plus snare wire tail"
+    },
+    {
+      "n": 6,
+      "action": "Adjust envelope curve concavity (e.g. steeper early pitch drop vs slower tail) and resample to audio after each adjustment to A/B both by ear and visually on the waveform.",
+      "tool": "Curve Shaping + Audio Resample A/B",
+      "expect": "Tight, visually verified snare hit ready for optional post-processing and layering"
+    }
+  ],
+  "verification": [
+    "Resampled waveform shows no startup gap and consistent phase across repeated triggers",
+    "Fundamental sine body, 1/32 pitch transient, and 1/8 white-noise spike blend cleanly into a unified snare",
+    "Smoothing is confirmed OFF on all three envelope modulators"
+  ],
+  "tags": [
+    "snare",
+    "drum-synthesis",
+    "resample",
+    "envelope-lfo",
+    "phase-lock",
+    "white-noise",
+    "vital"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://snare-synthesis-envelope-resample-inspect-workflow"
+}

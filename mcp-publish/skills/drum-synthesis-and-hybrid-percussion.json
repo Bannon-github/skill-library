@@ -146,6 +146,12 @@
         "video_id": "_p4mh5yXGSQ",
         "url": "https://www.youtube.com/watch?v=_p4mh5yXGSQ",
         "title": "Punchy Techno Kicks With Transient Shaper (Tutorial)"
+      },
+      {
+        "from_skill": "snare-synthesis-envelope-resample-inspect-workflow",
+        "video_id": "nglKhCUJiJY",
+        "url": "https://www.youtube.com/watch?v=nglKhCUJiJY",
+        "title": "Vital Tutorial: How To Make Snares [Free Preset]"
       }
     ]
   },
@@ -582,6 +588,19 @@
         "Shape it: move the shelf frequency to choose highs only or highs+mids, adjust Q for the filter shape, set the curve length for clicky vs punchy, add more fade-out if the transient cuts off too abruptly, then lower the modulation amount to set emphasis.",
         "Play with the full arrangement and A/B the rack bypass."
       ]
+    },
+    {
+      "from_skill": "snare-synthesis-envelope-resample-inspect-workflow",
+      "name": "Synthesize a punchy snare with locked-phase sine body, 1/32 pitch transient, 1/8 white-noise spike, and iterative audio resampling",
+      "goal": "Build a clean, punchy synthesized snare from scratch in any wavetable/subtractive synth by routing MIDI (pitched to the target snare fundamental, e.g. F#2) into a dedicated audio-resampling track for visual waveform inspection, then shaping three unsmoothed envelope-mode modulators: locked-phase sine body (1/4 rate), fast pitch-drop transient (1/32 rate, ~65-70% mod depth to avoid synth startup gap), and white-noise transient+tail (1/8 rate).",
+      "steps": [
+        "Set up a MIDI track hosting the synth playing a note at the target snare fundamental (e.g. F#2), routed into an audio track armed to resample its output for visual waveform inspection.",
+        "Initialize the synth with a sine wave on Oscillator 1 and turn Phase Randomization all the way down to 0% for consistent per-hit phase.",
+        "Assign LFO 1 (Envelope mode, rate 1/4, smoothing OFF) to Oscillator 1 Level at full modulation (0 to 100%) and draw a snare-body decay shape peaking at 100% amplitude and fading into the tail.",
+        "Assign LFO 2 (Envelope mode, rate 1/32, smoothing OFF) to Oscillator 1 Pitch at ~65-70% modulation depth (avoiding extreme depth that can cause a startup gap) to carve the punchy pitch-drop transient.",
+        "Enable the white-noise sampler with base level at 0%, assign LFO 3 (Envelope mode, rate 1/8, smoothing OFF) to noise level up to 100%, and draw a sharp initial spike followed by a tail.",
+        "Adjust envelope curve concavity (e.g. steeper early pitch drop vs slower tail) and resample to audio after each adjustment to A/B both by ear and visually on the waveform."
+      ]
     }
   ],
   "merged_from": [
@@ -607,7 +626,8 @@
     "realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas",
     "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band",
     "three-part-snare-kick-looped-noise-freqshift-retune",
-    "kick-transient-shaper-and-shaped-high-shelf-punch"
+    "kick-transient-shaper-and-shaped-high-shelf-punch",
+    "snare-synthesis-envelope-resample-inspect-workflow"
   ],
   "tags": [
     "808",
@@ -668,6 +688,7 @@
     "realistic-kick-noise-fm-near-field-click-plus-far-field-boomy-burst-100-200hz-short-delay-haas",
     "trailer-drum-mix-shorten-sample-decay-2p5s-mic-blend-close-room-hall-lfe-stage-spread-dynamic-eq-harsh-band",
     "three-part-snare-kick-looped-noise-freqshift-retune",
-    "kick-transient-shaper-and-shaped-high-shelf-punch"
+    "kick-transient-shaper-and-shaped-high-shelf-punch",
+    "snare-synthesis-envelope-resample-inspect-workflow"
   ]
 }

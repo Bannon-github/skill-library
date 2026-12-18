@@ -265,3 +265,12 @@ Source: [Punchy Techno Kicks With Transient Shaper (Tutorial)](https://www.youtu
 - DIY alternative: add an EQ with a high-shelf band and a drawable envelope/LFO (shaper/MSEG) retriggered on every kick. Draw a curve that is high at the hit and falls quickly; map it to the high-shelf gain so the resting value (about 50% of the mod range in the source) leaves the sustain un-cut.
 - Shape it: move the shelf frequency to choose highs only or highs+mids, adjust Q for the filter shape, set the curve length for clicky vs punchy, add more fade-out if the transient cuts off too abruptly, then lower the modulation amount to set emphasis.
 - Play with the full arrangement and A/B the rack bypass.
+
+### Synthesize a punchy snare with locked-phase sine body, 1/32 pitch transient, 1/8 white-noise spike, and iterative audio resampling
+Source: [Vital Tutorial: How To Make Snares [Free Preset]](https://www.youtube.com/watch?v=nglKhCUJiJY) · was `snare-synthesis-envelope-resample-inspect-workflow`
+- Set up a MIDI track hosting the synth playing a note at the target snare fundamental (e.g. F#2), routed into an audio track armed to resample its output for visual waveform inspection.
+- Initialize the synth with a sine wave on Oscillator 1 and turn Phase Randomization all the way down to 0% for consistent per-hit phase.
+- Assign LFO 1 (Envelope mode, rate 1/4, smoothing OFF) to Oscillator 1 Level at full modulation (0 to 100%) and draw a snare-body decay shape peaking at 100% amplitude and fading into the tail.
+- Assign LFO 2 (Envelope mode, rate 1/32, smoothing OFF) to Oscillator 1 Pitch at ~65-70% modulation depth (avoiding extreme depth that can cause a startup gap) to carve the punchy pitch-drop transient.
+- Enable the white-noise sampler with base level at 0%, assign LFO 3 (Envelope mode, rate 1/8, smoothing OFF) to noise level up to 100%, and draw a sharp initial spike followed by a tail.
+- Adjust envelope curve concavity (e.g. steeper early pitch drop vs slower tail) and resample to audio after each adjustment to A/B both by ear and visually on the waveform.

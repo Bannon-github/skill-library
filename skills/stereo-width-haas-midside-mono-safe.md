@@ -136,3 +136,20 @@ Source: [Art of the Mixdown - Part 007 - Mid-Side EQ](https://www.youtube.com/wa
 - If still too wide for the other drums in the bus, reduce overall width (about 50% on the drum example) so side content concentrates in a sweet spot (6-10 kHz in the example).
 - On a warm mid-range pad: high-pass the mid channel to remove sub, apply a more radical low cut on the side channel, and a gentle side high roll-off to keep warmth; take a touch more width out.
 - Add width back naturally with reverb at the processing stage if needed, then A/B by ear.
+
+### Unmask dense ambient mixes with complementary Sum (Mid) EQ cuts that preserve lush stereo sides
+Source: [A better way to EQ? Mid-side for mixing ambient music](https://www.youtube.com/watch?v=yd7_oy4vFXo) · was `ambient-mid-channel-complementary-eq-unmasking`
+- Insert an M/S-capable EQ on the focal drone/pad track and switch its processing mode from Stereo to Sum (Mid) so edits target only the phantom center.
+- Solo the focal track and sweep a bell band to locate its core body frequency (e.g. ~500 Hz) and upper presence/sizzle band (e.g. ~2 kHz), then apply gentle Sum boosts at those frequencies.
+- Insert a second M/S EQ in Sum (Mid) mode on the competing wide ambient/reverb bed and apply a complementary cut at the focal track's core frequency (e.g. ~500 Hz) at a musical depth.
+- A/B the full mix against both (a) no EQ and (b) the exact same EQ curves switched to Stereo mode, confirming that Sum-only cutting preserves lush stereo side fullness while removing center crowding.
+- If adjusting the Side (Difference) channel as well, monitor a correlation meter and use targeted Side EQ cuts rather than broadband width reduction to tame out-of-phase bands without collapsing the whole stereo field.
+
+### Split any stereo pad or bus into parallel Mid and Side FX rack chains for independent saturation, filtering, and complementary EQ
+Source: [Ableton Live Utility Plugin Secret Trick to Increase Width](https://www.youtube.com/watch?v=lORu0zmSKzc) · was `parallel-mid-side-rack-split-independent-processing`
+- Insert a stereo utility plugin on a stereo pad or bus, switch its width control to Mid/Side balance mode, group it into a parallel effect rack, and name the first chain 'Mid' with balance set to 100% Mid.
+- Duplicate the chain, name it 'Side', and set its utility balance to 100% Side; bypass/enable the entire rack to verify both chains summed together sound identical to the dry stereo signal.
+- On the Side chain, insert a standard stereo EQ to high-pass/filter unwanted low-end from the sides, and optionally raise the Side chain level slightly to widen the image.
+- Insert a saturator on the Side chain (and/or independently on the Mid chain) and add moderate drive for harmonic stereo excitement, optionally placing an EQ after saturation to shape tone.
+- Optionally apply complementary tonal shaping across chains—such as boosting ~1 kHz on the Side chain while cutting ~1 kHz on the Mid chain—to enhance perceived width through contrast.
+- Collapse the track or mix briefly to mono after the rack to verify that core musical body remains intact when side information cancels out.

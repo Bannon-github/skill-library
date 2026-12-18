@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "ambient-mid-channel-complementary-eq-unmasking",
+  "name": "Unmask dense ambient mixes with complementary Sum (Mid) EQ cuts that preserve lush stereo sides",
+  "goal": "Separate a focal ambient drone or pad from a dense, reverb-heavy stereo bed without thinning the track's width: isolate the Sum (Mid) channel in an M/S EQ, sweep to find the focal element's core body and presence bands (e.g. ~500 Hz and ~2 kHz), boost them gently in Sum on the focal track, and cut those same frequencies only in Sum on the competing ambient bed so the sides retain full warmth and fullness.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "yd7_oy4vFXo",
+    "url": "https://www.youtube.com/watch?v=yd7_oy4vFXo",
+    "title": "A better way to EQ? Mid-side for mixing ambient music",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto English track (auto-target-original-audio)",
+    "batch": "2026-12-18-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/yd7_oy4vFXo/agent-skill-ambient-mid-channel-complementary-eq-unmasking.json"
+  },
+  "prerequisites": [
+    "Dense stereo ambient mix with a focal drone/pad competing against wide reverbed layers",
+    "Mid-side capable EQ (e.g. TDR Nova or any M/S EQ) and a stereo phase correlation meter"
+  ],
+  "inputs": [
+    {
+      "name": "focal_drone_track",
+      "type": "audio",
+      "description": "Primary drone or melodic pad that needs center clarity",
+      "required": true
+    },
+    {
+      "name": "competing_ambient_bed",
+      "type": "audio",
+      "description": "Wide reverb/SFX/atmosphere stem masking the focal track",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "unmasked_ambient_mix",
+      "type": "audio",
+      "description": "Ambient mix with clear center separation while preserving lush stereo side warmth"
+    }
+  ],
+  "constraints": [
+    "Apply complementary unmasking cuts in Sum (Mid) mode rather than full Stereo mode so the competing bed keeps its 500 Hz warmth in the stereo sides instead of sounding thin.",
+    "In real mixes, use moderate cut depths (the source's -12 dB cut is an exaggerated demo for audibility).",
+    "If boosting the Side channel, check a correlation meter because boosting sides acts like pushing a broadband stereo width slider above 100% and can cause phase issues.",
+    "Prefer targeted Side EQ cuts over a broadband stereo-width slider when only specific frequencies are out of phase.",
+    "Portable across any M/S EQ; not affiliated with any creator or plugin vendor; promotional links omitted.",
+    "Steps grounded strictly in the YouTube-provided transcript."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Insert an M/S-capable EQ on the focal drone/pad track and switch its processing mode from Stereo to Sum (Mid) so edits target only the phantom center.",
+      "tool": "Mid-Side EQ (Sum/Mid Mode)",
+      "expect": "EQ changes affect center focus without altering stereo side image"
+    },
+    {
+      "n": 2,
+      "action": "Solo the focal track and sweep a bell band to locate its core body frequency (e.g. ~500 Hz) and upper presence/sizzle band (e.g. ~2 kHz), then apply gentle Sum boosts at those frequencies.",
+      "tool": "Mid-Side EQ (Bell Sweep in Sum)",
+      "expect": "Focal drone gains defined presence in the center channel"
+    },
+    {
+      "n": 3,
+      "action": "Insert a second M/S EQ in Sum (Mid) mode on the competing wide ambient/reverb bed and apply a complementary cut at the focal track's core frequency (e.g. ~500 Hz) at a musical depth.",
+      "tool": "Mid-Side EQ (Complementary Sum Cut)",
+      "expect": "Competing bed sounds slightly hollowed in solo center, leaving an exact center pocket for the drone"
+    },
+    {
+      "n": 4,
+      "action": "A/B the full mix against both (a) no EQ and (b) the exact same EQ curves switched to Stereo mode, confirming that Sum-only cutting preserves lush stereo side fullness while removing center crowding.",
+      "tool": "A/B Bypass + Stereo-vs-Sum Comparison",
+      "expect": "Cleaner separation and less harsh crowding than dry, and noticeably fuller sides than standard Stereo EQ"
+    },
+    {
+      "n": 5,
+      "action": "If adjusting the Side (Difference) channel as well, monitor a correlation meter and use targeted Side EQ cuts rather than broadband width reduction to tame out-of-phase bands without collapsing the whole stereo field.",
+      "tool": "Correlation Meter + Side EQ",
+      "expect": "Healthy phase correlation while retaining wide ambient energy"
+    }
+  ],
+  "verification": [
+    "Focal drone sits clearly in the phantom center without harsh masking",
+    "A/B against Stereo-mode EQ confirms the ambient bed retains fuller warmth in the sides",
+    "Phase correlation meter stays positive/healthy after any Side adjustments"
+  ],
+  "tags": [
+    "mid-side-eq",
+    "ambient",
+    "unmasking",
+    "drone",
+    "stereo-width",
+    "phase-correlation",
+    "mixing"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://ambient-mid-channel-complementary-eq-unmasking"
+}
