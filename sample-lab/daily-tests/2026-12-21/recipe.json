@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-21",
+  "title": "Fifth Swell",
+  "slug": "fifth-swell-2026-12-21",
+  "category": "pad",
+  "key": "E minor",
+  "bpm": 84,
+  "beats": 4,
+  "bars": 28,
+  "tailSec": 2.0,
+  "drumsIn": 4,
+  "skills": [
+    "cinematic-synth-DG8mZi4mlUM",
+    "cinematic-synth-UCIIQJSGw3w",
+    "cinematic-synth-2a6eIEKy0BM"
+  ],
+  "clusters": [
+    "bass-design-sub-reese-808-and-layering",
+    "drum-synthesis-and-hybrid-percussion",
+    "risers-impacts-transition-fx"
+  ],
+  "chords": [
+    {
+      "b": [
+        0,
+        2
+      ],
+      "root": 40,
+      "notes": [
+        52,
+        59,
+        62,
+        66,
+        67,
+        74
+      ]
+    },
+    {
+      "b": [
+        2,
+        4
+      ],
+      "root": 36,
+      "notes": [
+        48,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    {
+      "b": [
+        4,
+        6
+      ],
+      "root": 40,
+      "notes": [
+        52,
+        59,
+        62,
+        66,
+        67,
+        74
+      ]
+    },
+    {
+      "b": [
+        6,
+        8
+      ],
+      "root": 36,
+      "notes": [
+        48,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    {
+      "b": [
+        8,
+        10
+      ],
+      "root": 43,
+      "notes": [
+        55,
+        59,
+        62,
+        64,
+        67,
+        71
+      ]
+    },
+    {
+      "b": [
+        10,
+        12
+      ],
+      "root": 38,
+      "notes": [
+        50,
+        57,
+        62,
+        67,
+        69,
+        74
+      ]
+    },
+    {
+      "b": [
+        12,
+        14
+      ],
+      "root": 40,
+      "notes": [
+        52,
+        59,
+        62,
+        66,
+        67,
+        74
+      ]
+    },
+    {
+      "b": [
+        14,
+        16
+      ],
+      "root": 36,
+      "notes": [
+        48,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    {
+      "b": [
+        16,
+        18
+      ],
+      "root": 43,
+      "notes": [
+        55,
+        59,
+        62,
+        64,
+        67,
+        71
+      ]
+    },
+    {
+      "b": [
+        18,
+        20
+      ],
+      "root": 38,
+      "notes": [
+        50,
+        57,
+        62,
+        67,
+        69,
+        74
+      ]
+    },
+    {
+      "b": [
+        20,
+        22
+      ],
+      "root": 40,
+      "notes": [
+        52,
+        59,
+        62,
+        66,
+        67,
+        74
+      ]
+    },
+    {
+      "b": [
+        22,
+        24
+      ],
+      "root": 36,
+      "notes": [
+        48,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    {
+      "b": [
+        24,
+        26
+      ],
+      "root": 43,
+      "notes": [
+        55,
+        59,
+        62,
+        64,
+        67,
+        71
+      ]
+    },
+    {
+      "b": [
+        26,
+        28
+      ],
+      "root": 40,
+      "notes": [
+        52,
+        59,
+        62,
+        66,
+        67,
+        74
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "name": "intro",
+      "b": [
+        0,
+        4
+      ]
+    },
+    {
+      "name": "groove_a",
+      "b": [
+        4,
+        12
+      ]
+    },
+    {
+      "name": "lift_b",
+      "b": [
+        12,
+        20
+      ]
+    },
+    {
+      "name": "climax_c",
+      "b": [
+        20,
+        24
+      ]
+    },
+    {
+      "name": "outro",
+      "b": [
+        24,
+        28
+      ]
+    }
+  ],
+  "bassSkill": {
+    "osc1Pd": 1.0,
+    "osc1Fractal": 0.08,
+    "osc2Semi": 7,
+    "osc2PdBase": 0.477,
+    "osc2PdMod": 0.469,
+    "osc2Level": 0.35,
+    "envAttackMs": 5.0,
+    "envDecaySec": 0.26,
+    "envReleaseSec": 0.14,
+    "filterCutBaseHz": 95.0,
+    "filterCutEnvHz": 2600.0,
+    "filterRes": 0.38,
+    "filterGain": 1.35
+  },
+  "drumSkill": {
+    "kickRootHz": 41.2,
+    "kickBodyLpHz": 320.0,
+    "kickTransMs": 22.0,
+    "kickTransLpHz": 2100.0,
+    "kickTexHpHz": 240.0,
+    "kickTexFadeInMs": 18.0,
+    "kickTexLevel": 0.24,
+    "kickGlueDrive": 1.35,
+    "snareHpHz": 135.0,
+    "snareTailHpHz": 1400.0,
+    "snareTailLpHz": 4200.0,
+    "clapLevel": 0.34,
+    "preSnareLeadMs": 38.0,
+    "preSnareLevel": 0.26,
+    "foleyHpHz": 650.0,
+    "foleyAirDb": 2.0,
+    "foleyDelayMs": 12.0,
+    "foleyLevel": 0.2
+  },
+  "previewSkill": {
+    "wet": 0.9,
+    "rt60": 2.6,
+    "dampHz": 6200.0,
+    "boostDb": 6.8,
+    "fadeMs": 35.0
+  },
+  "levels": {
+    "pad": 0.46,
+    "bass": 0.38,
+    "drums": 0.42,
+    "lead": 0.3,
+    "bell": 0.26,
+    "preview": 0.35
+  },
+  "master": {
+    "verbMix": 0.08,
+    "verbRt": 2.4,
+    "airHz": 3800.0,
+    "airDb": 2.6,
+    "lowHz": 120.0,
+    "lowDb": -0.5,
+    "presence": [
+      2400.0,
+      0.85,
+      2.2
+    ],
+    "drive": 1.12,
+    "sideHp": 135.0,
+    "fadeInSec": 0.05,
+    "fadeOutSec": 1.5,
+    "targetLufs": -17.0,
+    "tpCeil": -2.0
+  }
+}

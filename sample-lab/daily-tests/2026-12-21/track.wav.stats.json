@@ -1,0 +1,115 @@
+{
+  "values": {
+    "M1": -17.0,
+    "M2": 1.1436,
+    "M3": 0.5931,
+    "M4": 0.5056,
+    "M5": -18.4347,
+    "M6": -5.9734,
+    "M7": 6.7499,
+    "M8": 1.8997,
+    "M9": -19.909,
+    "M12": -42.5447,
+    "M10": 0.4433,
+    "M11": 0.1954,
+    "M13": 0.0,
+    "M14": 0.0
+  },
+  "subs": {
+    "M1": 1.0,
+    "M2": 1.0,
+    "M3": 1.0,
+    "M4": 1.0,
+    "M5": 1.0,
+    "M6": 1.0,
+    "M7": 1.0,
+    "M8": 1.0,
+    "M9": 1.0,
+    "M12": 1.0,
+    "M10": 1.0,
+    "M11": 1.0,
+    "M13": 1.0,
+    "M14": 1.0
+  },
+  "gates": {
+    "G7_finite": true,
+    "G1_true_peak": true,
+    "G2_no_clip": true,
+    "G3_dc": true,
+    "G5_tail_or_loopclick": true,
+    "G6_start": true
+  },
+  "extra": {
+    "true_peak_dbtp": -4.4262,
+    "clipped": 0,
+    "dc": 0.0,
+    "tail_rms_db": -240.0,
+    "start_first_samples": 0.0
+  },
+  "score": 100.0,
+  "pass": true,
+  "lengthSec": 82.0,
+  "lufs": -17.0,
+  "drumsInSec": 11.43,
+  "checks": {
+    "click_scan_n": 0,
+    "click_scan_times_s": [],
+    "section_lufs": [
+      -19.5,
+      -17.7,
+      -16.2,
+      -15.0,
+      -18.3
+    ],
+    "section_centroid_hz": [
+      508.0,
+      445.0,
+      475.0,
+      506.0,
+      554.0
+    ],
+    "centroid_span_oct": 0.32,
+    "side_lt_120_db": -23.6,
+    "info": {
+      "bass_notes": 100,
+      "kick_phase_check_db": {
+        "unfiltered_2body_delta": 1.4,
+        "hp_texture_delta": -0.04
+      },
+      "drum_hits": {
+        "kick": 52,
+        "snare": 40,
+        "tom": 5
+      },
+      "previews": [
+        {
+          "targetBar": 4,
+          "source": "bass_E1",
+          "durBeats": 2.0
+        },
+        {
+          "targetBar": 12,
+          "source": "lead_B4",
+          "durBeats": 4.0
+        },
+        {
+          "targetBar": 20,
+          "source": "bell_E5",
+          "durBeats": 4.0
+        },
+        {
+          "targetBar": 24,
+          "source": "outro_D5",
+          "durBeats": 4.0
+        }
+      ],
+      "section_peaks_dbfs": [
+        -10.1,
+        -5.3,
+        -4.4,
+        -4.6,
+        -8.0
+      ]
+    }
+  }
+}
