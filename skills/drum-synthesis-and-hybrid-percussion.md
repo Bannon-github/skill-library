@@ -274,3 +274,19 @@ Source: [Vital Tutorial: How To Make Snares [Free Preset]](https://www.youtube.c
 - Assign LFO 2 (Envelope mode, rate 1/32, smoothing OFF) to Oscillator 1 Pitch at ~65-70% modulation depth (avoiding extreme depth that can cause a startup gap) to carve the punchy pitch-drop transient.
 - Enable the white-noise sampler with base level at 0%, assign LFO 3 (Envelope mode, rate 1/8, smoothing OFF) to noise level up to 100%, and draw a sharp initial spike followed by a tail.
 - Adjust envelope curve concavity (e.g. steeper early pitch drop vs slower tail) and resample to audio after each adjustment to A/B both by ear and visually on the waveform.
+
+### Layer drums by adding the missing piece: borrow a kick transient or clicky hat, high-pass and shorten texture layers, add snare noise tail, clap width, pre-snare whip and foley, then resample
+Source: [How to Layer Drums Like a Pro](https://www.youtube.com/watch?v=UCIIQJSGw3w) · was `drum-layering-missing-piece-transient-tail-phase-check`
+- Decide why you are layering: identify the missing piece (e.g. dull kick needs front-edge attack/brightness/air; body-only snare needs a tail).
+- Kick transient: pick another kick with a good front edge, cut out only its transient, fade the cut edge, and align it with the main kick.
+- Optionally add light saturation to the layered kick to glue the layers together, only if it improves the sound.
+- Kick texture: add a stompy, wide, dirty sample; remove its lows to avoid low-end conflict, shorten it to match the kick length, and fade its front so the transient stays clean; lower its level if too loud.
+- Phase check: if two body-heavy kicks are layered and the sum looks/sounds slappy, rumbly or wobbly (phase cancellation/addition rotating), EQ out the low end of one kick and re-check the resampled waveform.
+- Kick click alternative: layer a small clicky closed hat on the front edge; optionally trim its tail and adjust its pitch and volume.
+- Kick click via sampler: load the kick into a sampler and start playback slightly away from the zero crossing to add a click (combine with the hat layer if wanted).
+- Snare tail: add a noise/snare source, EQ out its low tone so only the top-end noise tail remains, and layer it.
+- Snare width: add a clap layer (a drum-synth clap varies slightly each hit and splashes left/right); reduce sloppiness, raise tuning for brightness, shorten decay, since only crispness is needed.
+- Pre-snare: bounce the layers and move a layer slightly ahead of the main snare so it whips up into the hit; fade part of its attack if it conflicts with the main transient.
+- Character: chop an interesting foley moment, fade its edge, shorten, adjust level, and move its attack slightly back from the front edge; remove low junk, optionally boost around 10 kHz, and high-pass the original snare.
+- Trim loud/long tails (cut and fade); for a heavy snare with good tail but unwanted front slap, cut off its front edge, pitch it up slightly for tightness, and combine it with a rimshot-style snare that supplies the knock.
+- Resample the finished kick stack to a new audio track (input = kick) and use the single custom hit, turning off the old layers.

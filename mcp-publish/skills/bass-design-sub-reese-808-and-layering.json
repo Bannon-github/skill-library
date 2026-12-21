@@ -134,6 +134,18 @@
         "video_id": "SibQOU0hInA",
         "url": "https://www.youtube.com/watch?v=SibQOU0hInA",
         "title": "How to Make Distorted Basses like STVSH (Serum 2 Tutorial)"
+      },
+      {
+        "from_skill": "punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc",
+        "video_id": "DG8mZi4mlUM",
+        "url": "https://www.youtube.com/watch?v=DG8mZi4mlUM",
+        "title": "Create a punchy synth bass patch – Synth Masterclass"
+      },
+      {
+        "from_skill": "fm-feedback-operator-bass-half-sine-phase-invert-velocity",
+        "video_id": "i5beLtKguRE",
+        "url": "https://www.youtube.com/watch?v=i5beLtKguRE",
+        "title": "How To Create The Most Famous House Bass Ever - Lately Bass / Solid Bass Tutorial"
       }
     ]
   },
@@ -523,6 +535,36 @@
         "Layer thin harmonic response basses (high-passed below ~300 Hz, boosted around 3 kHz or 12 kHz for presence/air) over a dedicated direct-out sub layer, optionally automating sub LFO rate (e.g. 1/8 to 1/8 triplets).",
         "On the response-bass group bus, apply a matching Sub / No-Sub split where the No-Sub chain gets saturator, glue compression, multiband compression (OTT-style), and a ~10 kHz top boost, with sidechain enabled on the drop bus."
       ]
+    },
+    {
+      "from_skill": "punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc",
+      "name": "Punchy synth bass: one pluck envelope drives amp, resonant filter and oscillator-2 phase distortion, with a +7 semitone phase-distorted second oscillator",
+      "goal": "Build a punchy, short synth bass from an init patch by turning a sine into a bright saw with phase distortion, thickening it slightly with a fractal/stacked-saw amount, routing both oscillators through a gentle 1-pole low-pass, tuning oscillator 2 up a fifth (+7) and lowering its level, then using ONE percussive envelope (attack 0, moderate decay, sustain 0, short release) for the amplifier and also as the modulation source for the filter cutoff (closed cutoff, moderate resonance) and for oscillator 2's phase distortion, so the attack is bright and snappy and the note dies quickly. Delta vs existing punchy-bass variants: the same envelope simultaneously modulates filter cutoff and a second oscillator's phase-distortion amount.",
+      "steps": [
+        "Initialize the synth and switch off any delay/FX so you start from the default sine.",
+        "On oscillator 1, raise phase distortion fully (demo: 100) so the sine becomes a bright sawtooth.",
+        "Thicken oscillator 1 slightly with a stacked/fractal saw mode at a very small amount (demo: sawtooth fractalize at 0.08).",
+        "Insert a gentle one-pole (6 dB/oct) low-pass filter between the oscillators and the amplifier (reroute osc 1 output into the filter input, filter output to the amp).",
+        "Route oscillator 2 into the same filter, tune it +7 semitones, apply phase distortion around 60% (demo: 61), and lower its level to about a third (demo: 35).",
+        "Set the amp envelope (envelope 1) percussive: attack 0, decay 36, sustain 0, release 30 (demo scale) so notes are short.",
+        "Patch envelope 1 to the filter cutoff modulation at a strong amount (demo: 116); set filter gain up (demo: 40), cutoff to 0 (closed) and resonance to about 49.",
+        "Patch envelope 1 a second time to oscillator 2's phase-distortion modulation amount (demo: 60) so the fifth oscillator's brightness also snaps on the attack."
+      ]
+    },
+    {
+      "from_skill": "fm-feedback-operator-bass-half-sine-phase-invert-velocity",
+      "name": "Classic FM house bass from scratch: octave-split operator tuning, a detuned half-sine attack operator, strong feedback on the main modulator, and phase inversion of the last operators",
+      "goal": "Recreate a solid, velocity-sensitive classic FM house/bass tone in any FM synth with operator feedback: choose an algorithm where the output carrier is modulated by a chain (e.g. carrier <- modulator with feedback <- modulator <- extra modulator), tune the lower pair of operators one octave below the upper pair (ratios 0.5 vs 1, or 1 vs 2), use sine waves except for the attack operator, which uses a half-sine (or a user wave drawn with the first three harmonics then every other harmonic, weaker fundamental), give that operator a shorter, sharper envelope and slight detune for a funky detuned punch at the start, give the main feedback modulator some sustain, set levels (carrier full, middle operators quieter, feedback modulator louder than them), add strong feedback to the main modulator, set the phase of the last operators to the inverted/50% position (or use invert) to match the character, add slight slow pitch LFO if desired, and route velocity to operator levels so low velocity is darker and high velocity brighter/spikier. Delta vs existing FM basics: operator feedback plus half-sine attack operator and operator phase inversion as tone-shaping controls for a bass.",
+      "steps": [
+        "Study feedback first: on a single sine operator (ratio 1), raise feedback; it adds saw-like overtones, and at very high feedback becomes noisy. With an envelope on that operator, falling level also reduces self-modulation, behaving somewhat like a filter.",
+        "Pick an algorithm where the output carrier is modulated by a modulator that has feedback, which is modulated by another modulator, optionally with one more modulator feeding in (a 3-operator version also works). Turn off the synth filter if not needed.",
+        "Tune the lower operator pair one octave below the upper pair (ratios 0.5 vs 1, or 1 vs 2).",
+        "Use sine waves for the operators, but give the attack operator a half-sine wave; if unavailable, draw a user wave with the first three harmonics (fundamental a bit quieter, then rising) followed by every other harmonic. Give it a slightly sharper, shorter envelope and slight detune (a few cents).",
+        "Set rough envelopes: carrier and lower operators relatively snappy; give the main feedback modulator some sustain. Set levels: carrier full, the middle operators a bit quieter, the feedback modulator louder than those middle operators.",
+        "Turn up feedback on the main modulator until the tone gains the characteristic brightness/edge; fine-tune envelopes and levels, since small changes have a big impact.",
+        "Adjust the phase of the last operators: moving phase to the inverted position (e.g. 50%, still a zero crossing but flipped) or using an invert option gets noticeably closer to the target character.",
+        "Optional: add a small, slow LFO on pitch for minor movement; ensure velocity controls operator levels so low velocity is darker/muffled and high velocity brighter and spikier."
+      ]
     }
   ],
   "merged_from": [
@@ -546,7 +588,9 @@
     "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
     "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
     "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
-    "sub-crossover-distorted-bass-harmonic-call-response"
+    "sub-crossover-distorted-bass-harmonic-call-response",
+    "punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc",
+    "fm-feedback-operator-bass-half-sine-phase-invert-velocity"
   ],
   "tags": [
     "808",
@@ -605,6 +649,8 @@
     "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
     "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
     "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
-    "sub-crossover-distorted-bass-harmonic-call-response"
+    "sub-crossover-distorted-bass-harmonic-call-response",
+    "punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc",
+    "fm-feedback-operator-bass-half-sine-phase-invert-velocity"
   ]
 }

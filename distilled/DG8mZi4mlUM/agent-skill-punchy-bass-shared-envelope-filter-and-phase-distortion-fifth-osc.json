@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "id": "punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc",
+  "name": "Punchy synth bass: one pluck envelope drives amp, resonant filter and oscillator-2 phase distortion, with a +7 semitone phase-distorted second oscillator",
+  "goal": "Build a punchy, short synth bass from an init patch by turning a sine into a bright saw with phase distortion, thickening it slightly with a fractal/stacked-saw amount, routing both oscillators through a gentle 1-pole low-pass, tuning oscillator 2 up a fifth (+7) and lowering its level, then using ONE percussive envelope (attack 0, moderate decay, sustain 0, short release) for the amplifier and also as the modulation source for the filter cutoff (closed cutoff, moderate resonance) and for oscillator 2's phase distortion, so the attack is bright and snappy and the note dies quickly. Delta vs existing punchy-bass variants: the same envelope simultaneously modulates filter cutoff and a second oscillator's phase-distortion amount.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "DG8mZi4mlUM",
+    "url": "https://www.youtube.com/watch?v=DG8mZi4mlUM",
+    "title": "Create a punchy synth bass patch – Synth Masterclass",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (auto-target-original-audio); pot values are on the demonstrated synth's 0-128-style scale and are given as relative settings.",
+    "batch": "2026-12-21-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/DG8mZi4mlUM/agent-skill-punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc.json"
+  },
+  "prerequisites": [
+    "A synth with two oscillators, phase distortion (or a similar waveshaper that turns a sine toward a saw), a low-pass filter with resonance, an amp envelope, and a modulation matrix that can route an envelope to filter cutoff and to phase-distortion amount",
+    "Ability to start from an initialized patch"
+  ],
+  "inputs": [
+    {
+      "name": "init_patch",
+      "type": "synth-patch",
+      "description": "Initialized synth patch (default sine), delay/FX off",
+      "required": true
+    },
+    {
+      "name": "bass_note_range",
+      "type": "midi",
+      "description": "Low-register notes for auditioning the bass",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "punchy_bass_patch",
+      "type": "synth-patch",
+      "description": "Short, punchy bass with bright attack and fifth-tuned second oscillator"
+    }
+  ],
+  "constraints": [
+    "Use one shared percussive envelope (attack 0, sustain 0) for amp, filter cutoff and oscillator-2 phase distortion so the brightness decays with the note.",
+    "Oscillator 2 is tuned +7 semitones (a fifth) above oscillator 1 and kept quieter than oscillator 1.",
+    "Keep the filter cutoff closed at rest so the envelope provides the punch; resonance moderate (about 40% of range in the demo).",
+    "Pitch stays steady (no pitch modulation or wobble) in this recipe.",
+    "Pot values quoted are relative positions on the demonstrated synth's scale (e.g. 0-128); translate proportionally to your synth.",
+    "Portable signal-flow recipe; not affiliated with u-he, Computer Music or any synth vendor. Do not copy proprietary preset names."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Initialize the synth and switch off any delay/FX so you start from the default sine.",
+      "tool": "Synth init",
+      "expect": "Plain sine tone, no FX tail"
+    },
+    {
+      "n": 2,
+      "action": "On oscillator 1, raise phase distortion fully (demo: 100) so the sine becomes a bright sawtooth.",
+      "tool": "Osc 1 phase distortion",
+      "expect": "Bright saw-like waveform"
+    },
+    {
+      "n": 3,
+      "action": "Thicken oscillator 1 slightly with a stacked/fractal saw mode at a very small amount (demo: sawtooth fractalize at 0.08).",
+      "tool": "Osc 1 fractalize/stack",
+      "expect": "Slightly thicker saw without obvious detune beating"
+    },
+    {
+      "n": 4,
+      "action": "Insert a gentle one-pole (6 dB/oct) low-pass filter between the oscillators and the amplifier (reroute osc 1 output into the filter input, filter output to the amp).",
+      "tool": "Filter routing",
+      "expect": "Filter in the signal path"
+    },
+    {
+      "n": 5,
+      "action": "Route oscillator 2 into the same filter, tune it +7 semitones, apply phase distortion around 60% (demo: 61), and lower its level to about a third (demo: 35).",
+      "tool": "Osc 2 + mixer",
+      "expect": "Audible fifth harmonic colour at lower level"
+    },
+    {
+      "n": 6,
+      "action": "Set the amp envelope (envelope 1) percussive: attack 0, decay 36, sustain 0, release 30 (demo scale) so notes are short.",
+      "tool": "Amp envelope",
+      "expect": "Short, punchy notes with no sustain"
+    },
+    {
+      "n": 7,
+      "action": "Patch envelope 1 to the filter cutoff modulation at a strong amount (demo: 116); set filter gain up (demo: 40), cutoff to 0 (closed) and resonance to about 49.",
+      "tool": "Mod matrix -> filter",
+      "expect": "Envelope opens the resonant filter on each attack; punchier"
+    },
+    {
+      "n": 8,
+      "action": "Patch envelope 1 a second time to oscillator 2's phase-distortion modulation amount (demo: 60) so the fifth oscillator's brightness also snaps on the attack.",
+      "tool": "Mod matrix -> osc 2 PD",
+      "expect": "Attack has extra bite and movement; decays to a short bass note"
+    }
+  ],
+  "verification": [
+    "Each note starts bright/snappy and decays quickly to silence (sustain 0)",
+    "Bypassing the envelope-to-filter routing noticeably reduces the punch",
+    "Oscillator 2 audibly adds a fifth colour without dominating oscillator 1",
+    "No pitch wobble or sustained ringing; notes stay short"
+  ],
+  "tags": [
+    "bass",
+    "punchy-bass",
+    "phase-distortion",
+    "envelope-modulation",
+    "filter-envelope",
+    "fifth",
+    "sound-design",
+    "portable-synth"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc"
+}

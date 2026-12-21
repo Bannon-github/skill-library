@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "id": "fm-feedback-operator-bass-half-sine-phase-invert-velocity",
+  "name": "Classic FM house bass from scratch: octave-split operator tuning, a detuned half-sine attack operator, strong feedback on the main modulator, and phase inversion of the last operators",
+  "goal": "Recreate a solid, velocity-sensitive classic FM house/bass tone in any FM synth with operator feedback: choose an algorithm where the output carrier is modulated by a chain (e.g. carrier <- modulator with feedback <- modulator <- extra modulator), tune the lower pair of operators one octave below the upper pair (ratios 0.5 vs 1, or 1 vs 2), use sine waves except for the attack operator, which uses a half-sine (or a user wave drawn with the first three harmonics then every other harmonic, weaker fundamental), give that operator a shorter, sharper envelope and slight detune for a funky detuned punch at the start, give the main feedback modulator some sustain, set levels (carrier full, middle operators quieter, feedback modulator louder than them), add strong feedback to the main modulator, set the phase of the last operators to the inverted/50% position (or use invert) to match the character, add slight slow pitch LFO if desired, and route velocity to operator levels so low velocity is darker and high velocity brighter/spikier. Delta vs existing FM basics: operator feedback plus half-sine attack operator and operator phase inversion as tone-shaping controls for a bass.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "i5beLtKguRE",
+    "url": "https://www.youtube.com/watch?v=i5beLtKguRE",
+    "title": "How To Create The Most Famous House Bass Ever - Lately Bass / Solid Bass Tutorial",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (auto-target-original-audio).",
+    "batch": "2026-12-21-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/i5beLtKguRE/agent-skill-fm-feedback-operator-bass-half-sine-phase-invert-velocity.json"
+  },
+  "prerequisites": [
+    "An FM synth with 3-4 operators, selectable algorithm, operator feedback (self-modulation), per-operator envelopes/levels, operator phase or invert, and velocity-to-level",
+    "Optional oscilloscope/spectrum analyzer for checking waveforms and harmonics"
+  ],
+  "inputs": [
+    {
+      "name": "init_fm_patch",
+      "type": "synth-patch",
+      "description": "Initialized FM patch",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "fm_bass_patch",
+      "type": "synth-patch",
+      "description": "Solid, velocity-sensitive FM bass with feedback brightness and detuned attack punch"
+    }
+  ],
+  "constraints": [
+    "Operator feedback makes a sine produce saw-like overtones; as the operator's level falls its self-modulation also falls, acting somewhat like a filter.",
+    "Feedback scaling differs between FM synths (e.g. one synth's 100% feedback can be over the top); set by ear.",
+    "Some wavetable synths offer FM but no operator feedback; use a dedicated FM engine with feedback.",
+    "Pitch stays steady apart from an optional very subtle slow pitch LFO.",
+    "Portable FM signal-flow recipe; not affiliated with Yamaha, Ableton, Native Instruments, Arturia or any vendor. Do not copy proprietary preset names or banks."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Study feedback first: on a single sine operator (ratio 1), raise feedback; it adds saw-like overtones, and at very high feedback becomes noisy. With an envelope on that operator, falling level also reduces self-modulation, behaving somewhat like a filter.",
+      "tool": "FM operator feedback",
+      "expect": "Understanding of feedback as a brightness control"
+    },
+    {
+      "n": 2,
+      "action": "Pick an algorithm where the output carrier is modulated by a modulator that has feedback, which is modulated by another modulator, optionally with one more modulator feeding in (a 3-operator version also works). Turn off the synth filter if not needed.",
+      "tool": "FM algorithm",
+      "expect": "Carrier + modulator chain with feedback on the main modulator"
+    },
+    {
+      "n": 3,
+      "action": "Tune the lower operator pair one octave below the upper pair (ratios 0.5 vs 1, or 1 vs 2).",
+      "tool": "Operator ratios",
+      "expect": "Octave-split tuning"
+    },
+    {
+      "n": 4,
+      "action": "Use sine waves for the operators, but give the attack operator a half-sine wave; if unavailable, draw a user wave with the first three harmonics (fundamental a bit quieter, then rising) followed by every other harmonic. Give it a slightly sharper, shorter envelope and slight detune (a few cents).",
+      "tool": "Operator waveforms + envelopes",
+      "expect": "Funky detuned punch at the start of the note"
+    },
+    {
+      "n": 5,
+      "action": "Set rough envelopes: carrier and lower operators relatively snappy; give the main feedback modulator some sustain. Set levels: carrier full, the middle operators a bit quieter, the feedback modulator louder than those middle operators.",
+      "tool": "Envelopes + levels",
+      "expect": "Balanced FM bass body"
+    },
+    {
+      "n": 6,
+      "action": "Turn up feedback on the main modulator until the tone gains the characteristic brightness/edge; fine-tune envelopes and levels, since small changes have a big impact.",
+      "tool": "Feedback amount",
+      "expect": "Brighter, edgier bass"
+    },
+    {
+      "n": 7,
+      "action": "Adjust the phase of the last operators: moving phase to the inverted position (e.g. 50%, still a zero crossing but flipped) or using an invert option gets noticeably closer to the target character.",
+      "tool": "Operator phase/invert",
+      "expect": "Changed attack/tone from phase interaction"
+    },
+    {
+      "n": 8,
+      "action": "Optional: add a small, slow LFO on pitch for minor movement; ensure velocity controls operator levels so low velocity is darker/muffled and high velocity brighter and spikier.",
+      "tool": "LFO + velocity",
+      "expect": "Velocity-sensitive dynamics"
+    }
+  ],
+  "verification": [
+    "Removing feedback makes the sound a plainer classic FM bass; restoring it adds the characteristic edge",
+    "Changing the last operators' phase/invert audibly changes the tone",
+    "Lower velocity plays darker, higher velocity brighter and spikier",
+    "Attack has a short detuned punch from the half-sine operator"
+  ],
+  "tags": [
+    "bass",
+    "fm-synthesis",
+    "operator-feedback",
+    "phase",
+    "velocity",
+    "house",
+    "sound-design",
+    "portable-synth"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://fm-feedback-operator-bass-half-sine-phase-invert-velocity"
+}

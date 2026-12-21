@@ -1,0 +1,46 @@
+{
+  "video_id": "UBM1voFCHRs",
+  "title": "Building Bigger Kicks, Snares & Percussion: The Smart Drum‑Layering Guide (with Sound Stock)",
+  "url": "https://www.youtube.com/watch?v=UBM1voFCHRs",
+  "fetched_at": "2026-12-21T16:20:06.003487+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "Sound Stock",
+  "duration": 858,
+  "ok": true,
+  "cue_count": 375,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/UBM1voFCHRs/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/UBM1voFCHRs/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "reverb-freeze-overdub-size-sweep-riser-from-any-sound",
+  "name": "Turn any sound into a riser with one reverb: freeze with overdub (cut off) so it builds, then automate reverb size from high to low",
+  "goal": "Create a wide rising transition from any source (keys loop, vocal, drum beat) using a single algorithmic reverb: disable input filter, early reflections, diffusion and chorus, set pre-delay to minimum and stereo width to maximum, engage Freeze with its Cut option OFF so new input keeps being added and the frozen tail grows louder, set size smoothing to slow or fast (not none) to avoid crackle/artifacts while size changes, then automate the Size parameter from high to low over the riser length (the size change re-pitches the reverb). Optionally run 100% wet, automate dry/wet, fade the dry signal out, and follow with EQ, phaser or filter moves. Delta vs existing riser/freeze variants: using freeze-with-overdub build-up plus a smoothed size sweep inside one reverb as the riser engine.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "nDBXNe8JKgI",
+    "url": "https://www.youtube.com/watch?v=nDBXNe8JKgI",
+    "title": "Turn ANY Sound into a Riser with ONE Effect in Ableton Live 11",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (auto-target-original-audio).",
+    "batch": "2026-12-21-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/nDBXNe8JKgI/agent-skill-reverb-freeze-overdub-size-sweep-riser-from-any-sound.json"
+  },
+  "prerequisites": [
+    "Any source audio or loop to turn into a riser",
+    "An algorithmic reverb with Freeze (hold) that can keep accepting input while frozen (overdub), a Size control, and ideally smoothing for size changes",
+    "Automation lanes in the DAW"
+  ],
+  "inputs": [
+    {
+      "name": "source_sound",
+      "type": "audio",
+      "description": "Keys loop, vocal, drum beat or other sound",
+      "required": true
+    },
+    {
+      "name": "riser_length",
+      "type": "bars",
+      "description": "How long the rise should last",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "riser",
+      "type": "audio",
+      "description": "Wide rising transition derived from the source sound"
+    }
+  ],
+  "constraints": [
+    "Freeze 'Cut' must be OFF so new input keeps feeding the frozen reverb and it builds in level; with Cut on, the freeze only holds the last reverberated part.",
+    "Set size smoothing to slow or fast; with no smoothing, changing size produces crackly artifacts.",
+    "Size is automated from high to low over the riser duration.",
+    "Requires a reverb whose freeze can overdub; map to the nearest equivalent if the DAW reverb differs.",
+    "Portable FX recipe; not affiliated with Ableton or any vendor. Do not depend on downloadable racks."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Insert an algorithmic reverb on the source track.",
+      "tool": "Reverb",
+      "expect": "Reverb available on the source"
+    },
+    {
+      "n": 2,
+      "action": "Turn off the input filter, early reflections, diffusion network and chorus; set pre-delay to minimum and stereo width to maximum (adjust width later to taste).",
+      "tool": "Reverb settings",
+      "expect": "Plain, wide reverb"
+    },
+    {
+      "n": 3,
+      "action": "Audition the Size control: moving it produces a re-pitching effect in the reverb; set size smoothing to slow or fast so the change is smooth instead of crackly.",
+      "tool": "Reverb size + smoothing",
+      "expect": "Smooth re-pitching as size moves"
+    },
+    {
+      "n": 4,
+      "action": "Turn the Freeze Cut option off, then engage Freeze: new input is continuously added to the frozen reverb, which gets louder over time.",
+      "tool": "Reverb freeze",
+      "expect": "Frozen tail builds in level"
+    },
+    {
+      "n": 5,
+      "action": "Show automation for Size and draw it from high to low across the desired riser length.",
+      "tool": "Automation",
+      "expect": "Rising sound over the riser"
+    },
+    {
+      "n": 6,
+      "action": "Optional: set the reverb 100% wet for reverb-only sound, automate dry/wet, and automate the dry level down so the dry signal fades out over time.",
+      "tool": "Dry/wet + gain automation",
+      "expect": "Controlled blend of dry source and rising reverb"
+    },
+    {
+      "n": 7,
+      "action": "Optional: add EQ, phaser or filter after the reverb and automate e.g. EQ peak movement, phaser center frequency or filter cutoff to shape the riser.",
+      "tool": "EQ / phaser / filter",
+      "expect": "Shaped riser tone"
+    },
+    {
+      "n": 8,
+      "action": "Try the same chain on other sources (vocal, drum beat) to confirm it works on any sound.",
+      "tool": "Any source",
+      "expect": "Riser derived from each source"
+    }
+  ],
+  "verification": [
+    "Frozen reverb level grows over time while the source plays (Cut off)",
+    "Size sweep produces a smooth rise without crackle",
+    "Riser is wide in stereo and ends at the intended transition point",
+    "Technique works on at least one non-keys source"
+  ],
+  "tags": [
+    "riser",
+    "transition",
+    "reverb",
+    "freeze",
+    "automation",
+    "stereo-width",
+    "sound-design"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://reverb-freeze-overdub-size-sweep-riser-from-any-sound"
+}

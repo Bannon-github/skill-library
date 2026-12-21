@@ -1,0 +1,46 @@
+{
+  "video_id": "OSUF3Tr_xCA",
+  "title": "KV331 Synthmaster Tutorial 13 - Ensemble & Phaser",
+  "url": "https://www.youtube.com/watch?v=OSUF3Tr_xCA",
+  "fetched_at": "2026-12-21T16:29:24.386914+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "SadowickProduction",
+  "duration": 230,
+  "ok": false,
+  "error": "rate_limited_or_ip_blocked",
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": false,
+      "evidence": "rate_limited_or_ip_blocked"
+    },
+    {
+      "q": "yt-dlp fallback (en.*,en,.*-orig)",
+      "a": false
+    }
+  ],
+  "retries": [
+    {
+      "retry": 1,
+      "reason": "rate_limited_or_ip_blocked",
+      "sleep_s": 5.9
+    },
+    {
+      "retry": 2,
+      "reason": "rate_limited_or_ip_blocked",
+      "sleep_s": 8.3
+    },
+    {
+      "retry": 3,
+      "reason": "rate_limited_or_ip_blocked",
+      "sleep_s": 16.6
+    }
+  ]
+}

@@ -98,6 +98,18 @@
         "video_id": "kwd59edkWwM",
         "url": "https://www.youtube.com/watch?v=kwd59edkWwM",
         "title": "How to make Builds and Rises - Creating Tracks"
+      },
+      {
+        "from_skill": "reverb-freeze-overdub-size-sweep-riser-from-any-sound",
+        "video_id": "nDBXNe8JKgI",
+        "url": "https://www.youtube.com/watch?v=nDBXNe8JKgI",
+        "title": "Turn ANY Sound into a Riser with ONE Effect in Ableton Live 11"
+      },
+      {
+        "from_skill": "reverse-reverbed-first-note-preview-transition",
+        "video_id": "2a6eIEKy0BM",
+        "url": "https://www.youtube.com/watch?v=2a6eIEKy0BM",
+        "title": "How to Create Smoother Transitions - Audio Sampling (Ableton Live tips)"
       }
     ]
   },
@@ -416,6 +428,35 @@
         "Insert a stereo-imaging / direction-mixer utility after the EQ and automate its Spread (width) control from maximum stereo width at the start of the build down to near-zero (mono) right before the drop.",
         "Audition on headphones in context with the following wide stereo drop and adjust the riser's mix level so the narrow-to-wide shift creates immediate impact on the downbeat."
       ]
+    },
+    {
+      "from_skill": "reverb-freeze-overdub-size-sweep-riser-from-any-sound",
+      "name": "Turn any sound into a riser with one reverb: freeze with overdub (cut off) so it builds, then automate reverb size from high to low",
+      "goal": "Create a wide rising transition from any source (keys loop, vocal, drum beat) using a single algorithmic reverb: disable input filter, early reflections, diffusion and chorus, set pre-delay to minimum and stereo width to maximum, engage Freeze with its Cut option OFF so new input keeps being added and the frozen tail grows louder, set size smoothing to slow or fast (not none) to avoid crackle/artifacts while size changes, then automate the Size parameter from high to low over the riser length (the size change re-pitches the reverb). Optionally run 100% wet, automate dry/wet, fade the dry signal out, and follow with EQ, phaser or filter moves. Delta vs existing riser/freeze variants: using freeze-with-overdub build-up plus a smoothed size sweep inside one reverb as the riser engine.",
+      "steps": [
+        "Insert an algorithmic reverb on the source track.",
+        "Turn off the input filter, early reflections, diffusion network and chorus; set pre-delay to minimum and stereo width to maximum (adjust width later to taste).",
+        "Audition the Size control: moving it produces a re-pitching effect in the reverb; set size smoothing to slow or fast so the change is smooth instead of crackly.",
+        "Turn the Freeze Cut option off, then engage Freeze: new input is continuously added to the frozen reverb, which gets louder over time.",
+        "Show automation for Size and draw it from high to low across the desired riser length.",
+        "Optional: set the reverb 100% wet for reverb-only sound, automate dry/wet, and automate the dry level down so the dry signal fades out over time.",
+        "Optional: add EQ, phaser or filter after the reverb and automate e.g. EQ peak movement, phaser center frequency or filter cutoff to shape the riser.",
+        "Try the same chain on other sources (vocal, drum beat) to confirm it works on any sound."
+      ]
+    },
+    {
+      "from_skill": "reverse-reverbed-first-note-preview-transition",
+      "name": "Preview the incoming part: record its first note through a mostly-wet reverb, reverse it, and place the swell right before the part enters",
+      "goal": "Make a smoother transition into a new element (chopped vocal, guitar, etc.) by teasing it: isolate the first note of the part that is about to enter, route that track into a new audio track that has a reverb at about 90% wet (leaving a little transient), solo and record the note so the reverb tail is captured, trim, reverse the recorded clip (freeze/flatten if needed), place the reversed swell immediately before the part's entry, raise its level if quiet (demo: about +7 dB), and optionally stack other transition effects on top. Delta vs existing reverse-reverb variants: the swell is made from the first note of the upcoming part so it previews what is coming.",
+      "steps": [
+        "Find the transition point where the new part (e.g. chopped vocal or guitar) is about to enter, and identify the first note of that part.",
+        "Create a new audio track and set its input to the incoming part's track.",
+        "Put a reverb on the new audio track at about 90% wet to keep a little of the transient.",
+        "Solo the source, arm and record the new track while the first note plays, capturing the note plus reverb tail.",
+        "Trim the clip/tail as needed, then reverse it; freeze and flatten if required to commit the reverse.",
+        "Place the reversed swell directly before the incoming part's entry and raise its level if quiet (demo: about +7 dB), avoiding clipping.",
+        "Repeat for other incoming parts at other transitions and optionally stack additional transition effects on top."
+      ]
     }
   ],
   "merged_from": [
@@ -433,7 +474,9 @@
     "nested-lfo-layered-riser-downer-kit",
     "hybrid-explosion-impact-sine-plus-noise-distorted-reverb-before-distortion-pitch-down-tail-layer-mono-transient",
     "transition-fx-from-track-material",
-    "reverse-reverb-buildup-hp-open-wide-to-mono-narrowing"
+    "reverse-reverb-buildup-hp-open-wide-to-mono-narrowing",
+    "reverb-freeze-overdub-size-sweep-riser-from-any-sound",
+    "reverse-reverbed-first-note-preview-transition"
   ],
   "tags": [
     "arrangement",
@@ -486,6 +529,8 @@
     "nested-lfo-layered-riser-downer-kit",
     "hybrid-explosion-impact-sine-plus-noise-distorted-reverb-before-distortion-pitch-down-tail-layer-mono-transient",
     "transition-fx-from-track-material",
-    "reverse-reverb-buildup-hp-open-wide-to-mono-narrowing"
+    "reverse-reverb-buildup-hp-open-wide-to-mono-narrowing",
+    "reverb-freeze-overdub-size-sweep-riser-from-any-sound",
+    "reverse-reverbed-first-note-preview-transition"
   ]
 }

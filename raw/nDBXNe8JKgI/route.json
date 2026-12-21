@@ -1,0 +1,200 @@
+{
+ "video_id": "nDBXNe8JKgI",
+ "started_at": "2026-12-21T16:14:48.435151+00:00",
+ "outcome": "CANDIDATES_READY",
+ "route": "auto-target-original-audio",
+ "language_code": "en",
+ "original_language": null,
+ "is_generated": true,
+ "translated": false,
+ "translation_method": null,
+ "domain": "synth",
+ "graph": {
+  "video_id": "nDBXNe8JKgI",
+  "domain": "synth",
+  "out": "/workspace/skill-library/raw/nDBXNe8JKgI/graph.json",
+  "segments": 177,
+  "windows": 29,
+  "nodes": 49,
+  "edges": 68,
+  "nodes_by_type": {
+   "technique": 1,
+   "tool": 1,
+   "step": 19,
+   "module": 8,
+   "param": 6,
+   "concept": 3,
+   "phrase": 11
+  },
+  "edges_by_type": {
+   "mentions": 43,
+   "part-of": 7,
+   "precedes": 18
+  },
+  "words": 1282
+ },
+ "gaps": {
+  "video_id": "nDBXNe8JKgI",
+  "graph_nodes": 49,
+  "graph_edges": 68,
+  "terms_checked": 30,
+  "terms_covered": 3,
+  "gap_nodes": 27,
+  "gap_nodes_excl_phrases": 19,
+  "relations_checked": 0,
+  "gap_edges": 0,
+  "candidates": 1,
+  "kg": {
+   "videos": 408,
+   "nodes": 1957,
+   "edges": 506,
+   "uncovered_nodes": 25,
+   "uncovered_edges": 233
+  },
+  "candidate_ids": [
+   "synth-reverb-riser-decay-time-0-00"
+  ],
+  "decision": "GAP",
+  "covered_verdict": {
+   "reasons": [
+    "dense gap-step candidates",
+    "uncovered techniques: technique:riser",
+    "thin procedure evidence (2 items) and best single-skill topic profile 0.0 < 0.8"
+   ],
+   "best_skill": null,
+   "profile_share": 0.0,
+   "best_proc_overlap": 0.0,
+   "specific_items": 2,
+   "uncovered_techniques": [
+    "technique:riser"
+   ],
+   "video_novelty": 0.043,
+   "video_novelty_verdict": "NOVEL"
+  }
+ },
+ "decisions": [
+  {
+   "q": "Q0 pipeline env importable?",
+   "a": true
+  },
+  {
+   "q": "Q1 transcript already saved?",
+   "a": false,
+   "then": "fetch via track ladder"
+  },
+  {
+   "q": "Q2 track ladder produced English text?",
+   "a": true,
+   "evidence": "auto-target-original-audio"
+  },
+  {
+   "q": "Q3 transcript usable (>=150 words, not music-only)?",
+   "a": true,
+   "evidence": {
+    "words": 1286,
+    "music_markers": 2
+   }
+  },
+  {
+   "q": "Q4 English text is a translation?",
+   "a": false,
+   "evidence": "direct"
+  },
+  {
+   "q": "Q5 domain lexicon matched (>=8 hits)?",
+   "a": true,
+   "evidence": {
+    "domain": "synth",
+    "scores": {
+     "arrangement": 33,
+     "blender": 2,
+     "crypto": 0,
+     "drone": 0,
+     "sidehustle": 2,
+     "synth": 80
+    }
+   }
+  },
+  {
+   "q": "Q6 term graph built?",
+   "a": true,
+   "evidence": {
+    "nodes": 49,
+    "edges": 68
+   }
+  },
+  {
+   "q": "Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)?",
+   "a": true,
+   "evidence": {
+    "gap_nodes_excl_phrases": 19,
+    "gap_edges": 0,
+    "candidates": 1,
+    "covered_verdict": {
+     "reasons": [
+      "dense gap-step candidates",
+      "uncovered techniques: technique:riser",
+      "thin procedure evidence (2 items) and best single-skill topic profile 0.0 < 0.8"
+     ],
+     "best_skill": null,
+     "profile_share": 0.0,
+     "best_proc_overlap": 0.0,
+     "specific_items": 2,
+     "uncovered_techniques": [
+      "technique:riser"
+     ],
+     "video_novelty": 0.043,
+     "video_novelty_verdict": "NOVEL"
+    }
+   },
+   "then": "NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py"
+  }
+ ],
+ "fetch_decisions": [
+  {
+   "q": "yt-dlp probe ok? (availability + original language)",
+   "a": false,
+   "evidence": "rate_limited_or_ip_blocked"
+  },
+  {
+   "q": "transcript tracks listed?",
+   "a": true,
+   "evidence": [
+    "ar(auto)",
+    "bn(auto)",
+    "nl-NL(auto)",
+    "en(auto)",
+    "fr-FR(auto)",
+    "de-DE(auto)",
+    "iw(auto)",
+    "hi(auto)",
+    "id(auto)",
+    "it(auto)",
+    "ja(auto)",
+    "ko(auto)",
+    "ml(auto)",
+    "pl(auto)",
+    "pt-BR(auto)",
+    "pa(auto)",
+    "ru(auto)",
+    "es-US(auto)",
+    "ta(auto)",
+    "te(auto)",
+    "uk(auto)"
+   ]
+  },
+  {
+   "q": "track ladder",
+   "a": [
+    "2:auto-target-original-audio:en",
+    "3:youtube-translated:ar",
+    "5:original-plus-machine-translation:ar"
+   ]
+  },
+  {
+   "q": "fetch auto-target-original-audio (en)",
+   "a": true
+  }
+ ],
+ "finished_at": "2026-12-21T16:14:51.330161+00:00"
+}

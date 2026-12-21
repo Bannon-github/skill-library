@@ -225,3 +225,15 @@ Source: [How to Make Uplifting Trance – EP 10: Breakdown & Transition Design](
 - Through the break hold one long bass-pad note on the root of the key (E for E minor).
 - Bring in the airy theme (pads and piano; optionally a supersaw lead section after it, extending the theme by duplicating time).
 - For the move from the main section back to the recap/reprise, add a 'transform' section: in its first half stay on the theme while fading it out; in its second half bring the themes back in.
+
+### Glue 16-bar blocks: bounce the upcoming drum groove, bass or pad, place it in the break before the next block and fade it in so the next section sneaks in
+Source: [Psytrance Transitions (Drops, BuildUp) - Full-On Tutorial Ableton](https://www.youtube.com/watch?v=Ac7KGO6FXYU) · was `prerise-announce-next-block-from-bounced-drums-bass-pad`
+- Identify the block boundary and the break before the next block (blocks are often 16 bars).
+- Drums: solo the upcoming full drum groove, turn off crash/impact hits that occur only at the start, and export the groove (e.g. 16 bars) at 24-bit with normalize off.
+- Place the bounced groove in the break, ending where the groove stops (before the fill), and automate an EQ/filter from closed to open so the groove sneaks in; a small fade-in also works. Start the opening slightly earlier if it should be audible sooner.
+- If the pre-rise is too weak, raise the EQ output gain along the curve without exceeding the limit, and check it does not feel like the energy moves down.
+- Soften the cut at the end of the pre-rise with a short reverb so it is not abrupt (unless an abrupt cut is wanted).
+- Bass: in the upcoming bass patch, set the amp envelope and filter to fully open/sustained (avoid the pluck falling away), bounce a long shot, place it across a 2-4 bar gap and fade it in as a bass riser that announces the bass.
+- Pad/lead: group and duplicate the pad track; on the copy bypass arp/modulation/gating, lengthen envelope decay, lower cutoff if needed, insert a large reverb directly in the chain at 100% wet with long decay (around 16 bars) and extra width; play a long shot (e.g. 8 bars) and export.
+- Align the pad shot's loudest point with the end of the short breathing gap before the next block and fade it in; boost ~2 dB or compress lightly if too quiet, and trim it straight if needed. Stretch/warp if the shot is too short.
+- Optional: consolidate then reverse the bounced element (reverse shortcut), and adjust its level (e.g. the reversed clip may be louder at one end); reversed atmospheres work well to introduce upcoming vocals. For FM sounds, bounce a very long sustained shot and fade it in like the bass.

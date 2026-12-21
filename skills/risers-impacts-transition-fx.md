@@ -183,3 +183,24 @@ Source: [How to make Builds and Rises - Creating Tracks](https://www.youtube.com
 - Insert a single-band high-pass (low-cut) EQ on the reversed swell and automate its Frequency parameter downward across the buildup so the sound starts thin/high-passed and progressively lets more lows through.
 - Insert a stereo-imaging / direction-mixer utility after the EQ and automate its Spread (width) control from maximum stereo width at the start of the build down to near-zero (mono) right before the drop.
 - Audition on headphones in context with the following wide stereo drop and adjust the riser's mix level so the narrow-to-wide shift creates immediate impact on the downbeat.
+
+### Turn any sound into a riser with one reverb: freeze with overdub (cut off) so it builds, then automate reverb size from high to low
+Source: [Turn ANY Sound into a Riser with ONE Effect in Ableton Live 11](https://www.youtube.com/watch?v=nDBXNe8JKgI) · was `reverb-freeze-overdub-size-sweep-riser-from-any-sound`
+- Insert an algorithmic reverb on the source track.
+- Turn off the input filter, early reflections, diffusion network and chorus; set pre-delay to minimum and stereo width to maximum (adjust width later to taste).
+- Audition the Size control: moving it produces a re-pitching effect in the reverb; set size smoothing to slow or fast so the change is smooth instead of crackly.
+- Turn the Freeze Cut option off, then engage Freeze: new input is continuously added to the frozen reverb, which gets louder over time.
+- Show automation for Size and draw it from high to low across the desired riser length.
+- Optional: set the reverb 100% wet for reverb-only sound, automate dry/wet, and automate the dry level down so the dry signal fades out over time.
+- Optional: add EQ, phaser or filter after the reverb and automate e.g. EQ peak movement, phaser center frequency or filter cutoff to shape the riser.
+- Try the same chain on other sources (vocal, drum beat) to confirm it works on any sound.
+
+### Preview the incoming part: record its first note through a mostly-wet reverb, reverse it, and place the swell right before the part enters
+Source: [How to Create Smoother Transitions - Audio Sampling (Ableton Live tips)](https://www.youtube.com/watch?v=2a6eIEKy0BM) · was `reverse-reverbed-first-note-preview-transition`
+- Find the transition point where the new part (e.g. chopped vocal or guitar) is about to enter, and identify the first note of that part.
+- Create a new audio track and set its input to the incoming part's track.
+- Put a reverb on the new audio track at about 90% wet to keep a little of the transient.
+- Solo the source, arm and record the new track while the first note plays, capturing the note plus reverb tail.
+- Trim the clip/tail as needed, then reverse it; freeze and flatten if required to commit the reverse.
+- Place the reversed swell directly before the incoming part's entry and raise its level if quiet (demo: about +7 dB), avoiding clipping.
+- Repeat for other incoming parts at other transitions and optionally stack additional transition effects on top.

@@ -226,3 +226,25 @@ Source: [How to Make Distorted Basses like STVSH (Serum 2 Tutorial)](https://www
 - For call-and-response variations, duplicate the patch and swap the selected upper harmonic (e.g. pull down harmonic 22 and raise harmonic 17) while modulating overdrive drive slightly (~19%) with the trigger-mode LFO.
 - Layer thin harmonic response basses (high-passed below ~300 Hz, boosted around 3 kHz or 12 kHz for presence/air) over a dedicated direct-out sub layer, optionally automating sub LFO rate (e.g. 1/8 to 1/8 triplets).
 - On the response-bass group bus, apply a matching Sub / No-Sub split where the No-Sub chain gets saturator, glue compression, multiband compression (OTT-style), and a ~10 kHz top boost, with sidechain enabled on the drop bus.
+
+### Punchy synth bass: one pluck envelope drives amp, resonant filter and oscillator-2 phase distortion, with a +7 semitone phase-distorted second oscillator
+Source: [Create a punchy synth bass patch – Synth Masterclass](https://www.youtube.com/watch?v=DG8mZi4mlUM) · was `punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc`
+- Initialize the synth and switch off any delay/FX so you start from the default sine.
+- On oscillator 1, raise phase distortion fully (demo: 100) so the sine becomes a bright sawtooth.
+- Thicken oscillator 1 slightly with a stacked/fractal saw mode at a very small amount (demo: sawtooth fractalize at 0.08).
+- Insert a gentle one-pole (6 dB/oct) low-pass filter between the oscillators and the amplifier (reroute osc 1 output into the filter input, filter output to the amp).
+- Route oscillator 2 into the same filter, tune it +7 semitones, apply phase distortion around 60% (demo: 61), and lower its level to about a third (demo: 35).
+- Set the amp envelope (envelope 1) percussive: attack 0, decay 36, sustain 0, release 30 (demo scale) so notes are short.
+- Patch envelope 1 to the filter cutoff modulation at a strong amount (demo: 116); set filter gain up (demo: 40), cutoff to 0 (closed) and resonance to about 49.
+- Patch envelope 1 a second time to oscillator 2's phase-distortion modulation amount (demo: 60) so the fifth oscillator's brightness also snaps on the attack.
+
+### Classic FM house bass from scratch: octave-split operator tuning, a detuned half-sine attack operator, strong feedback on the main modulator, and phase inversion of the last operators
+Source: [How To Create The Most Famous House Bass Ever - Lately Bass / Solid Bass Tutorial](https://www.youtube.com/watch?v=i5beLtKguRE) · was `fm-feedback-operator-bass-half-sine-phase-invert-velocity`
+- Study feedback first: on a single sine operator (ratio 1), raise feedback; it adds saw-like overtones, and at very high feedback becomes noisy. With an envelope on that operator, falling level also reduces self-modulation, behaving somewhat like a filter.
+- Pick an algorithm where the output carrier is modulated by a modulator that has feedback, which is modulated by another modulator, optionally with one more modulator feeding in (a 3-operator version also works). Turn off the synth filter if not needed.
+- Tune the lower operator pair one octave below the upper pair (ratios 0.5 vs 1, or 1 vs 2).
+- Use sine waves for the operators, but give the attack operator a half-sine wave; if unavailable, draw a user wave with the first three harmonics (fundamental a bit quieter, then rising) followed by every other harmonic. Give it a slightly sharper, shorter envelope and slight detune (a few cents).
+- Set rough envelopes: carrier and lower operators relatively snappy; give the main feedback modulator some sustain. Set levels: carrier full, the middle operators a bit quieter, the feedback modulator louder than those middle operators.
+- Turn up feedback on the main modulator until the tone gains the characteristic brightness/edge; fine-tune envelopes and levels, since small changes have a big impact.
+- Adjust the phase of the last operators: moving phase to the inverted position (e.g. 50%, still a zero crossing but flipped) or using an invert option gets noticeably closer to the target character.
+- Optional: add a small, slow LFO on pitch for minor movement; ensure velocity controls operator levels so low velocity is darker/muffled and high velocity brighter and spikier.

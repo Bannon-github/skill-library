@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-18T16:32:29.025693+00:00",
-  "entry_count": 368,
+  "updated_at": "2026-12-21T16:31:57.380949+00:00",
+  "entry_count": 374,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -5227,6 +5227,84 @@
       "skills": [
         "stereo-width-haas-midside-mono-safe"
       ]
+    },
+    {
+      "id": "cinematic-synth-DG8mZi4mlUM",
+      "video_id": "DG8mZi4mlUM",
+      "url": "https://www.youtube.com/watch?v=DG8mZi4mlUM",
+      "title": "Create a punchy synth bass patch – Synth Masterclass",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/DG8mZi4mlUM/raw.txt",
+      "summary": "Skills: punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc (folded into bass-design-sub-reese-808-and-layering)",
+      "skills": [
+        "bass-design-sub-reese-808-and-layering"
+      ]
+    },
+    {
+      "id": "cinematic-synth-i5beLtKguRE",
+      "video_id": "i5beLtKguRE",
+      "url": "https://www.youtube.com/watch?v=i5beLtKguRE",
+      "title": "How To Create The Most Famous House Bass Ever - Lately Bass / Solid Bass Tutorial",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/i5beLtKguRE/raw.txt",
+      "summary": "Skills: fm-feedback-operator-bass-half-sine-phase-invert-velocity (folded into bass-design-sub-reese-808-and-layering)",
+      "skills": [
+        "bass-design-sub-reese-808-and-layering"
+      ]
+    },
+    {
+      "id": "cinematic-synth-UCIIQJSGw3w",
+      "video_id": "UCIIQJSGw3w",
+      "url": "https://www.youtube.com/watch?v=UCIIQJSGw3w",
+      "title": "How to Layer Drums Like a Pro",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/UCIIQJSGw3w/raw.txt",
+      "summary": "Skills: drum-layering-missing-piece-transient-tail-phase-check (folded into drum-synthesis-and-hybrid-percussion)",
+      "skills": [
+        "drum-synthesis-and-hybrid-percussion"
+      ]
+    },
+    {
+      "id": "cinematic-synth-Ac7KGO6FXYU",
+      "video_id": "Ac7KGO6FXYU",
+      "url": "https://www.youtube.com/watch?v=Ac7KGO6FXYU",
+      "title": "Psytrance Transitions (Drops, BuildUp) - Full-On Tutorial Ableton",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/Ac7KGO6FXYU/raw.txt",
+      "summary": "Skills: prerise-announce-next-block-from-bounced-drums-bass-pad (folded into arrangement-loop-to-song-build-drop)",
+      "skills": [
+        "arrangement-loop-to-song-build-drop"
+      ]
+    },
+    {
+      "id": "cinematic-synth-nDBXNe8JKgI",
+      "video_id": "nDBXNe8JKgI",
+      "url": "https://www.youtube.com/watch?v=nDBXNe8JKgI",
+      "title": "Turn ANY Sound into a Riser with ONE Effect in Ableton Live 11",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/nDBXNe8JKgI/raw.txt",
+      "summary": "Skills: reverb-freeze-overdub-size-sweep-riser-from-any-sound (folded into risers-impacts-transition-fx)",
+      "skills": [
+        "risers-impacts-transition-fx"
+      ]
+    },
+    {
+      "id": "cinematic-synth-2a6eIEKy0BM",
+      "video_id": "2a6eIEKy0BM",
+      "url": "https://www.youtube.com/watch?v=2a6eIEKy0BM",
+      "title": "How to Create Smoother Transitions - Audio Sampling (Ableton Live tips)",
+      "topic": "cinematic-hybrid-synth",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/2a6eIEKy0BM/raw.txt",
+      "summary": "Skills: reverse-reverbed-first-note-preview-transition (folded into risers-impacts-transition-fx)",
+      "skills": [
+        "risers-impacts-transition-fx"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -6436,6 +6514,42 @@
         {
           "video_id": "kxmRjfMTw7A",
           "skill": "transition-fx-from-track-material",
+          "cluster": "risers-impacts-transition-fx"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-21T16:31:57.380949+00:00",
+      "batch": "2026-12-21-synth-youtube-skill-hunt",
+      "folded": [
+        {
+          "video_id": "DG8mZi4mlUM",
+          "skill": "punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc",
+          "cluster": "bass-design-sub-reese-808-and-layering"
+        },
+        {
+          "video_id": "i5beLtKguRE",
+          "skill": "fm-feedback-operator-bass-half-sine-phase-invert-velocity",
+          "cluster": "bass-design-sub-reese-808-and-layering"
+        },
+        {
+          "video_id": "UCIIQJSGw3w",
+          "skill": "drum-layering-missing-piece-transient-tail-phase-check",
+          "cluster": "drum-synthesis-and-hybrid-percussion"
+        },
+        {
+          "video_id": "Ac7KGO6FXYU",
+          "skill": "prerise-announce-next-block-from-bounced-drums-bass-pad",
+          "cluster": "arrangement-loop-to-song-build-drop"
+        },
+        {
+          "video_id": "nDBXNe8JKgI",
+          "skill": "reverb-freeze-overdub-size-sweep-riser-from-any-sound",
+          "cluster": "risers-impacts-transition-fx"
+        },
+        {
+          "video_id": "2a6eIEKy0BM",
+          "skill": "reverse-reverbed-first-note-preview-transition",
           "cluster": "risers-impacts-transition-fx"
         }
       ]

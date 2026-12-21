@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "id": "prerise-announce-next-block-from-bounced-drums-bass-pad",
+  "name": "Glue 16-bar blocks: bounce the upcoming drum groove, bass or pad, place it in the break before the next block and fade it in so the next section sneaks in",
+  "goal": "Make the join between arrangement blocks (often 16 bars) feel seamless by announcing the next block's material early: export the upcoming full drum groove (soloed, impacts/crashes off, normalize off), place it in the preceding break ending where the groove stops, and automate a filter/EQ from closed to open so it sneaks in rather than appearing suddenly; likewise bounce a sustained version of the upcoming bass (amp and filter envelopes opened fully) to fill 2-4 bar gaps, and bounce a long, flat, heavily reverbed pad/lead shot (arp/modulation/gating bypassed, long decay, 100%-wet large reverb in the chain, decay ~16 bars) to announce the next block's melodic flavour. Keep these pre-rise elements plain, add a short reverb so hard cuts are not abrupt, and optionally reverse them (consolidate first, rebalance level) especially for upcoming vocals. Delta vs existing transition variants: pre-announcing the actual next-section drums/bass/pad as faded-in 'pre-risers' rather than generic risers.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "Ac7KGO6FXYU",
+    "url": "https://www.youtube.com/watch?v=Ac7KGO6FXYU",
+    "title": "Psytrance Transitions (Drops, BuildUp) - Full-On Tutorial Ableton",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (auto-target-original-audio).",
+    "batch": "2026-12-21-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/Ac7KGO6FXYU/agent-skill-prerise-announce-next-block-from-bounced-drums-bass-pad.json"
+  },
+  "prerequisites": [
+    "A DAW arrangement organized in blocks (e.g. 16 bars) separated by breaks",
+    "Ability to solo and export/bounce tracks to audio",
+    "A filter or EQ with automation, fades, and a large reverb"
+  ],
+  "inputs": [
+    {
+      "name": "upcoming_drum_groove",
+      "type": "midi/audio",
+      "description": "Full drum groove of the next block",
+      "required": false
+    },
+    {
+      "name": "upcoming_bass_patch",
+      "type": "synth-patch",
+      "description": "Bass of the next block",
+      "required": false
+    },
+    {
+      "name": "upcoming_pad_or_lead",
+      "type": "synth-patch",
+      "description": "Pad/lead whose flavour should be announced",
+      "required": false
+    },
+    {
+      "name": "break_section",
+      "type": "timeline-range",
+      "description": "Break before the next block where the pre-rise is placed",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "prerise_transition_elements",
+      "type": "audio",
+      "description": "Faded-in bounced drum, bass or pad elements that announce the next block"
+    }
+  ],
+  "constraints": [
+    "Pre-rise elements should sneak in gradually (fade or filter opening), not appear suddenly.",
+    "Keep pre-rise elements fairly plain: not too many automations, no crazy filter movement, huge delay or heavy gating.",
+    "Export with normalize off so the bounce keeps its original loudness.",
+    "Group and duplicate the instrument track before altering it into a pad/long-shot version so the original patch is preserved.",
+    "Reverse works better after consolidating the clip.",
+    "Portable DAW/arrangement recipe; not affiliated with Ableton, Xfer or any vendor."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Identify the block boundary and the break before the next block (blocks are often 16 bars).",
+      "tool": "Arrangement view",
+      "expect": "Target break located"
+    },
+    {
+      "n": 2,
+      "action": "Drums: solo the upcoming full drum groove, turn off crash/impact hits that occur only at the start, and export the groove (e.g. 16 bars) at 24-bit with normalize off.",
+      "tool": "Export/bounce",
+      "expect": "Audio file of the full drum groove at original loudness"
+    },
+    {
+      "n": 3,
+      "action": "Place the bounced groove in the break, ending where the groove stops (before the fill), and automate an EQ/filter from closed to open so the groove sneaks in; a small fade-in also works. Start the opening slightly earlier if it should be audible sooner.",
+      "tool": "Automation",
+      "expect": "Drum groove of the next block rises in smoothly"
+    },
+    {
+      "n": 4,
+      "action": "If the pre-rise is too weak, raise the EQ output gain along the curve without exceeding the limit, and check it does not feel like the energy moves down.",
+      "tool": "EQ gain automation",
+      "expect": "Audible but smooth pre-rise"
+    },
+    {
+      "n": 5,
+      "action": "Soften the cut at the end of the pre-rise with a short reverb so it is not abrupt (unless an abrupt cut is wanted).",
+      "tool": "Reverb",
+      "expect": "Smooth end of the pre-rise"
+    },
+    {
+      "n": 6,
+      "action": "Bass: in the upcoming bass patch, set the amp envelope and filter to fully open/sustained (avoid the pluck falling away), bounce a long shot, place it across a 2-4 bar gap and fade it in as a bass riser that announces the bass.",
+      "tool": "Synth envelope + bounce",
+      "expect": "Sustained bass texture filling the gap"
+    },
+    {
+      "n": 7,
+      "action": "Pad/lead: group and duplicate the pad track; on the copy bypass arp/modulation/gating, lengthen envelope decay, lower cutoff if needed, insert a large reverb directly in the chain at 100% wet with long decay (around 16 bars) and extra width; play a long shot (e.g. 8 bars) and export.",
+      "tool": "Synth + reverb + bounce",
+      "expect": "Long, flat, reverbed pad shot"
+    },
+    {
+      "n": 8,
+      "action": "Align the pad shot's loudest point with the end of the short breathing gap before the next block and fade it in; boost ~2 dB or compress lightly if too quiet, and trim it straight if needed. Stretch/warp if the shot is too short.",
+      "tool": "Edit + fades",
+      "expect": "Next block's harmonic flavour announced early"
+    },
+    {
+      "n": 9,
+      "action": "Optional: consolidate then reverse the bounced element (reverse shortcut), and adjust its level (e.g. the reversed clip may be louder at one end); reversed atmospheres work well to introduce upcoming vocals. For FM sounds, bounce a very long sustained shot and fade it in like the bass.",
+      "tool": "Reverse + gain",
+      "expect": "Reversed pre-rise variant"
+    }
+  ],
+  "verification": [
+    "Listening across the block boundary, the next section's drums/bass/pad are heard faintly beforehand and the join feels smoother",
+    "The pre-rise sneaks in (no sudden appearance) and does not feel like a drop in energy",
+    "Original instrument patches are unchanged (edits made on duplicates)",
+    "Pre-rise elements are plain, without heavy gating or wild modulation"
+  ],
+  "tags": [
+    "arrangement",
+    "transitions",
+    "pre-rise",
+    "bounce",
+    "fade-in",
+    "drums",
+    "bass",
+    "pads",
+    "reverse",
+    "psytrance",
+    "cinematic"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://prerise-announce-next-block-from-bounced-drums-bass-pad"
+}

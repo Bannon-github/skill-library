@@ -1,0 +1,31 @@
+{
+  "video_id": "x1TIVmNVeaw",
+  "title": "Making cinematic wavetable chord pad in VCV Rack in less than 5 minutes",
+  "url": "https://www.youtube.com/watch?v=x1TIVmNVeaw",
+  "fetched_at": "2026-12-21T16:28:42.684584+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": null,
+  "channel": "VCV Rack Ideas",
+  "duration": 316,
+  "ok": false,
+  "error": "transcripts_disabled",
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": null
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": false,
+      "evidence": "transcripts_disabled"
+    },
+    {
+      "q": "yt-dlp fallback (en.*,en,.*-orig)",
+      "a": false
+    }
+  ],
+  "retries": [],
+  "last_resort": "ASR/Whisper on the audio is possible but NOT allowed unless Matt explicitly asks; flagged for review, nothing invented."
+}

@@ -1,0 +1,57 @@
+{
+  "video_id": "DIz67iurpXQ",
+  "title": "How To Create Amazing Transition Effects In Ableton",
+  "url": "https://www.youtube.com/watch?v=DIz67iurpXQ",
+  "fetched_at": "2026-12-21T16:14:44.606433+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "SYNTHO",
+  "duration": 827,
+  "ok": true,
+  "cue_count": 373,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/DIz67iurpXQ/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/DIz67iurpXQ/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "bn(auto)",
+        "en(auto)",
+        "fr-FR(auto)",
+        "de-DE(auto)",
+        "iw(auto)",
+        "hi(auto)",
+        "id(auto)",
+        "it(auto)",
+        "ja(auto)",
+        "pt-BR(auto)",
+        "es-US(auto)",
+        "te(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

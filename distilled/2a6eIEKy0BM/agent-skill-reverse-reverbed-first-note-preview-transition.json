@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "reverse-reverbed-first-note-preview-transition",
+  "name": "Preview the incoming part: record its first note through a mostly-wet reverb, reverse it, and place the swell right before the part enters",
+  "goal": "Make a smoother transition into a new element (chopped vocal, guitar, etc.) by teasing it: isolate the first note of the part that is about to enter, route that track into a new audio track that has a reverb at about 90% wet (leaving a little transient), solo and record the note so the reverb tail is captured, trim, reverse the recorded clip (freeze/flatten if needed), place the reversed swell immediately before the part's entry, raise its level if quiet (demo: about +7 dB), and optionally stack other transition effects on top. Delta vs existing reverse-reverb variants: the swell is made from the first note of the upcoming part so it previews what is coming.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "2a6eIEKy0BM",
+    "url": "https://www.youtube.com/watch?v=2a6eIEKy0BM",
+    "title": "How to Create Smoother Transitions - Audio Sampling (Ableton Live tips)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English track (auto-target-original-audio).",
+    "batch": "2026-12-21-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/2a6eIEKy0BM/agent-skill-reverse-reverbed-first-note-preview-transition.json"
+  },
+  "prerequisites": [
+    "A DAW with audio routing between tracks, recording/resampling, clip reverse, and a reverb",
+    "An arrangement where a new part enters at a section boundary or drop"
+  ],
+  "inputs": [
+    {
+      "name": "incoming_part",
+      "type": "audio/midi-track",
+      "description": "The vocal, guitar or instrument about to enter",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "reversed_preview_swell",
+      "type": "audio",
+      "description": "Reversed reverbed first note leading into the incoming part"
+    }
+  ],
+  "constraints": [
+    "Use the first note of the part that is about to come in, so the swell previews the upcoming sound.",
+    "Keep the reverb mostly wet (about 90%) to preserve a little transient.",
+    "Solo the source while recording so only it is captured.",
+    "Watch for clipping when boosting the swell.",
+    "Portable DAW resampling recipe; not affiliated with Ableton or any vendor."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Find the transition point where the new part (e.g. chopped vocal or guitar) is about to enter, and identify the first note of that part.",
+      "tool": "Arrangement view",
+      "expect": "First note of the incoming part located"
+    },
+    {
+      "n": 2,
+      "action": "Create a new audio track and set its input to the incoming part's track.",
+      "tool": "Track routing",
+      "expect": "New track receives the incoming part"
+    },
+    {
+      "n": 3,
+      "action": "Put a reverb on the new audio track at about 90% wet to keep a little of the transient.",
+      "tool": "Reverb",
+      "expect": "Mostly-wet reverb with slight transient"
+    },
+    {
+      "n": 4,
+      "action": "Solo the source, arm and record the new track while the first note plays, capturing the note plus reverb tail.",
+      "tool": "Recording/resampling",
+      "expect": "Recorded reverbed first note"
+    },
+    {
+      "n": 5,
+      "action": "Trim the clip/tail as needed, then reverse it; freeze and flatten if required to commit the reverse.",
+      "tool": "Clip reverse",
+      "expect": "Reversed swell rising into its end"
+    },
+    {
+      "n": 6,
+      "action": "Place the reversed swell directly before the incoming part's entry and raise its level if quiet (demo: about +7 dB), avoiding clipping.",
+      "tool": "Arrangement + gain",
+      "expect": "Swell leads smoothly into the part"
+    },
+    {
+      "n": 7,
+      "action": "Repeat for other incoming parts at other transitions and optionally stack additional transition effects on top.",
+      "tool": "Repeat",
+      "expect": "Cohesive transitions across the track"
+    }
+  ],
+  "verification": [
+    "The swell audibly contains the timbre of the incoming part's first note",
+    "The swell rises and ends where the incoming part starts",
+    "Transition sounds smoother with the swell than without it",
+    "No clipping on the boosted swell"
+  ],
+  "tags": [
+    "transition",
+    "reverse-reverb",
+    "resampling",
+    "preview",
+    "arrangement",
+    "vocals",
+    "guitar"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://reverse-reverbed-first-note-preview-transition"
+}

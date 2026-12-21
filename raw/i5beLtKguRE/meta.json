@@ -1,0 +1,46 @@
+{
+  "video_id": "i5beLtKguRE",
+  "title": "How To Create The Most Famous House Bass Ever - Lately Bass / Solid Bass Tutorial",
+  "url": "https://www.youtube.com/watch?v=i5beLtKguRE",
+  "fetched_at": "2026-12-21T16:19:59.212055+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Olean's House",
+  "duration": 978,
+  "ok": true,
+  "cue_count": 398,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/i5beLtKguRE/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/i5beLtKguRE/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

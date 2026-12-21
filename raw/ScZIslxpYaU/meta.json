@@ -1,0 +1,46 @@
+{
+  "video_id": "ScZIslxpYaU",
+  "title": "26 sound design tricks for making INDUSTRIAL MUSIC",
+  "url": "https://www.youtube.com/watch?v=ScZIslxpYaU",
+  "fetched_at": "2026-12-21T16:25:52.795194+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Tonepusher",
+  "duration": 1238,
+  "ok": true,
+  "cue_count": 336,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/ScZIslxpYaU/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/ScZIslxpYaU/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}
