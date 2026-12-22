@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "id": "sparse-chord-complement-top-lead-with-unison-and-third-harmonies",
+  "name": "Sparse complement top lead over chord progressions: 7th/2nd/3rd chord-tone hooks plus unison-and-third second layer",
+  "goal": "Complement a song whose piano or pad chords already carry the primary melody (Kiasmos style) by writing a very sparse single-note top lead targeting the 7th, 2nd (9th), and 3rd of each underlying chord, then escalating energy in later sections with a second identical lead layer that doubles anchor notes in unison and splits into a 3rd interval on key accents for a 'chordy' lift.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "user-uploaded-video",
+    "video_id": "upload-2026-12-22-pml-leads",
+    "url": "local://uploaded-video/2026-12-22/pml-melodic-techno-leads",
+    "title": "Production Music Live (PML) Melodic Techno Leads Excerpt: Lead 5 (Bass Lead) & Lead 6 (Less Is More) — Lead 6: Less Is More",
+    "transcript": "elevenlabs-scribe-v2",
+    "transcript_note": "Transcribed via ElevenLabs Scribe v2 + verified against Ableton Live 11 multi-clip MIDI view keyframes (06 - Less is more - PML - Timeless Vol. 1 - Away, 3/4, 120 BPM, G#m).",
+    "batch": "2026-12-22-batch-02",
+    "distilled_path": "distilled/upload-2026-12-22-pml-leads/agent-skill-sparse-chord-complement-top-lead-with-unison-and-third-harmonies.json"
+  },
+  "prerequisites": [
+    "An existing chord progression (piano or pad) that already functions as the track's main melodic voice",
+    "Two matching plucky top-lead synth tracks (Lead 1 and Lead 2)"
+  ],
+  "inputs": [
+    {
+      "name": "chord_midi",
+      "type": "midi-clip",
+      "description": "Underlying chord progression MIDI clip visible alongside the lead MIDI clip",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "complement_top_lead_layers",
+      "type": "midi-clips",
+      "description": "Primary sparse top-lead clip plus a second unison/3rd-harmonized escalation clip"
+    }
+  ],
+  "constraints": [
+    "Leave generous rhythmic space between top-lead notes (sparse 1/16 or 1/8 accents separated by beats/bars) so the chords remain the main lead.",
+    "Use steady, fixed chord-tone pitches (no randomized arp or pitch wobble).",
+    "Portable composition and layering technique; works in any DAW and time signature (demo: 3/4 at 120 BPM in G# minor)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "View the chord progression MIDI clip and the new top-lead MIDI clip together in multi-clip view so every chord tone is visible behind the lead notes.",
+      "tool": "DAW multi-clip piano roll",
+      "expect": "Exact visual alignment between underlying chord voicings and top-lead note placements"
+    },
+    {
+      "n": 2,
+      "action": "Program a very sparse single-note top lead (short 1/16 or 1/8 hits with wide gaps of silence between them) that leaves the piano/pad chords in front as the main melodic driver.",
+      "tool": "DAW MIDI piano roll",
+      "expect": "Open, breathing 'less is more' top motif that never crowds the chords"
+    },
+    {
+      "n": 3,
+      "action": "Choose top-lead pitches that harmonize the active chord on color tones rather than roots: target the 7th, the 2nd (9th), and the 3rd of each chord in sequence.",
+      "tool": "Chord-tone harmonization",
+      "expect": "Sweet, emotional melodic punctuation that locks naturally into the progression"
+    },
+    {
+      "n": 4,
+      "action": "For the next higher-energy section, duplicate the top lead onto a second track (Lead 2) and write a complementary part that plays in unison on anchor hits (demo: F#4+F#4 and G#3+G#3) while splitting into a harmonized 3rd interval on key accent notes (demo: B3 against G/G#3).",
+      "tool": "Second lead track MIDI",
+      "expect": "Instant 'chordy' harmonic lift and intensity without adding busy rhythms or competing with the piano"
+    }
+  ],
+  "verification": [
+    "Piano/pad chord progression remains clearly legible as the primary lead",
+    "Top-lead notes land cleanly on the 7th, 2nd (9th), and 3rd of the active chords with generous space",
+    "Bringing in Lead 2 creates a distinct unison-to-3rd harmonic bloom on the accent hits"
+  ],
+  "tags": [
+    "top-lead",
+    "harmonization",
+    "less-is-more",
+    "chord-tones",
+    "melody",
+    "layering",
+    "melodic-techno"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://sparse-chord-complement-top-lead-with-unison-and-third-harmonies"
+}

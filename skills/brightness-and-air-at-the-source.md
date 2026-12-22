@@ -99,3 +99,12 @@ Source: [How to use audio enhancers (exciters)](https://www.youtube.com/watch?v=
 - Solo the exciter's harmonic-only (wet) signal so you hear only the generated overtones without the dry source, and compare saturation topologies (e.g. tape vs tube/triode warmth) to choose the harmonic color that fits the instrument.
 - Exit wet-solo to hear the full mix, raise harmonics/drive until you can just notice added brightness (confirming subtle lift on the analyzer), then take a small step back so it never crosses into harshness.
 - If using a two-band exciter and adding low-band harmonics for warmth, apply very light drive to the low band (stopping well before audible fuzz since lows distort easily) and fine-tune overall balance with dry/wet controls.
+
+### Bright plucky dual-octave saw top lead: 0/0/+1 oct saws, 959 ms pluck decay, 359 Hz low cut, 8.96 s high-passed reverb and 9-11 kHz air shelf
+Source: Production Music Live (PML) Melodic Techno Leads Excerpt: Lead 5 (Bass Lead) & Lead 6 (Less Is More) — Lead 6: Sound Design & Chain · was `plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf`
+- Initialize two basic sawtooth oscillators in mono voicing with Random Phase at 0%: set Osc A to Oct 0 (phase 180 deg, unison 1) and Osc B to Oct +1 (phase 0 deg, unison 1) for a bright dual-octave saw core.
+- Route both oscillators through a 12 dB/oct Moog-style low-pass filter (MG Low 12, low resonance) and shape a plucky amp envelope: Attack 0.5 ms (raise to 2-5 ms if clicking), Hold 0 ms, Decay ~959 ms (exponential curve), Sustain -48 dB (near silence), Release ~1.43 s.
+- Add subtle width in the synth FX rack with a light 4-voice Hyper/chorus + small Dimension expander, followed by a gentle secondary 12 dB/oct low-pass filter to round off raw saw fizz.
+- Insert a pre-reverb EQ with a steep high-pass (low cut) around 359 Hz (up to ~450 Hz on a second harmony layer) and a gentle top roll-off if needed, carving out the low-mid body already occupied by the piano and pads.
+- Insert a long, airy reverb: Input Filter Lo Cut at 830 Hz (Q ~5.85), Predelay 2.5 ms, Size 100%, Decay ~8.96 s, Stereo 100%, Diffusion 60%, Scale 40%, subtle chorus modulation (0.02 Hz), Dry/Wet 20% (plus optional hall send around -7 dB).
+- Insert a post-reverb EQ with a smooth high-shelf air boost at 9.4-11.4 kHz (+4.6 dB, Q 0.71 on Lead 1; up to +9.5 dB, Q 0.42 on a softer secondary harmony layer) to lift the wet sheen into the top of the mix.

@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf",
+  "name": "Bright plucky dual-octave saw top lead: 0/0/+1 oct saws, 959 ms pluck decay, 359 Hz low cut, 8.96 s high-passed reverb and 9-11 kHz air shelf",
+  "goal": "Design a clean, bright, atmospheric plucky saw top lead that floats above piano chords and pads without low-mid mud: stack two phase-locked sawtooth oscillators an octave apart through a 12 dB/oct low-pass filter and a 959 ms plucky amp envelope, carve out everything below ~360 Hz pre-reverb, feed an 8.96 s high-passed reverb (830 Hz input Lo Cut, 20% wet), and finish with a post-reverb air shelf (+4.6 to +9.6 dB at 9.4-11.4 kHz).",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "user-uploaded-video",
+    "video_id": "upload-2026-12-22-pml-leads",
+    "url": "local://uploaded-video/2026-12-22/pml-melodic-techno-leads",
+    "title": "Production Music Live (PML) Melodic Techno Leads Excerpt: Lead 5 (Bass Lead) & Lead 6 (Less Is More) — Lead 6: Sound Design & Chain",
+    "transcript": "elevenlabs-scribe-v2",
+    "transcript_note": "Transcribed via ElevenLabs Scribe v2 + exact parameter readout from HD keyframes of Serum 2 (OSC + FX) and Ableton Live 11 device chain (EQ Eight -> Reverb -> EQ Eight).",
+    "batch": "2026-12-22-batch-02",
+    "distilled_path": "distilled/upload-2026-12-22-pml-leads/agent-skill-plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf.json"
+  },
+  "prerequisites": [
+    "A dual-oscillator subtractive/wavetable synth with 12 dB/oct low-pass filter, mono voicing, and unison/dimension chorus",
+    "Pre-reverb and post-reverb parametric EQs and an algorithmic hall/plate reverb with input high-pass filter"
+  ],
+  "inputs": [
+    {
+      "name": "top_lead_midi",
+      "type": "midi-clip",
+      "description": "Sparse top-lead MIDI motif",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "bright_plucky_top_lead_stem",
+      "type": "audio-stem",
+      "description": "Airy, mid-free plucky saw top lead that sits cleanly over dense piano/pad beds"
+    }
+  ],
+  "constraints": [
+    "Steeply high-pass the top lead before reverb (~350-450 Hz) so it never competes with the body of the piano, pads, or bass.",
+    "Always check the 0.5 ms amp attack for high-frequency clicks; raise attack to ~2-5 ms if the transient clicks in your renderer.",
+    "Keep reverb input high-passed (~830 Hz) so the long ~9 s decay stays crystalline and bright rather than muddy.",
+    "Portable synth + FX chain recipe; demonstrated in Serum 2 and Ableton Live 11."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Initialize two basic sawtooth oscillators in mono voicing with Random Phase at 0%: set Osc A to Oct 0 (phase 180 deg, unison 1) and Osc B to Oct +1 (phase 0 deg, unison 1) for a bright dual-octave saw core.",
+      "tool": "Dual-oscillator synth (demo: Serum 2)",
+      "expect": "Focused, phase-consistent saw source with natural upper-octave sparkle"
+    },
+    {
+      "n": 2,
+      "action": "Route both oscillators through a 12 dB/oct Moog-style low-pass filter (MG Low 12, low resonance) and shape a plucky amp envelope: Attack 0.5 ms (raise to 2-5 ms if clicking), Hold 0 ms, Decay ~959 ms (exponential curve), Sustain -48 dB (near silence), Release ~1.43 s.",
+      "tool": "Filter + Amp Envelope",
+      "expect": "Crisp, expressive pluck with a smooth ~1 s decay and soft tail"
+    },
+    {
+      "n": 3,
+      "action": "Add subtle width in the synth FX rack with a light 4-voice Hyper/chorus + small Dimension expander, followed by a gentle secondary 12 dB/oct low-pass filter to round off raw saw fizz.",
+      "tool": "Chorus/Dimension + gentle FX LPF",
+      "expect": "Wide, polished pluck without harsh aliasing"
+    },
+    {
+      "n": 4,
+      "action": "Insert a pre-reverb EQ with a steep high-pass (low cut) around 359 Hz (up to ~450 Hz on a second harmony layer) and a gentle top roll-off if needed, carving out the low-mid body already occupied by the piano and pads.",
+      "tool": "Pre-reverb EQ (demo: EQ Eight)",
+      "expect": "Zero mud or masking against the main piano/pad chords"
+    },
+    {
+      "n": 5,
+      "action": "Insert a long, airy reverb: Input Filter Lo Cut at 830 Hz (Q ~5.85), Predelay 2.5 ms, Size 100%, Decay ~8.96 s, Stereo 100%, Diffusion 60%, Scale 40%, subtle chorus modulation (0.02 Hz), Dry/Wet 20% (plus optional hall send around -7 dB).",
+      "tool": "Algorithmic Reverb",
+      "expect": "Lush, shimmering ~9-second tail that fills the rhythmic space between sparse notes"
+    },
+    {
+      "n": 6,
+      "action": "Insert a post-reverb EQ with a smooth high-shelf air boost at 9.4-11.4 kHz (+4.6 dB, Q 0.71 on Lead 1; up to +9.5 dB, Q 0.42 on a softer secondary harmony layer) to lift the wet sheen into the top of the mix.",
+      "tool": "Post-reverb EQ (demo: EQ Eight)",
+      "expect": "Bright, open top-end air that floats effortlessly above the arrangement"
+    }
+  ],
+  "verification": [
+    "Top lead sits cleanly above piano/pad chords with no buildup below 350 Hz",
+    "Long ~9 s reverb tail stays bright and transparent due to the 830 Hz input high-pass",
+    "Post-reverb 9-11 kHz air shelf delivers clear brightness without clicks or harshness"
+  ],
+  "tags": [
+    "saw-pluck",
+    "top-lead",
+    "brightness",
+    "air-shelf",
+    "high-pass",
+    "long-reverb",
+    "serum",
+    "melodic-techno"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf"
+}

@@ -34,3 +34,18 @@ Source: [3 Simple Tricks for Beautiful Ambient Melodies](https://www.youtube.com
 - Modal transformation: play Gbmaj7 (Gb Bb Db F) with a Gb Lydian melody (raised 4th, C).
 - Slip two notes up a half step (Gb -> G, Db -> D; Bb and F stay) to get Gm7, and re-fit the melody to G Dorian.
 - Now slip Gm7's 3rd and 7th up a half step (Bb -> B, F -> F#) to get Gmaj7, and play G Lydian. Continue the climb the same way (Am7 -> Amaj7 by raising the 3rd and 7th), adjusting the melody each time.
+
+### Moog-style bass lead: start on the 6th, descend to root, add 1-2 octave jumps and short chromatic glide notes
+Source: Production Music Live (PML) Melodic Techno Leads Excerpt: Lead 5 (Bass Lead) & Lead 6 (Less Is More) — Lead 5: Bass Lead · was `bass-lead-descending-from-sixth-octave-jumps-and-chromatic-glide`
+- Load a monophonic Moog-style sawtooth bass synth with portamento/legato glide enabled so overlapping or closely spaced notes slide smoothly into the next pitch.
+- Set up an 8-bar MIDI clip in a minor key (demo: C minor, 4/4) divided into two 4-bar phrases, and open both phrases on the 6th scale degree rather than the root, 3rd, or 5th (demo: bar 1 starts on Ab2 dropping to Ab1; bar 5 starts on Ab1 dropping to Ab0).
+- Write a descending melodic contour from the 6th down through the 5th, 4th, and 3rd until resolving to a sustained root note at the end of each 4-bar phrase (demo: Ab2 -> Ab1 -> G2 -> F1 -> Eb2 -> F1 -> C1 in bars 1-4; Ab1 -> Ab0 -> G2 -> F1/F2 -> Eb2 -> C1 in bars 5-8).
+- Punctuate the phrase with brief (1/8 or 1/16) high octave jumps 1 to 2 octaves above the bass register (demo: Eb4, Bb2, and G3 accents placed at bar turnarounds like 2.4, 4.4, and 6.4).
+- Insert 1-2 short 'glimpse' grace notes (1/16 or 1/32, optionally off-scale/chromatic such as E2 right before G2 in C minor at beat 5.4) immediately ahead of a sustained target note so the mono synth glides into the destination pitch while keeping the sustained note completely steady.
+
+### Sparse complement top lead over chord progressions: 7th/2nd/3rd chord-tone hooks plus unison-and-third second layer
+Source: Production Music Live (PML) Melodic Techno Leads Excerpt: Lead 5 (Bass Lead) & Lead 6 (Less Is More) — Lead 6: Less Is More · was `sparse-chord-complement-top-lead-with-unison-and-third-harmonies`
+- View the chord progression MIDI clip and the new top-lead MIDI clip together in multi-clip view so every chord tone is visible behind the lead notes.
+- Program a very sparse single-note top lead (short 1/16 or 1/8 hits with wide gaps of silence between them) that leaves the piano/pad chords in front as the main melodic driver.
+- Choose top-lead pitches that harmonize the active chord on color tones rather than roots: target the 7th, the 2nd (9th), and the 3rd of each chord in sequence.
+- For the next higher-energy section, duplicate the top lead onto a second track (Lead 2) and write a complementary part that plays in unison on anchor hits (demo: F#4+F#4 and G#3+G#3) while splitting into a harmonized 3rd interval on key accent notes (demo: B3 against G/G#3).
