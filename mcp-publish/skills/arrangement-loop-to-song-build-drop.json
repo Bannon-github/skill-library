@@ -128,6 +128,12 @@
         "video_id": "Ac7KGO6FXYU",
         "url": "https://www.youtube.com/watch?v=Ac7KGO6FXYU",
         "title": "Psytrance Transitions (Drops, BuildUp) - Full-On Tutorial Ableton"
+      },
+      {
+        "from_skill": "subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub",
+        "video_id": "bXd6Fys0raw",
+        "url": "https://www.youtube.com/watch?v=bXd6Fys0raw",
+        "title": "Structure and Arrangement in Electronic Music: Creation (Structuring)"
       }
     ]
   },
@@ -528,6 +534,19 @@
         "Align the pad shot's loudest point with the end of the short breathing gap before the next block and fade it in; boost ~2 dB or compress lightly if too quiet, and trim it straight if needed. Stretch/warp if the shot is too short.",
         "Optional: consolidate then reverse the bounced element (reverse shortcut), and adjust its level (e.g. the reversed clip may be louder at one end); reversed atmospheres work well to introduce upcoming vocals. For FM sounds, bounce a very long sustained shot and fade it in like the bass."
       ]
+    },
+    {
+      "from_skill": "subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub",
+      "name": "Subtractive macro-arrangement from an 8-bar loop: kick/sub bus isolation, 24-bar breakdown, staggered leads and 1-note intro bass",
+      "goal": "Turn a full 8-bar loop into a complete ~6-minute song structure purely by subtraction: duplicate the loop across the timeline, group drums and bass while intentionally excluding kick and sub-bass from those buses to protect low-end punch, carve a 16-bar bass-free intro, a 24-bar pad+pluck breakdown at bar 65, staggered 8-bar lead builds into a 32-bar main drop and 16-bar break/outro, simplify intro/outro bass to a single consolidated note, and add micro-tension via targeted kick cutouts.",
+      "steps": [
+        "Ensure every clip in the core loop is aligned to an exact 8-bar length, place it in Arrangement View, and duplicate it out to roughly 6 minutes to create a full-energy canvas.",
+        "Group non-kick drums (claps, hats, percussion) together while keeping the kick outside the drums group, group mid-bass layers while keeping the sub-bass outside the bass group, and group synth/lead tracks together.",
+        "Carve the intro and outro by subtraction: remove all leads/synths from the intro, remove bass completely for the first 16 bars, and step down synths, bass (last 16 bars), and drums in the outro.",
+        "Carve the main breakdown around bar 65: remove drums and bass, insert a 24-bar placeholder pad+pluck chord progression, then stagger lead re-entry (single lead alone for 8 bars -> 8-bar build -> first drop with kick, bass, and single lead -> 4-bar mini-break -> full 32-bar main drop with all layers and rides -> 16-bar break -> 16-bar outro).",
+        "Simplify intro and outro basslines by cutting and consolidating the melodic bass down to a repeating single-note bassline (optionally filtering it in), saving the full chord/chorus bassline for the main sections.",
+        "Add timeline markers for each section (intro, breakdown/bridge, build, drop, break, outro), then perform a micro-tension pass: drop the kick briefly (e.g. bar 25 in the intro and 4-bar pre-drop breaks) and strip rides/open hats down to 8th-note closed hats in sparse bars."
+      ]
     }
   ],
   "merged_from": [
@@ -550,7 +569,8 @@
     "subtractive-breakdown-delay-freeze-build-post-limiter-dip",
     "smooth-breakdown-entry-converging-hp-lp-noise-bed",
     "breakdown-and-break-root-hold-transform-reprise",
-    "prerise-announce-next-block-from-bounced-drums-bass-pad"
+    "prerise-announce-next-block-from-bounced-drums-bass-pad",
+    "subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub"
   ],
   "tags": [
     "8-bar-phrase",
@@ -608,6 +628,7 @@
     "subtractive-breakdown-delay-freeze-build-post-limiter-dip",
     "smooth-breakdown-entry-converging-hp-lp-noise-bed",
     "breakdown-and-break-root-hold-transform-reprise",
-    "prerise-announce-next-block-from-bounced-drums-bass-pad"
+    "prerise-announce-next-block-from-bounced-drums-bass-pad",
+    "subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub"
   ]
 }

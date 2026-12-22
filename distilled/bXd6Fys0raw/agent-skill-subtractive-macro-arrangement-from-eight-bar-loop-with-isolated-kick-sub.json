@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "id": "subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub",
+  "name": "Subtractive macro-arrangement from an 8-bar loop: kick/sub bus isolation, 24-bar breakdown, staggered leads and 1-note intro bass",
+  "goal": "Turn a full 8-bar loop into a complete ~6-minute song structure purely by subtraction: duplicate the loop across the timeline, group drums and bass while intentionally excluding kick and sub-bass from those buses to protect low-end punch, carve a 16-bar bass-free intro, a 24-bar pad+pluck breakdown at bar 65, staggered 8-bar lead builds into a 32-bar main drop and 16-bar break/outro, simplify intro/outro bass to a single consolidated note, and add micro-tension via targeted kick cutouts.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "bXd6Fys0raw",
+    "url": "https://www.youtube.com/watch?v=bXd6Fys0raw",
+    "title": "Structure and Arrangement in Electronic Music: Creation (Structuring)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube timedtext transcript via yt-dlp-timedtext-as-transcript.",
+    "batch": "2026-12-22-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/bXd6Fys0raw/agent-skill-subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub.json"
+  },
+  "prerequisites": [
+    "A completed 8-bar full-energy loop containing kick, non-kick drums/percussion, sub-bass, mid-bass layers, and synth/lead layers",
+    "A DAW arrangement view with track grouping and timeline section markers"
+  ],
+  "inputs": [
+    {
+      "name": "full_8bar_loop",
+      "type": "daw-loop",
+      "description": "Aligned 8-bar loop containing all core rhythmic, bass, and melodic elements",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "macro_arrangement_skeleton",
+      "type": "daw-arrangement",
+      "description": "Marker-labeled ~6-minute macro arrangement with clear intro, breakdown, staggered builds, main drop, and outro"
+    }
+  ],
+  "constraints": [
+    "Exclude the kick from the drums group and exclude the sub-bass from the bass group so fast-attack bus compression and mid/low-cutting EQ never weaken kick or sub low-end power.",
+    "Complete the macro-subtraction pass before composing new transition details so section proportions read clearly from a bird's-eye view.",
+    "Portable DAW arrangement workflow; not affiliated with Ableton or any DAW vendor."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Ensure every clip in the core loop is aligned to an exact 8-bar length, place it in Arrangement View, and duplicate it out to roughly 6 minutes to create a full-energy canvas.",
+      "tool": "DAW arrangement duplicate",
+      "expect": "Uniform 8-bar grid spanning ~6 minutes"
+    },
+    {
+      "n": 2,
+      "action": "Group non-kick drums (claps, hats, percussion) together while keeping the kick outside the drums group, group mid-bass layers while keeping the sub-bass outside the bass group, and group synth/lead tracks together.",
+      "tool": "Track grouping",
+      "expect": "Clean macro visual layout with kick and sub protected from bus compression/EQ"
+    },
+    {
+      "n": 3,
+      "action": "Carve the intro and outro by subtraction: remove all leads/synths from the intro, remove bass completely for the first 16 bars, and step down synths, bass (last 16 bars), and drums in the outro.",
+      "tool": "Macro clip deletion",
+      "expect": "Gradual energy ramp-in and clean DJ/listener-friendly outro"
+    },
+    {
+      "n": 4,
+      "action": "Carve the main breakdown around bar 65: remove drums and bass, insert a 24-bar placeholder pad+pluck chord progression, then stagger lead re-entry (single lead alone for 8 bars -> 8-bar build -> first drop with kick, bass, and single lead -> 4-bar mini-break -> full 32-bar main drop with all layers and rides -> 16-bar break -> 16-bar outro).",
+      "tool": "Arrangement subtraction + placeholder clips",
+      "expect": "Clear multi-section energy arc with contrasting single-lead and full-layer drops"
+    },
+    {
+      "n": 5,
+      "action": "Simplify intro and outro basslines by cutting and consolidating the melodic bass down to a repeating single-note bassline (optionally filtering it in), saving the full chord/chorus bassline for the main sections.",
+      "tool": "Clip cut + consolidate",
+      "expect": "Restrained intro/outro groove that makes the main chorus bassline feel bigger"
+    },
+    {
+      "n": 6,
+      "action": "Add timeline markers for each section (intro, breakdown/bridge, build, drop, break, outro), then perform a micro-tension pass: drop the kick briefly (e.g. bar 25 in the intro and 4-bar pre-drop breaks) and strip rides/open hats down to 8th-note closed hats in sparse bars.",
+      "tool": "Markers + micro-edits",
+      "expect": "Readable bird's-eye arrangement with rhythmic tension before section changes"
+    }
+  ],
+  "verification": [
+    "Kick and sub-bass sit outside the drums and mid-bass group buses",
+    "Bird's-eye view clearly distinguishes intro, 24-bar breakdown, staggered build, first drop, 32-bar main drop, break, and outro",
+    "Intro and outro use the simplified 1-note bassline rather than the full main-drop bassline",
+    "Timeline markers label every major section boundary"
+  ],
+  "tags": [
+    "arrangement",
+    "song-structure",
+    "subtractive-arrangement",
+    "8-bar-blocks",
+    "breakdown",
+    "drop",
+    "bus-grouping"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub"
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "id": "isochronic-tone-autopan-360-phase-and-timed-rate-ramp",
+  "name": "Isochronic tones via fixed-frequency sine, 360-degree auto-pan or square LFO pulsing, and timed rate automation",
+  "goal": "Build a speaker-compatible isochronic entrainment layer from a fixed-frequency sine oscillator pulsed at a target brainwave Hz using either an auto-pan set to 100% amount and 360-degree phase (soft pulsing) or a square LFO mapped to oscillator on/off (hard gating), then automate the pulse rate across a timed session arc (e.g. 12 Hz low alpha down to 8.5 Hz and back to 12 Hz) layered under looped ambient beds with utility-based master fades.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "Pd28UMiGoBI",
+    "url": "https://www.youtube.com/watch?v=Pd28UMiGoBI",
+    "title": "ISOCHRONIC TONES IN ABLETON - HOW TO CREATE & APPLY THEM PROPERLY",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-22-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/Pd28UMiGoBI/agent-skill-isochronic-tone-autopan-360-phase-and-timed-rate-ramp.json"
+  },
+  "prerequisites": [
+    "A synthesizer with a fixed-frequency sine oscillator (pitch independent of MIDI note)",
+    "Either a stereo auto-pan effect with adjustable phase/shape/rate in Hz, or a square-wave LFO assignable to oscillator on/off",
+    "A DAW timeline capable of lane automation and a post-mix gain utility for master fades"
+  ],
+  "inputs": [
+    {
+      "name": "carrier_hz",
+      "type": "number",
+      "description": "Fixed sine carrier frequency in Hz (demo examples: 100 Hz or 396 Hz)",
+      "required": true
+    },
+    {
+      "name": "rate_arc_hz",
+      "type": "automation-curve",
+      "description": "Target pulse-rate trajectory in Hz over session duration (demo: 12 Hz -> 8.5 Hz -> 12 Hz)",
+      "required": true
+    },
+    {
+      "name": "ambient_bed_layers",
+      "type": "audio-or-midi",
+      "description": "Optional looped nature sounds, low drone, octave-up drone, pad, and sparse melodic elements",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "isochronic_session_stem",
+      "type": "audio-stem",
+      "description": "Timed ambient entrainment track with audibly distinct pulsed sine layer and smooth utility fades"
+    }
+  ],
+  "constraints": [
+    "Use a fixed-frequency oscillator so any held MIDI note produces the exact carrier frequency.",
+    "When using an auto-pan as an amplitude pulser, set amount to 100% and phase to 360 degrees so left/right panning collapses into mono on/off pulsing.",
+    "Do not use a random LFO waveform for the pulse rate/shape; use sine (smooth) or shaped/square (distinct) for steady periodic entrainment.",
+    "Automate session fade-in and fade-out on a dedicated master gain utility rather than the master fader so overall level remains freely adjustable.",
+    "Audio construction recipe only (no medical or clinical claims). Portable signal-flow recipe; not affiliated with Ableton or any plugin vendor."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Instantiate a single sine oscillator set to fixed-frequency mode and dial in the carrier frequency (demo: 100 Hz for testing, or 396 Hz for the session example).",
+      "tool": "Fixed-frequency sine synth",
+      "expect": "Steady pure sine tone at the chosen Hz regardless of played MIDI pitch"
+    },
+    {
+      "n": 2,
+      "action": "Create the isochronic pulse using Method A (softer): insert a stereo auto-pan effect, set amount to 100%, set phase to 360 degrees to convert stereo panning into mono amplitude pulsing, set rate in Hz to the target brainwave frequency (e.g. 4.5 Hz, 8 Hz, or 12 Hz), and choose sine for smooth pulsing or adjust shape/waveform for sharper attack (avoid random).",
+      "tool": "Auto-pan / amplitude modulator",
+      "expect": "Clean, speaker-compatible periodic amplitude pulsing at the exact Hz rate"
+    },
+    {
+      "n": 3,
+      "action": "Alternatively, use Method B (hard gating): insert a square-wave LFO set to the target Hz (e.g. 4.5 Hz) and map it directly to the carrier oscillator's on/off switch.",
+      "tool": "Square LFO -> Osc on/off",
+      "expect": "Distinct binary on/off pulsing at the target Hz"
+    },
+    {
+      "n": 4,
+      "action": "Create a single continuous MIDI note spanning the full session length (demo: 15 minutes) on the carrier track, then automate the pulser's rate parameter across the desired arc (demo: start at 12 Hz low alpha, ramp down to 8.5 Hz, hold, then ramp back up to 12 Hz).",
+      "tool": "Timeline MIDI clip + rate automation",
+      "expect": "Pulse speed smoothly descends and returns over the session without breaks"
+    },
+    {
+      "n": 5,
+      "action": "Loop supporting ambient beds across the session (nature ambience, low drone, soft pad, sparse melodic motifs), and bring in an octave-higher copy of the drone on a separate track during the return-to-alpha ramp while keeping the low drone underneath for continuity.",
+      "tool": "Looped ambient layers",
+      "expect": "Cohesive ambient bed whose spectral brightness rises gently during the final ramp"
+    },
+    {
+      "n": 6,
+      "action": "Set the isochronic tone level so it stays audibly distinct above the bed (demo: around -15 dB), then insert a gain utility on the master bus and draw curved fade-in and fade-out automation without touching the master fader.",
+      "tool": "Mixer + master gain utility",
+      "expect": "Audible, balanced entrainment pulse with smooth entry/exit and an untouched master fader"
+    }
+  ],
+  "verification": [
+    "Carrier tone plays steadily in mono on speakers (no headphones required) because phase is 360 degrees",
+    "Automated pulse rate visibly and audibly transitions across the programmed Hz arc (e.g. 12 Hz -> 8.5 Hz -> 12 Hz)",
+    "Isochronic pulse remains clearly audible (not buried) against the ambient bed",
+    "Master fader remains un-automated while the master utility executes smooth fade-in and fade-out curves"
+  ],
+  "tags": [
+    "isochronic",
+    "brainwave",
+    "entrainment",
+    "auto-pan",
+    "amplitude-modulation",
+    "lfo",
+    "ambient",
+    "portable-synth"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://isochronic-tone-autopan-360-phase-and-timed-rate-ramp"
+}

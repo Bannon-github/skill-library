@@ -50,6 +50,12 @@
         "video_id": "-MGcBX0zYjc",
         "url": "https://www.youtube.com/watch?v=-MGcBX0zYjc",
         "title": "How to Use the Waves Aphex Vintage Aural Exciter Plugin"
+      },
+      {
+        "from_skill": "high-frequency-harmonic-exciter-wet-audit-and-conservative-blend",
+        "video_id": "-nExQ2gNkTk",
+        "url": "https://www.youtube.com/watch?v=-nExQ2gNkTk",
+        "title": "How to use audio enhancers (exciters)"
       }
     ]
   },
@@ -244,6 +250,18 @@
         "Place EQ and a compressor or limiter after the exciter to control the added edge (source: compressor or low/high-level dynamics after it; A/B shows it is better with it in).",
         "Automate the send level by section, e.g. more excitation at an intro so it cuts at the start, less in denser sections."
       ]
+    },
+    {
+      "from_skill": "high-frequency-harmonic-exciter-wet-audit-and-conservative-blend",
+      "name": "High-frequency harmonic exciter: cutoff targeting above 4-8 kHz, wet-only harmonic audit, tape/tube color and conservative blend",
+      "goal": "Add subtle brightness and air to harmonically rich instruments, pads, or mixes without harshness by monitoring upper harmonics on a spectrum analyzer, targeting a harmonic exciter above a high cutoff (e.g. 4-8 kHz or 7 kHz), auditioning the wet harmonic-only signal to pick tape vs tube saturation color, and dialing drive/blend to just-noticeable brightness then pulling slightly back.",
+      "steps": [
+        "Insert a spectrum analyzer after the source track or bus and observe its existing upper-harmonic energy (focusing on the 4-8 kHz region).",
+        "Insert a harmonic exciter before the analyzer and set its high-pass/cutoff threshold so harmonics are generated only above the target high-frequency point (demo: around 4-8 kHz or 7 kHz for air-only enhancement).",
+        "Solo the exciter's harmonic-only (wet) signal so you hear only the generated overtones without the dry source, and compare saturation topologies (e.g. tape vs tube/triode warmth) to choose the harmonic color that fits the instrument.",
+        "Exit wet-solo to hear the full mix, raise harmonics/drive until you can just notice added brightness (confirming subtle lift on the analyzer), then take a small step back so it never crosses into harshness.",
+        "If using a two-band exciter and adding low-band harmonics for warmth, apply very light drive to the low band (stopping well before audible fuzz since lows distort easily) and fine-tune overall balance with dry/wet controls."
+      ]
     }
   ],
   "merged_from": [
@@ -253,7 +271,8 @@
     "noise-recording-tuned-to-key-stacked-max-q-eq-boosts-at-root-freeze-flatten-chromatic-sampler-pad-attack-verb-delay-sidechain-eq-automation",
     "four-role-atmospheric-pad-lp-low-wavetable-hp-harsh-high-layer-octave-up-triangle-key-tracked-noise-sample-chorus-phaser-flanger-delay-reverb-eq-placement",
     "band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb",
-    "aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after"
+    "aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after",
+    "high-frequency-harmonic-exciter-wet-audit-and-conservative-blend"
   ],
   "tags": [
     "brightness",
@@ -271,6 +290,7 @@
     "noise-recording-tuned-to-key-stacked-max-q-eq-boosts-at-root-freeze-flatten-chromatic-sampler-pad-attack-verb-delay-sidechain-eq-automation",
     "four-role-atmospheric-pad-lp-low-wavetable-hp-harsh-high-layer-octave-up-triangle-key-tracked-noise-sample-chorus-phaser-flanger-delay-reverb-eq-placement",
     "band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb",
-    "aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after"
+    "aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after",
+    "high-frequency-harmonic-exciter-wet-audit-and-conservative-blend"
   ]
 }

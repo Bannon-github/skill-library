@@ -107,3 +107,12 @@ Source: [FM7 Binaural Composing Brainwave Entrainment Harmony](https://www.youtu
 - Build a beat-rate table: for each chord tone and its octave, beat Hz = f x (2^(cents/1200) - 1). Note how the chord yields a family of related rates (root, fifth, octaves).
 - Check on a spectrum analyser (per channel) that L and R partials differ by the computed Hz; listen on headphones.
 - Layer under a pad or drone and mix the binaural pair modestly (ours: -6 to -12 dB under the lead pad); keep reverb on a separate, centred send fed by both copies at low level.
+
+### Isochronic tones via fixed-frequency sine, 360-degree auto-pan or square LFO pulsing, and timed rate automation
+Source: [ISOCHRONIC TONES IN ABLETON - HOW TO CREATE & APPLY THEM PROPERLY](https://www.youtube.com/watch?v=Pd28UMiGoBI) · was `isochronic-tone-autopan-360-phase-and-timed-rate-ramp`
+- Instantiate a single sine oscillator set to fixed-frequency mode and dial in the carrier frequency (demo: 100 Hz for testing, or 396 Hz for the session example).
+- Create the isochronic pulse using Method A (softer): insert a stereo auto-pan effect, set amount to 100%, set phase to 360 degrees to convert stereo panning into mono amplitude pulsing, set rate in Hz to the target brainwave frequency (e.g. 4.5 Hz, 8 Hz, or 12 Hz), and choose sine for smooth pulsing or adjust shape/waveform for sharper attack (avoid random).
+- Alternatively, use Method B (hard gating): insert a square-wave LFO set to the target Hz (e.g. 4.5 Hz) and map it directly to the carrier oscillator's on/off switch.
+- Create a single continuous MIDI note spanning the full session length (demo: 15 minutes) on the carrier track, then automate the pulser's rate parameter across the desired arc (demo: start at 12 Hz low alpha, ramp down to 8.5 Hz, hold, then ramp back up to 12 Hz).
+- Loop supporting ambient beds across the session (nature ambience, low drone, soft pad, sparse melodic motifs), and bring in an octave-higher copy of the drone on a separate track during the return-to-alpha ramp while keeping the low drone underneath for continuity.
+- Set the isochronic tone level so it stays audibly distinct above the bed (demo: around -15 dB), then insert a gain utility on the master bus and draw curved fade-in and fade-out automation without touching the master fader.

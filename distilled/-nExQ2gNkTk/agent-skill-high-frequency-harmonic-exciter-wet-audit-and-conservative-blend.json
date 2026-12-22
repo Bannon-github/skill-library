@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "id": "high-frequency-harmonic-exciter-wet-audit-and-conservative-blend",
+  "name": "High-frequency harmonic exciter: cutoff targeting above 4-8 kHz, wet-only harmonic audit, tape/tube color and conservative blend",
+  "goal": "Add subtle brightness and air to harmonically rich instruments, pads, or mixes without harshness by monitoring upper harmonics on a spectrum analyzer, targeting a harmonic exciter above a high cutoff (e.g. 4-8 kHz or 7 kHz), auditioning the wet harmonic-only signal to pick tape vs tube saturation color, and dialing drive/blend to just-noticeable brightness then pulling slightly back.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "-nExQ2gNkTk",
+    "url": "https://www.youtube.com/watch?v=-nExQ2gNkTk",
+    "title": "How to use audio enhancers (exciters)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-22-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/-nExQ2gNkTk/agent-skill-high-frequency-harmonic-exciter-wet-audit-and-conservative-blend.json"
+  },
+  "prerequisites": [
+    "A spectrum analyzer",
+    "A single-band or multi-band harmonic exciter with cutoff frequency, drive/harmonics amount, saturation mode (e.g. tape/tube/triode), wet-only solo/monitor, and dry/wet mix"
+  ],
+  "inputs": [
+    {
+      "name": "source_audio",
+      "type": "audio-bus",
+      "description": "Harmonically rich instrument, pad, string layer, or mix bus needing subtle upper air",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "excited_audio",
+      "type": "audio-bus",
+      "description": "Brighter, airier signal with controlled upper harmonics and no harsh sibilance/fuzz"
+    }
+  ],
+  "constraints": [
+    "Always apply exciters conservatively: raise amount only until the brightness is barely noticeable, then dial slightly back to avoid harshness.",
+    "When exciting a separate low-frequency band on a multiband exciter, use minimal drive because low frequencies distort much more easily.",
+    "Portable audio-processing recipe; not affiliated with iZotope, Ozone, or any plugin vendor."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Insert a spectrum analyzer after the source track or bus and observe its existing upper-harmonic energy (focusing on the 4-8 kHz region).",
+      "tool": "Spectrum analyzer",
+      "expect": "Clear baseline view of upper-mid and high-frequency harmonic density"
+    },
+    {
+      "n": 2,
+      "action": "Insert a harmonic exciter before the analyzer and set its high-pass/cutoff threshold so harmonics are generated only above the target high-frequency point (demo: around 4-8 kHz or 7 kHz for air-only enhancement).",
+      "tool": "Harmonic exciter cutoff",
+      "expect": "Mids and lows remain untouched while only upper frequencies feed harmonic generation"
+    },
+    {
+      "n": 3,
+      "action": "Solo the exciter's harmonic-only (wet) signal so you hear only the generated overtones without the dry source, and compare saturation topologies (e.g. tape vs tube/triode warmth) to choose the harmonic color that fits the instrument.",
+      "tool": "Exciter wet-solo + mode selector",
+      "expect": "Audible isolation of generated upper harmonics and clear choice of tape vs tube texture"
+    },
+    {
+      "n": 4,
+      "action": "Exit wet-solo to hear the full mix, raise harmonics/drive until you can just notice added brightness (confirming subtle lift on the analyzer), then take a small step back so it never crosses into harshness.",
+      "tool": "Exciter drive / amount",
+      "expect": "Clean, subtle air and sheen that disappears cleanly when bypassed"
+    },
+    {
+      "n": 5,
+      "action": "If using a two-band exciter and adding low-band harmonics for warmth, apply very light drive to the low band (stopping well before audible fuzz since lows distort easily) and fine-tune overall balance with dry/wet controls.",
+      "tool": "Multiband exciter + dry/wet",
+      "expect": "Balanced harmonic lift without low-end mud or gritty distortion"
+    }
+  ],
+  "verification": [
+    "A/B bypassing the exciter reveals subtle upper-end sheen/air without harshness or fatigue",
+    "Spectrum analyzer shows gentle added energy above the chosen cutoff (e.g. 7 kHz) rather than broad midrange buildup",
+    "Low end remains clean and undistorted if a low band was engaged"
+  ],
+  "tags": [
+    "brightness",
+    "air",
+    "exciter",
+    "harmonics",
+    "saturation",
+    "tape",
+    "tube",
+    "mixing"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://high-frequency-harmonic-exciter-wet-audit-and-conservative-blend"
+}

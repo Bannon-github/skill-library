@@ -104,6 +104,12 @@
         "video_id": "TbqMvaZ905Y",
         "url": "https://www.youtube.com/watch?v=TbqMvaZ905Y",
         "title": "Phaser Effect Tutorial - (How To Use A Phaser Effect)"
+      },
+      {
+        "from_skill": "phaser-stage-count-pre-shaper-and-envelope-stepper-routing",
+        "video_id": "peChlwCphgM",
+        "url": "https://www.youtube.com/watch?v=peChlwCphgM",
+        "title": "Phaser Effect? When Should you Use it? | Trance Tutorials"
       }
     ]
   },
@@ -417,6 +423,19 @@
         "Dial LFO Rate (or Sweep Frequency) in the low-frequency range (<10 Hz) to set sweep speed, and raise LFO Gain from 0 (LFO off) upward to control sweep amplitude.",
         "Increase Feedback to feed output back into the input for added resonance peaks, then balance Dry/Wet to set final phasing depth against the dry pad."
       ]
+    },
+    {
+      "from_skill": "phaser-stage-count-pre-shaper-and-envelope-stepper-routing",
+      "name": "Phaser sound design: 1-vs-6 stages, vowel formants, pre-distortion routing, envelope dry/wet and 16th-note feedback stepper",
+      "goal": "Shape movement on pads, basses, and reverbed plucks using a multi-stage phaser by tuning stage count (1 vs 6 stages), vowel formant modes (low/mid/high), center frequency region (low-mid warmth vs upper smoky distance), pre-vs-post waveshaper routing for gritty bass notches, decay-envelope modulation of dry/wet for transient-only phasing, and 16th-note step-sequencer modulation of feedback for sparkling top texture.",
+      "steps": [
+        "Start on a dry harmonically rich pad, enable a 1-stage phaser at full dry/wet to audition clearly, raise center frequency into the low-mid region (so notches audibly sweep the pad's body), and set feedback (intensity), spread (stereo width), depth, and a slow rate matched to chord changes.",
+        "Sculpt spectral character by increasing stage count from 1 to 6 stacked stages for denser phasing, raising center frequency into the upper range for a wispy, smoky, distant texture, or switching to low/mid/high vowel modes (with higher rate) for talkative, choir-like formant sweeps.",
+        "On a bass or gritty lead with a waveshaper/distortion active, toggle phaser routing from post-shaper to pre-shaper so the phased signal feeds into the distortion stage rather than phasing after distortion.",
+        "For controlled per-note phasing on a bass or pluck, turn phaser dry/wet down to 0% and route a free decay envelope at full modulation amount to phaser dry/wet, adjusting envelope decay to taste.",
+        "For rhythmic top-end sparkle, turn base phaser feedback down and route a 16th-note step sequencer (or stepped LFO) at high modulation depth to phaser feedback.",
+        "On a heavily reverbed pluck, apply a phaser centered in the low-mids and dial feedback back from extreme resonance until the washed reverb tail gains gentle sweeping motion."
+      ]
     }
   ],
   "merged_from": [
@@ -435,7 +454,8 @@
     "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
     "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
     "rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell",
-    "phaser-parameter-architecture-notch-stereo-control"
+    "phaser-parameter-architecture-notch-stereo-control",
+    "phaser-stage-count-pre-shaper-and-envelope-stepper-routing"
   ],
   "tags": [
     "allpass",
@@ -489,6 +509,7 @@
     "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
     "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
     "rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell",
-    "phaser-parameter-architecture-notch-stereo-control"
+    "phaser-parameter-architecture-notch-stereo-control",
+    "phaser-stage-count-pre-shaper-and-envelope-stepper-routing"
   ]
 }

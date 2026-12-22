@@ -173,3 +173,12 @@ Source: [Phaser Effect Tutorial - (How To Use A Phaser Effect)](https://www.yout
 - Set L/R Offset (and Width if present) to offset the center frequency between left and right channels, moving the effect from mono to a wide stereo image.
 - Dial LFO Rate (or Sweep Frequency) in the low-frequency range (<10 Hz) to set sweep speed, and raise LFO Gain from 0 (LFO off) upward to control sweep amplitude.
 - Increase Feedback to feed output back into the input for added resonance peaks, then balance Dry/Wet to set final phasing depth against the dry pad.
+
+### Phaser sound design: 1-vs-6 stages, vowel formants, pre-distortion routing, envelope dry/wet and 16th-note feedback stepper
+Source: [Phaser Effect? When Should you Use it? | Trance Tutorials](https://www.youtube.com/watch?v=peChlwCphgM) · was `phaser-stage-count-pre-shaper-and-envelope-stepper-routing`
+- Start on a dry harmonically rich pad, enable a 1-stage phaser at full dry/wet to audition clearly, raise center frequency into the low-mid region (so notches audibly sweep the pad's body), and set feedback (intensity), spread (stereo width), depth, and a slow rate matched to chord changes.
+- Sculpt spectral character by increasing stage count from 1 to 6 stacked stages for denser phasing, raising center frequency into the upper range for a wispy, smoky, distant texture, or switching to low/mid/high vowel modes (with higher rate) for talkative, choir-like formant sweeps.
+- On a bass or gritty lead with a waveshaper/distortion active, toggle phaser routing from post-shaper to pre-shaper so the phased signal feeds into the distortion stage rather than phasing after distortion.
+- For controlled per-note phasing on a bass or pluck, turn phaser dry/wet down to 0% and route a free decay envelope at full modulation amount to phaser dry/wet, adjusting envelope decay to taste.
+- For rhythmic top-end sparkle, turn base phaser feedback down and route a 16th-note step sequencer (or stepped LFO) at high modulation depth to phaser feedback.
+- On a heavily reverbed pluck, apply a phaser centered in the low-mids and dial feedback back from extreme resonance until the washed reverb tail gains gentle sweeping motion.

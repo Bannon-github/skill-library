@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "three-layer-ambient-loop-pad-drone-and-random-gate-pluck",
+  "name": "Three-layer 8-bar ambient loop: slow wavetable pad, octave-down saw drone, and random-gate 2-octave pluck arpeggiator",
+  "goal": "Build a self-contained, wide 8-bar ambient loop at 75 BPM from one shared chord MIDI clip across three stock-synth layers: a 5-voice detuned wavetable pad with a 3-second curved attack and 0.1 Hz unipolar cutoff LFO, a soft octave-down sawtooth drone bass with slow filter-envelope bloom and low-end EQ, and a non-repeating generative sawtooth pluck driven by a 2-octave quarter-note arpeggiator with randomized gate lengths and hall reverb.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "sFckKx8rsCs",
+    "url": "https://www.youtube.com/watch?v=sFckKx8rsCs",
+    "title": "Make an Ambient Loop in Bitwig Studio Using Only Stock Devices",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-22-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/sFckKx8rsCs/agent-skill-three-layer-ambient-loop-pad-drone-and-random-gate-pluck.json"
+  },
+  "prerequisites": [
+    "Three instances of a basic subtractive/wavetable synth (wavetable + sawtooth oscillators, sub-oscillator level, 4-pole low-pass filter, amp ADSR, filter envelope, unison, and unipolar LFO)",
+    "An arpeggiator supporting 2-octave range, random pattern mode, and randomized gate lengths",
+    "Stock chorus, ping-pong delay, hall reverb (with high-band decay factor), and EQ"
+  ],
+  "inputs": [
+    {
+      "name": "chord_midi_8bar",
+      "type": "midi",
+      "description": "8-bar held chord progression in A minor (or chosen key) at 75 BPM",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "ambient_loop_3layer",
+      "type": "daw-loop",
+      "description": "Cohesive 8-bar three-layer ambient loop (pad, low drone bass, generative pluck texture)"
+    }
+  ],
+  "constraints": [
+    "Derive all three layers from the same 8-bar chord MIDI clip so harmonic alignment stays locked.",
+    "Reduce sub-oscillator volume on both the pad (slightly) and the pluck (pulled down) so low frequencies stay reserved for the drone bass.",
+    "Keep the pad's filter cutoff LFO slow (0.1 Hz) and unipolar so evolution spans multiple bars smoothly.",
+    "Portable stock-synth recipe; not affiliated with Bitwig or any plugin vendor. Do not rely on proprietary preset names."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Set project tempo to 75 BPM and write or load an 8-bar held chord progression in A minor on Track 1 (Pad).",
+      "tool": "DAW transport + MIDI clip",
+      "expect": "Slow, spacious 8-bar harmonic foundation"
+    },
+    {
+      "n": 2,
+      "action": "Build Layer 1 (Pad): select a wavetable oscillator, route into a 4-pole low-pass filter (Sallen-Key style) with cutoff lowered slightly, set amplitude attack to ~3 s with a slowed fade-in curve (decay/sustain/release to taste), and slightly reduce sub-oscillator level.",
+      "tool": "Wavetable synth + 4-pole LPF",
+      "expect": "Soft, slow-blooming pad without muddy sub buildup"
+    },
+    {
+      "n": 3,
+      "action": "Add motion, width, and space to the pad: assign a 0.1 Hz classic LFO in unipolar mode to filter cutoff, set unison to 5 voices with slight detune, and chain chorus -> ping-pong delay -> reverb.",
+      "tool": "Unipolar LFO + unison + space FX",
+      "expect": "Wide, gently evolving atmospheric pad"
+    },
+    {
+      "n": 4,
+      "action": "Build Layer 2 (Drone Bass): copy the 8-bar pad MIDI clip to Track 2 (extracting/using bass notes), select a sawtooth oscillator with slight shape tweak pitched down 1 octave, increase filter-envelope (FEG) attack and lower filter cutoff for a soft bloom, and add an EQ boosting the low end.",
+      "tool": "Sawtooth synth + FEG + EQ",
+      "expect": "Warm, deep low-end drone supporting the pad chords"
+    },
+    {
+      "n": 5,
+      "action": "Build Layer 3 (Generative Pluck): copy the 8-bar pad MIDI clip to Track 3, select a sawtooth oscillator with slight shape tweak and pull sub-oscillator volume down, then insert an 8-step arpeggiator set to 2 octaves, quarter-note rate, randomized gate lengths, and random pattern mode.",
+      "tool": "Arpeggiator + sawtooth synth",
+      "expect": "Non-repeating, harmonically locked generative note stream"
+    },
+    {
+      "n": 6,
+      "action": "Shape and wash the pluck: set short amp attack and short sustain for punch, raise filter-envelope attack and adjust FEG amount for per-note movement, then chain ping-pong delay -> hall reverb with extended reverb time and elevated high-band reverb factor.",
+      "tool": "Amp/filter envelopes + delay + hall reverb",
+      "expect": "Delicate, sparkling texture floating above the pad and drone"
+    }
+  ],
+  "verification": [
+    "All three tracks loop cleanly over 8 bars at 75 BPM with no harmonic clashes",
+    "Pad and pluck stay clear of the sub register so the octave-down drone bass anchors the low end",
+    "The 0.1 Hz unipolar cutoff LFO slowly shifts pad brightness across bars without rhythmic pumping",
+    "Random pattern and randomized gate lengths prevent the pluck layer from sounding mechanically repetitive"
+  ],
+  "tags": [
+    "ambient",
+    "loop",
+    "pad",
+    "drone",
+    "arpeggiator",
+    "generative",
+    "wavetable",
+    "portable-synth"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://three-layer-ambient-loop-pad-drone-and-random-gate-pluck"
+}

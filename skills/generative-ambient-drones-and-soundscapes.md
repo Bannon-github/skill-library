@@ -187,3 +187,12 @@ Source: [Let's build an... Ambient Set](https://www.youtube.com/watch?v=32xOzCW3
 - Add a macro on the drone that moves octave/bass controls and phase-mod amount with different depths so changes arrive at different times; test by setting the macro to an extreme.
 - Add a project-level bipolar MSEG, set its time to about one minute, draw up-then-down-then-back, and map it: + to the drone's bass macro, + to a high-frequency/brightness parameter on the arp, a small detune on one oscillator, and an inverted amount on another oscillator so it swings the opposite way.
 - Make a dummy track with one clip holding a single note, set to launch immediately at transport start; set it as the note source for the project-level modulators; set the envelope to one-shot, no loop.
+
+### Three-layer 8-bar ambient loop: slow wavetable pad, octave-down saw drone, and random-gate 2-octave pluck arpeggiator
+Source: [Make an Ambient Loop in Bitwig Studio Using Only Stock Devices](https://www.youtube.com/watch?v=sFckKx8rsCs) · was `three-layer-ambient-loop-pad-drone-and-random-gate-pluck`
+- Set project tempo to 75 BPM and write or load an 8-bar held chord progression in A minor on Track 1 (Pad).
+- Build Layer 1 (Pad): select a wavetable oscillator, route into a 4-pole low-pass filter (Sallen-Key style) with cutoff lowered slightly, set amplitude attack to ~3 s with a slowed fade-in curve (decay/sustain/release to taste), and slightly reduce sub-oscillator level.
+- Add motion, width, and space to the pad: assign a 0.1 Hz classic LFO in unipolar mode to filter cutoff, set unison to 5 voices with slight detune, and chain chorus -> ping-pong delay -> reverb.
+- Build Layer 2 (Drone Bass): copy the 8-bar pad MIDI clip to Track 2 (extracting/using bass notes), select a sawtooth oscillator with slight shape tweak pitched down 1 octave, increase filter-envelope (FEG) attack and lower filter cutoff for a soft bloom, and add an EQ boosting the low end.
+- Build Layer 3 (Generative Pluck): copy the 8-bar pad MIDI clip to Track 3, select a sawtooth oscillator with slight shape tweak and pull sub-oscillator volume down, then insert an 8-step arpeggiator set to 2 octaves, quarter-note rate, randomized gate lengths, and random pattern mode.
+- Shape and wash the pluck: set short amp attack and short sustain for punch, raise filter-envelope attack and adjust FEG amount for per-note movement, then chain ping-pong delay -> hall reverb with extended reverb time and elevated high-band reverb factor.

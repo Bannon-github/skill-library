@@ -91,3 +91,11 @@ Source: [How to Use the Waves Aphex Vintage Aural Exciter Plugin](https://www.yo
 - Raise or lower input to set grunge: more input = more grunge and fatness.
 - Place EQ and a compressor or limiter after the exciter to control the added edge (source: compressor or low/high-level dynamics after it; A/B shows it is better with it in).
 - Automate the send level by section, e.g. more excitation at an intro so it cuts at the start, less in denser sections.
+
+### High-frequency harmonic exciter: cutoff targeting above 4-8 kHz, wet-only harmonic audit, tape/tube color and conservative blend
+Source: [How to use audio enhancers (exciters)](https://www.youtube.com/watch?v=-nExQ2gNkTk) · was `high-frequency-harmonic-exciter-wet-audit-and-conservative-blend`
+- Insert a spectrum analyzer after the source track or bus and observe its existing upper-harmonic energy (focusing on the 4-8 kHz region).
+- Insert a harmonic exciter before the analyzer and set its high-pass/cutoff threshold so harmonics are generated only above the target high-frequency point (demo: around 4-8 kHz or 7 kHz for air-only enhancement).
+- Solo the exciter's harmonic-only (wet) signal so you hear only the generated overtones without the dry source, and compare saturation topologies (e.g. tape vs tube/triode warmth) to choose the harmonic color that fits the instrument.
+- Exit wet-solo to hear the full mix, raise harmonics/drive until you can just notice added brightness (confirming subtle lift on the analyzer), then take a small step back so it never crosses into harshness.
+- If using a two-band exciter and adding low-band harmonics for warmth, apply very light drive to the low band (stopping well before audible fuzz since lows distort easily) and fine-tune overall balance with dry/wet controls.

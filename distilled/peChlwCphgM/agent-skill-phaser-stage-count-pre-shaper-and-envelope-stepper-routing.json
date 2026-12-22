@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "phaser-stage-count-pre-shaper-and-envelope-stepper-routing",
+  "name": "Phaser sound design: 1-vs-6 stages, vowel formants, pre-distortion routing, envelope dry/wet and 16th-note feedback stepper",
+  "goal": "Shape movement on pads, basses, and reverbed plucks using a multi-stage phaser by tuning stage count (1 vs 6 stages), vowel formant modes (low/mid/high), center frequency region (low-mid warmth vs upper smoky distance), pre-vs-post waveshaper routing for gritty bass notches, decay-envelope modulation of dry/wet for transient-only phasing, and 16th-note step-sequencer modulation of feedback for sparkling top texture.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "peChlwCphgM",
+    "url": "https://www.youtube.com/watch?v=peChlwCphgM",
+    "title": "Phaser Effect? When Should you Use it? | Trance Tutorials",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-22-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/peChlwCphgM/agent-skill-phaser-stage-count-pre-shaper-and-envelope-stepper-routing.json"
+  },
+  "prerequisites": [
+    "A synthesizer or FX chain with a multi-stage phaser (1-6 stages, frequency, feedback, stereo spread, rate, depth, dry/wet), optional vowel formant modes, a distortion/shaper stage with pre/post routing, a decay envelope, and a step-sequencer/LFO modulation matrix"
+  ],
+  "inputs": [
+    {
+      "name": "source_patch",
+      "type": "synth-patch",
+      "description": "Harmonically rich pad, bass, or reverbed pluck patch with phaser initially bypassed",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "phased_patch",
+      "type": "synth-patch",
+      "description": "Pad, bass, or pluck with targeted notch/formant movement and controlled modulation routing"
+    }
+  ],
+  "constraints": [
+    "Match phaser sweep rate to the musical pace of the part (slow sweeps for held pads; faster rates for vowel/rhythmic effects).",
+    "Place the phaser pre-shaper/distortion only when you want harsher, grittier distorted notches (typically bass); keep post-shaper for smoother pad sweeps.",
+    "When using envelope-to-dry/wet control, set base dry/wet to 0% so the envelope cleanly gates how much phased signal enters per note.",
+    "Portable signal-flow recipe; not affiliated with Reveal Sound, Spire, or any synth vendor. Do not copy proprietary preset names."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Start on a dry harmonically rich pad, enable a 1-stage phaser at full dry/wet to audition clearly, raise center frequency into the low-mid region (so notches audibly sweep the pad's body), and set feedback (intensity), spread (stereo width), depth, and a slow rate matched to chord changes.",
+      "tool": "Multi-stage phaser",
+      "expect": "Smooth, slow notch sweep across the pad's low-mid harmonics"
+    },
+    {
+      "n": 2,
+      "action": "Sculpt spectral character by increasing stage count from 1 to 6 stacked stages for denser phasing, raising center frequency into the upper range for a wispy, smoky, distant texture, or switching to low/mid/high vowel modes (with higher rate) for talkative, choir-like formant sweeps.",
+      "tool": "Phaser stages + vowel mode",
+      "expect": "Audible shift from gentle 1-stage motion to dense 6-stage shimmer or vocal formant colour"
+    },
+    {
+      "n": 3,
+      "action": "On a bass or gritty lead with a waveshaper/distortion active, toggle phaser routing from post-shaper to pre-shaper so the phased signal feeds into the distortion stage rather than phasing after distortion.",
+      "tool": "Pre/Post FX routing + shaper",
+      "expect": "Noticeably grittier, harder-hitting phased harmonic bite suited to bass"
+    },
+    {
+      "n": 4,
+      "action": "For controlled per-note phasing on a bass or pluck, turn phaser dry/wet down to 0% and route a free decay envelope at full modulation amount to phaser dry/wet, adjusting envelope decay to taste.",
+      "tool": "Mod matrix: decay env -> phaser dry/wet",
+      "expect": "Transient/attack receives phased movement while sustained dry body stays clean and solid"
+    },
+    {
+      "n": 5,
+      "action": "For rhythmic top-end sparkle, turn base phaser feedback down and route a 16th-note step sequencer (or stepped LFO) at high modulation depth to phaser feedback.",
+      "tool": "Mod matrix: 16th stepper -> phaser feedback",
+      "expect": "Rolling, rhythmic sparkling upper texture tied to the 16th-note pattern"
+    },
+    {
+      "n": 6,
+      "action": "On a heavily reverbed pluck, apply a phaser centered in the low-mids and dial feedback back from extreme resonance until the washed reverb tail gains gentle sweeping motion.",
+      "tool": "Phaser on reverbed pluck",
+      "expect": "Lush, moving reverb tail without piercing resonance"
+    }
+  ],
+  "verification": [
+    "Bypassing the 1-stage slow phaser on the pad clearly removes the low-mid motion",
+    "Toggling pre-shaper vs post-shaper audibly changes the distortion grit of the phased notches",
+    "With base dry/wet at 0% and decay envelope routed to dry/wet, phasing appears on note onset and recedes cleanly",
+    "16th-note stepper modulation of feedback produces rhythmic high-frequency movement without runaway self-oscillation"
+  ],
+  "tags": [
+    "phaser",
+    "pad",
+    "formant",
+    "vowel",
+    "pre-distortion",
+    "envelope-modulation",
+    "stepper",
+    "portable-synth"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://phaser-stage-count-pre-shaper-and-envelope-stepper-routing"
+}
