@@ -1,0 +1,186 @@
+{
+  "title": "Clear Horizon",
+  "date": "2026-12-23",
+  "key": "F major",
+  "bpm": 96,
+  "beats": 4,
+  "bars": 36,
+  "tailSec": 2,
+  "drumsIn": 4,
+  "category": "pad",
+  "chosen_skills": [
+    "harmony-chords-voicing-and-slow-motion",
+    "physical-modeling-plucks-strings-resonators",
+    "reverb-delay-space-and-shimmer",
+    "sidechain-ducking-per-element"
+  ],
+  "chords8": [
+    {
+      "name": "Fmaj9",
+      "root": 53,
+      "bass": 41,
+      "notes": [
+        53,
+        60,
+        64,
+        67,
+        69
+      ],
+      "arp": [
+        65,
+        69,
+        72,
+        76,
+        79,
+        76,
+        72,
+        69
+      ]
+    },
+    {
+      "name": "Cadd9/E",
+      "root": 52,
+      "bass": 40,
+      "notes": [
+        52,
+        60,
+        62,
+        67,
+        72
+      ],
+      "arp": [
+        64,
+        67,
+        72,
+        74,
+        79,
+        74,
+        72,
+        67
+      ]
+    },
+    {
+      "name": "Dm9",
+      "root": 50,
+      "bass": 38,
+      "notes": [
+        50,
+        60,
+        64,
+        65,
+        69
+      ],
+      "arp": [
+        62,
+        65,
+        69,
+        72,
+        76,
+        72,
+        69,
+        65
+      ]
+    },
+    {
+      "name": "Bbmaj9",
+      "root": 46,
+      "bass": 34,
+      "notes": [
+        53,
+        57,
+        60,
+        62,
+        65
+      ],
+      "arp": [
+        62,
+        65,
+        69,
+        72,
+        74,
+        72,
+        69,
+        65
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "name": "intro",
+      "b": [
+        0,
+        4
+      ]
+    },
+    {
+      "name": "groove_a",
+      "b": [
+        4,
+        12
+      ]
+    },
+    {
+      "name": "lift",
+      "b": [
+        12,
+        16
+      ]
+    },
+    {
+      "name": "breakdown",
+      "b": [
+        16,
+        20
+      ]
+    },
+    {
+      "name": "chorus",
+      "b": [
+        20,
+        32
+      ]
+    },
+    {
+      "name": "outro",
+      "b": [
+        32,
+        36
+      ]
+    }
+  ],
+  "levels": {
+    "pad": 0.48,
+    "shimmer": 0.32,
+    "pluck": 0.34,
+    "lead": 0.36,
+    "bass": 0.35,
+    "kick": 0.45,
+    "snare": 0.28,
+    "swell": 0.16
+  },
+  "sidechain": {
+    "bassDepth": 0.88,
+    "bassRelSec": 0.22,
+    "midDepth": 0.28,
+    "midRelSec": 0.085
+  },
+  "master": {
+    "verbMix": 0.09,
+    "verbRt": 2.2,
+    "airHz": 5500,
+    "airDb": 3.4,
+    "lowHz": 110,
+    "lowDb": -0.8,
+    "presence": [
+      3200,
+      0.85,
+      2
+    ],
+    "drive": 1.15,
+    "sideHp": 130,
+    "fadeInSec": 0.25,
+    "fadeOutSec": 2.4,
+    "targetLufs": -17,
+    "tpCeil": -2
+  }
+}

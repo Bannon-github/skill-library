@@ -1,0 +1,46 @@
+{
+  "video_id": "Ft1S-dD2Z04",
+  "title": "How to Layer Snare Samples for a Pro Sound + Mixing Techniques",
+  "url": "https://www.youtube.com/watch?v=Ft1S-dD2Z04",
+  "fetched_at": "2026-12-23T16:23:42.609061+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "HR Mehrfar",
+  "duration": 402,
+  "ok": true,
+  "cue_count": 134,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/Ft1S-dD2Z04/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/Ft1S-dD2Z04/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

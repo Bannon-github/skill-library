@@ -2,19 +2,20 @@
   "video_id": "9Ba2boGeznQ",
   "title": "Vital BASS Sound Design: 808s, Plucks, Growls and Sub Bass",
   "url": "https://www.youtube.com/watch?v=9Ba2boGeznQ",
-  "fetched_at": "2026-10-28T16:19:04.363208+00:00",
+  "fetched_at": "2026-12-23T16:22:55.408404+00:00",
   "source_ui": "youtube-show-transcript",
   "target_language": "en",
   "original_language": "en-US",
   "channel": "In The Mix",
   "duration": 1017,
   "ok": true,
-  "cue_count": 521,
-  "route": "auto-target-original-audio",
-  "method": "youtube-transcript-api",
+  "cue_count": 994,
+  "route": "ytdlp-target",
+  "method": "yt-dlp-timedtext-as-transcript",
+  "srt_file": "9Ba2boGeznQ.en-orig.srt",
   "language_code": "en",
-  "is_generated": true,
-  "transcript_kind": "auto-generated",
+  "ytdlp_exit": 0,
+  "note": "Same timed transcript track as Show transcript; converted to panel text (not kept as caption deliverable).",
   "transcript_path": "/workspace/skill-library/raw/9Ba2boGeznQ/transcript.txt",
   "prose_path": "/workspace/skill-library/raw/9Ba2boGeznQ/raw.txt",
   "translated": false,
@@ -26,21 +27,29 @@
     },
     {
       "q": "transcript tracks listed?",
-      "a": true,
-      "evidence": [
-        "en(auto)"
-      ]
+      "a": false,
+      "evidence": "rate_limited_or_ip_blocked"
     },
     {
-      "q": "track ladder",
-      "a": [
-        "2:auto-target-original-audio:en"
-      ]
-    },
-    {
-      "q": "fetch auto-target-original-audio (en)",
+      "q": "yt-dlp fallback (en.*,en,.*-orig)",
       "a": true
     }
   ],
-  "retries": []
+  "retries": [
+    {
+      "retry": 1,
+      "reason": "rate_limited_or_ip_blocked",
+      "sleep_s": 5.9
+    },
+    {
+      "retry": 2,
+      "reason": "rate_limited_or_ip_blocked",
+      "sleep_s": 9.0
+    },
+    {
+      "retry": 3,
+      "reason": "rate_limited_or_ip_blocked",
+      "sleep_s": 16.9
+    }
+  ]
 }

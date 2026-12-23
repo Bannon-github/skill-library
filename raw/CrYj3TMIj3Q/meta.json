@@ -1,0 +1,46 @@
+{
+  "video_id": "CrYj3TMIj3Q",
+  "title": "How to Balance Kick, Snare, and Bass Like a PRO",
+  "url": "https://www.youtube.com/watch?v=CrYj3TMIj3Q",
+  "fetched_at": "2026-12-23T16:23:49.610414+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Synthwave Dojo",
+  "duration": 269,
+  "ok": true,
+  "cue_count": 81,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/CrYj3TMIj3Q/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/CrYj3TMIj3Q/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}
