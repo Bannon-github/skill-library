@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "post-render-zero-crossing-swap-and-equal-power-crossfade-ambient-loop",
+  "name": "Seamless ambience loop via post-render zero-crossing split, micro edge fades, half-swap, and equal-power crossfade",
+  "goal": "Turn any rendered ambience or soundscape recording into a click-free, codec-safe seamless audio loop by bouncing all real-time plugins first, splitting at a quiet zero crossing without slicing standout events, adding micro edge fades, swapping the two halves, blending the interior seam with an equal-power crossfade, and verifying with a back-to-back duplicate.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "vvE2rZK130A",
+    "url": "https://www.youtube.com/watch?v=vvE2rZK130A",
+    "title": "How To Make a Seamless Ambience Loop",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-23-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/vvE2rZK130A/agent-skill-post-render-zero-crossing-swap-and-equal-power-crossfade-ambient-loop.json"
+  },
+  "prerequisites": [
+    "An ambience, drone, or sound-effect recording rendered with all real-time effects printed into the audio file",
+    "Any DAW supporting zero-crossing splits, micro fade-in/fade-out, and equal-power crossfades"
+  ],
+  "inputs": [
+    {
+      "name": "printed_ambience_audio",
+      "type": "audio",
+      "description": "Post-processed ambience file re-imported without active real-time plugins",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "seamless_ambience_loop",
+      "type": "audio-loop",
+      "description": "Click-free, engine/codec-safe seamlessly looping ambience file"
+    }
+  ],
+  "constraints": [
+    "Perform loop editing strictly post-processing (bounce and re-import first): any real-time plugin running across the bounce can alter waveform phase/state and create audible clicks at loop boundaries.",
+    "Do not split through a prominent sound event that stands out from the background texture.",
+    "Include minimal micro fade-in and fade-out at the outer edges so lossy audio/game-engine compression does not introduce pops at loop start/end.",
+    "Portable DAW audio-editing recipe; not affiliated with Steinberg/Nuendo or any vendor."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Export/render the ambience with all real-time plugins printed and re-import the dry audio file into the session so no real-time processors remain active during loop editing.",
+      "tool": "DAW bounce/export + re-import",
+      "expect": "Static printed ambience waveform free of real-time plugin state drift"
+    },
+    {
+      "n": 2,
+      "action": "Locate the quietest spot in the ambience without cutting any standout sound event in half, and split the region into two halves at a zero crossing.",
+      "tool": "DAW zero-crossing split",
+      "expect": "Two clean regions whose split point sits on silence/zero amplitude without truncated foreground events"
+    },
+    {
+      "n": 3,
+      "action": "Apply the smallest possible micro fade-in and fade-out to the outer start and end edges of the two regions to prevent clicks or pops when exported audio is later compressed by a playback or game engine.",
+      "tool": "DAW region micro fades",
+      "expect": "Imperceptible edge ramps that guard against codec-induced boundary clicks"
+    },
+    {
+      "n": 4,
+      "action": "Reverse the order of the two regions (place the second half first and the first half second) so the original start and end meet in the middle while the new loop boundaries are the original continuous split.",
+      "tool": "DAW timeline rearrange",
+      "expect": "Loop start and end now match continuously in timbre and amplitude"
+    },
+    {
+      "n": 5,
+      "action": "Overlap the interior junction slightly and apply an equal-power crossfade to blend the original ending smoothly into the original beginning.",
+      "tool": "DAW equal-power crossfade",
+      "expect": "Smooth, constant-loudness interior transition with no volume dip or seam"
+    },
+    {
+      "n": 6,
+      "action": "Duplicate the edited loop back-to-back on the timeline and listen across the wrap-around boundary to confirm there are no clicks, pops, or rhythmic artifacts before final export.",
+      "tool": "DAW duplicate + loop audition",
+      "expect": "Indistinguishable loop wrap-around ready for export"
+    }
+  ],
+  "verification": [
+    "No real-time effects are active on the track during loop editing or export",
+    "Playing two back-to-back duplicates reveals no click, pop, or tonal jump at the loop wrap point",
+    "Interior equal-power crossfade shows no audible level dip",
+    "Outer loop edges carry minimal micro fades without audible pumping"
+  ],
+  "tags": [
+    "ambient",
+    "seamless-loop",
+    "zero-crossing",
+    "crossfade",
+    "equal-power",
+    "soundscape",
+    "post-render",
+    "portable-daw"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://post-render-zero-crossing-swap-and-equal-power-crossfade-ambient-loop"
+}

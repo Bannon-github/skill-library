@@ -74,6 +74,12 @@
         "video_id": "zrWA9rglG24",
         "url": "https://www.youtube.com/watch?v=zrWA9rglG24",
         "title": "Andy Wallace Bass EQ Trick | Get Huge, Tight Bass In Your Mix"
+      },
+      {
+        "from_skill": "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
+        "video_id": "CrYj3TMIj3Q",
+        "url": "https://www.youtube.com/watch?v=CrYj3TMIj3Q",
+        "title": "How to Balance Kick, Snare, and Bass Like a PRO"
       }
     ]
   },
@@ -316,6 +322,19 @@
         "Compress the bus at 4:1 (threshold so it acts on the boosted lows; release to taste).",
         "A/B against the unprocessed bass at matched loudness."
       ]
+    },
+    {
+      "from_skill": "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
+      "name": "Three-mode master meter calibration for kick, snare, and bass starting balance (Peak, EBU R128 ML, VU)",
+      "goal": "Establish a repeatable, non-clipping initial mix balance for kick, snare, and bass using one master-bus meter in three sequential modes: anchor kick at -6 dBFS Peak, match snare to kick at 0 on pre-gain-zeroed EBU R128 Momentary Loudness, and set bass to push simultaneous kick+bass hits from -3 VU to 0 VU on VU Standard.",
+      "steps": [
+        "Insert a multi-mode meter (supporting Peak Standard, EBU R128 Momentary Loudness, and VU Standard) on the master/main bus and select Peak Standard mode.",
+        "Solo the kick and set the kick channel fader until the peak meter hits -6 dBFS (occasional slight overs are acceptable); leave the kick fader fixed as your reference anchor.",
+        "Switch the master meter to EBU R128 Momentary Loudness (ML): solo the kick and adjust the meter's pre-gain knob until the kick reads 0; mute the kick, solo the snare, and adjust the snare channel fader until the snare also reads 0.",
+        "Solo kick and snare together, fine-tune the snare fader by ear if needed without touching the kick fader, and reset the meter plugin to default.",
+        "Switch the master meter to VU Standard (optionally using a temporary 4-on-the-floor kick and 8th/16th bass pattern for steady readings): solo the kick and adjust the meter's pre-gain knob until the kick reads -3 VU, then play kick and bass together and adjust the bass channel fader until simultaneous kick+bass hits read 0 VU.",
+        "Fine-tune the bass fader by ear without touching the kick fader, reset the meter to default, restore your song's actual kick/bass patterns, and do small recalibrations as you add EQ and compression."
+      ]
     }
   ],
   "merged_from": [
@@ -329,7 +348,8 @@
     "cloakroom-check-lpf-shelf-low-end-balance",
     "pad-vs-drone-roles-aux-verb-as-cohesion-layer-ensemble-split-octave-displace-tuned-field-drone-octave-copy-top-down-mix-drone-last",
     "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
-    "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression"
+    "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
+    "three-mode-meter-calibration-for-kick-snare-and-bass-balance"
   ],
   "tags": [
     "balance",
@@ -378,6 +398,7 @@
     "cloakroom-check-lpf-shelf-low-end-balance",
     "pad-vs-drone-roles-aux-verb-as-cohesion-layer-ensemble-split-octave-displace-tuned-field-drone-octave-copy-top-down-mix-drone-last",
     "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
-    "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression"
+    "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
+    "three-mode-meter-calibration-for-kick-snare-and-bass-balance"
   ]
 }

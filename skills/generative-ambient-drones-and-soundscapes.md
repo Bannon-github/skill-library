@@ -196,3 +196,12 @@ Source: [Make an Ambient Loop in Bitwig Studio Using Only Stock Devices](https:/
 - Build Layer 2 (Drone Bass): copy the 8-bar pad MIDI clip to Track 2 (extracting/using bass notes), select a sawtooth oscillator with slight shape tweak pitched down 1 octave, increase filter-envelope (FEG) attack and lower filter cutoff for a soft bloom, and add an EQ boosting the low end.
 - Build Layer 3 (Generative Pluck): copy the 8-bar pad MIDI clip to Track 3, select a sawtooth oscillator with slight shape tweak and pull sub-oscillator volume down, then insert an 8-step arpeggiator set to 2 octaves, quarter-note rate, randomized gate lengths, and random pattern mode.
 - Shape and wash the pluck: set short amp attack and short sustain for punch, raise filter-envelope attack and adjust FEG amount for per-note movement, then chain ping-pong delay -> hall reverb with extended reverb time and elevated high-band reverb factor.
+
+### Seamless ambience loop via post-render zero-crossing split, micro edge fades, half-swap, and equal-power crossfade
+Source: [How To Make a Seamless Ambience Loop](https://www.youtube.com/watch?v=vvE2rZK130A) · was `post-render-zero-crossing-swap-and-equal-power-crossfade-ambient-loop`
+- Export/render the ambience with all real-time plugins printed and re-import the dry audio file into the session so no real-time processors remain active during loop editing.
+- Locate the quietest spot in the ambience without cutting any standout sound event in half, and split the region into two halves at a zero crossing.
+- Apply the smallest possible micro fade-in and fade-out to the outer start and end edges of the two regions to prevent clicks or pops when exported audio is later compressed by a playback or game engine.
+- Reverse the order of the two regions (place the second half first and the first half second) so the original start and end meet in the middle while the new loop boundaries are the original continuous split.
+- Overlap the interior junction slightly and apply an equal-power crossfade to blend the original ending smoothly into the original beginning.
+- Duplicate the edited loop back-to-back on the timeline and listen across the wrap-around boundary to confirm there are no clicks, pops, or rhythmic artifacts before final export.

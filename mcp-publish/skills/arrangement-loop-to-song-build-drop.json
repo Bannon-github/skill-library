@@ -134,6 +134,12 @@
         "video_id": "bXd6Fys0raw",
         "url": "https://www.youtube.com/watch?v=bXd6Fys0raw",
         "title": "Structure and Arrangement in Electronic Music: Creation (Structuring)"
+      },
+      {
+        "from_skill": "eight-bar-page-loop-arrangement-octave-formant-and-granular-drone-bridge",
+        "video_id": "QDtuk85EgSY",
+        "url": "https://www.youtube.com/watch?v=QDtuk85EgSY",
+        "title": "From Loop To Full Song (How to get unstuck)"
       }
     ]
   },
@@ -547,6 +553,18 @@
         "Simplify intro and outro basslines by cutting and consolidating the melodic bass down to a repeating single-note bassline (optionally filtering it in), saving the full chord/chorus bassline for the main sections.",
         "Add timeline markers for each section (intro, breakdown/bridge, build, drop, break, outro), then perform a micro-tension pass: drop the kick briefly (e.g. bar 25 in the intro and 4-bar pre-drop breaks) and strip rides/open hats down to 8th-note closed hats in sparse bars."
       ]
+    },
+    {
+      "from_skill": "eight-bar-page-loop-arrangement-octave-formant-and-granular-drone-bridge",
+      "name": "Eight-bar page-by-page loop arrangement with octave-formant doubling, dotted-arp bridge, and granular vocal drone",
+      "goal": "Turn a complete 4-part 8-bar loop (chords, bass, drums, lead/vocal) into a full song arrangement by treating each 8-bar block as a story page: sweep chords in with EQ low-pass automation, build expression on page 2 via octave+formant doubling before adding new instruments, bridge into the drop with a dotted-rhythm hopping arpeggio and a filtered granular vocal drone, and introduce drums/bass stripped of hi-hats and claps so energy can rebuild.",
+      "steps": [
+        "Verify that the starting loop is ready to arrange by confirming four complete fundamental parts—chords, bass, drums, and lead melody or vocals—and doubling any 4-bar chord progression to span 8 bars.",
+        "Build Page 1 (bars 1–8) quietly: place the 8-bar chords at the start and automate an EQ low-pass filter to sweep them in gradually across all 8 bars; optionally layer a sparse vocal/lead chop with lower expression and high frequencies rolled off.",
+        "Build Page 2 (bars 9–16) by adding expression to an existing element rather than spending a new fundamental instrument immediately: duplicate the vocal/lead chop and pitch the duplicate up +12 semitones while shifting its formant up so both layers stack together.",
+        "Tie the build into the next section with a dotted-rhythm tension arpeggio (using a plucked/guitar-like tone with a hopping upper note) automated in gradually, plus a root-note granular drone made by dropping any vocal sample into a granular synth and sweeping its low-pass cutoff open over time.",
+        "Drop drums and bass underneath the continuing chords, but start small by removing hi-hats and claps on initial entry; once all instruments peak, reset to a stripped state and repeat the 8-bar build cycle for the next section."
+      ]
     }
   ],
   "merged_from": [
@@ -570,7 +588,8 @@
     "smooth-breakdown-entry-converging-hp-lp-noise-bed",
     "breakdown-and-break-root-hold-transform-reprise",
     "prerise-announce-next-block-from-bounced-drums-bass-pad",
-    "subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub"
+    "subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub",
+    "eight-bar-page-loop-arrangement-octave-formant-and-granular-drone-bridge"
   ],
   "tags": [
     "8-bar-phrase",
@@ -629,6 +648,7 @@
     "smooth-breakdown-entry-converging-hp-lp-noise-bed",
     "breakdown-and-break-root-hold-transform-reprise",
     "prerise-announce-next-block-from-bounced-drums-bass-pad",
-    "subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub"
+    "subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub",
+    "eight-bar-page-loop-arrangement-octave-formant-and-granular-drone-bridge"
   ]
 }

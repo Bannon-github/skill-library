@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
+  "name": "Three-mode master meter calibration for kick, snare, and bass starting balance (Peak, EBU R128 ML, VU)",
+  "goal": "Establish a repeatable, non-clipping initial mix balance for kick, snare, and bass using one master-bus meter in three sequential modes: anchor kick at -6 dBFS Peak, match snare to kick at 0 on pre-gain-zeroed EBU R128 Momentary Loudness, and set bass to push simultaneous kick+bass hits from -3 VU to 0 VU on VU Standard.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "CrYj3TMIj3Q",
+    "url": "https://www.youtube.com/watch?v=CrYj3TMIj3Q",
+    "title": "How to Balance Kick, Snare, and Bass Like a PRO",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-23-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/CrYj3TMIj3Q/agent-skill-three-mode-meter-calibration-for-kick-snare-and-bass-balance.json"
+  },
+  "prerequisites": [
+    "A master-bus metering plugin offering Peak Standard, EBU R128 Momentary Loudness (ML), and VU Standard modes with an adjustable pre-gain trim",
+    "Separate mixer channels for kick, snare, and bass"
+  ],
+  "inputs": [
+    {
+      "name": "kick_snare_bass_tracks",
+      "type": "audio-or-midi",
+      "description": "Kick, snare, and bass channels (optionally using temporary 4-on-the-floor kick and 8th/16th bass for easy VU calibration)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "calibrated_rhythm_balance",
+      "type": "mixer-state",
+      "description": "Headroom-safe starting fader positions for kick (-6 dBFS anchor), snare, and bass"
+    }
+  ],
+  "constraints": [
+    "Once the kick fader is set to -6 dBFS peak, do not move the kick fader during snare or bass calibration—adjust only meter pre-gain and the snare/bass faders.",
+    "Reset the meter plugin to default (zero pre-gain) after both the EBU R128 ML stage and the VU stage so subsequent readings are unskewed.",
+    "Treat calibrated levels as a starting point: fine-tune by ear for the genre and recalibrate slightly after adding EQ, compression, or other effects.",
+    "Portable DAW gain-staging recipe; not affiliated with TBProAudio or any plugin vendor."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Insert a multi-mode meter (supporting Peak Standard, EBU R128 Momentary Loudness, and VU Standard) on the master/main bus and select Peak Standard mode.",
+      "tool": "Master-bus multi-mode meter",
+      "expect": "Master meter displays standard peak dBFS readings"
+    },
+    {
+      "n": 2,
+      "action": "Solo the kick and set the kick channel fader until the peak meter hits -6 dBFS (occasional slight overs are acceptable); leave the kick fader fixed as your reference anchor.",
+      "tool": "Kick channel fader + Peak meter",
+      "expect": "Kick peaks reliably at -6 dBFS with ample master headroom"
+    },
+    {
+      "n": 3,
+      "action": "Switch the master meter to EBU R128 Momentary Loudness (ML): solo the kick and adjust the meter's pre-gain knob until the kick reads 0; mute the kick, solo the snare, and adjust the snare channel fader until the snare also reads 0.",
+      "tool": "EBU R128 ML meter + meter pre-gain + snare fader",
+      "expect": "Snare momentary loudness matches the anchored kick at 0 on the calibrated meter"
+    },
+    {
+      "n": 4,
+      "action": "Solo kick and snare together, fine-tune the snare fader by ear if needed without touching the kick fader, and reset the meter plugin to default.",
+      "tool": "Mixer solo + meter reset",
+      "expect": "Balanced kick-and-snare relationship with meter pre-gain returned to default"
+    },
+    {
+      "n": 5,
+      "action": "Switch the master meter to VU Standard (optionally using a temporary 4-on-the-floor kick and 8th/16th bass pattern for steady readings): solo the kick and adjust the meter's pre-gain knob until the kick reads -3 VU, then play kick and bass together and adjust the bass channel fader until simultaneous kick+bass hits read 0 VU.",
+      "tool": "VU Standard meter + meter pre-gain + bass fader",
+      "expect": "Bass adds +3 VU on simultaneous hits with the kick, landing at 0 VU"
+    },
+    {
+      "n": 6,
+      "action": "Fine-tune the bass fader by ear without touching the kick fader, reset the meter to default, restore your song's actual kick/bass patterns, and do small recalibrations as you add EQ and compression.",
+      "tool": "Mixer + meter reset",
+      "expect": "Clean, non-clipping kick/snare/bass foundation ready for full mixdown"
+    }
+  ],
+  "verification": [
+    "Soloed kick peaks at approximately -6 dBFS on Peak Standard with zero master clipping",
+    "Kick and snare match on EBU R128 Momentary Loudness before ear micro-adjustment",
+    "Simultaneous kick+bass hits move the pre-gained VU meter from -3 VU (kick alone) to 0 VU (kick + bass)",
+    "Master meter pre-gain is reset to default after calibration finishes"
+  ],
+  "tags": [
+    "gain-staging",
+    "metering",
+    "kick-bass-balance",
+    "snare-level",
+    "vu-meter",
+    "lufs",
+    "mixdown",
+    "portable-daw"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://three-mode-meter-calibration-for-kick-snare-and-bass-balance"
+}

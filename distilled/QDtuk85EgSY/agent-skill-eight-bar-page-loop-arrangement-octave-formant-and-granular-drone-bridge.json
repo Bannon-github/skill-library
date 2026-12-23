@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "eight-bar-page-loop-arrangement-octave-formant-and-granular-drone-bridge",
+  "name": "Eight-bar page-by-page loop arrangement with octave-formant doubling, dotted-arp bridge, and granular vocal drone",
+  "goal": "Turn a complete 4-part 8-bar loop (chords, bass, drums, lead/vocal) into a full song arrangement by treating each 8-bar block as a story page: sweep chords in with EQ low-pass automation, build expression on page 2 via octave+formant doubling before adding new instruments, bridge into the drop with a dotted-rhythm hopping arpeggio and a filtered granular vocal drone, and introduce drums/bass stripped of hi-hats and claps so energy can rebuild.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "QDtuk85EgSY",
+    "url": "https://www.youtube.com/watch?v=QDtuk85EgSY",
+    "title": "From Loop To Full Song (How to get unstuck)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-23-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/QDtuk85EgSY/agent-skill-eight-bar-page-loop-arrangement-octave-formant-and-granular-drone-bridge.json"
+  },
+  "prerequisites": [
+    "A completed 8-bar core loop containing four fundamental parts: chords, bass, drums, and lead melody or vocals",
+    "An automatable EQ / low-pass filter, a pitch+formant shifter, and a granular sampler/synthesizer"
+  ],
+  "inputs": [
+    {
+      "name": "core_loop_stems",
+      "type": "audio-or-midi",
+      "description": "Four-part 8-bar loop (chords, bass, drums, lead/vocal)",
+      "required": true
+    },
+    {
+      "name": "vocal_drone_sample",
+      "type": "audio",
+      "description": "Any short vocal sample to granularize into a sustained root-note drone",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "arranged_song_timeline",
+      "type": "daw-arrangement",
+      "description": "Multi-section arrangement built in 8-bar pages with filtered intro, expression build, tension bridge, and stripped drop entry"
+    }
+  ],
+  "constraints": [
+    "Confirm all four fundamental loop parts exist before arranging so you are sculpting complete material rather than writing from scratch.",
+    "Double a 4-bar chord progression to 8 bars so each arrangement page spans a full 8-bar phrase.",
+    "Prefer delaying full drum/bass layers or stripping hi-hats and claps on initial entry so subsequent pages retain headroom to escalate (for early-drum tracks, bring stripped drums in by bar 5-8).",
+    "Portable DAW/synth arrangement recipe; not affiliated with any plugin vendor or course."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Verify that the starting loop is ready to arrange by confirming four complete fundamental parts—chords, bass, drums, and lead melody or vocals—and doubling any 4-bar chord progression to span 8 bars.",
+      "tool": "DAW arrangement grid",
+      "expect": "A balanced 8-bar master loop containing all four core musical roles"
+    },
+    {
+      "n": 2,
+      "action": "Build Page 1 (bars 1–8) quietly: place the 8-bar chords at the start and automate an EQ low-pass filter to sweep them in gradually across all 8 bars; optionally layer a sparse vocal/lead chop with lower expression and high frequencies rolled off.",
+      "tool": "EQ / low-pass filter automation",
+      "expect": "Quiet, mysterious 8-bar opening that steadily opens in brightness and tension"
+    },
+    {
+      "n": 3,
+      "action": "Build Page 2 (bars 9–16) by adding expression to an existing element rather than spending a new fundamental instrument immediately: duplicate the vocal/lead chop and pitch the duplicate up +12 semitones while shifting its formant up so both layers stack together.",
+      "tool": "Track duplicate + pitch/formant shifter",
+      "expect": "Noticeable lift in harmonic fullness and energy at bar 9 without yet deploying drums or bass"
+    },
+    {
+      "n": 4,
+      "action": "Tie the build into the next section with a dotted-rhythm tension arpeggio (using a plucked/guitar-like tone with a hopping upper note) automated in gradually, plus a root-note granular drone made by dropping any vocal sample into a granular synth and sweeping its low-pass cutoff open over time.",
+      "tool": "Arpeggiator/MIDI + granular synth + filter automation",
+      "expect": "Seamless, escalating bridge texture that glues the 16-bar intro/build into the main section"
+    },
+    {
+      "n": 5,
+      "action": "Drop drums and bass underneath the continuing chords, but start small by removing hi-hats and claps on initial entry; once all instruments peak, reset to a stripped state and repeat the 8-bar build cycle for the next section.",
+      "tool": "DAW mute/arrangement edits",
+      "expect": "Clear drop impact with room left to add hats, claps, and full density on later 8-bar pages"
+    }
+  ],
+  "verification": [
+    "Each 8-bar page introduces a distinct change (filter sweep, octave+formant layer, dotted arp + granular drone, or stripped rhythm entry)",
+    "Page 2 lifts energy via octave+formant doubling without introducing new fundamental tracks prematurely",
+    "Granular vocal drone and dotted-rhythm arpeggio smoothly bridge the transition into the drums/bass entry",
+    "Initial drum/bass drop excludes hi-hats and claps so later phrases can escalate further"
+  ],
+  "tags": [
+    "arrangement",
+    "loop-to-song",
+    "8-bar-phrase",
+    "filter-automation",
+    "formant",
+    "granular-drone",
+    "arpeggio",
+    "portable-daw"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://eight-bar-page-loop-arrangement-octave-formant-and-granular-drone-bridge"
+}

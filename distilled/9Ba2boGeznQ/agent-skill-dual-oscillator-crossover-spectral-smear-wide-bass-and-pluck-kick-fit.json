@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "dual-oscillator-crossover-spectral-smear-wide-bass-and-pluck-kick-fit",
+  "name": "Dual-oscillator crossover spectral-smear wide bass, attack-offset pluck bass, and pitch-envelope 808",
+  "goal": "Design four portable mono-anchored synth basses inside a single wavetable synth: clean zero-phase soft-clipped sub, 24 dB/oct pluck bass with slight envelope attack offset to clear short kicks and an octave-up unison width layer, pitch-envelope-knock 808 with legato glide and tube saturation, and a dual-oscillator LPF/HPF crossover wide bass with independent random-modulated spectral smear and post-FX master filter.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "9Ba2boGeznQ",
+    "url": "https://www.youtube.com/watch?v=9Ba2boGeznQ",
+    "title": "Vital BASS Sound Design: 808s, Plucks, Growls and Sub Bass",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube-provided English timed transcript via yt-dlp timedtext.",
+    "batch": "2026-12-23-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/9Ba2boGeznQ/agent-skill-dual-oscillator-crossover-spectral-smear-wide-bass-and-pluck-kick-fit.json"
+  },
+  "prerequisites": [
+    "A wavetable synthesizer with 2 oscillators, 2 routable filters, unison detune, spectral morph (smear), 2 envelopes, 2 random modulators, and an effects chain",
+    "Headphones and/or studio monitors for checking low-end translation"
+  ],
+  "inputs": [
+    {
+      "name": "bass_archetype",
+      "type": "enum",
+      "description": "Target bass role: sub, pluck, 808, or wide crossover growl",
+      "required": true
+    },
+    {
+      "name": "kick_transient_length",
+      "type": "string",
+      "description": "Short or long kick transient used to size optional pluck envelope attack offset",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "portable_bass_patch",
+      "type": "synth-patch",
+      "description": "Click-free mono-anchored bass patch with controlled upper width and speaker-translating harmonics"
+    }
+  ],
+  "constraints": [
+    "Set polyphony to 1 voice (mono) and zero oscillator phase/randomization on all bass archetypes to prevent overlapping low notes and inconsistent attack clicks.",
+    "Always high-pass reverb returns/inserts on bass so low frequencies stay clean and unmuddied.",
+    "Apply soft-clip or tube saturation subtly (or in parallel) so harmonics translate on small speakers without destroying sub weight; audition on both headphones and monitors.",
+    "Portable wavetable synth recipe; not affiliated with Vital or any plugin vendor."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Initialize a mono bass foundation: set voices to 1, set oscillator phase and phase randomization to 0, pitch Oscillator 1 down 1–2 octaves (sine for sub/808; sawtooth or multi-saw for pluck/growl), and add a touch of amp attack and release to eliminate clicks.",
+      "tool": "Wavetable synth voice + Oscillator 1",
+      "expect": "Consistent, click-free mono low-end note on every trigger"
+    },
+    {
+      "n": 2,
+      "action": "For a punchy pluck bass that fits a short kick without heavy sidechaining: route Oscillator 1 (-12 st sawtooth, optionally blended with square) to a 24 dB/oct low-pass filter, map a steep-curve Envelope 2 to filter cutoff, nudge envelope attack slightly forward so the kick transient clears naturally, and layer Oscillator 2 (+12 st, 5–6 unison voices, ~10% detune, phase 0, low level) into the same filter for subtle width.",
+      "tool": "24 dB/oct LPF + Envelope 2 + Oscillator 2 unison",
+      "expect": "Tight plucky bass with natural kick clearance and subtle stereo presence above the mono fundamental"
+    },
+    {
+      "n": 3,
+      "action": "For an 808 variant: shape amp sustain from short kick-like decay to long modern sustain, build a steep triangular Envelope 2 and map it to global voice pitch/transpose for the initial knock/thump, enable legato + glide for note slides, and drive inline or parallel tube/soft-clip saturation.",
+      "tool": "Modulation matrix (Env 2 -> global transpose) + legato/glide + saturation",
+      "expect": "Pronounced pitch-drop thump at note onset with smooth legato glides and small-speaker audibility"
+    },
+    {
+      "n": 4,
+      "action": "For a wide crossover growl/hybrid bass: load a rich multi-saw wavetable on Oscillator 1 (-12 st) routed to Filter 1 (low-pass removing fizz) and on Oscillator 2 (0 st, ~10 unison voices, 8–10% detune, lower level) routed to Filter 2 (high-pass removing sub) so low weight and top width cross over cleanly.",
+      "tool": "Dual oscillators + split LPF/HPF crossover",
+      "expect": "Solid low end from Oscillator 1 cleanly paired with wide upper texture from Oscillator 2"
+    },
+    {
+      "n": 5,
+      "action": "Enable spectral smear on both crossover oscillators and route two independent random modulators subtly to each oscillator's smear amount so harmonics morph organically without wobbling fundamental pitch.",
+      "tool": "Spectral smear + Random 1/2 modulators",
+      "expect": "Continuously evolving midrange timbre with rock-steady pitch"
+    },
+    {
+      "n": 6,
+      "action": "Finish the FX chain: add subtle chorus (low mix) for glue/width, high-pass-filtered reverb (low end cut) for depth, soft-clip distortion for bite, single-band compression for dynamic control, and an optional post-FX low-pass filter to sweep the patch from aggressive growl to dark/sinister texture.",
+      "tool": "Synth FX chain (chorus, HPF reverb, soft-clip, compressor, post-FX LPF)",
+      "expect": "Mix-ready bass that translates on small speakers and scales from subdued to aggressive via one post-FX cutoff"
+    }
+  ],
+  "verification": [
+    "Playing two overlapping notes triggers strictly mono behavior (no low-end beating) and consistent zero-phase transients",
+    "Spectrum analyzer shows controlled upper harmonics from soft-clip/tube saturation above the fundamental",
+    "Reverb insert/return has low frequencies cut so sub remains tight and centered",
+    "On the crossover wide bass, muting Oscillator 2 leaves clean mono bass and unmuting adds upper stereo width without mud"
+  ],
+  "tags": [
+    "bass",
+    "pluck-bass",
+    "808",
+    "sub-bass",
+    "growl-bass",
+    "crossover-filter",
+    "spectral-smear",
+    "saturation",
+    "portable-synth"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://dual-oscillator-crossover-spectral-smear-wide-bass-and-pluck-kick-fit"
+}

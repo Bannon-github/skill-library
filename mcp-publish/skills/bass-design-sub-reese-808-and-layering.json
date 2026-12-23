@@ -146,6 +146,12 @@
         "video_id": "i5beLtKguRE",
         "url": "https://www.youtube.com/watch?v=i5beLtKguRE",
         "title": "How To Create The Most Famous House Bass Ever - Lately Bass / Solid Bass Tutorial"
+      },
+      {
+        "from_skill": "dual-oscillator-crossover-spectral-smear-wide-bass-and-pluck-kick-fit",
+        "video_id": "9Ba2boGeznQ",
+        "url": "https://www.youtube.com/watch?v=9Ba2boGeznQ",
+        "title": "Vital BASS Sound Design: 808s, Plucks, Growls and Sub Bass"
       }
     ]
   },
@@ -565,6 +571,19 @@
         "Adjust the phase of the last operators: moving phase to the inverted position (e.g. 50%, still a zero crossing but flipped) or using an invert option gets noticeably closer to the target character.",
         "Optional: add a small, slow LFO on pitch for minor movement; ensure velocity controls operator levels so low velocity is darker/muffled and high velocity brighter and spikier."
       ]
+    },
+    {
+      "from_skill": "dual-oscillator-crossover-spectral-smear-wide-bass-and-pluck-kick-fit",
+      "name": "Dual-oscillator crossover spectral-smear wide bass, attack-offset pluck bass, and pitch-envelope 808",
+      "goal": "Design four portable mono-anchored synth basses inside a single wavetable synth: clean zero-phase soft-clipped sub, 24 dB/oct pluck bass with slight envelope attack offset to clear short kicks and an octave-up unison width layer, pitch-envelope-knock 808 with legato glide and tube saturation, and a dual-oscillator LPF/HPF crossover wide bass with independent random-modulated spectral smear and post-FX master filter.",
+      "steps": [
+        "Initialize a mono bass foundation: set voices to 1, set oscillator phase and phase randomization to 0, pitch Oscillator 1 down 1–2 octaves (sine for sub/808; sawtooth or multi-saw for pluck/growl), and add a touch of amp attack and release to eliminate clicks.",
+        "For a punchy pluck bass that fits a short kick without heavy sidechaining: route Oscillator 1 (-12 st sawtooth, optionally blended with square) to a 24 dB/oct low-pass filter, map a steep-curve Envelope 2 to filter cutoff, nudge envelope attack slightly forward so the kick transient clears naturally, and layer Oscillator 2 (+12 st, 5–6 unison voices, ~10% detune, phase 0, low level) into the same filter for subtle width.",
+        "For an 808 variant: shape amp sustain from short kick-like decay to long modern sustain, build a steep triangular Envelope 2 and map it to global voice pitch/transpose for the initial knock/thump, enable legato + glide for note slides, and drive inline or parallel tube/soft-clip saturation.",
+        "For a wide crossover growl/hybrid bass: load a rich multi-saw wavetable on Oscillator 1 (-12 st) routed to Filter 1 (low-pass removing fizz) and on Oscillator 2 (0 st, ~10 unison voices, 8–10% detune, lower level) routed to Filter 2 (high-pass removing sub) so low weight and top width cross over cleanly.",
+        "Enable spectral smear on both crossover oscillators and route two independent random modulators subtly to each oscillator's smear amount so harmonics morph organically without wobbling fundamental pitch.",
+        "Finish the FX chain: add subtle chorus (low mix) for glue/width, high-pass-filtered reverb (low end cut) for depth, soft-clip distortion for bite, single-band compression for dynamic control, and an optional post-FX low-pass filter to sweep the patch from aggressive growl to dark/sinister texture."
+      ]
     }
   ],
   "merged_from": [
@@ -590,7 +609,8 @@
     "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
     "sub-crossover-distorted-bass-harmonic-call-response",
     "punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc",
-    "fm-feedback-operator-bass-half-sine-phase-invert-velocity"
+    "fm-feedback-operator-bass-half-sine-phase-invert-velocity",
+    "dual-oscillator-crossover-spectral-smear-wide-bass-and-pluck-kick-fit"
   ],
   "tags": [
     "808",
@@ -651,6 +671,7 @@
     "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
     "sub-crossover-distorted-bass-harmonic-call-response",
     "punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc",
-    "fm-feedback-operator-bass-half-sine-phase-invert-velocity"
+    "fm-feedback-operator-bass-half-sine-phase-invert-velocity",
+    "dual-oscillator-crossover-spectral-smear-wide-bass-and-pluck-kick-fit"
   ]
 }

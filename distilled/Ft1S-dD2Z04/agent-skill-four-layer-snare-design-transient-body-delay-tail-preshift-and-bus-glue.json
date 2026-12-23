@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "four-layer-snare-design-transient-body-delay-tail-preshift-and-bus-glue",
+  "name": "Four-layer snare construction: transient, ms-delayed body with phase check, trimmed tail, pre-shift, and parallel bus glue",
+  "goal": "Construct a fat, punchy composite snare from four frequency- and time-separated sample layers—HPF'd short transient, LPF'd low-end body delayed by a few milliseconds and polarity-checked, attack-trimmed crossfaded tail, and click-free pre-shift—then tune it to the track and glue it on a snare bus with dynamic EQ at ~170 Hz, parallel-style compression, and send reverb.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "Ft1S-dD2Z04",
+    "url": "https://www.youtube.com/watch?v=Ft1S-dD2Z04",
+    "title": "How to Layer Snare Samples for a Pro Sound + Mixing Techniques",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-23-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/Ft1S-dD2Z04/agent-skill-four-layer-snare-design-transient-body-delay-tail-preshift-and-bus-glue.json"
+  },
+  "prerequisites": [
+    "Four contrasting snare/percussion samples: short sharp attack, weighty low-end body, long tail, and a sample with a pre-shift/pre-hit",
+    "DAW with sample-level waveform trimming, crossfades, polarity invert, EQ, dynamic EQ, compressor, and reverb send"
+  ],
+  "inputs": [
+    {
+      "name": "snare_layer_samples",
+      "type": "audio-set",
+      "description": "Attack, body, tail, and pre-shift source samples",
+      "required": true
+    },
+    {
+      "name": "track_context",
+      "type": "audio-or-midi",
+      "description": "Accompanying drums and instruments for tuning the composite snare",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "composite_snare_bus",
+      "type": "audio-bus",
+      "description": "Cohesive, punchy layered snare routed through dynamic EQ, parallel-style compression, and reverb send"
+    }
+  ],
+  "constraints": [
+    "Never stack full-bandwidth unedited snare hits blindly: carve each layer's frequency band and time window so transients and tails do not fight.",
+    "Always check polarity/phase between the attack and body layers with both ears and an analyzer, inverting polarity if cancellation thins out the punch.",
+    "Apply fast crossfades at trim points on the tail start and pre-shift cut to eliminate digital clicks.",
+    "Portable DAW sample-layering recipe; not affiliated with any plugin vendor."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Build Layer 1 (Transient Attack): place a very short, punchy snare sample on beats 2 and 4, cut unnecessary low-end frequencies with an EQ high-pass, and trim off its built-in reverb/tail so tail is handled by a dedicated layer.",
+      "tool": "DAW audio track + EQ + waveform trim",
+      "expect": "Crisp, focused attack snap without mud or competing decay"
+    },
+    {
+      "n": 2,
+      "action": "Build Layer 2 (Low-End Body): align a full-bodied low-end snare sample directly underneath Layer 1, roll off its high frequencies with an EQ low-pass, delay this low-frequency layer by a few milliseconds to boost perceived punch/impact, and check/invert its polarity against Layer 1 to minimize destructive phase cancellation.",
+      "tool": "DAW audio track + EQ + ms track delay + phase invert",
+      "expect": "Noticeably heavier low-end thump that reinforces Layer 1 without hollowing out the transient"
+    },
+    {
+      "n": 3,
+      "action": "Build Layer 3 (Tail): align a longer snare sample underneath, trim away its initial attack/transient so it does not clash with Layer 1, place a short crossfade at the trimmed start, and apply a simple EQ high-pass to keep low frequencies out of the tail.",
+      "tool": "DAW audio track + waveform trim + crossfade + EQ",
+      "expect": "Smooth, airy snare decay that blooms cleanly behind the transient"
+    },
+    {
+      "n": 4,
+      "action": "Build Layer 4 (Pre-Shift): place a sample containing a pre-shift sound underneath, delete its main hit section, position only the short pre-shift immediately before the main snare hit, and apply a fast fade-out crossfade at the cut point to avoid clicks.",
+      "tool": "DAW waveform edit + fast fade-out crossfade",
+      "expect": "Subtle leading swell/snap that adds forward movement into each snare hit without clicking"
+    },
+    {
+      "n": 5,
+      "action": "Tune the snare tonality in relation to the rest of the drums and instruments, balance the individual layer faders, and route all four tracks to a dedicated snare bus.",
+      "tool": "Pitch tuning + DAW mixer routing",
+      "expect": "Composite snare sits musically in key/tone with the track and sums cleanly to one bus"
+    },
+    {
+      "n": 6,
+      "action": "Process the snare bus: tame excessive low-mid buildup around 170 Hz with a dynamic EQ, unify and punch up the layers using parallel-style compression (blending heavily compressed signal with dry), and add a modest reverb send to lift the snare out of a dry state.",
+      "tool": "Dynamic EQ (~170 Hz) + parallel compressor + reverb send",
+      "expect": "Loud, glued, punchy snare with controlled 170 Hz body and natural room depth"
+    }
+  ],
+  "verification": [
+    "Flipping polarity on Layer 2 clearly confirms the fuller, higher-impact phase alignment",
+    "Zoomed audition of Layer 3 start and Layer 4 cut point reveals zero clicks or double-transient flamming",
+    "Bypassing the snare bus chain shows tighter 170 Hz control and higher perceived punch with parallel compression engaged",
+    "Composite snare sounds like a single cohesive drum in the full mix rather than four separate samples"
+  ],
+  "tags": [
+    "drums",
+    "snare",
+    "sample-layering",
+    "phase-alignment",
+    "pre-shift",
+    "dynamic-eq",
+    "parallel-compression",
+    "portable-daw"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://four-layer-snare-design-transient-body-delay-tail-preshift-and-bus-glue"
+}

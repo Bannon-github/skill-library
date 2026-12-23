@@ -123,3 +123,12 @@ Source: [Andy Wallace Bass EQ Trick | Get Huge, Tight Bass In Your Mix](https://
 - Low-mid work: cut a little around 240 Hz (source: -1.6 dB), sweeping 200-300 Hz for the best spot; optional small upper-mid lift for amp/harmonic character.
 - Compress the bus at 4:1 (threshold so it acts on the boosted lows; release to taste).
 - A/B against the unprocessed bass at matched loudness.
+
+### Three-mode master meter calibration for kick, snare, and bass starting balance (Peak, EBU R128 ML, VU)
+Source: [How to Balance Kick, Snare, and Bass Like a PRO](https://www.youtube.com/watch?v=CrYj3TMIj3Q) · was `three-mode-meter-calibration-for-kick-snare-and-bass-balance`
+- Insert a multi-mode meter (supporting Peak Standard, EBU R128 Momentary Loudness, and VU Standard) on the master/main bus and select Peak Standard mode.
+- Solo the kick and set the kick channel fader until the peak meter hits -6 dBFS (occasional slight overs are acceptable); leave the kick fader fixed as your reference anchor.
+- Switch the master meter to EBU R128 Momentary Loudness (ML): solo the kick and adjust the meter's pre-gain knob until the kick reads 0; mute the kick, solo the snare, and adjust the snare channel fader until the snare also reads 0.
+- Solo kick and snare together, fine-tune the snare fader by ear if needed without touching the kick fader, and reset the meter plugin to default.
+- Switch the master meter to VU Standard (optionally using a temporary 4-on-the-floor kick and 8th/16th bass pattern for steady readings): solo the kick and adjust the meter's pre-gain knob until the kick reads -3 VU, then play kick and bass together and adjust the bass channel fader until simultaneous kick+bass hits read 0 VU.
+- Fine-tune the bass fader by ear without touching the kick fader, reset the meter to default, restore your song's actual kick/bass patterns, and do small recalibrations as you add EQ and compression.

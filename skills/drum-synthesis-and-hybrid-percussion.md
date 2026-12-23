@@ -290,3 +290,12 @@ Source: [How to Layer Drums Like a Pro](https://www.youtube.com/watch?v=UCIIQJSG
 - Character: chop an interesting foley moment, fade its edge, shorten, adjust level, and move its attack slightly back from the front edge; remove low junk, optionally boost around 10 kHz, and high-pass the original snare.
 - Trim loud/long tails (cut and fade); for a heavy snare with good tail but unwanted front slap, cut off its front edge, pitch it up slightly for tightness, and combine it with a rimshot-style snare that supplies the knock.
 - Resample the finished kick stack to a new audio track (input = kick) and use the single custom hit, turning off the old layers.
+
+### Four-layer snare construction: transient, ms-delayed body with phase check, trimmed tail, pre-shift, and parallel bus glue
+Source: [How to Layer Snare Samples for a Pro Sound + Mixing Techniques](https://www.youtube.com/watch?v=Ft1S-dD2Z04) · was `four-layer-snare-design-transient-body-delay-tail-preshift-and-bus-glue`
+- Build Layer 1 (Transient Attack): place a very short, punchy snare sample on beats 2 and 4, cut unnecessary low-end frequencies with an EQ high-pass, and trim off its built-in reverb/tail so tail is handled by a dedicated layer.
+- Build Layer 2 (Low-End Body): align a full-bodied low-end snare sample directly underneath Layer 1, roll off its high frequencies with an EQ low-pass, delay this low-frequency layer by a few milliseconds to boost perceived punch/impact, and check/invert its polarity against Layer 1 to minimize destructive phase cancellation.
+- Build Layer 3 (Tail): align a longer snare sample underneath, trim away its initial attack/transient so it does not clash with Layer 1, place a short crossfade at the trimmed start, and apply a simple EQ high-pass to keep low frequencies out of the tail.
+- Build Layer 4 (Pre-Shift): place a sample containing a pre-shift sound underneath, delete its main hit section, position only the short pre-shift immediately before the main snare hit, and apply a fast fade-out crossfade at the cut point to avoid clicks.
+- Tune the snare tonality in relation to the rest of the drums and instruments, balance the individual layer faders, and route all four tracks to a dedicated snare bus.
+- Process the snare bus: tame excessive low-mid buildup around 170 Hz with a dynamic EQ, unify and punch up the layers using parallel-style compression (blending heavily compressed signal with dry), and add a modest reverb send to lift the snare out of a dry state.
