@@ -1,0 +1,195 @@
+{
+  "title": "Sunlit Path",
+  "date": "2026-12-24",
+  "key": "Eb major",
+  "mode": "Eb Ionian with Lydian #4 color",
+  "bpm": 102,
+  "beats": 4,
+  "bars": 40,
+  "tailSec": 2.5,
+  "drumsIn": 4,
+  "category": "pad",
+  "chosen_skills": [
+    "drum-groove-programming-swing-and-ghosts",
+    "scales-modes-and-melody-writing",
+    "synth-strings-choir-ensemble-layers",
+    "stereo-width-haas-midside-mono-safe"
+  ],
+  "chords": [
+    {
+      "name": "Ebmaj9",
+      "root": 51,
+      "bass": 39,
+      "notes": [
+        51,
+        58,
+        62,
+        65,
+        67
+      ],
+      "rhodes": [
+        55,
+        58,
+        62,
+        65,
+        67
+      ]
+    },
+    {
+      "name": "Cm9",
+      "root": 48,
+      "bass": 36,
+      "notes": [
+        48,
+        55,
+        58,
+        62,
+        63
+      ],
+      "rhodes": [
+        55,
+        58,
+        62,
+        63,
+        67
+      ]
+    },
+    {
+      "name": "Abmaj9",
+      "root": 56,
+      "bass": 44,
+      "notes": [
+        56,
+        60,
+        63,
+        67,
+        70
+      ],
+      "rhodes": [
+        56,
+        60,
+        63,
+        67,
+        70
+      ]
+    },
+    {
+      "name": "Bb6/9",
+      "root": 58,
+      "bass": 46,
+      "notes": [
+        53,
+        58,
+        60,
+        62,
+        67
+      ],
+      "rhodes": [
+        58,
+        60,
+        62,
+        65,
+        67
+      ]
+    },
+    {
+      "name": "Fm9",
+      "root": 53,
+      "bass": 41,
+      "notes": [
+        53,
+        56,
+        60,
+        63,
+        67
+      ],
+      "rhodes": [
+        56,
+        60,
+        63,
+        67,
+        70
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "name": "intro",
+      "b": [
+        0,
+        4
+      ]
+    },
+    {
+      "name": "groove_a",
+      "b": [
+        4,
+        12
+      ]
+    },
+    {
+      "name": "theme",
+      "b": [
+        12,
+        20
+      ]
+    },
+    {
+      "name": "breakdown",
+      "b": [
+        20,
+        24
+      ]
+    },
+    {
+      "name": "chorus",
+      "b": [
+        24,
+        36
+      ]
+    },
+    {
+      "name": "outro",
+      "b": [
+        36,
+        40
+      ]
+    }
+  ],
+  "levels": {
+    "pad": 0.48,
+    "choir": 0.34,
+    "rhodes": 0.36,
+    "piano_lead": 0.46,
+    "bass": 0.35,
+    "kick": 0.46,
+    "snare": 0.36,
+    "perc": 0.22,
+    "swell": 0.14
+  },
+  "sidechain": {
+    "bassDepth": 0.42,
+    "bassRelSec": 0.18,
+    "midDepth": 0.18,
+    "midRelSec": 0.13
+  },
+  "master": {
+    "verbMix": 0.15,
+    "verbRt": 2.4,
+    "airHz": 4200,
+    "airDb": 4.9,
+    "lowHz": 110,
+    "lowDb": 0.5,
+    "presence": [
+      2400,
+      0.8,
+      1.8
+    ],
+    "drive": 1.15,
+    "sideHp": 135,
+    "fadeInSec": 0.8,
+    "fadeOutSec": 3.2,
+    "targetLufs": -17,
+    "tpCeil": -1.8
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "values": {
+    "M1": -17.0,
+    "M2": 1.3871,
+    "M3": 0.5217,
+    "M4": 0.5611,
+    "M5": -16.0352,
+    "M6": -5.8553,
+    "M7": 3.7109,
+    "M8": 2.6856,
+    "M9": -18.4439,
+    "M12": -53.3406,
+    "M10": 0.5133,
+    "M11": 0.255,
+    "M13": 0.0,
+    "M14": 0.0
+  },
+  "subs": {
+    "M1": 1.0,
+    "M2": 1.0,
+    "M3": 1.0,
+    "M4": 1.0,
+    "M5": 1.0,
+    "M6": 1.0,
+    "M7": 1.0,
+    "M8": 1.0,
+    "M9": 1.0,
+    "M12": 1.0,
+    "M10": 1.0,
+    "M11": 1.0,
+    "M13": 1.0,
+    "M14": 1.0
+  },
+  "gates": {
+    "G7_finite": true,
+    "G1_true_peak": true,
+    "G2_no_clip": true,
+    "G3_dc": true,
+    "G5_tail_or_loopclick": true,
+    "G6_start": true
+  },
+  "extra": {
+    "true_peak_dbtp": -2.5682,
+    "clipped": 0,
+    "dc": 0.0,
+    "tail_rms_db": -240.0,
+    "start_first_samples": 0.0
+  },
+  "score": 100.0,
+  "pass": true,
+  "lengthSec": 84.82,
+  "lufs": -17.0,
+  "drumsInSec": 10.91,
+  "checks": {
+    "click_scan_n": 0,
+    "click_scan_times_s": [],
+    "section_lufs": [
+      -21.8,
+      -19.1,
+      -15.5,
+      -17.8,
+      -13.7,
+      -20.1
+    ],
+    "section_centroid_hz": [
+      3.0,
+      0.8,
+      1.6,
+      1.6,
+      1.1,
+      1.5
+    ],
+    "info": {
+      "warmth_audit": {
+        "H1_delta_db": -0.59,
+        "H2_even_rel_db": -17.9,
+        "H3_odd_rel_db": -36.0,
+        "H4_even_rel_db": -44.2
+      },
+      "fm_bass_check": {
+        "centroid_vel025_hz": 141.3,
+        "centroid_vel095_hz": 296.3,
+        "centroid_nofb_hz": 241.8
+      },
+      "meter_cal": {
+        "kick_peak_dbfs": -6.0,
+        "kick_ml_lufs": -15.76,
+        "snare_ml_after_lufs": -17.26,
+        "snare_ear_trim_db": -1.5,
+        "kick_vu_cal": -3.0,
+        "kick_plus_bass_vu_matched": -0.0,
+        "kick_plus_bass_vu_final": -0.24
+      },
+      "side_lt120_db": -21.57,
+      "section_peaks_dbfs": [
+        -11.0,
+        -4.6,
+        -3.2,
+        -5.1,
+        -2.6,
+        -5.7
+      ]
+    }
+  }
+}
