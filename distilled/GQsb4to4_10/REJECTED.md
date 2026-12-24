@@ -1,0 +1,2 @@
+# Rejected 2026-12-24
+'How to Make Ambient Sound or Music Loop' (carry-over): mostly software download/install and YouTube Audio Library browsing, then recording third-party YouTube audio into an editor and trimming it by ear. No crossfade, zero-crossing or seam technique; the presenter says the first loop 'doesn't sound exactly right' and it is 'not the official way'. Thin, and it overlaps the existing seamless-loop skills.

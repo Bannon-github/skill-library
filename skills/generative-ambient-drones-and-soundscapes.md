@@ -205,3 +205,13 @@ Source: [How To Make a Seamless Ambience Loop](https://www.youtube.com/watch?v=v
 - Reverse the order of the two regions (place the second half first and the first half second) so the original start and end meet in the middle while the new loop boundaries are the original continuous split.
 - Overlap the interior junction slightly and apply an equal-power crossfade to blend the original ending smoothly into the original beginning.
 - Duplicate the edited loop back-to-back on the timeline and listen across the wrap-around boundary to confirm there are no clicks, pops, or rhythmic artifacts before final export.
+
+### Cross-fed dual-delay ambient looper: pass a captured loop between two delays with complementary effects and crossfader-controlled feedback
+Source: [Live Ambient Looping Ableton Live Tutorial](https://www.youtube.com/watch?v=9nIAWeC5oc4) · was `crossfed-dual-delay-ambient-looper-with-crossfader-feedback-and-complementary-fx`
+- Create two delays (the 'loopers'), link their delay times and set them to the longest tempo-synced value; lower the tempo to lengthen the loop (about 2 s at the example tempo of 100 BPM). Set dry/wet to 100% on both.
+- Route the delays into each other: delay 1 receives delay 2's output and delay 2 receives delay 1's output, so audio can pass back and forth.
+- Put a crossfader (or MIDI slider/knob) on the outputs: fully to one side you hear delay 1, fully to the other you hear delay 2. Map feedback so the side being listened to has feedback all the way up (about 95%) and the other side drops, letting a loop be committed from one side to the other.
+- Feed the live input into delay 1 through a gate/on-off control: turn it on to commit a performance into the delay, then turn it off to freeze the loop. With the input off, returning to side 1 blocks the signal coming back from delay 2, which clears the loop.
+- Put different effects after each delay, ideally complementary ones such as an auto-filter (low-pass that removes highs) on one side and a treble-adding texture/erosion-style effect on the other; record on one side, then crossfade to the other to commit the loop into the other effect chain, and keep passing it back and forth.
+- Optionally send both loopers and the live input to an independent reverb send for space. Try the crossfader in the middle for glassy, lo-fi blends; choose a dipped crossfader curve for a controlled slow fade, or constant power to recover level that effects have reduced.
+- Record the output of one delay to a new audio track once an interesting loop, sweep or texture has developed, and save it for later production use.

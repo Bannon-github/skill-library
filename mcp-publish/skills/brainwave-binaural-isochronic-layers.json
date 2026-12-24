@@ -68,6 +68,12 @@
         "video_id": "Pd28UMiGoBI",
         "url": "https://www.youtube.com/watch?v=Pd28UMiGoBI",
         "title": "ISOCHRONIC TONES IN ABLETON - HOW TO CREATE & APPLY THEM PROPERLY"
+      },
+      {
+        "from_skill": "key-matched-isochronic-triad-carrier-under-ambient-track",
+        "video_id": "gG0aQHNCu1E",
+        "url": "https://www.youtube.com/watch?v=gG0aQHNCu1E",
+        "title": "Matching Pitch of Entrainment to a Music Track"
       }
     ]
   },
@@ -293,6 +299,19 @@
         "Loop supporting ambient beds across the session (nature ambience, low drone, soft pad, sparse melodic motifs), and bring in an octave-higher copy of the drone on a separate track during the return-to-alpha ramp while keeping the low drone underneath for continuity.",
         "Set the isochronic tone level so it stays audibly distinct above the bed (demo: around -15 dB), then insert a gain utility on the master bus and draw curved fade-in and fade-out automation without touching the master fader."
       ]
+    },
+    {
+      "from_skill": "key-matched-isochronic-triad-carrier-under-ambient-track",
+      "name": "Key-matched isochronic carrier chord: detect the music track's key, tune a root drone, then stack the minor triad at ~50% modulation",
+      "goal": "Make an isochronic (or binaural) entrainment layer blend with and reinforce an ambient music track instead of clashing, by detecting the track's musical key, tuning the carrier tones to that key's root and then to the full diatonic triad (e.g. F minor = F, A-flat, C) in an octave that mixes well, and keeping the amplitude-modulation intensity moderate (around 50%).",
+      "steps": [
+        "Prepare the music track: set the session length to the track length (the example track is 1 min 25.2 s) and, if needed, convert it to WAV for analysis.",
+        "Detect the key of the music track with a key finder (example result: F minor).",
+        "Add a tone track with a single sustained tone and tune it to the key's root in a useful octave that mixes with the music (example: F at about 174.6 Hz, looked up in a note-frequency table). Lower the music volume to check the drone is in key.",
+        "Add amplitude (isochronic) entrainment to the tone track so the in-key tone pulses.",
+        "Extend the single tone to the diatonic triad of the key: for a minor key add the minor third and fifth (F minor = F, A-flat, C), using a chord reference if unsure of the notes.",
+        "Set the entrainment intensity (modulation depth) to about 50%, then balance: if the music dominates, keep the in-key tone layer prominent and let the music sit as background colour; the two reinforce rather than clash."
+      ]
     }
   ],
   "merged_from": [
@@ -305,7 +324,8 @@
     "tempo-synced-autopan-phase-360-amplitude-gate-on-long-ambient-texture-shape-softened-edges-reverb-after-gate-amount-as-on-off",
     "isochronic-staged-gate-rate-ramp-phase-integrated-raised-cosine-edges-fixed-carrier",
     "binaural-chord-instrument-cents-detune-hard-pan-pitch-scaled-beat-rate-major7-progression-fmaj7-cmaj7-ebmaj7-g7-csus2-home",
-    "isochronic-tone-autopan-360-phase-and-timed-rate-ramp"
+    "isochronic-tone-autopan-360-phase-and-timed-rate-ramp",
+    "key-matched-isochronic-triad-carrier-under-ambient-track"
   ],
   "tags": [
     "ambient",
@@ -352,6 +372,7 @@
     "tempo-synced-autopan-phase-360-amplitude-gate-on-long-ambient-texture-shape-softened-edges-reverb-after-gate-amount-as-on-off",
     "isochronic-staged-gate-rate-ramp-phase-integrated-raised-cosine-edges-fixed-carrier",
     "binaural-chord-instrument-cents-detune-hard-pan-pitch-scaled-beat-rate-major7-progression-fmaj7-cmaj7-ebmaj7-g7-csus2-home",
-    "isochronic-tone-autopan-360-phase-and-timed-rate-ramp"
+    "isochronic-tone-autopan-360-phase-and-timed-rate-ramp",
+    "key-matched-isochronic-triad-carrier-under-ambient-track"
   ]
 }

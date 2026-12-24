@@ -1,0 +1,46 @@
+{
+  "video_id": "ysPQz4E3qBU",
+  "title": "Drum Synthesis Basics Tutorial",
+  "url": "https://www.youtube.com/watch?v=ysPQz4E3qBU",
+  "fetched_at": "2026-12-24T16:32:47.910787+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "ARTFX",
+  "duration": 1509,
+  "ok": true,
+  "cue_count": 560,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/ysPQz4E3qBU/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/ysPQz4E3qBU/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

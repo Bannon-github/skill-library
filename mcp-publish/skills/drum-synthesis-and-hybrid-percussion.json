@@ -164,6 +164,12 @@
         "video_id": "Ft1S-dD2Z04",
         "url": "https://www.youtube.com/watch?v=Ft1S-dD2Z04",
         "title": "How to Layer Snare Samples for a Pro Sound + Mixing Techniques"
+      },
+      {
+        "from_skill": "reference-matched-fm-snare-fundamental-inharmonic-partials-transient-and-two-noise-layers",
+        "video_id": "DFhFDrlYTng",
+        "url": "https://www.youtube.com/watch?v=DFhFDrlYTng",
+        "title": "FM Snare Drum Synthesis [Sound Design // Tutorial]"
       }
     ]
   },
@@ -646,6 +652,23 @@
         "Tune the snare tonality in relation to the rest of the drums and instruments, balance the individual layer faders, and route all four tracks to a dedicated snare bus.",
         "Process the snare bus: tame excessive low-mid buildup around 170 Hz with a dynamic EQ, unify and punch up the layers using parallel-style compression (blending heavily compressed signal with dry), and add a modest reverb send to lift the snare out of a dry state."
       ]
+    },
+    {
+      "from_skill": "reference-matched-fm-snare-fundamental-inharmonic-partials-transient-and-two-noise-layers",
+      "name": "Reference-matched FM snare: spectrum-measured fundamental and inharmonic partials, short FM transient, band-passed and high-passed noise layers, small-room verbs, bus polish and pitch decay",
+      "goal": "Synthesize a semi-realistic, tweakable snare drum by analysing a reference snare with the snares off on a spectrum analyzer, then building separate FM layers: a fundamental near 198 Hz, inharmonic partials taken from the reference peaks and lightly FM'd against each other with higher partials decaying faster, a very short random-FM transient, a band-passed noise 'clap' body and a high-passed noise snare buzz, each with small-room reverb, summed to a bus with distortion, compression, EQ, transient shaping and a final pitch-decay envelope.",
+      "steps": [
+        "Load a reference snare, preferably the snares-off version so the tonal content is clear, play it into a spectrum analyzer and freeze/hold the spectrum to use as the target.",
+        "Fundamental layer: set an FM operator to a fixed frequency at the reference fundamental (about 198 Hz), use a slightly fuller sine waveform for beef and weight, send it to output at 100%, and set its amp decay to roughly the reference tone length (about 300 ms).",
+        "Partials layer: in a separate FM instance, set operators to fixed frequencies read from the reference peaks (about 295, 451, 722, 1340 and 2090 Hz), since snare partials are inharmonic. Send every other operator out a bit lower than the one before (e.g. about 60 vs 80), and FM the operators against each other very slightly (including some feedback) to create extra in-between metallic partials.",
+        "Shape partial envelopes: start from the reference decay, then unlink operators and make lower partials last slightly longer and higher ones slightly shorter, because high frequencies decay faster.",
+        "Transient layer: in another FM instance, FM two operators set to some higher, fairly random ratio, with a very short decay envelope, to make the brief initial transient.",
+        "Noise body ('clappy' middle): route a noise operator through a filter operator to the output, give both quick decay envelopes, set the filter to band-pass (mode about 50) with slightly reduced resonance, moderate cutoff and some envelope amount (about 20), make sure noise amplitude is up, and disable filter key tracking.",
+        "Snare buzz: repeat with noise into a filter set to high-pass (mode fully up), resonance zero, key tracking off, and decay from the noise envelope only; lower the cutoff if too bright.",
+        "Route all layers (fundamental, partials, transient, noise 1, noise 2) to a snare bus and blend them. Add small-room reverbs at low mix (about 15% on the fundamental; a darker small room with a bit more time on the partials to suggest room ring; a natural small room on the high layer).",
+        "Polish the bus: distortion, snare-style compression, EQ high-passing below about 100 Hz with a small boost near the ~198 Hz fundamental and a general high brightening, then a transient shaper (fairly quick, some pump, optional clip to 0 dB; sustain sets tight vs roomy), multiband compression if not too extreme, a little more overdrive, and a short natural small-studio reverb around 15%.",
+        "Add pitch decay: enable the pitch envelope on the fundamental and partials (in ratio/pitch mode rather than fixed-Hz offset) with different small ratios per operator, giving a snap and pitch decay. Re-balance layers (more ringing, more noise, classic ~200 Hz snare) or retune the fundamental and partials for variations, and save as a template."
+      ]
     }
   ],
   "merged_from": [
@@ -674,7 +697,8 @@
     "kick-transient-shaper-and-shaped-high-shelf-punch",
     "snare-synthesis-envelope-resample-inspect-workflow",
     "drum-layering-missing-piece-transient-tail-phase-check",
-    "four-layer-snare-design-transient-body-delay-tail-preshift-and-bus-glue"
+    "four-layer-snare-design-transient-body-delay-tail-preshift-and-bus-glue",
+    "reference-matched-fm-snare-fundamental-inharmonic-partials-transient-and-two-noise-layers"
   ],
   "tags": [
     "808",
@@ -738,6 +762,7 @@
     "kick-transient-shaper-and-shaped-high-shelf-punch",
     "snare-synthesis-envelope-resample-inspect-workflow",
     "drum-layering-missing-piece-transient-tail-phase-check",
-    "four-layer-snare-design-transient-body-delay-tail-preshift-and-bus-glue"
+    "four-layer-snare-design-transient-body-delay-tail-preshift-and-bus-glue",
+    "reference-matched-fm-snare-fundamental-inharmonic-partials-transient-and-two-noise-layers"
   ]
 }

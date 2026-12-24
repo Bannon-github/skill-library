@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "key-matched-isochronic-triad-carrier-under-ambient-track",
+  "name": "Key-matched isochronic carrier chord: detect the music track's key, tune a root drone, then stack the minor triad at ~50% modulation",
+  "goal": "Make an isochronic (or binaural) entrainment layer blend with and reinforce an ambient music track instead of clashing, by detecting the track's musical key, tuning the carrier tones to that key's root and then to the full diatonic triad (e.g. F minor = F, A-flat, C) in an octave that mixes well, and keeping the amplitude-modulation intensity moderate (around 50%).",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "gG0aQHNCu1E",
+    "url": "https://www.youtube.com/watch?v=gG0aQHNCu1E",
+    "title": "Matching Pitch of Entrainment to a Music Track",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-24-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/gG0aQHNCu1E/agent-skill-key-matched-isochronic-triad-carrier-under-ambient-track.json"
+  },
+  "prerequisites": [
+    "An ambient/meditation music track with a fairly constant key (busy tracks with many changes work less well)",
+    "A key-detection tool or ear/analysis to find the track key",
+    "A tone generator that can stack several sine tones and apply amplitude (isochronic) modulation"
+  ],
+  "inputs": [
+    {
+      "name": "music_track",
+      "type": "audio",
+      "description": "Ambient track to pair with the entrainment layer",
+      "required": true
+    },
+    {
+      "name": "pulse_rate_hz",
+      "type": "number",
+      "description": "Isochronic pulse rate chosen for the session (not specified in the source)",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "key_matched_entrainment_mix",
+      "type": "audio",
+      "description": "Music track plus an in-key isochronic triad layer with moderate modulation depth"
+    }
+  ],
+  "constraints": [
+    "Works best with ambient tracks that hold a constant drone/key; verify by ear that the tones sit in key.",
+    "Keep modulation moderate (source uses about 50%) so the pulse is present but comfortable; keep the layer steady, with no wobble or random pitch variation.",
+    "Use a mid-register carrier octave that mixes with the music rather than a shrill high tone.",
+    "Audio-construction technique only; makes no health or therapeutic claims.",
+    "Portable recipe for original synthesis; not affiliated with any entrainment software vendor; recreate with oscillators and gain modulation in browser Web Audio or any hybrid synth."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Prepare the music track: set the session length to the track length (the example track is 1 min 25.2 s) and, if needed, convert it to WAV for analysis.",
+      "tool": "DAW / audio editor",
+      "expect": "Session matches the music track length"
+    },
+    {
+      "n": 2,
+      "action": "Detect the key of the music track with a key finder (example result: F minor).",
+      "tool": "key detection tool or spectrum/ear analysis",
+      "expect": "A key and mode for the track"
+    },
+    {
+      "n": 3,
+      "action": "Add a tone track with a single sustained tone and tune it to the key's root in a useful octave that mixes with the music (example: F at about 174.6 Hz, looked up in a note-frequency table). Lower the music volume to check the drone is in key.",
+      "tool": "sine tone generator + note frequency table",
+      "expect": "Root drone sounds consonant with the music"
+    },
+    {
+      "n": 4,
+      "action": "Add amplitude (isochronic) entrainment to the tone track so the in-key tone pulses.",
+      "tool": "amplitude modulator / tremolo",
+      "expect": "Pulsing isochronic tone in the track's key"
+    },
+    {
+      "n": 5,
+      "action": "Extend the single tone to the diatonic triad of the key: for a minor key add the minor third and fifth (F minor = F, A-flat, C), using a chord reference if unsure of the notes.",
+      "tool": "tone generator with multiple stacked tones",
+      "expect": "Three-note in-key chord carrier pulsing together"
+    },
+    {
+      "n": 6,
+      "action": "Set the entrainment intensity (modulation depth) to about 50%, then balance: if the music dominates, keep the in-key tone layer prominent and let the music sit as background colour; the two reinforce rather than clash.",
+      "tool": "modulation depth + track faders",
+      "expect": "Smooth blend with no dissonance or extra beating between layer and music"
+    }
+  ],
+  "verification": [
+    "Carrier root matches the detected key of the music",
+    "Triad tones are the diatonic triad of that key (e.g. F, A-flat, C for F minor)",
+    "Modulation depth is moderate (~50%) and the layer is steady",
+    "No audible clash or beating between the entrainment layer and the music"
+  ],
+  "tags": [
+    "isochronic",
+    "brainwave",
+    "entrainment",
+    "key-matching",
+    "triad",
+    "carrier-tuning",
+    "ambient",
+    "portable-synth"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://key-matched-isochronic-triad-carrier-under-ambient-track"
+}

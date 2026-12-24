@@ -108,3 +108,12 @@ Source: Production Music Live (PML) Melodic Techno Leads Excerpt: Lead 5 (Bass L
 - Insert a pre-reverb EQ with a steep high-pass (low cut) around 359 Hz (up to ~450 Hz on a second harmony layer) and a gentle top roll-off if needed, carving out the low-mid body already occupied by the piano and pads.
 - Insert a long, airy reverb: Input Filter Lo Cut at 830 Hz (Q ~5.85), Predelay 2.5 ms, Size 100%, Decay ~8.96 s, Stereo 100%, Diffusion 60%, Scale 40%, subtle chorus modulation (0.02 Hz), Dry/Wet 20% (plus optional hall send around -7 dB).
 - Insert a post-reverb EQ with a smooth high-shelf air boost at 9.4-11.4 kHz (+4.6 dB, Q 0.71 on Lead 1; up to +9.5 dB, Q 0.42 on a softer secondary harmony layer) to lift the wet sheen into the top of the mix.
+
+### Warmth saturation that adds both odd and even harmonics, with built-in high roll-off and optional high-shelf restore
+Source: ['Analog Warmth' in Ableton Live?](https://www.youtube.com/watch?v=HyzuC0Ym9j8) · was `warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore`
+- Insert the warmth/saturation stage on the source. If it lives inside a chorus or phaser/flanger device, set the modulation amount and rate to zero (or switch to a non-modulating mode) and bypass/enable it to confirm there is no audible chorusing; prefer the chorus-style host over a phaser/flanger host because the latter always leaves some phasing.
+- Raise the warmth amount gradually and listen: the signal becomes more distorted and crunchy and loses some high-frequency content, giving a warm lo-fi character. Test on a pad, a simple plucky analog-style bass, and a drum loop.
+- Audit the harmonics with a spectrum analyzer on a 100 Hz sine test tone: as warmth rises the fundamental stays about the same level while new partials appear at every integer multiple (200, 300, 400, 500 Hz ...), i.e. both odd and even harmonics.
+- Compare against a standard saturator on the same sine (e.g. drive +7 dB with output -7 dB): it produces mainly odd multiples (300, 500, 700, 900 Hz). Choose the odd+even warmth stage when you want that different, fuller character.
+- Check the filtering: feed white noise and watch the spectrum; as warmth increases, content above roughly 8-10 kHz rolls off, which adds to the warm aesthetic.
+- If the lost highs matter (for example hi-hat clarity in a drum loop), add an EQ after the warmth stage and use a high shelf boosting slightly higher than the 4-5 kHz region, rather than a broad channel-EQ high boost that over-emphasises 4-5 kHz. Expect only a partial restore.

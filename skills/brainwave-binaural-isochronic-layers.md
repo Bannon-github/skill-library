@@ -116,3 +116,12 @@ Source: [ISOCHRONIC TONES IN ABLETON - HOW TO CREATE & APPLY THEM PROPERLY](http
 - Create a single continuous MIDI note spanning the full session length (demo: 15 minutes) on the carrier track, then automate the pulser's rate parameter across the desired arc (demo: start at 12 Hz low alpha, ramp down to 8.5 Hz, hold, then ramp back up to 12 Hz).
 - Loop supporting ambient beds across the session (nature ambience, low drone, soft pad, sparse melodic motifs), and bring in an octave-higher copy of the drone on a separate track during the return-to-alpha ramp while keeping the low drone underneath for continuity.
 - Set the isochronic tone level so it stays audibly distinct above the bed (demo: around -15 dB), then insert a gain utility on the master bus and draw curved fade-in and fade-out automation without touching the master fader.
+
+### Key-matched isochronic carrier chord: detect the music track's key, tune a root drone, then stack the minor triad at ~50% modulation
+Source: [Matching Pitch of Entrainment to a Music Track](https://www.youtube.com/watch?v=gG0aQHNCu1E) · was `key-matched-isochronic-triad-carrier-under-ambient-track`
+- Prepare the music track: set the session length to the track length (the example track is 1 min 25.2 s) and, if needed, convert it to WAV for analysis.
+- Detect the key of the music track with a key finder (example result: F minor).
+- Add a tone track with a single sustained tone and tune it to the key's root in a useful octave that mixes with the music (example: F at about 174.6 Hz, looked up in a note-frequency table). Lower the music volume to check the drone is in key.
+- Add amplitude (isochronic) entrainment to the tone track so the in-key tone pulses.
+- Extend the single tone to the diatonic triad of the key: for a minor key add the minor third and fifth (F minor = F, A-flat, C), using a chord reference if unsure of the notes.
+- Set the entrainment intensity (modulation depth) to about 50%, then balance: if the music dominates, keep the in-key tone layer prominent and let the music sit as background colour; the two reinforce rather than clash.

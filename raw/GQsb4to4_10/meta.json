@@ -2,14 +2,22 @@
   "video_id": "GQsb4to4_10",
   "title": "How to Make Ambient Sound or Music Loop",
   "url": "https://www.youtube.com/watch?v=GQsb4to4_10",
-  "fetched_at": "2026-12-23T16:20:48.156939+00:00",
+  "fetched_at": "2026-12-24T16:29:22.354924+00:00",
   "source_ui": "youtube-show-transcript",
   "target_language": "en",
   "original_language": "en",
   "channel": "Paul S Jeffries",
   "duration": 601,
-  "ok": false,
-  "error": "no_track_fetchable",
+  "ok": true,
+  "cue_count": 171,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/GQsb4to4_10/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/GQsb4to4_10/raw.txt",
+  "translated": false,
   "decisions": [
     {
       "q": "yt-dlp probe ok? (availability + original language)",
@@ -31,45 +39,19 @@
     },
     {
       "q": "fetch auto-target-original-audio (en)",
-      "a": false,
-      "evidence": "rate_limited_or_ip_blocked"
-    },
-    {
-      "q": "yt-dlp fallback (en.*,en,.*-orig)",
-      "a": false
+      "a": true
     }
   ],
   "retries": [
     {
       "retry": 1,
       "reason": "rate_limited_or_ip_blocked",
-      "sleep_s": 5.8
+      "sleep_s": 5.2
     },
     {
       "retry": 2,
       "reason": "rate_limited_or_ip_blocked",
-      "sleep_s": 8.6
-    },
-    {
-      "retry": 3,
-      "reason": "rate_limited_or_ip_blocked",
-      "sleep_s": 17.5
-    },
-    {
-      "retry": 1,
-      "reason": "rate_limited_or_ip_blocked",
-      "sleep_s": 5.6
-    },
-    {
-      "retry": 2,
-      "reason": "rate_limited_or_ip_blocked",
-      "sleep_s": 9.5
-    },
-    {
-      "retry": 3,
-      "reason": "rate_limited_or_ip_blocked",
-      "sleep_s": 17.6
+      "sleep_s": 8.0
     }
-  ],
-  "last_resort": "ASR/Whisper on the audio is possible but NOT allowed unless Matt explicitly asks; flagged for review, nothing invented."
+  ]
 }

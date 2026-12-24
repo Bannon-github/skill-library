@@ -62,6 +62,12 @@
         "video_id": "upload-2026-12-22-pml-leads",
         "url": "local://uploaded-video/2026-12-22/pml-melodic-techno-leads",
         "title": "Production Music Live (PML) Melodic Techno Leads Excerpt: Lead 5 (Bass Lead) & Lead 6 (Less Is More) — Lead 6: Sound Design & Chain"
+      },
+      {
+        "from_skill": "warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore",
+        "video_id": "HyzuC0Ym9j8",
+        "url": "https://www.youtube.com/watch?v=HyzuC0Ym9j8",
+        "title": "'Analog Warmth' in Ableton Live?"
       }
     ]
   },
@@ -281,6 +287,19 @@
         "Insert a long, airy reverb: Input Filter Lo Cut at 830 Hz (Q ~5.85), Predelay 2.5 ms, Size 100%, Decay ~8.96 s, Stereo 100%, Diffusion 60%, Scale 40%, subtle chorus modulation (0.02 Hz), Dry/Wet 20% (plus optional hall send around -7 dB).",
         "Insert a post-reverb EQ with a smooth high-shelf air boost at 9.4-11.4 kHz (+4.6 dB, Q 0.71 on Lead 1; up to +9.5 dB, Q 0.42 on a softer secondary harmony layer) to lift the wet sheen into the top of the mix."
       ]
+    },
+    {
+      "from_skill": "warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore",
+      "name": "Warmth saturation that adds both odd and even harmonics, with built-in high roll-off and optional high-shelf restore",
+      "goal": "Add a warm, slightly crunchy lo-fi colour to pads, analog-style basses or drum loops by applying a saturation stage that generates both odd and even harmonics (unlike a typical symmetric saturator that adds mostly odd harmonics) without raising the fundamental, while its built-in low-pass gently rolls off highs above roughly 8-10 kHz, then optionally restoring some top end with a high shelf placed above the 4-5 kHz region.",
+      "steps": [
+        "Insert the warmth/saturation stage on the source. If it lives inside a chorus or phaser/flanger device, set the modulation amount and rate to zero (or switch to a non-modulating mode) and bypass/enable it to confirm there is no audible chorusing; prefer the chorus-style host over a phaser/flanger host because the latter always leaves some phasing.",
+        "Raise the warmth amount gradually and listen: the signal becomes more distorted and crunchy and loses some high-frequency content, giving a warm lo-fi character. Test on a pad, a simple plucky analog-style bass, and a drum loop.",
+        "Audit the harmonics with a spectrum analyzer on a 100 Hz sine test tone: as warmth rises the fundamental stays about the same level while new partials appear at every integer multiple (200, 300, 400, 500 Hz ...), i.e. both odd and even harmonics.",
+        "Compare against a standard saturator on the same sine (e.g. drive +7 dB with output -7 dB): it produces mainly odd multiples (300, 500, 700, 900 Hz). Choose the odd+even warmth stage when you want that different, fuller character.",
+        "Check the filtering: feed white noise and watch the spectrum; as warmth increases, content above roughly 8-10 kHz rolls off, which adds to the warm aesthetic.",
+        "If the lost highs matter (for example hi-hat clarity in a drum loop), add an EQ after the warmth stage and use a high shelf boosting slightly higher than the 4-5 kHz region, rather than a broad channel-EQ high boost that over-emphasises 4-5 kHz. Expect only a partial restore."
+      ]
     }
   ],
   "merged_from": [
@@ -292,7 +311,8 @@
     "band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb",
     "aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after",
     "high-frequency-harmonic-exciter-wet-audit-and-conservative-blend",
-    "plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf"
+    "plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf",
+    "warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore"
   ],
   "tags": [
     "brightness",
@@ -312,6 +332,7 @@
     "band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb",
     "aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after",
     "high-frequency-harmonic-exciter-wet-audit-and-conservative-blend",
-    "plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf"
+    "plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf",
+    "warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore"
   ]
 }

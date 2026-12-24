@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore",
+  "name": "Warmth saturation that adds both odd and even harmonics, with built-in high roll-off and optional high-shelf restore",
+  "goal": "Add a warm, slightly crunchy lo-fi colour to pads, analog-style basses or drum loops by applying a saturation stage that generates both odd and even harmonics (unlike a typical symmetric saturator that adds mostly odd harmonics) without raising the fundamental, while its built-in low-pass gently rolls off highs above roughly 8-10 kHz, then optionally restoring some top end with a high shelf placed above the 4-5 kHz region.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "HyzuC0Ym9j8",
+    "url": "https://www.youtube.com/watch?v=HyzuC0Ym9j8",
+    "title": "'Analog Warmth' in Ableton Live?",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-24-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/HyzuC0Ym9j8/agent-skill-warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore.json"
+  },
+  "prerequisites": [
+    "A synth pad/bass or drum loop to colour",
+    "A saturation/waveshaper stage that can produce asymmetric (odd + even) harmonics, or a chorus-type device whose modulation amount can be set to zero so only its warmth/drive stage acts",
+    "A spectrum analyzer and a parametric EQ with a high shelf"
+  ],
+  "inputs": [
+    {
+      "name": "source_sound",
+      "type": "audio-or-instrument",
+      "description": "Pad, plucky analog-style bass, or drum loop to warm up",
+      "required": true
+    },
+    {
+      "name": "warmth_amount",
+      "type": "number",
+      "description": "Drive of the warmth/saturation stage; raise gradually while listening",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "warmed_sound",
+      "type": "audio",
+      "description": "Source with added odd+even harmonics and a gentle top-end roll-off, optionally re-brightened with a high shelf"
+    }
+  ],
+  "constraints": [
+    "Turn the chorus/modulation amount (and rate) to zero, or use a plain waveshaper, so you hear the warmth distortion alone and not chorusing, phasing or flanging.",
+    "Avoid harsh results on polys: on pads and arps the distortion gets crunchier when several notes play at once, so raise warmth gradually.",
+    "Keep it warm, not shrill: the stage itself removes high content; only restore highs if clarity (e.g. hi-hats) is needed, and keep leads in a warm mid register.",
+    "Portable saturation/EQ recipe for original synthesis; not affiliated with any DAW or plugin vendor; recreate with a waveshaper, filter and EQ in browser Web Audio or any hybrid synth."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Insert the warmth/saturation stage on the source. If it lives inside a chorus or phaser/flanger device, set the modulation amount and rate to zero (or switch to a non-modulating mode) and bypass/enable it to confirm there is no audible chorusing; prefer the chorus-style host over a phaser/flanger host because the latter always leaves some phasing.",
+      "tool": "saturation stage / modulation device with drive",
+      "expect": "Device engaged with no audible modulation effect"
+    },
+    {
+      "n": 2,
+      "action": "Raise the warmth amount gradually and listen: the signal becomes more distorted and crunchy and loses some high-frequency content, giving a warm lo-fi character. Test on a pad, a simple plucky analog-style bass, and a drum loop.",
+      "tool": "warmth/drive control",
+      "expect": "Warm, crunchy colour without a big level jump"
+    },
+    {
+      "n": 3,
+      "action": "Audit the harmonics with a spectrum analyzer on a 100 Hz sine test tone: as warmth rises the fundamental stays about the same level while new partials appear at every integer multiple (200, 300, 400, 500 Hz ...), i.e. both odd and even harmonics.",
+      "tool": "spectrum analyzer + sine test tone",
+      "expect": "All integer harmonics visible above the fundamental"
+    },
+    {
+      "n": 4,
+      "action": "Compare against a standard saturator on the same sine (e.g. drive +7 dB with output -7 dB): it produces mainly odd multiples (300, 500, 700, 900 Hz). Choose the odd+even warmth stage when you want that different, fuller character.",
+      "tool": "saturator + spectrum analyzer",
+      "expect": "Clear odd-only vs odd+even difference understood and chosen deliberately"
+    },
+    {
+      "n": 5,
+      "action": "Check the filtering: feed white noise and watch the spectrum; as warmth increases, content above roughly 8-10 kHz rolls off, which adds to the warm aesthetic.",
+      "tool": "noise source + spectrum analyzer",
+      "expect": "Visible gentle high-frequency roll-off"
+    },
+    {
+      "n": 6,
+      "action": "If the lost highs matter (for example hi-hat clarity in a drum loop), add an EQ after the warmth stage and use a high shelf boosting slightly higher than the 4-5 kHz region, rather than a broad channel-EQ high boost that over-emphasises 4-5 kHz. Expect only a partial restore.",
+      "tool": "parametric EQ high shelf",
+      "expect": "Some top-end clarity returned without harsh 4-5 kHz emphasis"
+    }
+  ],
+  "verification": [
+    "Modulation is inaudible; only the warmth distortion is heard",
+    "Spectrum of a 100 Hz sine shows both odd and even harmonics with the fundamental not raised",
+    "High roll-off above ~8-10 kHz observed, and any restore uses a high shelf above 4-5 kHz",
+    "Result sounds warm rather than harsh, including on polyphonic pads"
+  ],
+  "tags": [
+    "warmth",
+    "saturation",
+    "odd-even-harmonics",
+    "low-pass",
+    "high-shelf",
+    "analog-character",
+    "pads",
+    "portable-synth"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore"
+}

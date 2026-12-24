@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "id": "crossfed-dual-delay-ambient-looper-with-crossfader-feedback-and-complementary-fx",
+  "name": "Cross-fed dual-delay ambient looper: pass a captured loop between two delays with complementary effects and crossfader-controlled feedback",
+  "goal": "Build a live ambient looping rig from two tempo-synced delays set to their longest sync time, each 100% wet, that feed each other, with a crossfader that selects which delay is heard and raises that side's feedback (to about 95%), so a captured performance can be handed back and forth between two different effect chains (e.g. a low-pass auto-filter on one side and a high-adding texture effect on the other) and evolve, then record the result as source material.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "9nIAWeC5oc4",
+    "url": "https://www.youtube.com/watch?v=9nIAWeC5oc4",
+    "title": "Live Ambient Looping Ableton Live Tutorial",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-24-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/9nIAWeC5oc4/agent-skill-crossfed-dual-delay-ambient-looper-with-crossfader-feedback-and-complementary-fx.json"
+  },
+  "prerequisites": [
+    "Two delay units with feedback and 100% wet capability, routed to feed each other",
+    "A crossfader or any MIDI slider/knob/button to switch between the two sides",
+    "Live input source (synth, voice, guitar) with an on/off gate"
+  ],
+  "inputs": [
+    {
+      "name": "live_input",
+      "type": "audio",
+      "description": "Live instrument or voice to capture into the loop",
+      "required": true
+    },
+    {
+      "name": "tempo",
+      "type": "number",
+      "description": "Project tempo; lower tempo gives a longer loop (example 100 BPM)",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "evolving_ambient_loop",
+      "type": "audio",
+      "description": "Captured loop passed between two effect chains, optionally recorded to an audio track for later production use"
+    }
+  ],
+  "constraints": [
+    "Both delays must be 100% wet so only the looping signal is heard from them.",
+    "Each pass from one delay to the other adds system latency, so rhythmic material drifts after about 4-5 passes; best for beatless ambient, or change something within a couple of passes.",
+    "Crossfader curve matters in the middle: constant-power makes the loop grow louder each pass; a dipped curve lets it slowly fade, which is more controlled.",
+    "Effects on each side should be complementary (one removes highs, the other can add treble back) so repeated passes keep the audio recoverable; avoid harsh or shrill textures.",
+    "Portable delay-routing recipe for original synthesis; not affiliated with any DAW vendor; recreate with delay nodes and gain routing in browser Web Audio or any hybrid synth."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Create two delays (the 'loopers'), link their delay times and set them to the longest tempo-synced value; lower the tempo to lengthen the loop (about 2 s at the example tempo of 100 BPM). Set dry/wet to 100% on both.",
+      "tool": "two delay units",
+      "expect": "Two long, fully wet delays"
+    },
+    {
+      "n": 2,
+      "action": "Route the delays into each other: delay 1 receives delay 2's output and delay 2 receives delay 1's output, so audio can pass back and forth.",
+      "tool": "audio routing / sends",
+      "expect": "Cross-fed delay pair"
+    },
+    {
+      "n": 3,
+      "action": "Put a crossfader (or MIDI slider/knob) on the outputs: fully to one side you hear delay 1, fully to the other you hear delay 2. Map feedback so the side being listened to has feedback all the way up (about 95%) and the other side drops, letting a loop be committed from one side to the other.",
+      "tool": "crossfader + feedback mapping",
+      "expect": "Loop persists on the selected side and can be handed to the other"
+    },
+    {
+      "n": 4,
+      "action": "Feed the live input into delay 1 through a gate/on-off control: turn it on to commit a performance into the delay, then turn it off to freeze the loop. With the input off, returning to side 1 blocks the signal coming back from delay 2, which clears the loop.",
+      "tool": "input gate",
+      "expect": "Captured loop that can be frozen or cleared"
+    },
+    {
+      "n": 5,
+      "action": "Put different effects after each delay, ideally complementary ones such as an auto-filter (low-pass that removes highs) on one side and a treble-adding texture/erosion-style effect on the other; record on one side, then crossfade to the other to commit the loop into the other effect chain, and keep passing it back and forth.",
+      "tool": "effect chains per delay",
+      "expect": "Loop evolves through alternating effect treatments while staying audible"
+    },
+    {
+      "n": 6,
+      "action": "Optionally send both loopers and the live input to an independent reverb send for space. Try the crossfader in the middle for glassy, lo-fi blends; choose a dipped crossfader curve for a controlled slow fade, or constant power to recover level that effects have reduced.",
+      "tool": "reverb send + crossfader curve",
+      "expect": "Controlled volume behaviour and spacious blends"
+    },
+    {
+      "n": 7,
+      "action": "Record the output of one delay to a new audio track once an interesting loop, sweep or texture has developed, and save it for later production use.",
+      "tool": "audio recording track",
+      "expect": "Reusable captured ambient loop/texture"
+    }
+  ],
+  "verification": [
+    "A captured phrase keeps looping on the selected side with feedback near 95%",
+    "Crossfading hands the loop to the other delay and its effect chain",
+    "Input gate commits, freezes and clears loops as described",
+    "Recorded output captured as reusable material"
+  ],
+  "tags": [
+    "loops",
+    "live-looping",
+    "delay-feedback",
+    "crossfader",
+    "ambient-performance",
+    "generative",
+    "effects",
+    "portable-daw"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://crossfed-dual-delay-ambient-looper-with-crossfader-feedback-and-complementary-fx"
+}
