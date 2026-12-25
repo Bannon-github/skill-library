@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "tempo-independent-isochronic-tone-arpeggiator-ms-mode-fixed-sine-carrier",
+  "name": "Tempo-independent isochronic tone layer using a key-matched fixed-frequency sine carrier and millisecond-mode MIDI arpeggiator (1000 / Hz)",
+  "goal": "Generate an exact, speaker-compatible isochronic pulse layer from a single sustained MIDI note by feeding a millisecond-mode MIDI arpeggiator (period_ms = 1000 / target_hz) into a fixed-frequency sine synth so the pulse rate stays locked even during song tempo automation.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "69LMnU3GwLo",
+    "url": "https://www.youtube.com/watch?v=69LMnU3GwLo",
+    "title": "How to Create Isochronic Tones in Ableton Live (Arpeggiator Method)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-25-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/69LMnU3GwLo/agent-skill-tempo-independent-isochronic-tone-arpeggiator-ms-mode-fixed-sine-carrier.json"
+  },
+  "prerequisites": [
+    "A DAW or MIDI host with a MIDI arpeggiator supporting free-running millisecond rate (e.g. Ableton Live Arpeggiator in Free/ms mode)",
+    "A clean sine-wave synthesizer with a fixed-frequency oscillator option and adjustable amplitude attack/release envelope"
+  ],
+  "inputs": [
+    {
+      "name": "target_pulse_hz",
+      "type": "number",
+      "description": "Desired isochronic pulse frequency in Hz (e.g. 4 Hz or 8 Hz)",
+      "required": true
+    },
+    {
+      "name": "carrier_hz",
+      "type": "number",
+      "description": "Fixed sine carrier frequency matched to the track key (e.g. 432 Hz or tonic pitch)",
+      "required": true
+    },
+    {
+      "name": "track_duration_bars",
+      "type": "number",
+      "description": "Length of the single sustained MIDI trigger note spanning the section",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "isochronic_pulse_layer",
+      "type": "audio",
+      "description": "Clean, rhythmic, speaker-safe isochronic sine pulse track mixed gently beneath ambient music"
+    }
+  ],
+  "constraints": [
+    "Audio construction only (no medical or therapeutic claims); mix the isochronic layer gently at low volume so it never fatigues or overpowers the music.",
+    "Use a fast-but-non-zero attack and short release on the sine amplitude envelope so pulses sound crisp and distinct without introducing harsh zero-crossing clicks.",
+    "Use Free/millisecond mode rather than BPM-synced rate whenever the arrangement uses tempo automation, otherwise slowing or speeding the project shifts the pulse frequency.",
+    "Portable MIDI-and-synth recipe for original synthesis; not affiliated with any DAW or plugin vendor; recreate with any millisecond-rate MIDI arpeggiator + sine synth or Web Audio scheduled gain pulses."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Load a clean sine-wave synthesizer on a dedicated MIDI track and switch the oscillator to fixed-frequency mode, setting the carrier pitch precisely to a frequency that fits the track's musical key (e.g. 432 Hz or the tonic frequency).",
+      "tool": "fixed-frequency sine synthesizer",
+      "expect": "Pure, steady sine carrier pitched harmoniously with the song"
+    },
+    {
+      "n": 2,
+      "action": "Insert a MIDI arpeggiator before the synthesizer so a single sustained MIDI note continuously retriggers the carrier without manual note-by-note programming.",
+      "tool": "MIDI arpeggiator",
+      "expect": "Holding one note produces a regular train of retriggered pulses"
+    },
+    {
+      "n": 3,
+      "action": "Convert the desired pulse rate from Hz to milliseconds using period_ms = 1000 / target_hz (for example, 8 Hz -> 125 ms; 4 Hz -> 250 ms) and set the arpeggiator rate to Free/milliseconds mode at that exact value. (Only use BPM-synced divisions—such as 1/8 = 4 Hz or 1/16 = 8 Hz at 120 BPM—if project tempo is strictly fixed.)",
+      "tool": "arpeggiator Free/ms rate control",
+      "expect": "Exact pulse rate in Hz that remains invariant under tempo changes"
+    },
+    {
+      "n": 4,
+      "action": "Shape the synthesizer's amplitude envelope with a fast attack (just enough milliseconds to prevent clicks) and a short release so each pulse starts and ends cleanly as a rhythmic impulse rather than a continuous sine-wave wobble.",
+      "tool": "synth amplitude envelope (attack / release)",
+      "expect": "Crisp, distinct, non-clicking on/off pulse shape"
+    },
+    {
+      "n": 5,
+      "action": "Draw a single continuous MIDI note spanning the target section and lower the track fader so the isochronic layer sits gently underneath the ambient bed, working identically on both headphones and speakers.",
+      "tool": "MIDI clip + track fader",
+      "expect": "Subtle, steady isochronic pulse integrated cleanly into the arrangement"
+    }
+  ],
+  "verification": [
+    "1000 / period_ms equals the target pulse frequency in Hz",
+    "Changing the project BPM does not alter the measured pulse rate when in Free/ms mode",
+    "Amplitude envelope produces crisp separated pulses without harsh clicking artifacts",
+    "Carrier pitch blends harmonically with the backing track at low, non-fatiguing level"
+  ],
+  "tags": [
+    "isochronic",
+    "brainwave",
+    "arpeggiator",
+    "millisecond-rate",
+    "fixed-sine",
+    "tempo-independent",
+    "ambient",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://tempo-independent-isochronic-tone-arpeggiator-ms-mode-fixed-sine-carrier"
+}

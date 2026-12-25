@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "id": "multiband-high-band-dynamic-air-enhancer-parallel-blend-and-sidechain-filter-shaping",
+  "name": "Dolby-A-style multiband high-band dynamic air enhancement (parallel upward compression without distortion harmonics) and sidechain-filtered transient smoothing",
+  "goal": "Add clean, non-shrill top-end air and low-level detail to pads, vocals, or overheads without generating harsh harmonic distortion by applying multiband upward dynamic enhancement to the high bands only at high drive blended gently in parallel (~10-15% wet), shaped by a sidechain high-pass or tilt filter.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "pJ_mM8s3Cyo",
+    "url": "https://www.youtube.com/watch?v=pJ_mM8s3Cyo",
+    "title": "UAD A-Type Multiband Dynamic Enhancer | Complete Tutorial & Walkthrough",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-25-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/pJ_mM8s3Cyo/agent-skill-multiband-high-band-dynamic-air-enhancer-parallel-blend-and-sidechain-filter-shaping.json"
+  },
+  "prerequisites": [
+    "A multiband dynamic enhancer / upward compressor (or a multiband dynamics processor configured for upward compression on upper bands only) with a dry/wet mix knob",
+    "Optional sidechain filter (high-pass and tilt) on the detector path"
+  ],
+  "inputs": [
+    {
+      "name": "source_bus",
+      "type": "audio",
+      "description": "Pad, synth texture, drum overheads, or vocal track needing clean air or transient smoothing",
+      "required": true
+    },
+    {
+      "name": "parallel_wet_pct",
+      "type": "number",
+      "description": "Subtle wet blend percentage (start around 10-15% when high-band drive is at 100%)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "airy_detailed_audio",
+      "type": "audio",
+      "description": "Source with lifted low-level high-frequency air and clarity, free of harsh saturation grit"
+    }
+  ],
+  "constraints": [
+    "Unlike a saturator or harmonic exciter, multiband dynamic air enhancement lifts existing low-level high-frequency detail rather than generating new distortion harmonics—use it when saturation sounds too gritty or shrill.",
+    "Keep the parallel wet blend conservative (~10-15% at high drive) so top end stays airy and warm rather than brittle or fatiguing.",
+    "Enable stereo detector linking on stereo pads and buses so left/right gain reduction stays balanced.",
+    "Portable multiband-dynamics recipe for original production; not affiliated with any hardware or plugin vendor; recreate with any multiband upward compressor (e.g. Ableton Multiband Dynamics high-band upward compression in parallel) or Web Audio split-band dynamics."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Insert a multiband dynamic enhancer (or a multiband compressor set to upward compression) on the target pad, vocal, or overhead bus, and verify stereo sidechain linking is enabled for stereo sources.",
+      "tool": "multiband dynamic enhancer / upward compressor",
+      "expect": "Processor inserted with stereo-linked detection"
+    },
+    {
+      "n": 2,
+      "action": "Disable or bypass the low-frequency bands (air-only / modified-band configuration) so dynamic upward lift acts exclusively on the high-frequency bands without muddying lows or low-mids.",
+      "tool": "high-band-only mode / band bypass",
+      "expect": "Low end remains untouched while high-frequency detail is isolated for enhancement"
+    },
+    {
+      "n": 3,
+      "action": "Drive the high-band upward enhancement amount strongly (up to ~100% drive) while pulling the parallel wet/dry mix down to a conservative ~10-15% starting point (e.g. 12%) so quiet top-end air is lifted smoothly without harshness.",
+      "tool": "amount/drive + parallel wet/dry mix",
+      "expect": "Musical, airy top-end sparkle that cuts through without saturation grit"
+    },
+    {
+      "n": 4,
+      "action": "Tailor detector sensitivity with the sidechain filter: engage a high-pass filter when low-end energy triggers excessive gain reduction, or a tilt filter when you want the detector more responsive to upper frequencies; toggle between variable dynamic ratio (gentler at low drive) and fixed 4:1 ratio (more consistent response).",
+      "tool": "sidechain HPF/tilt filter + ratio mode",
+      "expect": "Controlled, predictable dynamic response matched to the source spectrum"
+    },
+    {
+      "n": 5,
+      "action": "For bright, spiky sources with excess transient harshness or noise, switch to the inverse downward-expansion (decode/expand) mode instead of excite/air to gently smooth spiky highs and attenuate low-level noise between hits; level-match bypass to confirm net clarity improvement.",
+      "tool": "downward-expand mode + bypass A/B",
+      "expect": "Spiky highs smoothed cleanly without dulling the core tone"
+    }
+  ],
+  "verification": [
+    "Added brightness lifts existing high-frequency detail without audible distortion harmonics or shrillness",
+    "Low and low-mid balance is unchanged when low bands are disabled",
+    "Level-matched bypass A/B confirms cleaner air at ~10-15% wet blend",
+    "Stereo image remains centered with sidechain link enabled"
+  ],
+  "tags": [
+    "brightness",
+    "air",
+    "multiband-dynamics",
+    "upward-compression",
+    "dolby-a-trick",
+    "parallel-blend",
+    "sidechain-filter",
+    "non-shrill"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://multiband-high-band-dynamic-air-enhancer-parallel-blend-and-sidechain-filter-shaping"
+}

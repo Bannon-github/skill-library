@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "dual-series-comb-filter-pad-with-safety-compressor-vocal-layer-chorus-and-post-fx-macro-filter",
+  "name": "Dual series comb-filter pad with 8:1 safety compression, vocal sample layer, chorus softening, and post-FX macro low-pass before delay and ducked shimmer",
+  "goal": "Build a dreamy, evolving resonant comb-filter pad by running a unison multi-oscillator analog stack plus a subtle vocal sample layer through two comb filters in series, taming runaway peaks with an 8:1 safety compressor and chorus, and placing a macro- and envelope-modulated low-pass filter in the FX chain before high-passed stereo delay and ducked shimmer reverb.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "CPlLPFNRFJk",
+    "url": "https://www.youtube.com/watch?v=CPlLPFNRFJk",
+    "title": "Pigments 4 - Comb Home Pad | Sound Design Tutorial",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-25-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/CPlLPFNRFJk/agent-skill-dual-series-comb-filter-pad-with-safety-compressor-vocal-layer-chorus-and-post-fx-macro-filter.json"
+  },
+  "prerequisites": [
+    "A hybrid or wavetable/analog synth with two filter slots (both supporting comb filter modes) plus a sampler/second layer",
+    "An FX chain supporting EQ, compressor, chorus, an insert multi-mode filter, stereo delay with high-pass, and shimmer reverb with ducking",
+    "At least 2-4 assignable macro knobs and an auxiliary modulation envelope"
+  ],
+  "inputs": [
+    {
+      "name": "chord_midi",
+      "type": "midi",
+      "description": "Sustained pad chords (including low-to-mid register voicings that avoid muddy clash)",
+      "required": true
+    },
+    {
+      "name": "vocal_sample",
+      "type": "audio-sample",
+      "description": "Soft vocal texture sample blended in the secondary engine for formant life",
+      "required": false
+    },
+    {
+      "name": "macro_cutoff_and_q",
+      "type": "number",
+      "description": "Macros controlling the post-FX low-pass cutoff (0-100%) and resonance Q (capped around halfway to avoid harshness)",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "dual_comb_pad",
+      "type": "audio",
+      "description": "Evolving, softened comb-resonated pad with controlled dynamics and macro-sweepable warmth"
+    }
+  ],
+  "constraints": [
+    "Place an 8:1 safety compressor early in the FX chain before tweaking comb feedback so resonant spikes never clip or run away.",
+    "Cap post-FX filter resonance around halfway and use a gentle chorus to soften metallic upper-register overtones; disable the upper analog engine if the top end feels too bright.",
+    "Place the post-FX low-pass filter after EQ, compression, and chorus, but strictly before delay and shimmer reverb so sweeps shape the dry comb tone without cutting wet tails.",
+    "Portable comb-filter pad recipe for original synthesis; not affiliated with any synth or plugin vendor; recreate with any dual-comb hybrid synth, Ableton instruments/effects, or Web Audio delay-line comb nodes."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Initialize a three-oscillator analog pad layer: set oscillator 2 to a square wave pitched one octave down, add unison voices with generous detune for stereo thickness, and shape the main amp envelope with a slow attack (~1 s or longer), reduced sustain, and ~3 s decay and release; lower the engine gain to leave headroom.",
+      "tool": "analog oscillator bank + unison + amp envelope",
+      "expect": "Wide, slowly blooming detuned analog pad with headroom"
+    },
+    {
+      "n": 2,
+      "action": "Immediately insert an EQ and a safety compressor at ~8:1 ratio in the first FX slots before pushing comb resonance, so sudden comb-filter gain spikes are automatically controlled.",
+      "tool": "FX EQ + compressor (8:1)",
+      "expect": "Output peaks stay tamed even when sweeping comb frequencies"
+    },
+    {
+      "n": 3,
+      "action": "Engage Filter 1 as a feedback comb filter and raise its cutoff from default (~261 Hz) up toward 20 kHz, then engage Filter 2 in series as a second comb filter at its default/feedforward setting to create an evolving, quasi-harmonic resonant texture.",
+      "tool": "dual series comb filters",
+      "expect": "Rich, slowly shifting dreamy comb resonance across held chords"
+    },
+    {
+      "n": 4,
+      "action": "Enable a secondary sample engine loaded with a soft vocal texture sample to feed organic formant content into the dual comb filters, and use the pre-compressor EQ to remove muddy low-end buildup and lightly balance highs.",
+      "tool": "sample engine + EQ",
+      "expect": "Subtle vocal-like formant movement inside the comb texture"
+    },
+    {
+      "n": 5,
+      "action": "Insert a stereo chorus (around 22-32% wet) after the compressor to soften metallic comb artifacts in upper registers.",
+      "tool": "stereo chorus",
+      "expect": "Metallic upper-register edges smooth out into a lush pad"
+    },
+    {
+      "n": 6,
+      "action": "Because both synth filter slots are occupied by comb filters, insert a gentle low-pass multi-filter in the FX chain after the chorus (and before time-based FX). Map Macro 1 to cutoff (0-100%), Macro 2 to resonance Q (capped around 50%), and modulate cutoff subtly with Envelope 2 using a convex slow attack and matching decay/release.",
+      "tool": "post-FX low-pass filter + macros + Envelope 2",
+      "expect": "Smooth, musical filter sweeps over the chorused comb pad"
+    },
+    {
+      "n": 7,
+      "action": "Add stereo delay (~34% wet, wide stereo spread, with its internal high-pass raised to keep lows clean) followed by a shimmer reverb (~47% wet with moderate ducking), and optionally map chorus, delay, and shimmer wet levels to an FX macro.",
+      "tool": "high-passed stereo delay + ducked shimmer reverb",
+      "expect": "Spacious, non-muddy ambient comb pad with clean low-register response"
+    }
+  ],
+  "verification": [
+    "8:1 safety compressor prevents runaway volume spikes when sweeping either comb filter",
+    "Playing upper-register chords sounds softened by chorus rather than harshly metallic",
+    "Post-FX low-pass filter sweeps the dry/chorused tone while delay and shimmer tails ring out smoothly",
+    "Low-register chords remain clear without mud thanks to EQ low-cut and delay high-pass"
+  ],
+  "tags": [
+    "comb-filter",
+    "series-comb",
+    "pad",
+    "chorus",
+    "shimmer-reverb",
+    "safety-compression",
+    "post-fx-filter",
+    "cinematic-synth"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://dual-series-comb-filter-pad-with-safety-compressor-vocal-layer-chorus-and-post-fx-macro-filter"
+}

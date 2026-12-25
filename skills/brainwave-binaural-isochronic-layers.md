@@ -125,3 +125,11 @@ Source: [Matching Pitch of Entrainment to a Music Track](https://www.youtube.com
 - Add amplitude (isochronic) entrainment to the tone track so the in-key tone pulses.
 - Extend the single tone to the diatonic triad of the key: for a minor key add the minor third and fifth (F minor = F, A-flat, C), using a chord reference if unsure of the notes.
 - Set the entrainment intensity (modulation depth) to about 50%, then balance: if the music dominates, keep the in-key tone layer prominent and let the music sit as background colour; the two reinforce rather than clash.
+
+### Tempo-independent isochronic tone layer using a key-matched fixed-frequency sine carrier and millisecond-mode MIDI arpeggiator (1000 / Hz)
+Source: [How to Create Isochronic Tones in Ableton Live (Arpeggiator Method)](https://www.youtube.com/watch?v=69LMnU3GwLo) · was `tempo-independent-isochronic-tone-arpeggiator-ms-mode-fixed-sine-carrier`
+- Load a clean sine-wave synthesizer on a dedicated MIDI track and switch the oscillator to fixed-frequency mode, setting the carrier pitch precisely to a frequency that fits the track's musical key (e.g. 432 Hz or the tonic frequency).
+- Insert a MIDI arpeggiator before the synthesizer so a single sustained MIDI note continuously retriggers the carrier without manual note-by-note programming.
+- Convert the desired pulse rate from Hz to milliseconds using period_ms = 1000 / target_hz (for example, 8 Hz -> 125 ms; 4 Hz -> 250 ms) and set the arpeggiator rate to Free/milliseconds mode at that exact value. (Only use BPM-synced divisions—such as 1/8 = 4 Hz or 1/16 = 8 Hz at 120 BPM—if project tempo is strictly fixed.)
+- Shape the synthesizer's amplitude envelope with a fast attack (just enough milliseconds to prevent clicks) and a short release so each pulse starts and ends cleanly as a rhythmic impulse rather than a continuous sine-wave wobble.
+- Draw a single continuous MIDI note spanning the target section and lower the track fader so the isochronic layer sits gently underneath the ambient bed, working identically on both headphones and speakers.

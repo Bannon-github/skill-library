@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "cinematic-hybrid-arrangement-shimmer-piano-split-voice-orchestra-breathing-choir-and-solo-cello-breakdown",
+  "name": "Cinematic hybrid arrangement arc: shimmer-piano chord core, split-voice strings and brass with expression ramps, breathing choir, and solo-cello breakdown",
+  "goal": "Structure a full cinematic hybrid track from a simple shimmer-reverbed piano chord progression and looping top melody by splitting chord voices across expression-automated strings and brass, introducing breathing-pause choir and sequenced synth ear candy in the chorus, stripping to a compressed-reverbed solo cello counter-melody breakdown, and mirroring the intro as a reversed outro.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "sAdmSxajm-I",
+    "url": "https://www.youtube.com/watch?v=sAdmSxajm-I",
+    "title": "How To Write Cinematic Music - Music Production Breakdown",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via youtube-transcript-api.",
+    "batch": "2026-12-25-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/sAdmSxajm-I/agent-skill-cinematic-hybrid-arrangement-shimmer-piano-split-voice-orchestra-breathing-choir-and-solo-cello-breakdown.json"
+  },
+  "prerequisites": [
+    "A DAW with piano, shimmer reverb, pulsing analog bass synth, ensemble strings, brass, choir, sequenced synth/arpeggiator, solo cello, and deep cinematic percussion hits",
+    "MIDI CC expression/dynamics automation lanes for orchestral instruments"
+  ],
+  "inputs": [
+    {
+      "name": "core_chord_progression",
+      "type": "midi",
+      "description": "Simple 4-chord emotional progression (e.g. Dm - C - Am - Bb)",
+      "required": true
+    },
+    {
+      "name": "looping_top_melody",
+      "type": "midi",
+      "description": "Steady, memorable top melody whose final note creates harmonic longing back to bar 1",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "cinematic_arrangement",
+      "type": "arrangement",
+      "description": "Complete intro -> build -> chorus -> solo-cello breakdown -> climax -> reversed-intro outro cinematic cue"
+    }
+  ],
+  "constraints": [
+    "Keep melodies steady and lyrical without wobbly pitch; if adding a rhythmic drive element in the intro, use a warm pulsing synth or soft percussion rather than rapid clicking textures.",
+    "Leave deliberate breathing pauses in choir phrases so the vocal layer alternates tension and release rather than droning continuously.",
+    "Keep lead synth and arpeggiator ear candy in a warm mid register rather than shrill upper-octave sawtooth timbres.",
+    "Portable cinematic arrangement blueprint for original composition; not affiliated with any sample library or DAW vendor; recreate with any hybrid orchestral/synth setup, Ableton, or Web Audio stems."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Compose the emotional core first on a solo piano routed into a lush reverb plus an octave-up shimmer reverb using a simple 4-chord progression (e.g. Dm -> C -> Am -> Bb), then write a simple, steady top melody whose ending creates harmonic longing back to the first chord so it loops naturally.",
+      "tool": "piano + shimmer reverb",
+      "expect": "Self-contained emotional chord-and-melody loop that anchors the entire piece"
+    },
+    {
+      "n": 2,
+      "action": "Add a pulsing analog bass synthesizer underneath for rhythmic momentum, and double the piano's top melody subtly with a plucked guitar or warm plucked synth routed through reverb and ping-pong delay.",
+      "tool": "pulsing bass synth + ping-pong delayed pluck",
+      "expect": "Intro gains forward motion and stereo depth without losing intimacy"
+    },
+    {
+      "n": 3,
+      "action": "Split the chord tones across orchestral string and brass sections by register—assigning roots to double basses, cellos, and tuba, and upper chord tones to violas, violins, trombones, and trumpets—and draw continuous MIDI expression automation so swells breathe dynamically.",
+      "tool": "split-voice strings & brass + CC expression automation",
+      "expect": "Wide, non-muddy orchestral bed with realistic dynamic swells"
+    },
+    {
+      "n": 4,
+      "action": "Build from intro to chorus by entering deep cinematic hits and subtle brass horns at low velocity/expression in the intro, then ramping brass expression and velocity up at the chorus to unlock bright upper harmonics alongside a low hybrid braam layer.",
+      "tool": "deep hits + brass expression ramp + hybrid braam",
+      "expect": "Dramatic timbral and dynamic lift into the main chorus"
+    },
+    {
+      "n": 5,
+      "action": "In the main chorus, switch the violins to a driving ostinato derived from the chord tones, enter a choir harmonizing the chords with deliberate breathing pauses between phrases for tension-and-release, and weave in a warm sequenced synth with occasional octave-up arpeggiator ear candy.",
+      "tool": "violin ostinato + choir + sequenced synth/arp",
+      "expect": "Full, breathing cinematic climax with rhythmic propulsion and vocal lift"
+    },
+    {
+      "n": 6,
+      "action": "Drop into the main breakdown by stripping back to a heavily compressed yet cavernous-reverbed solo cello playing a counter-melody variation of the main theme supported by soft choir; then re-enter the violin ostinato to build into the final climax, and close with the intro build played in reverse order as the outro.",
+      "tool": "compressed/reverbed solo cello + soft choir + mirrored outro",
+      "expect": "Intimate emotional contrast in the breakdown and a cohesive bookended ending"
+    }
+  ],
+  "verification": [
+    "Piano chord progression and looping top melody work solo before any orchestral layers enter",
+    "Strings and brass are voice-split by register (roots low, upper chord tones mid/high) with audible expression ramps",
+    "Choir phrases contain intentional breathing pauses that create tension and release",
+    "Breakdown contrasts sharply via intimate solo cello + soft choir before rebuilding to the final climax and mirrored outro"
+  ],
+  "tags": [
+    "cinematic",
+    "arrangement",
+    "song-structure",
+    "split-voicing",
+    "expression-automation",
+    "choir",
+    "breakdown",
+    "hybrid-score"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://cinematic-hybrid-arrangement-shimmer-piano-split-voice-orchestra-breathing-choir-and-solo-cello-breakdown"
+}

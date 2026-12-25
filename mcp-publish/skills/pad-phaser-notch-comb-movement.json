@@ -110,6 +110,12 @@
         "video_id": "peChlwCphgM",
         "url": "https://www.youtube.com/watch?v=peChlwCphgM",
         "title": "Phaser Effect? When Should you Use it? | Trance Tutorials"
+      },
+      {
+        "from_skill": "dual-series-comb-filter-pad-with-safety-compressor-vocal-layer-chorus-and-post-fx-macro-filter",
+        "video_id": "CPlLPFNRFJk",
+        "url": "https://www.youtube.com/watch?v=CPlLPFNRFJk",
+        "title": "Pigments 4 - Comb Home Pad | Sound Design Tutorial"
       }
     ]
   },
@@ -436,6 +442,20 @@
         "For rhythmic top-end sparkle, turn base phaser feedback down and route a 16th-note step sequencer (or stepped LFO) at high modulation depth to phaser feedback.",
         "On a heavily reverbed pluck, apply a phaser centered in the low-mids and dial feedback back from extreme resonance until the washed reverb tail gains gentle sweeping motion."
       ]
+    },
+    {
+      "from_skill": "dual-series-comb-filter-pad-with-safety-compressor-vocal-layer-chorus-and-post-fx-macro-filter",
+      "name": "Dual series comb-filter pad with 8:1 safety compression, vocal sample layer, chorus softening, and post-FX macro low-pass before delay and ducked shimmer",
+      "goal": "Build a dreamy, evolving resonant comb-filter pad by running a unison multi-oscillator analog stack plus a subtle vocal sample layer through two comb filters in series, taming runaway peaks with an 8:1 safety compressor and chorus, and placing a macro- and envelope-modulated low-pass filter in the FX chain before high-passed stereo delay and ducked shimmer reverb.",
+      "steps": [
+        "Initialize a three-oscillator analog pad layer: set oscillator 2 to a square wave pitched one octave down, add unison voices with generous detune for stereo thickness, and shape the main amp envelope with a slow attack (~1 s or longer), reduced sustain, and ~3 s decay and release; lower the engine gain to leave headroom.",
+        "Immediately insert an EQ and a safety compressor at ~8:1 ratio in the first FX slots before pushing comb resonance, so sudden comb-filter gain spikes are automatically controlled.",
+        "Engage Filter 1 as a feedback comb filter and raise its cutoff from default (~261 Hz) up toward 20 kHz, then engage Filter 2 in series as a second comb filter at its default/feedforward setting to create an evolving, quasi-harmonic resonant texture.",
+        "Enable a secondary sample engine loaded with a soft vocal texture sample to feed organic formant content into the dual comb filters, and use the pre-compressor EQ to remove muddy low-end buildup and lightly balance highs.",
+        "Insert a stereo chorus (around 22-32% wet) after the compressor to soften metallic comb artifacts in upper registers.",
+        "Because both synth filter slots are occupied by comb filters, insert a gentle low-pass multi-filter in the FX chain after the chorus (and before time-based FX). Map Macro 1 to cutoff (0-100%), Macro 2 to resonance Q (capped around 50%), and modulate cutoff subtly with Envelope 2 using a convex slow attack and matching decay/release.",
+        "Add stereo delay (~34% wet, wide stereo spread, with its internal high-pass raised to keep lows clean) followed by a shimmer reverb (~47% wet with moderate ducking), and optionally map chorus, delay, and shimmer wet levels to an FX macro."
+      ]
     }
   ],
   "merged_from": [
@@ -455,7 +475,8 @@
     "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
     "rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell",
     "phaser-parameter-architecture-notch-stereo-control",
-    "phaser-stage-count-pre-shaper-and-envelope-stepper-routing"
+    "phaser-stage-count-pre-shaper-and-envelope-stepper-routing",
+    "dual-series-comb-filter-pad-with-safety-compressor-vocal-layer-chorus-and-post-fx-macro-filter"
   ],
   "tags": [
     "allpass",
@@ -510,6 +531,7 @@
     "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
     "rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell",
     "phaser-parameter-architecture-notch-stereo-control",
-    "phaser-stage-count-pre-shaper-and-envelope-stepper-routing"
+    "phaser-stage-count-pre-shaper-and-envelope-stepper-routing",
+    "dual-series-comb-filter-pad-with-safety-compressor-vocal-layer-chorus-and-post-fx-macro-filter"
   ]
 }

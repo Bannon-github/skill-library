@@ -182,3 +182,13 @@ Source: [Phaser Effect? When Should you Use it? | Trance Tutorials](https://www.
 - For controlled per-note phasing on a bass or pluck, turn phaser dry/wet down to 0% and route a free decay envelope at full modulation amount to phaser dry/wet, adjusting envelope decay to taste.
 - For rhythmic top-end sparkle, turn base phaser feedback down and route a 16th-note step sequencer (or stepped LFO) at high modulation depth to phaser feedback.
 - On a heavily reverbed pluck, apply a phaser centered in the low-mids and dial feedback back from extreme resonance until the washed reverb tail gains gentle sweeping motion.
+
+### Dual series comb-filter pad with 8:1 safety compression, vocal sample layer, chorus softening, and post-FX macro low-pass before delay and ducked shimmer
+Source: [Pigments 4 - Comb Home Pad | Sound Design Tutorial](https://www.youtube.com/watch?v=CPlLPFNRFJk) · was `dual-series-comb-filter-pad-with-safety-compressor-vocal-layer-chorus-and-post-fx-macro-filter`
+- Initialize a three-oscillator analog pad layer: set oscillator 2 to a square wave pitched one octave down, add unison voices with generous detune for stereo thickness, and shape the main amp envelope with a slow attack (~1 s or longer), reduced sustain, and ~3 s decay and release; lower the engine gain to leave headroom.
+- Immediately insert an EQ and a safety compressor at ~8:1 ratio in the first FX slots before pushing comb resonance, so sudden comb-filter gain spikes are automatically controlled.
+- Engage Filter 1 as a feedback comb filter and raise its cutoff from default (~261 Hz) up toward 20 kHz, then engage Filter 2 in series as a second comb filter at its default/feedforward setting to create an evolving, quasi-harmonic resonant texture.
+- Enable a secondary sample engine loaded with a soft vocal texture sample to feed organic formant content into the dual comb filters, and use the pre-compressor EQ to remove muddy low-end buildup and lightly balance highs.
+- Insert a stereo chorus (around 22-32% wet) after the compressor to soften metallic comb artifacts in upper registers.
+- Because both synth filter slots are occupied by comb filters, insert a gentle low-pass multi-filter in the FX chain after the chorus (and before time-based FX). Map Macro 1 to cutoff (0-100%), Macro 2 to resonance Q (capped around 50%), and modulate cutoff subtly with Envelope 2 using a convex slow attack and matching decay/release.
+- Add stereo delay (~34% wet, wide stereo spread, with its internal high-pass raised to keep lows clean) followed by a shimmer reverb (~47% wet with moderate ducking), and optionally map chorus, delay, and shimmer wet levels to an FX macro.
