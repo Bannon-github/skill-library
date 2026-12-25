@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""Build recipe.json for 2026-12-25 — Comb Cathedral (CPlLPFNRFJk + pJ_mM8s3Cyo + sAdmSxajm-I)."""
+import json, os
+
+recipe = {
+    "date": "2026-12-25",
+    "title": "Comb Cathedral",
+    "slug": "comb-cathedral-2026-12-25",
+    "seed": 20261225,
+    "bpm": 90.0,
+    "beats": 4,
+    "bars": 30,
+    "tailSec": 3.0,
+    "drumsIn": 4,
+    "category": "pad",
+    "key": "D minor",
+    "chords": [
+        {"name": "Dm9",    "root": 38, "bass": 50, "mid": [53, 57], "hi": [62, 64, 69]},
+        {"name": "Cadd9",  "root": 36, "bass": 48, "mid": [52, 55], "hi": [60, 62, 67]},
+        {"name": "Am7",    "root": 33, "bass": 45, "mid": [52, 55], "hi": [60, 64, 67]},
+        {"name": "Bbmaj7", "root": 34, "bass": 46, "mid": [53, 57], "hi": [58, 62, 65]},
+    ],
+    "sections": [
+        {"name": "intro",     "b": [0, 4]},
+        {"name": "grooveA",   "b": [4, 12]},
+        {"name": "chorus1",   "b": [12, 18]},
+        {"name": "breakdown", "b": [18, 22]},
+        {"name": "climax",    "b": [22, 26]},
+        {"name": "outro",     "b": [26, 30]},
+    ],
+    "skills": [
+        "cinematic-synth-CPlLPFNRFJk",
+        "cinematic-synth-pJ_mM8s3Cyo",
+        "cinematic-synth-sAdmSxajm-I",
+    ],
+    "clusters": [
+        "pad-phaser-notch-comb-movement",
+        "brightness-and-air-at-the-source",
+        "arrangement-ambient-cinematic-score",
+    ],
+    "combPad": {
+        "attackSec": 1.0,
+        "decaySec": 3.0,
+        "sustain": 0.72,
+        "releaseSec": 3.0,
+        "unisonDetuneCents": [-15.0, -5.0, 5.0, 15.0],
+        "preHpHz": 165.0,
+        "safetyCompRatio": 8.0,
+        "safetyCompThreshDb": -16.0,
+        "comb1StartHz": 261.63,
+        "comb1PeakHz": 6400.0,
+        "comb1Feedback": 0.44,
+        "comb2Hz": 261.63,
+        "comb2Feedforward": 0.42,
+        "vocalLayerMix": 0.30,
+        "chorusWet": 0.28,
+        "macroLpRangeHz": [2600.0, 8800.0],
+        "macroQ": 0.95,
+        "delayWet": 0.34,
+        "delayHpHz": 280.0,
+        "shimmerWet": 0.47,
+        "shimmerDuckDepth": 0.42,
+    },
+    "airEnhancer": {
+        "splitHz": 4600.0,
+        "lowBypassHz": 300.0,
+        "driveAmount": 0.95,
+        "parallelWet": 0.12,
+        "ratioMode": "fixed_4_1",
+        "scHpHz": 4800.0,
+        "expandThreshDb": -30.0,
+        "expandRatio": 1.8,
+        "expandWet": 0.35,
+    },
+    "arrangement": {
+        "shimmerPianoWet": 0.28,
+        "pluckPingPongWet": 0.30,
+        "choirBreathBars": [1.5, 0.5],
+        "celloCompRatio": 6.0,
+        "celloReverbRt60": 3.2,
+    },
+    "levels": {
+        "combPad": 1.15,
+        "piano": 0.42,
+        "pluck": 0.20,
+        "pulsingBass": 0.30,
+        "drums": 0.32,
+        "orchestra": 0.36,
+        "ostinato": 0.22,
+        "choir": 0.32,
+        "seqArp": 0.18,
+        "soloCello": 0.42,
+        "braam": 0.20,
+    },
+    "master": {
+        "targetLufs": -17.0,
+        "ceilingDb": -1.5,
+        "monoLowHz": 155.0,
+    },
+}
+
+out = os.path.join(os.path.dirname(__file__), "recipe.json")
+with open(out, "w") as f:
+    json.dump(recipe, f, indent=2)
+print("Wrote", out)

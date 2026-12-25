@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-25",
+  "title": "Amber Morning",
+  "key": "A major",
+  "bpm": 98,
+  "bars": 36,
+  "tailSec": 3,
+  "drumsIn": 4,
+  "category": "pad",
+  "chosen_skills": [
+    "wavetable-and-vector-morph-pads",
+    "generative-rhythm-euclidean-polyrhythm",
+    "bass-design-sub-reese-808-and-layering",
+    "arrangement-ambient-cinematic-score"
+  ],
+  "levels": {
+    "vector_pad": 0.34,
+    "strings": 0.28,
+    "marimba": 0.24,
+    "guitar_arp": 0.2,
+    "piano_lead": 0.35,
+    "bass_sub": 0.26,
+    "bass_mid": 0.15,
+    "kick": 0.42,
+    "snare": 0.3,
+    "perc": 0.16,
+    "swell": 0.15
+  },
+  "sidechain": {
+    "bassDepth": 0.58,
+    "bassRelSec": 0.16,
+    "midDepth": 0.24,
+    "midRelSec": 0.12
+  },
+  "master": {
+    "verbMix": 0.16,
+    "verbRt": 2.5,
+    "airHz": 5400,
+    "airDb": 6.4,
+    "lowHz": 110,
+    "lowDb": 0,
+    "presence": [
+      3000,
+      0.85,
+      2.2,
+      "peak"
+    ],
+    "drive": 1.15,
+    "sideHp": 135,
+    "fadeInSec": 0.35,
+    "fadeOutSec": 2.8,
+    "targetLufs": -17,
+    "tpCeil": -1.5
+  }
+}

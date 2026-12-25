@@ -1,0 +1,230 @@
+{
+  "title": "Silver Rain",
+  "slug": "silver-rain",
+  "date": "2026-12-24",
+  "key": "D minor",
+  "bpm": 138,
+  "beats": 4,
+  "bars": 58,
+  "tailSec": 2.5,
+  "drumsIn": 6,
+  "category": "pad",
+  "inspiration": {
+    "song": "Children",
+    "artist": "Robert Miles"
+  },
+  "chosen_skills": [
+    "arrangement-loop-to-song-build-drop",
+    "harmony-chords-voicing-and-slow-motion",
+    "scales-modes-and-melody-writing",
+    "synth-strings-choir-ensemble-layers",
+    "pad-supersaw-unison-detune-width",
+    "bass-design-sub-reese-808-and-layering",
+    "sidechain-ducking-per-element",
+    "risers-impacts-transition-fx",
+    "reverb-delay-space-and-shimmer",
+    "brightness-and-air-at-the-source",
+    "stereo-width-haas-midside-mono-safe"
+  ],
+  "chordsBar": [
+    {
+      "name": "Dm9",
+      "bass": 38,
+      "low": 50,
+      "piano": [
+        50,
+        53,
+        57,
+        60,
+        64
+      ],
+      "strings": [
+        57,
+        60,
+        64,
+        65
+      ],
+      "saw": [
+        50,
+        57,
+        60,
+        64,
+        65
+      ]
+    },
+    {
+      "name": "Bbmaj7",
+      "bass": 34,
+      "low": 46,
+      "piano": [
+        46,
+        50,
+        53,
+        57,
+        62
+      ],
+      "strings": [
+        57,
+        58,
+        62,
+        65
+      ],
+      "saw": [
+        50,
+        53,
+        57,
+        58,
+        62
+      ]
+    },
+    {
+      "name": "Fadd9",
+      "bass": 41,
+      "low": 41,
+      "piano": [
+        53,
+        57,
+        60,
+        62,
+        67
+      ],
+      "strings": [
+        57,
+        60,
+        65,
+        67
+      ],
+      "saw": [
+        53,
+        57,
+        60,
+        65,
+        67
+      ]
+    },
+    {
+      "name": "C6/9",
+      "bass": 36,
+      "low": 48,
+      "piano": [
+        48,
+        52,
+        55,
+        57,
+        62
+      ],
+      "strings": [
+        55,
+        57,
+        60,
+        64
+      ],
+      "saw": [
+        52,
+        55,
+        57,
+        60,
+        64
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "name": "intro",
+      "b": [
+        0,
+        6
+      ]
+    },
+    {
+      "name": "groove_verse",
+      "b": [
+        6,
+        14
+      ]
+    },
+    {
+      "name": "build1",
+      "b": [
+        14,
+        18
+      ]
+    },
+    {
+      "name": "drop1",
+      "b": [
+        18,
+        30
+      ]
+    },
+    {
+      "name": "breakdown",
+      "b": [
+        30,
+        38
+      ]
+    },
+    {
+      "name": "build2",
+      "b": [
+        38,
+        42
+      ]
+    },
+    {
+      "name": "drop2_harmony",
+      "b": [
+        42,
+        54
+      ]
+    },
+    {
+      "name": "outro",
+      "b": [
+        54,
+        58
+      ]
+    }
+  ],
+  "supersaw": {
+    "voices": 7,
+    "detuneCents": 20,
+    "lpHz": 5600
+  },
+  "exciter": {
+    "hpHz": 3200,
+    "drive": 2,
+    "relDb": -12.5
+  },
+  "levels": {
+    "piano_arp": 0.3,
+    "piano_lead": 0.42,
+    "rhodes_harm": 0.22,
+    "strings": 0.36,
+    "saw": 0.25,
+    "bass": 0.22,
+    "kick": 0.46,
+    "snare": 0.2,
+    "build": 0.09,
+    "swell": 0.08
+  },
+  "master": {
+    "verbMix": 0.05,
+    "verbRt": 1.9,
+    "airHz": 7000,
+    "airDb": 5.2,
+    "lowHz": 110,
+    "lowDb": -3.2,
+    "presence": [
+      3200,
+      0.9,
+      -1.5
+    ],
+    "drive": 1.05,
+    "sideHp": 140,
+    "fadeInSec": 0.02,
+    "fadeOutSec": 2.4,
+    "targetLufs": -17,
+    "tpCeil": -2
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "values": {
+    "M1": -16.9955,
+    "M2": 0.4229,
+    "M3": 0.8365,
+    "M4": 0.2992,
+    "M5": -23.2741,
+    "M6": -7.0706,
+    "M7": 3.8966,
+    "M8": 2.0268,
+    "M9": -22.4161,
+    "M12": -42.349,
+    "M10": 0.8386,
+    "M11": 0.2293,
+    "M13": 0.0011,
+    "M14": 0.0
+  },
+  "subs": {
+    "M1": 1.0,
+    "M2": 1.0,
+    "M3": 1.0,
+    "M4": 1.0,
+    "M5": 1.0,
+    "M6": 0.715,
+    "M7": 1.0,
+    "M8": 1.0,
+    "M9": 1.0,
+    "M12": 1.0,
+    "M10": 1.0,
+    "M11": 1.0,
+    "M13": 0.989,
+    "M14": 1.0
+  },
+  "gates": {
+    "G7_finite": true,
+    "G1_true_peak": true,
+    "G2_no_clip": true,
+    "G3_dc": true,
+    "G5_tail_or_loopclick": true,
+    "G6_start": true
+  },
+  "extra": {
+    "true_peak_dbtp": -5.8678,
+    "clipped": 0,
+    "dc": 0.0,
+    "tail_rms_db": -167.1203,
+    "start_first_samples": 0.0
+  },
+  "score": 98.07,
+  "pass": true,
+  "lengthSec": 91.16,
+  "lufs": -17.0,
+  "drumsInSec": 9.8,
+  "checks": {
+    "side_lt120_db": -27.93,
+    "clicks": [],
+    "click_count": 0
+  }
+}
