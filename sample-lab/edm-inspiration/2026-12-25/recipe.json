@@ -1,0 +1,229 @@
+{
+  "title": "Lantern Bloom",
+  "slug": "lantern-bloom",
+  "date": "2026-12-25",
+  "key": "G major",
+  "bpm": 100,
+  "beats": 4,
+  "bars": 46,
+  "tailSec": 2.4,
+  "drumsIn": 4,
+  "category": "pad",
+  "inspiration": {
+    "song": "Shelter",
+    "artist": "Porter Robinson & Madeon"
+  },
+  "chosen_skills": [
+    "arrangement-loop-to-song-build-drop",
+    "harmony-chords-voicing-and-slow-motion",
+    "scales-modes-and-melody-writing",
+    "synth-strings-choir-ensemble-layers",
+    "pad-supersaw-unison-detune-width",
+    "bass-design-sub-reese-808-and-layering",
+    "drum-groove-programming-swing-and-ghosts",
+    "sidechain-ducking-per-element",
+    "risers-impacts-transition-fx",
+    "reverb-delay-space-and-shimmer",
+    "brightness-and-air-at-the-source",
+    "stereo-width-haas-midside-mono-safe"
+  ],
+  "chordsBar": [
+    {
+      "name": "Gmaj9",
+      "bass": 31,
+      "low": 43,
+      "rhodes": [
+        55,
+        59,
+        62,
+        66,
+        69
+      ],
+      "strings": [
+        59,
+        62,
+        66,
+        69
+      ],
+      "saw": [
+        55,
+        59,
+        62,
+        66,
+        69
+      ]
+    },
+    {
+      "name": "D/F#",
+      "bass": 30,
+      "low": 42,
+      "rhodes": [
+        54,
+        57,
+        62,
+        66
+      ],
+      "strings": [
+        57,
+        62,
+        66,
+        69
+      ],
+      "saw": [
+        54,
+        57,
+        62,
+        66
+      ]
+    },
+    {
+      "name": "Em9",
+      "bass": 28,
+      "low": 40,
+      "rhodes": [
+        52,
+        55,
+        59,
+        62,
+        66
+      ],
+      "strings": [
+        55,
+        59,
+        62,
+        66
+      ],
+      "saw": [
+        52,
+        55,
+        59,
+        62,
+        66
+      ]
+    },
+    {
+      "name": "Cmaj9",
+      "bass": 36,
+      "low": 48,
+      "rhodes": [
+        52,
+        55,
+        59,
+        62,
+        64
+      ],
+      "strings": [
+        55,
+        59,
+        62,
+        64
+      ],
+      "saw": [
+        52,
+        55,
+        59,
+        62,
+        64
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "name": "intro",
+      "b": [
+        0,
+        4
+      ]
+    },
+    {
+      "name": "groove_verse",
+      "b": [
+        4,
+        12
+      ]
+    },
+    {
+      "name": "build1",
+      "b": [
+        12,
+        16
+      ]
+    },
+    {
+      "name": "drop1",
+      "b": [
+        16,
+        24
+      ]
+    },
+    {
+      "name": "breakdown",
+      "b": [
+        24,
+        30
+      ]
+    },
+    {
+      "name": "build2",
+      "b": [
+        30,
+        34
+      ]
+    },
+    {
+      "name": "drop2_lift",
+      "b": [
+        34,
+        42
+      ]
+    },
+    {
+      "name": "outro",
+      "b": [
+        42,
+        46
+      ]
+    }
+  ],
+  "supersaw": {
+    "voices": 7,
+    "detuneCents": 18,
+    "lpHz": 4800
+  },
+  "exciter": {
+    "hpHz": 3200,
+    "drive": 2,
+    "relDb": -13
+  },
+  "levels": {
+    "rhodes_chords": 0.34,
+    "piano_lead": 0.4,
+    "pluck": 0.16,
+    "strings": 0.34,
+    "saw": 0.2,
+    "bass": 0.24,
+    "kick": 0.44,
+    "snare": 0.2,
+    "build": 0.08,
+    "swell": 0.08
+  },
+  "master": {
+    "verbMix": 0.05,
+    "verbRt": 1.9,
+    "airHz": 7000,
+    "airDb": 5,
+    "lowHz": 110,
+    "lowDb": -3,
+    "presence": [
+      3200,
+      0.9,
+      -1.5
+    ],
+    "drive": 1.05,
+    "sideHp": 140,
+    "fadeInSec": 0.02,
+    "fadeOutSec": 2.3,
+    "targetLufs": -17,
+    "tpCeil": -2
+  }
+}

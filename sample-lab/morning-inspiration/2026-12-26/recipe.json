@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-26",
+  "title": "Open Harbor",
+  "key": "G major",
+  "bpm": 106,
+  "bars": 40,
+  "tailSec": 3,
+  "drumsIn": 4,
+  "category": "pad",
+  "chosen_skills": [
+    "pad-phaser-notch-comb-movement",
+    "fm-pm-phase-distortion-sync-synthesis",
+    "drum-synthesis-and-hybrid-percussion",
+    "risers-impacts-transition-fx"
+  ],
+  "levels": {
+    "phaser_pad": 0.35,
+    "strings": 0.25,
+    "fm_ep": 0.3,
+    "fm_chimes": 0.16,
+    "guitar_arp": 0.19,
+    "piano_lead": 0.36,
+    "bass_sub": 0.26,
+    "bass_mid": 0.15,
+    "kick": 0.42,
+    "snare": 0.3,
+    "perc": 0.17,
+    "fx": 0.18
+  },
+  "sidechain": {
+    "bassDepth": 0.56,
+    "bassRelSec": 0.15,
+    "midDepth": 0.22,
+    "midRelSec": 0.11
+  },
+  "master": {
+    "verbMix": 0.16,
+    "verbRt": 2.4,
+    "airHz": 5200,
+    "airDb": 6,
+    "lowHz": 110,
+    "lowDb": 0,
+    "presence": [
+      2900,
+      0.85,
+      2,
+      "peak"
+    ],
+    "drive": 1.14,
+    "sideHp": 135,
+    "fadeInSec": 0.35,
+    "fadeOutSec": 2.8,
+    "targetLufs": -17,
+    "tpCeil": -1.5
+  }
+}
