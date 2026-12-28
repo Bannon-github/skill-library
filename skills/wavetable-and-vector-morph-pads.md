@@ -235,3 +235,12 @@ Source: [How to make interesting pads in Vital](https://www.youtube.com/watch?v=
 - FX 1-3: chorus (8 voices, subtle mix); phaser at the same 32-bar rate, small stereo offset; distortion mixed low so chord tones interact.
 - FX 4-5: multiband compressor in 2-band mode (low/high, one crossover) at ~50% mix for steady lows and high detail; EQ with one cut band whose frequency follows the played note (note/key modulator).
 - FX 6-7: delay dotted 1/4, mono, high feedback (ours: 50-60%) so notes smear into the next; reverb with mix brought down. A/B dry vs full chain on a chord progression.
+
+### Animate a wavetable pad: non-retriggering LFO on both wavetable positions with an LFO attack, the same LFO inverted on oscillator pans, a high-pass envelope slope, and noise-unison air that fades in
+Source: [Ableton Live 10 304: Wavetable Explored - 15. Animating A Pad](https://www.youtube.com/watch?v=C9XS3gjkhVU) · was `animated-wavetable-pad-nonretrig-lfo-position-with-attack-inverted-pan-hp-envelope-slope-and-fading-in-noise-unison`
+- Assign LFO 1 to oscillator 1 wavetable position and also to oscillator 2 position. Turn LFO retrigger off and sync the LFO to tempo.
+- If the motion is too intense, lower the modulation amounts; then add an attack time to the LFO so the position movement starts gentle and gains intensity as the note is held.
+- Pan the oscillators apart and assign the same LFO to their panning with inverted modulation, so as wavetable positions change the sound also moves between speakers.
+- Add a high-pass filter (pads rarely need much low end) and apply an envelope to its frequency, making sure the envelope targets frequency, not resonance. Shape about a 1.5 s slope from the peak down to the set cutoff; reduce the envelope amount slightly if needed.
+- Lengthen the filter envelope release so the filter sweeps back up when the note is released, and raise sustain so the cutoff does not dip all the way down (source mentions ~412 Hz as too far).
+- Add noise-type unison for airiness and breath at the top; apply an envelope to the unison amount with sustain high so the unison fades in rather than starting immediately.

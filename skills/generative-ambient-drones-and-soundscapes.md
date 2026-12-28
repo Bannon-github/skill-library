@@ -215,3 +215,15 @@ Source: [Live Ambient Looping Ableton Live Tutorial](https://www.youtube.com/wat
 - Put different effects after each delay, ideally complementary ones such as an auto-filter (low-pass that removes highs) on one side and a treble-adding texture/erosion-style effect on the other; record on one side, then crossfade to the other to commit the loop into the other effect chain, and keep passing it back and forth.
 - Optionally send both loopers and the live input to an independent reverb send for space. Try the crossfader in the middle for glassy, lo-fi blends; choose a dipped crossfader curve for a controlled slow fade, or constant power to recover level that effects have reduced.
 - Record the output of one delay to a new audio track once an interesting loop, sweep or texture has developed, and save it for later production use.
+
+### Make a pad/atmosphere loop on a musical bar length: pick a stable section, stretch to 2/4/8 bars, overlap the restored start over the end, consolidate to inspect the summed seam, then hide repetition with non-repeating modulation
+Source: [Infinite Loop Atmospheres - Psytrance Tutorial Ableton](https://www.youtube.com/watch?v=UwkOSag2-z0) · was `pad-atmosphere-bar-length-loop-overlap-restored-start-consolidated-seam-check-and-non-repeating-modulation`
+- Listen to the whole pad and find a stable section: skip the attack ramp at the start and the release at the end (keep them aside if you want the original beginning/ending), and avoid sections containing recognisable one-off sounds.
+- Choose a region that makes musical sense as a phrase, and aim for a loop length of 2, 4 or 8 bars (a division of 16), not an odd length like 3.75 bars. Stretch the region to that bar length if needed; cut at zero crossings.
+- Duplicate the region and check the plain join: look at waveform direction (if the start goes up, the end should go down), including the larger overall shape, not just one cycle; add fades if there is a small click.
+- Make the overlap seam: trim the start of the loop region; the removed part is what you crossfade. Drag the clip start backwards to restore the removed beginning so it overlaps the end of the same loop (an 'infinity' overlap of start and end).
+- Consolidate/bounce the overlap so you see the summed waveform, with warp off so nothing alters it; inspect the seam for small discontinuities. Keep everything on one track so the overlap actually sums.
+- If the seam does not fit, nudge the restored beginning until it resolves nicely, then stretch again to the exact bar length and try a different warp mode if a tiny pop remains.
+- Optional: put the original pad attack in front of the loop and fade it in fully (long fade) into the loop; then loop the body to the end.
+- Hide the repetition: add modulation that does not repeat on the loop cycle, e.g. a chorus at an unsynced rate, or a noise texture whose frequency is moved by a slow LFO; layer another texture/noise if useful.
+- Blend with a little delay and reverb to smear the loop, compress gently, and EQ down any recognisable artefact (source: an ugly sound around 200-300 Hz). Judge in context with the other track elements.

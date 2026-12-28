@@ -1,0 +1,59 @@
+  [hiwC05zMaFw] Q0 pipeline env importable? -> yes
+  [hiwC05zMaFw] Q1 transcript already saved? -> no  => fetch via track ladder
+  [hiwC05zMaFw] Q2 track ladder produced English text? -> no
+  [hiwC05zMaFw] Q2b rate-limited / IP-blocked after backoff? -> yes  => DEFER to pipeline/queue/deferred.json; retry later or Matt sets YT_TRANSCRIPT_PROXY
+  [hiwC05zMaFw] OUTCOME DEFER_rate_limited
+  [eBMJ05ybRL8] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [eBMJ05ybRL8] OUTCOME DEFER_rate_limited
+  [xr6fx9F3f2I] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [xr6fx9F3f2I] OUTCOME DEFER_rate_limited
+  [C9XS3gjkhVU] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [C9XS3gjkhVU] OUTCOME DEFER_rate_limited
+  [ss0nUoE17yg] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [ss0nUoE17yg] OUTCOME DEFER_rate_limited
+  [lPgJvSvxH3o] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [lPgJvSvxH3o] OUTCOME DEFER_rate_limited
+[
+ {
+  "video_id": "hiwC05zMaFw",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "eBMJ05ybRL8",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "xr6fx9F3f2I",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "C9XS3gjkhVU",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "ss0nUoE17yg",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "lPgJvSvxH3o",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ }
+]

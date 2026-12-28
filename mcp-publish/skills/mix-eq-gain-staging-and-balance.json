@@ -80,6 +80,12 @@
         "video_id": "CrYj3TMIj3Q",
         "url": "https://www.youtube.com/watch?v=CrYj3TMIj3Q",
         "title": "How to Balance Kick, Snare, and Bass Like a PRO"
+      },
+      {
+        "from_skill": "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz",
+        "video_id": "F8Kin7YtZXA",
+        "url": "https://www.youtube.com/watch?v=F8Kin7YtZXA",
+        "title": "Still Layering Kick and Bass Without This? No Wonder It Sounds Muddy"
       }
     ]
   },
@@ -335,6 +341,19 @@
         "Switch the master meter to VU Standard (optionally using a temporary 4-on-the-floor kick and 8th/16th bass pattern for steady readings): solo the kick and adjust the meter's pre-gain knob until the kick reads -3 VU, then play kick and bass together and adjust the bass channel fader until simultaneous kick+bass hits read 0 VU.",
         "Fine-tune the bass fader by ear without touching the kick fader, reset the meter to default, restore your song's actual kick/bass patterns, and do small recalibrations as you add EQ and compression."
       ]
+    },
+    {
+      "from_skill": "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz",
+      "name": "Kick and bass separation: FET compression with slow attack, transient-shaper gating of the kick tail, opto compression on bass, Pultec-style cut-and-boost at 60 Hz, 20 Hz low cut on kick",
+      "goal": "Make kick and bass slam without masking: decide which leads (usually the kick), compress the kick with a FET compressor at 4:1, about 3 dB gain reduction, slow attack and quick release so transients pass, shorten the kick decay tail with a transient shaper's sustain/gate control, compress the bass with a fast opto compressor for harmonics, apply a Pultec-style cut-and-boost around 60 Hz (boost then attenuate to round the low end), and put a simple 20 Hz low cut on the kick.",
+      "steps": [
+        "Decide which of kick or bass leads; usually the kick drives the track.",
+        "Kick: FET compressor, 4:1, ~3 dB gain reduction, slow attack, quick release so the transient passes.",
+        "Shorten the kick's decay tail with a transient shaper sustain control (gate-like), e.g. down toward 20.",
+        "Bass: opto compressor, a fast model, to bring out harmonics.",
+        "Bass EQ: Pultec-style boost around 60 Hz (source ~5 dB) and use attenuation to round it by trimming neighbouring frequencies.",
+        "Kick: low cut at 20 Hz."
+      ]
     }
   ],
   "merged_from": [
@@ -349,7 +368,8 @@
     "pad-vs-drone-roles-aux-verb-as-cohesion-layer-ensemble-split-octave-displace-tuned-field-drone-octave-copy-top-down-mix-drone-last",
     "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
     "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
-    "three-mode-meter-calibration-for-kick-snare-and-bass-balance"
+    "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
+    "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz"
   ],
   "tags": [
     "balance",
@@ -399,6 +419,7 @@
     "pad-vs-drone-roles-aux-verb-as-cohesion-layer-ensemble-split-octave-displace-tuned-field-drone-octave-copy-top-down-mix-drone-last",
     "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
     "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
-    "three-mode-meter-calibration-for-kick-snare-and-bass-balance"
+    "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
+    "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz"
   ]
 }

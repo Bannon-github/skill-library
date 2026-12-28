@@ -132,3 +132,12 @@ Source: [How to Balance Kick, Snare, and Bass Like a PRO](https://www.youtube.co
 - Solo kick and snare together, fine-tune the snare fader by ear if needed without touching the kick fader, and reset the meter plugin to default.
 - Switch the master meter to VU Standard (optionally using a temporary 4-on-the-floor kick and 8th/16th bass pattern for steady readings): solo the kick and adjust the meter's pre-gain knob until the kick reads -3 VU, then play kick and bass together and adjust the bass channel fader until simultaneous kick+bass hits read 0 VU.
 - Fine-tune the bass fader by ear without touching the kick fader, reset the meter to default, restore your song's actual kick/bass patterns, and do small recalibrations as you add EQ and compression.
+
+### Kick and bass separation: FET compression with slow attack, transient-shaper gating of the kick tail, opto compression on bass, Pultec-style cut-and-boost at 60 Hz, 20 Hz low cut on kick
+Source: [Still Layering Kick and Bass Without This? No Wonder It Sounds Muddy](https://www.youtube.com/watch?v=F8Kin7YtZXA) · was `kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz`
+- Decide which of kick or bass leads; usually the kick drives the track.
+- Kick: FET compressor, 4:1, ~3 dB gain reduction, slow attack, quick release so the transient passes.
+- Shorten the kick's decay tail with a transient shaper sustain control (gate-like), e.g. down toward 20.
+- Bass: opto compressor, a fast model, to bring out harmonics.
+- Bass EQ: Pultec-style boost around 60 Hz (source ~5 dB) and use attenuation to round it by trimming neighbouring frequencies.
+- Kick: low cut at 20 Hz.

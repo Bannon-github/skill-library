@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "stabby-pulsating-bass-envelope-gated-sub-sync-saw-bend-triangle-bandpass-envelope-mono-legato",
+  "name": "Stabby pulsating bass: envelope-gated sub, synced saw and bent triangle through an envelope-swept 24 dB band-pass, mono legato, distortion and top boost",
+  "goal": "Design a stabby, pulsating drum-and-bass-style bass: three basic-shape oscillators dropped in octaves (sub basic shape -1 oct with level turned down and brought in by the envelope; saw -1 oct with sync; triangle -2 oct with bend), a touch of noise, all but the sub routed through a 24 dB band-pass starting low and swept by the same envelope, then distortion, mono voice with legato to avoid clicks on overlapping notes, a high boost EQ, light chorus, optional automation of bend/sync for movement, and a reverb with lows removed.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "46sVfGKzKUo",
+    "url": "https://www.youtube.com/watch?v=46sVfGKzKUo",
+    "title": "How to Make a Stabby Bass in Vital",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube transcript via yt-dlp fallback (English) through the pipeline fetch ladder.",
+    "batch": "2026-12-28-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/46sVfGKzKUo/agent-skill-stabby-pulsating-bass-envelope-gated-sub-sync-saw-bend-triangle-bandpass-envelope-mono-legato.json"
+  },
+  "prerequisites": [
+    "A synth with three oscillators, oscillator sync and bend/wavefold-style shaping, noise, 24 dB band-pass filter, envelopes, mono/legato voice mode, distortion, EQ, chorus, reverb"
+  ],
+  "inputs": [
+    {
+      "name": "bass_notes",
+      "type": "midi",
+      "description": "Stab bass notes/pattern",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "stab_bass",
+      "type": "audio",
+      "description": "Punchy pulsating stab bass"
+    }
+  ],
+  "constraints": [
+    "Use legato/mono to avoid clicking on overlapping notes.",
+    "Portable recipe; not affiliated with any synth vendor."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Set oscillators 1-3 to basic shapes; drop osc 1 one octave. Set osc 2 to saw and osc 3 to triangle.",
+      "tool": "oscillators",
+      "expect": "Three basic sources"
+    },
+    {
+      "n": 2,
+      "action": "Lower osc 2 by one octave (-12) and osc 3 by two octaves (-24).",
+      "tool": "tuning",
+      "expect": "Stacked low octaves"
+    },
+    {
+      "n": 3,
+      "action": "Adjust sync on the saw and bend on the triangle to taste; these can be automated later for movement.",
+      "tool": "sync + bend",
+      "expect": "Harmonic edge"
+    },
+    {
+      "n": 4,
+      "action": "Turn the sub (osc 1) level down and use the envelope to modulate its level so it comes in with each note. Add a little release.",
+      "tool": "envelope -> sub level",
+      "expect": "Sub pulses with the envelope"
+    },
+    {
+      "n": 5,
+      "action": "Turn on a slight amount of noise. Route osc 2, osc 3 and noise through the filter, but not osc 1.",
+      "tool": "routing",
+      "expect": "Sub stays clean"
+    },
+    {
+      "n": 6,
+      "action": "Set the filter to 24 dB band-pass, bring cutoff down, and modulate cutoff with the envelope.",
+      "tool": "band-pass + envelope",
+      "expect": "Stabbing pulsating bass"
+    },
+    {
+      "n": 7,
+      "action": "Add distortion for pop; set voices to one and enable legato to avoid clicking when notes overlap.",
+      "tool": "distortion + mono legato",
+      "expect": "Click-free mono stab"
+    },
+    {
+      "n": 8,
+      "action": "Boost the top with an EQ high band; add a little chorus (several voices, low mix).",
+      "tool": "EQ + chorus",
+      "expect": "Brighter, slightly wide top"
+    },
+    {
+      "n": 9,
+      "action": "Optionally automate bend and sync for movement; add reverb with the lows removed.",
+      "tool": "automation + reverb",
+      "expect": "Movement and space without low mud"
+    }
+  ],
+  "verification": [
+    "Sub enters via envelope and bypasses the filter",
+    "Band-pass is envelope-swept",
+    "Overlapping notes do not click (mono legato)"
+  ],
+  "tags": [
+    "bass",
+    "stab",
+    "band-pass",
+    "sync",
+    "dnb"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://stabby-pulsating-bass-envelope-gated-sub-sync-saw-bend-triangle-bandpass-envelope-mono-legato"
+}

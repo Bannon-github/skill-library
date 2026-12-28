@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "id": "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz",
+  "name": "Kick and bass separation: FET compression with slow attack, transient-shaper gating of the kick tail, opto compression on bass, Pultec-style cut-and-boost at 60 Hz, 20 Hz low cut on kick",
+  "goal": "Make kick and bass slam without masking: decide which leads (usually the kick), compress the kick with a FET compressor at 4:1, about 3 dB gain reduction, slow attack and quick release so transients pass, shorten the kick decay tail with a transient shaper's sustain/gate control, compress the bass with a fast opto compressor for harmonics, apply a Pultec-style cut-and-boost around 60 Hz (boost then attenuate to round the low end), and put a simple 20 Hz low cut on the kick.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "F8Kin7YtZXA",
+    "url": "https://www.youtube.com/watch?v=F8Kin7YtZXA",
+    "title": "Still Layering Kick and Bass Without This? No Wonder It Sounds Muddy",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via the pipeline fetch ladder.",
+    "batch": "2026-12-28-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/F8Kin7YtZXA/agent-skill-kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz.json"
+  },
+  "prerequisites": [
+    "DAW with FET and opto compressors, transient shaper, Pultec-style EQ"
+  ],
+  "inputs": [
+    {
+      "name": "kick",
+      "type": "audio",
+      "description": "Kick track",
+      "required": true
+    },
+    {
+      "name": "bass",
+      "type": "audio",
+      "description": "Bass track",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "separated_low_end",
+      "type": "audio",
+      "description": "Kick and bass that coexist"
+    }
+  ],
+  "constraints": [
+    "Portable mixing recipe; not affiliated with plugin vendors."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Decide which of kick or bass leads; usually the kick drives the track.",
+      "tool": "listening",
+      "expect": "Clear priority"
+    },
+    {
+      "n": 2,
+      "action": "Kick: FET compressor, 4:1, ~3 dB gain reduction, slow attack, quick release so the transient passes.",
+      "tool": "FET compressor",
+      "expect": "Punch retained"
+    },
+    {
+      "n": 3,
+      "action": "Shorten the kick's decay tail with a transient shaper sustain control (gate-like), e.g. down toward 20.",
+      "tool": "transient shaper",
+      "expect": "Tail no longer muddies the bass"
+    },
+    {
+      "n": 4,
+      "action": "Bass: opto compressor, a fast model, to bring out harmonics.",
+      "tool": "opto compressor",
+      "expect": "Bass harmonics clearer"
+    },
+    {
+      "n": 5,
+      "action": "Bass EQ: Pultec-style boost around 60 Hz (source ~5 dB) and use attenuation to round it by trimming neighbouring frequencies.",
+      "tool": "Pultec EQ",
+      "expect": "Rounder low end"
+    },
+    {
+      "n": 6,
+      "action": "Kick: low cut at 20 Hz.",
+      "tool": "EQ",
+      "expect": "Sub rumble removed"
+    }
+  ],
+  "verification": [
+    "Kick transient passes the compressor",
+    "Kick tail shortened",
+    "Bass low end rounded at ~60 Hz"
+  ],
+  "tags": [
+    "mixing",
+    "kick",
+    "bass",
+    "compression",
+    "eq"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz"
+}

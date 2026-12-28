@@ -257,3 +257,15 @@ Source: [Vital BASS Sound Design: 808s, Plucks, Growls and Sub Bass](https://www
 - For a wide crossover growl/hybrid bass: load a rich multi-saw wavetable on Oscillator 1 (-12 st) routed to Filter 1 (low-pass removing fizz) and on Oscillator 2 (0 st, ~10 unison voices, 8–10% detune, lower level) routed to Filter 2 (high-pass removing sub) so low weight and top width cross over cleanly.
 - Enable spectral smear on both crossover oscillators and route two independent random modulators subtly to each oscillator's smear amount so harmonics morph organically without wobbling fundamental pitch.
 - Finish the FX chain: add subtle chorus (low mix) for glue/width, high-pass-filtered reverb (low end cut) for depth, soft-clip distortion for bite, single-band compression for dynamic control, and an optional post-FX low-pass filter to sweep the patch from aggressive growl to dark/sinister texture.
+
+### Stabby pulsating bass: envelope-gated sub, synced saw and bent triangle through an envelope-swept 24 dB band-pass, mono legato, distortion and top boost
+Source: [How to Make a Stabby Bass in Vital](https://www.youtube.com/watch?v=46sVfGKzKUo) · was `stabby-pulsating-bass-envelope-gated-sub-sync-saw-bend-triangle-bandpass-envelope-mono-legato`
+- Set oscillators 1-3 to basic shapes; drop osc 1 one octave. Set osc 2 to saw and osc 3 to triangle.
+- Lower osc 2 by one octave (-12) and osc 3 by two octaves (-24).
+- Adjust sync on the saw and bend on the triangle to taste; these can be automated later for movement.
+- Turn the sub (osc 1) level down and use the envelope to modulate its level so it comes in with each note. Add a little release.
+- Turn on a slight amount of noise. Route osc 2, osc 3 and noise through the filter, but not osc 1.
+- Set the filter to 24 dB band-pass, bring cutoff down, and modulate cutoff with the envelope.
+- Add distortion for pop; set voices to one and enable legato to avoid clicking when notes overlap.
+- Boost the top with an EQ high band; add a little chorus (several voices, low mix).
+- Optionally automate bend and sync for movement; add reverb with the lows removed.

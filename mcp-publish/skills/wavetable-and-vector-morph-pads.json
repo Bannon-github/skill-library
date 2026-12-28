@@ -134,6 +134,12 @@
         "video_id": "6IiC5jUKv4A",
         "url": "https://www.youtube.com/watch?v=6IiC5jUKv4A",
         "title": "How to make interesting pads in Vital"
+      },
+      {
+        "from_skill": "animated-wavetable-pad-nonretrig-lfo-position-with-attack-inverted-pan-hp-envelope-slope-and-fading-in-noise-unison",
+        "video_id": "C9XS3gjkhVU",
+        "url": "https://www.youtube.com/watch?v=C9XS3gjkhVU",
+        "title": "Ableton Live 10 304: Wavetable Explored - 15. Animating A Pad"
       }
     ]
   },
@@ -528,6 +534,19 @@
         "FX 4-5: multiband compressor in 2-band mode (low/high, one crossover) at ~50% mix for steady lows and high detail; EQ with one cut band whose frequency follows the played note (note/key modulator).",
         "FX 6-7: delay dotted 1/4, mono, high feedback (ours: 50-60%) so notes smear into the next; reverb with mix brought down. A/B dry vs full chain on a chord progression."
       ]
+    },
+    {
+      "from_skill": "animated-wavetable-pad-nonretrig-lfo-position-with-attack-inverted-pan-hp-envelope-slope-and-fading-in-noise-unison",
+      "name": "Animate a wavetable pad: non-retriggering LFO on both wavetable positions with an LFO attack, the same LFO inverted on oscillator pans, a high-pass envelope slope, and noise-unison air that fades in",
+      "goal": "Make a held wavetable pad chord evolve over time: drive both oscillators' wavetable positions from one synced LFO with retrigger off and moderate depth, give that LFO an attack so modulation intensity grows while the note is held, pan the two oscillators apart and modulate their pans with the same LFO in inverted directions so timbre change and stereo movement are linked, add a high-pass filter moved by an envelope with a ~1.5 s slope (adjust sustain so it does not dip too far, lengthen release so the filter sweeps back on note release), and add noise-type unison for airy top end with an envelope fading the unison amount in. Delta vs existing wavetable-pad variants: the LFO attack ramp on position depth plus inverted L/R pan from the same LFO, and envelope-faded noise unison.",
+      "steps": [
+        "Assign LFO 1 to oscillator 1 wavetable position and also to oscillator 2 position. Turn LFO retrigger off and sync the LFO to tempo.",
+        "If the motion is too intense, lower the modulation amounts; then add an attack time to the LFO so the position movement starts gentle and gains intensity as the note is held.",
+        "Pan the oscillators apart and assign the same LFO to their panning with inverted modulation, so as wavetable positions change the sound also moves between speakers.",
+        "Add a high-pass filter (pads rarely need much low end) and apply an envelope to its frequency, making sure the envelope targets frequency, not resonance. Shape about a 1.5 s slope from the peak down to the set cutoff; reduce the envelope amount slightly if needed.",
+        "Lengthen the filter envelope release so the filter sweeps back up when the note is released, and raise sustain so the cutoff does not dip all the way down (source mentions ~412 Hz as too far).",
+        "Add noise-type unison for airiness and breath at the top; apply an envelope to the unison amount with sustain high so the unison fades in rather than starting immediately."
+      ]
     }
   ],
   "merged_from": [
@@ -551,7 +570,8 @@
     "lush-dual-saw-filter-env-nonretrigger-lfo-pad",
     "three-band-wavetable-rack-counter-lfo-position-glue-reverb-saturate-reverb-macro-drive",
     "rising-dark-intro-pad-inverted-1-bar-lfo-opens-cutoff-wt-position-saw-to-square-mirrored-2nd-osc-vowel-3rd-osc-looped-env-resonant-filter-pm-depth-rises-tube-large-verb-long-release-sidechain-sample-delay-width",
-    "complex-wavetable-pad-unison-per-voice-table-spectral-distortion-spread-centre-voices-drop-octave-stereo-random-wt-and-cutoff-ring-mod-fm-river-noise-synced-32-bar-lfo-matched-phaser-note-tracked-eq"
+    "complex-wavetable-pad-unison-per-voice-table-spectral-distortion-spread-centre-voices-drop-octave-stereo-random-wt-and-cutoff-ring-mod-fm-river-noise-synced-32-bar-lfo-matched-phaser-note-tracked-eq",
+    "animated-wavetable-pad-nonretrig-lfo-position-with-attack-inverted-pan-hp-envelope-slope-and-fading-in-noise-unison"
   ],
   "tags": [
     "additive",
@@ -610,6 +630,7 @@
     "lush-dual-saw-filter-env-nonretrigger-lfo-pad",
     "three-band-wavetable-rack-counter-lfo-position-glue-reverb-saturate-reverb-macro-drive",
     "rising-dark-intro-pad-inverted-1-bar-lfo-opens-cutoff-wt-position-saw-to-square-mirrored-2nd-osc-vowel-3rd-osc-looped-env-resonant-filter-pm-depth-rises-tube-large-verb-long-release-sidechain-sample-delay-width",
-    "complex-wavetable-pad-unison-per-voice-table-spectral-distortion-spread-centre-voices-drop-octave-stereo-random-wt-and-cutoff-ring-mod-fm-river-noise-synced-32-bar-lfo-matched-phaser-note-tracked-eq"
+    "complex-wavetable-pad-unison-per-voice-table-spectral-distortion-spread-centre-voices-drop-octave-stereo-random-wt-and-cutoff-ring-mod-fm-river-noise-synced-32-bar-lfo-matched-phaser-note-tracked-eq",
+    "animated-wavetable-pad-nonretrig-lfo-position-with-attack-inverted-pan-hp-envelope-slope-and-fading-in-noise-unison"
   ]
 }

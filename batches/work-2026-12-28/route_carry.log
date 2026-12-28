@@ -1,0 +1,60 @@
+  [bZjzOSqWn1s] Q0 pipeline env importable? -> yes
+  [bZjzOSqWn1s] Q1 transcript already saved? -> no  => fetch via track ladder
+  [bZjzOSqWn1s] Q2 track ladder produced English text? -> no
+  [bZjzOSqWn1s] Q2d machine translation failed? -> yes  => STOP; original words kept; try --backend libretranslate or another package
+  [bZjzOSqWn1s] OUTCOME STOP_translation_failed
+  [uUOXzvOa7po] Q0 pipeline env importable? -> yes
+  [uUOXzvOa7po] Q1 transcript already saved? -> no  => fetch via track ladder
+  [uUOXzvOa7po] Q2 track ladder produced English text? -> yes
+  [uUOXzvOa7po] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [uUOXzvOa7po] Q4 English text is a translation? -> no
+  [uUOXzvOa7po] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [uUOXzvOa7po] Q6 term graph built? -> yes
+  [uUOXzvOa7po] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [uUOXzvOa7po] OUTCOME CANDIDATES_READY
+  [46sVfGKzKUo] Q0 pipeline env importable? -> yes
+  [46sVfGKzKUo] Q1 transcript already saved? -> no  => fetch via track ladder
+  [46sVfGKzKUo] Q2 track ladder produced English text? -> no
+  [46sVfGKzKUo] Q2b rate-limited / IP-blocked after backoff? -> yes  => DEFER to pipeline/queue/deferred.json; retry later or Matt sets YT_TRANSCRIPT_PROXY
+  [46sVfGKzKUo] OUTCOME DEFER_rate_limited
+  [F8Kin7YtZXA] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [F8Kin7YtZXA] OUTCOME DEFER_rate_limited
+  [UwkOSag2-z0] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [UwkOSag2-z0] OUTCOME DEFER_rate_limited
+[
+ {
+  "video_id": "bZjzOSqWn1s",
+  "outcome": "STOP_translation_failed",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "uUOXzvOa7po",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "46sVfGKzKUo",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "F8Kin7YtZXA",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "UwkOSag2-z0",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ }
+]

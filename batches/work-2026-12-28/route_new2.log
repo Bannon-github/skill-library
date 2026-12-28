@@ -1,0 +1,107 @@
+  [hiwC05zMaFw] Q0 pipeline env importable? -> yes
+  [hiwC05zMaFw] Q1 transcript already saved? -> yes  => reuse saved transcript
+  [hiwC05zMaFw] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [hiwC05zMaFw] Q4 English text is a translation? -> no
+  [hiwC05zMaFw] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [hiwC05zMaFw] Q6 term graph built? -> yes
+  [hiwC05zMaFw] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [hiwC05zMaFw] OUTCOME CANDIDATES_READY
+  [eBMJ05ybRL8] Q0 pipeline env importable? -> yes
+  [eBMJ05ybRL8] Q1 transcript already saved? -> yes  => reuse saved transcript
+  [eBMJ05ybRL8] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [eBMJ05ybRL8] Q4 English text is a translation? -> no
+  [eBMJ05ybRL8] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [eBMJ05ybRL8] Q6 term graph built? -> yes
+  [eBMJ05ybRL8] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [eBMJ05ybRL8] OUTCOME CANDIDATES_READY
+  [xr6fx9F3f2I] Q0 pipeline env importable? -> yes
+  [xr6fx9F3f2I] Q1 transcript already saved? -> yes  => reuse saved transcript
+  [xr6fx9F3f2I] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [xr6fx9F3f2I] Q4 English text is a translation? -> no
+  [xr6fx9F3f2I] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [xr6fx9F3f2I] Q6 term graph built? -> yes
+  [xr6fx9F3f2I] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [xr6fx9F3f2I] OUTCOME CANDIDATES_READY
+  [C9XS3gjkhVU] Q0 pipeline env importable? -> yes
+  [C9XS3gjkhVU] Q1 transcript already saved? -> yes  => reuse saved transcript
+  [C9XS3gjkhVU] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [C9XS3gjkhVU] Q4 English text is a translation? -> no
+  [C9XS3gjkhVU] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [C9XS3gjkhVU] Q6 term graph built? -> yes
+  [C9XS3gjkhVU] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [C9XS3gjkhVU] OUTCOME CANDIDATES_READY
+  [ss0nUoE17yg] Q0 pipeline env importable? -> yes
+  [ss0nUoE17yg] Q1 transcript already saved? -> yes  => reuse saved transcript
+  [ss0nUoE17yg] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [ss0nUoE17yg] Q4 English text is a translation? -> no
+  [ss0nUoE17yg] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [ss0nUoE17yg] Q6 term graph built? -> yes
+  [ss0nUoE17yg] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [ss0nUoE17yg] OUTCOME CANDIDATES_READY
+  [lPgJvSvxH3o] Q0 pipeline env importable? -> yes
+  [lPgJvSvxH3o] Q1 transcript already saved? -> yes  => reuse saved transcript
+  [lPgJvSvxH3o] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [lPgJvSvxH3o] Q4 English text is a translation? -> no
+  [lPgJvSvxH3o] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [lPgJvSvxH3o] Q6 term graph built? -> yes
+  [lPgJvSvxH3o] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [lPgJvSvxH3o] OUTCOME CANDIDATES_READY
+  [k9medHcwx-E] Q0 pipeline env importable? -> yes
+  [k9medHcwx-E] Q1 transcript already saved? -> yes  => reuse saved transcript
+  [k9medHcwx-E] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [k9medHcwx-E] Q4 English text is a translation? -> no
+  [k9medHcwx-E] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [k9medHcwx-E] Q6 term graph built? -> yes
+  [k9medHcwx-E] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [k9medHcwx-E] OUTCOME CANDIDATES_READY
+[
+ {
+  "video_id": "hiwC05zMaFw",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "blender"
+ },
+ {
+  "video_id": "eBMJ05ybRL8",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "xr6fx9F3f2I",
+  "outcome": "CANDIDATES_READY",
+  "route": "manual-target",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "C9XS3gjkhVU",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "ss0nUoE17yg",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "lPgJvSvxH3o",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "k9medHcwx-E",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ }
+]

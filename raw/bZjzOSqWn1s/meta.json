@@ -1,0 +1,53 @@
+{
+  "video_id": "bZjzOSqWn1s",
+  "title": "Learn Live: Phaser-Flanger",
+  "url": "https://www.youtube.com/watch?v=bZjzOSqWn1s",
+  "fetched_at": "2026-12-28T16:25:11.040979+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Ableton",
+  "duration": 384,
+  "ok": true,
+  "cue_count": 83,
+  "route": "manual-target",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": false,
+  "transcript_kind": "manual",
+  "transcript_path": "/workspace/skill-library/raw/bZjzOSqWn1s/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/bZjzOSqWn1s/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en",
+        "fr-FR(auto)",
+        "de-DE(auto)",
+        "hi(auto)",
+        "id(auto)",
+        "it(auto)",
+        "pt-BR(auto)",
+        "es-US(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "1:manual-target:en"
+      ]
+    },
+    {
+      "q": "fetch manual-target (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

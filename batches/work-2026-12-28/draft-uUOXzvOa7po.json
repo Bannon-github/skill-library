@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "id": "ambient-blueprint-brief-dummy-clip-role-map-short-bass-idea-stretched-slow-time-minute-arc-shared-reverb-glue",
+  "name": "Ambient track blueprint: written brief, dummy-clip role map, short bass idea stretched into slow time, minute-by-minute arc, one shared reverb as glue",
+  "goal": "Turn an ambient idea into a finished 5-7 minute piece: write a short brief (type, mood, length, main sounds), lay dummy MIDI clips per role (soundscape, pad, bass, sequence, lead, ear candy) to map where each part opens, expands, shifts and resolves, sketch the bass as a short one-bar idea and stretch its notes over many bars so it works in slow time, follow a minute-by-minute arc (atmosphere -> bass -> sparse lead -> peak without overcrowding -> lead leaves first, then sequence softens), paste the same reverb on every layer so they share one space, and finish by refining transitions and removing anything that distracts from the emotional centre. Delta vs the outline-first ambient bar-map variant: dummy clips are placed by ear before any notes, the bass is auditioned short then time-stretched, and the arc is planned in minutes with a defined exit order.",
+  "domain": "cinematic-synth",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "uUOXzvOa7po",
+    "url": "https://www.youtube.com/watch?v=uUOXzvOa7po",
+    "title": "The Ambient Track Blueprint: How to Turn an Idea Into a Finished Piece",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript (original audio) via the pipeline fetch ladder.",
+    "batch": "2026-12-28-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/uUOXzvOa7po/agent-skill-ambient-blueprint-brief-dummy-clip-role-map-short-bass-idea-stretched-slow-time-minute-arc-shared-reverb-glue.json"
+  },
+  "prerequisites": [
+    "A DAW with MIDI clips and time-stretching of notes/clips (any DAW)",
+    "Sound sources for: evolving soundscape/drone, slow pad, warm bass, simple sequence, soft lead, sparse high 'ear candy' texture",
+    "One shared reverb (send or copied instance)"
+  ],
+  "inputs": [
+    {
+      "name": "brief",
+      "type": "text",
+      "description": "Track type, mood/emotion, approximate length (e.g. 5-7 min), main synths/techniques",
+      "required": true
+    },
+    {
+      "name": "key",
+      "type": "string",
+      "description": "Key/scale for all parts (source: B minor)",
+      "required": true
+    },
+    {
+      "name": "tempo",
+      "type": "number",
+      "description": "Slow tempo (source: 76 BPM; ~129 bars = 7 minutes)",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "ambient_arrangement",
+      "type": "arrangement",
+      "description": "Finished ambient piece with role-mapped sections following the minute arc"
+    }
+  ],
+  "constraints": [
+    "Think in slow time: ambient is listened to inwardly, so long notes, long envelopes and slow modulation matter more than event density.",
+    "Emotion also comes from the lack of elements; do not overcrowd the peak.",
+    "Keep the lead soft and in a warm/mid register (soft synth lead, glassy pluck, airy line); avoid shrill high leads.",
+    "Keep pitch steady; do not add random pitch modulation to the ear-candy layer.",
+    "Portable arrangement workflow; not affiliated with any plugin vendor. Preset names from the video are omitted; recreate with any synth/DAW or Web Audio."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Write the brief before adding layers: track type, mood/emotion, approximate length, and the main synths or techniques (e.g. deep bassline, melodic leads that float in and out, top ear candy, a sequence underneath). Optionally expand it into a short descriptive outline of how the track should feel.",
+      "tool": "notes / text",
+      "expect": "A creative centre exists before the session fills with sounds"
+    },
+    {
+      "n": 2,
+      "action": "Sketch the initial shape with dummy MIDI clips, one per role: soundscape, pad, bass, sequence, lead, ear candy. Place and duplicate clips to mark where each role opens, expands, shifts and resolves across the full length (source: 5-7 minutes). No notes needed yet.",
+      "tool": "DAW arrangement view + empty MIDI clips",
+      "expect": "Timeline visibly looks like a track, not a loop"
+    },
+    {
+      "n": 3,
+      "action": "Fill the soundscape first with long, slow notes in the key; it sets the mood and holds the track. Keep it floaty and dark-ish (source pulls the soundscape filter down to about 215 Hz).",
+      "tool": "soundscape synth + long MIDI notes",
+      "expect": "Mood is established before other layers"
+    },
+    {
+      "n": 4,
+      "action": "Add the pad where the dummy pad clip sits, using long held notes/chords in the key, with slow filter motion.",
+      "tool": "pad synth",
+      "expect": "Pad enters at its planned position and blends with the soundscape"
+    },
+    {
+      "n": 5,
+      "action": "Design the bass in short time: make a one-bar clip, find the notes that work, then stretch those notes out (double, triple, up to ~16 bars) so each note lasts several bars. Use a 24 dB low-pass, light narrow unison, drop an octave, a free-running slow LFO (source: 8/1) on cutoff at low depth, long attack/decay/release and few voices (source: 2).",
+      "tool": "bass synth + clip/note stretching",
+      "expect": "Warm, rounded, heavy bass that stays interesting over minutes without being aggressive"
+    },
+    {
+      "n": 6,
+      "action": "Sketch the lead off the grid: turn on draw mode, turn snap off, and draw floating phrases starting from the root so phrases can enter and leave anywhere. Keep it sparse, breath-like, only at key moments, answering the bass and sequence.",
+      "tool": "MIDI editor, snap off",
+      "expect": "Sparse lead phrases that float in and out"
+    },
+    {
+      "n": 7,
+      "action": "Plan the arc by minutes (source, ~7 min): 0:00-1:00 atmosphere, distant texture, faint hint of sequence; 1:00-2:30 deep bass enters and grounds the track; 2:30-4:00 sparse memorable lead, sequence more noticeable but restrained; 4:00-5:30 emotional peak without overcrowding; 5:30-7:00 pull elements away, lead disappears first, then soften the sequence, leaving bass, atmosphere and fading top remnants.",
+      "tool": "arrangement",
+      "expect": "Clear build to a peak and a defined exit order"
+    },
+    {
+      "n": 8,
+      "action": "Add the sequence: start small (2-4 bars), simple eighth- or sixteenth-note pattern drawn by hand; give it slow movement (source extends an LFO to a 4-bar cycle). Place it per the dummy sequence clips, including a return near the end.",
+      "tool": "sequence synth",
+      "expect": "Restrained moving undercurrent"
+    },
+    {
+      "n": 9,
+      "action": "Add ear candy: sparse, slow, high-texture notes sprinkled periodically (middle for sure), kept in a limited range (source: B1-B4) and slowed down; keep it steady, not random-pitch.",
+      "tool": "generative/texture instrument",
+      "expect": "Occasional harmonic interest on top without clutter"
+    },
+    {
+      "n": 10,
+      "action": "Glue: copy the same reverb onto the lead and other layers (the dry lead sits apart until it shares the soundscape's reverb). Check the overall arc on a spectrum analyser on the master.",
+      "tool": "shared reverb + spectrum analyser",
+      "expect": "All layers sound like one space"
+    },
+    {
+      "n": 11,
+      "action": "Bring it into a cohesive whole: step back and listen, refine transitions, remove anything that distracts from the emotional centre, balance layers, and make sure each sound has a reason to exist.",
+      "tool": "listening pass",
+      "expect": "Mood, arrangement, sound design, melody and mix support the same feeling"
+    }
+  ],
+  "verification": [
+    "Dummy role clips exist across the full length before notes are written",
+    "Bass notes last multiple bars (stretched from a short sketch) with long envelopes",
+    "Lead phrases are sparse and off-grid; lead exits before the sequence in the outro",
+    "Peak section is not overcrowded",
+    "Lead and other layers share the same reverb as the soundscape"
+  ],
+  "tags": [
+    "ambient",
+    "arrangement",
+    "song-structure",
+    "blueprint",
+    "slow-time",
+    "shared-reverb",
+    "cinematic"
+  ],
+  "curriculum_ids": [
+    "cinematic-synth"
+  ],
+  "mcp_resource": "skill://ambient-blueprint-brief-dummy-clip-role-map-short-bass-idea-stretched-slow-time-minute-arc-shared-reverb-glue"
+}

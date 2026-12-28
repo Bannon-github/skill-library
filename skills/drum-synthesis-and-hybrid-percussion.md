@@ -312,3 +312,16 @@ Source: [FM Snare Drum Synthesis [Sound Design // Tutorial]](https://www.youtube
 - Route all layers (fundamental, partials, transient, noise 1, noise 2) to a snare bus and blend them. Add small-room reverbs at low mix (about 15% on the fundamental; a darker small room with a bit more time on the partials to suggest room ring; a natural small room on the high layer).
 - Polish the bus: distortion, snare-style compression, EQ high-passing below about 100 Hz with a small boost near the ~198 Hz fundamental and a general high brightening, then a transient shaper (fairly quick, some pump, optional clip to 0 dB; sustain sets tight vs roomy), multiband compression if not too extreme, a little more overdrive, and a short natural small-studio reverb around 15%.
 - Add pitch decay: enable the pitch envelope on the fundamental and partials (in ratio/pitch mode rather than fixed-Hz offset) with different small ratios per operator, giving a snap and pitch decay. Re-balance layers (more ringing, more noise, classic ~200 Hz snare) or retune the fundamental and partials for variations, and save as a template.
+
+### Dark cinematic pulsating rhythmic synth: retriggered 1/8 upward pitch-drop LFO on a sine sub, drawn spiky cutoff pattern that varies across the bar, accented noise hits, tube distortion and peak compression
+Source: [Dark Cinematic Rhythmic Synth in Xfer Serum](https://www.youtube.com/watch?v=lPgJvSvxH3o) · was `dark-cinematic-pulsating-rhythmic-synth-eighth-pitch-drop-lfo-spiky-cutoff-pattern-accented-noise-and-distortion`
+- Load a sine or near-sine (slightly harmonic) wave on oscillator 1 for one held low note.
+- Draw LFO 1 over a 1/8-note length with a point placed so half of each pulse sits exactly on the root pitch and the attack of each pulse is higher: a pitch drop into the root. Turn retrigger on so the rhythm repeats every 1/8. Route it to global master tuning unipolar (upward only) and raise the amount to set how high the attack pitch goes.
+- Drop oscillator 1 a full octave into the sub-bass range.
+- Apply a flip-style warp partway to add edge harmonics, then add a low-pass filter and bring it down to remove the harsh highs.
+- Draw LFO 2 as a series of spikes over 1 bar (snap points to grid, bend them all down together), route it to cutoff, and vary the pattern so the rhythm is slightly different across the bar rather than identical each beat; adjust range.
+- Add a saw on oscillator 2 for upper harmonics, detuned with two voices for stereo width, an octave down; if sub-range volume movement is unwanted, move it an octave up.
+- Add bright white noise and route a 1-bar LFO with a drawn shape that accents two chosen hits (like a clap or hi-hat); keep noise level moderate.
+- Distort with tube distortion, fairly strong; bring noise back up if distortion makes it quieter. Add chorus, and a compressor to flatten harsh peaks on the accents, with makeup gain.
+- Add another LFO over 1/8 routed to both oscillators' volume at a small amount for subtle volume pulsing; optionally add extra saturation with a limiter, mixed in parallel.
+- Place cinematic impact samples, cinematic kicks and a percussion loop alongside to make the pulse feel cinematic in context.
