@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-drum-groove-programming",
+  "name": "EDM pillar 5: drum groove programming",
+  "goal": "Program the EDM drum groove for the chosen lane (four-on-the-floor, half-time, garage 2-step, DnB two-step) with swing, ghost notes and phrase-end fills, using soft percussion instead of clicking hats.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "drum-groove-programming-swing-and-ghosts",
+      "generative-rhythm-euclidean-polyrhythm"
+    ],
+    "sources": [
+      {
+        "from_skill": "future-garage-ambient-drum-groove-halftime-kick-rim-base-hat-loose-swung-accent-hats-rims-reversed-flair-hat-faded-foley-chops-lp24-kick-1k-rim-1-5k-freq-shift-self-vocode-halfnote-duck-12bit",
+        "video_id": "e4zq3HQdcIY",
+        "url": "https://www.youtube.com/watch?v=e4zq3HQdcIY",
+        "title": "Future garage / ambient drum patterns, layer by layer, plus post-processing"
+      },
+      {
+        "from_skill": "spacious-ambient-drums-accent-mapped-sparse-kick-bar-one-ghost-snares-bars-2-4-reverse-reverb-before-bar-4-only-double-tempo-grid-lfo-eq-hats-ducked-noise-bed-3s-release",
+        "video_id": "BcbSwdsC7W8",
+        "url": "https://www.youtube.com/watch?v=BcbSwdsC7W8",
+        "title": "Spacious ambient / lo-fi drums that still have character"
+      },
+      {
+        "from_skill": "velocity-and-flam-groove-on-step-sequencer",
+        "video_id": "Fj7E0DXML1o",
+        "url": "https://www.youtube.com/watch?v=Fj7E0DXML1o",
+        "title": "Drum programming Tips for ANY machine"
+      },
+      {
+        "from_skill": "genre-drum-pattern-families-tempo-map",
+        "video_id": "L0mST_BaaBA",
+        "url": "https://www.youtube.com/watch?v=L0mST_BaaBA",
+        "title": "How To Write Drums for ANY Electronic Music Genre"
+      },
+      {
+        "from_skill": "organic-downtempo-groove-kick-tom-from-kick-layered-offset-claps-shaker-family-room-sends",
+        "video_id": "3zIsQfKtUno",
+        "url": "https://www.youtube.com/watch?v=3zIsQfKtUno",
+        "title": "How to make ELECTRONICA and DOWNTEMPO like [Christian Löffler] [Cercle]"
+      },
+      {
+        "from_skill": "filtered-vibey-drum-bus-lowpass-1k-boxy-mid-tube-drive-borrowed-verb-sends-automated-long-plate-throws",
+        "video_id": "_MgJJpqxcn8",
+        "url": "https://www.youtube.com/watch?v=_MgJJpqxcn8",
+        "title": "How to Get a Vibey Filtered Drum Sound (ambient / indie mixes)"
+      },
+      {
+        "from_skill": "ambient-dub-techno-kit-sub-50hz-crushed-kick-pitched-down-rim-clap-phaser-ghosts-hard-pan-dusty-hat-crushed-break-hp-2k",
+        "video_id": "sNdpvcQqrP8",
+        "url": "https://www.youtube.com/watch?v=sNdpvcQqrP8",
+        "title": "How to make Ambient Dub Techno like Rhythm & Sound in Ableton with free plugins"
+      },
+      {
+        "from_skill": "ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass",
+        "video_id": "g11aNq3C7gg",
+        "url": "https://www.youtube.com/watch?v=g11aNq3C7gg",
+        "title": "BETTER AMBIENT DNB IN 8 MINUTES | Ableton ambient drum and bass tutorial"
+      },
+      {
+        "from_skill": "cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay",
+        "video_id": "N3L7UeMk4sk",
+        "url": "https://www.youtube.com/watch?v=N3L7UeMk4sk",
+        "title": "How to Write EPIC Cinematic Percussion (like Hans Zimmer)"
+      },
+      {
+        "from_skill": "filtered-verse-drums-dark-wet-bus-reverb",
+        "video_id": "rK-LuD36vJQ",
+        "url": "https://www.youtube.com/watch?v=rK-LuD36vJQ",
+        "title": "The Sound Of: Talos (Drums, Synths, Chords and Arrangement)"
+      },
+      {
+        "from_skill": "dual-euclidean-pulse-generators-boolean-or-xor-and-sub-rotation-track-rotate-print-to-steps-melodic-redistribute-arp-fill",
+        "video_id": "WeOuxcN0pV8",
+        "url": "https://www.youtube.com/watch?v=WeOuxcN0pV8",
+        "title": "How I Actually Use Euclidean Sequencing on Digitone 2"
+      },
+      {
+        "from_skill": "eight-layer-euclidean-weaver-drum-or-scale-melody-mode-one-scale-note-per-layer-steps-pulses-rotation-gate-drift-randomize-keep-rhythm-change-scale",
+        "video_id": "UchJGizLiLM",
+        "url": "https://www.youtube.com/watch?v=UchJGizLiLM",
+        "title": "Euclidean Weaver v1.2.0 | Generate Euclidean Rhythms and Melodies in Bitwig Studio"
+      },
+      {
+        "from_skill": "generative-rhythmic-sequence-euclid-length-phase-against-step-count-chance-rests-random-octave-degree-random-accent-release-smooth-random-filter-wt",
+        "video_id": "mb3yqXO9JiE",
+        "url": "https://www.youtube.com/watch?v=mb3yqXO9JiE",
+        "title": "Part 2: Generative Sequencing for Techno (or any other style of music)"
+      },
+      {
+        "from_skill": "pendulum-wave-arpeggio-35-lanes-e-minor-e8-to-e1-top-period-half-beat-plus-0p245pct-per-lane-note-37pct-of-period-all-start-together-realign-after-408-cycles-10-stacked-detuned-saw-layers",
+        "video_id": null,
+        "url": null,
+        "title": "Pendulum-wave arpeggio (measured from Virtual Riot \"Pendulum Sequence 2\"): one repeating short note per scale lane, lanes slightly slower going down, so the figure drifts into staircases and curves and realigns after ~408 cycles"
+      },
+      {
+        "from_skill": "risset-rhythm-endless-accelerando-tempo-doubling-fade-every-other-subdivision-half-and-third-speed-hemiola-layers-rising-gliss-dissonance",
+        "video_id": "Z-VjDxckkg8",
+        "url": "https://www.youtube.com/watch?v=Z-VjDxckkg8",
+        "title": "Recreating The Impossible Rhythm Illusion In \"The Odyssey\" Soundtrack"
+      },
+      {
+        "from_skill": "tame-generative-sequencer-constrain-scale-octave-phrase-zero-global-random-restart-points-fewer-pitches-pulses-manual-cycle-variations-random-on-last-notes",
+        "video_id": "gyhfAdy6eq8",
+        "url": "https://www.youtube.com/watch?v=gyhfAdy6eq8",
+        "title": "Torso T1: The 3 Rules That Make Generative Sequencing Musical"
+      }
+    ]
+  },
+  "theory": "Groove comes from placement and velocity, not pitch movement. Swing delays off-beat subdivisions (UK garage commonly 25-40% swing on 16ths) while kick and snare stay on the grid.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "bpm",
+      "type": "number",
+      "description": "Tempo",
+      "required": false
+    },
+    {
+      "name": "lane",
+      "type": "string",
+      "description": "Trending lane",
+      "required": false
+    },
+    {
+      "name": "drumsIn",
+      "type": "bar",
+      "description": "Bar where drums enter",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 5)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Place kick and backbeat first. Four-on-the-floor: kick on every beat, clap/snare on 2 and 4. Half-time: kick on 1, snare on 3."
+    },
+    {
+      "n": 2,
+      "action": "Garage 2-step: kick on 1 and the 'and' of 3, snare/clap on 2 and 4, swung soft percussion. Liquid DnB: two-step break (kick on 1 and the 'and' of 3, snare on 2 and 4) with softened hits."
+    },
+    {
+      "n": 3,
+      "action": "Motion without clicks: use soft shaker, brushed snare, congas, toms or rim at moderate velocities; no hi-hat streams, rapid ticks or clicks."
+    },
+    {
+      "n": 4,
+      "action": "Swing: apply 54-62% (garage up to about 25-40% of a 16th) to soft percussion subdivisions and chord stabs only; keep kick and snare on the grid."
+    },
+    {
+      "n": 5,
+      "action": "Ghost notes: soft ghost snares or percussion at 20-40% velocity in the gaps."
+    },
+    {
+      "n": 6,
+      "action": "Phrase variation: A-B-A-C across bars; a soft fill (toms, congas, brushed snare) or a short gap in the last bar of every 8-bar phrase."
+    },
+    {
+      "n": 7,
+      "action": "Builds: thin or remove the kick in the last bar before a drop; drops bring the full groove back on the downbeat."
+    },
+    {
+      "n": 8,
+      "action": "Drums enter at the bar set by the arrangement, about 10-12 s."
+    }
+  ],
+  "verification": [
+    "Kick and backbeat pattern matches the lane.",
+    "No hat/tick patterns audible or detected.",
+    "Fills at phrase ends use soft percussion."
+  ],
+  "tags": [
+    "drums",
+    "groove",
+    "swing",
+    "ghost-notes",
+    "four-on-the-floor",
+    "half-time",
+    "two-step",
+    "garage",
+    "fills",
+    "edm",
+    "edm-core",
+    "pillar-5",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-drum-groove-programming",
+  "merged_from": [
+    "drum-groove-programming-swing-and-ghosts",
+    "future-garage-ambient-drum-groove-halftime-kick-rim-base-hat-loose-swung-accent-hats-rims-reversed-flair-hat-faded-foley-chops-lp24-kick-1k-rim-1-5k-freq-shift-self-vocode-halfnote-duck-12bit",
+    "spacious-ambient-drums-accent-mapped-sparse-kick-bar-one-ghost-snares-bars-2-4-reverse-reverb-before-bar-4-only-double-tempo-grid-lfo-eq-hats-ducked-noise-bed-3s-release",
+    "velocity-and-flam-groove-on-step-sequencer",
+    "genre-drum-pattern-families-tempo-map",
+    "organic-downtempo-groove-kick-tom-from-kick-layered-offset-claps-shaker-family-room-sends",
+    "filtered-vibey-drum-bus-lowpass-1k-boxy-mid-tube-drive-borrowed-verb-sends-automated-long-plate-throws",
+    "ambient-dub-techno-kit-sub-50hz-crushed-kick-pitched-down-rim-clap-phaser-ghosts-hard-pan-dusty-hat-crushed-break-hp-2k",
+    "ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass",
+    "cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay",
+    "filtered-verse-drums-dark-wet-bus-reverb",
+    "generative-rhythm-euclidean-polyrhythm",
+    "dual-euclidean-pulse-generators-boolean-or-xor-and-sub-rotation-track-rotate-print-to-steps-melodic-redistribute-arp-fill",
+    "eight-layer-euclidean-weaver-drum-or-scale-melody-mode-one-scale-note-per-layer-steps-pulses-rotation-gate-drift-randomize-keep-rhythm-change-scale",
+    "generative-rhythmic-sequence-euclid-length-phase-against-step-count-chance-rests-random-octave-degree-random-accent-release-smooth-random-filter-wt",
+    "pendulum-wave-arpeggio-35-lanes-e-minor-e8-to-e1-top-period-half-beat-plus-0p245pct-per-lane-note-37pct-of-period-all-start-together-realign-after-408-cycles-10-stacked-detuned-saw-layers",
+    "risset-rhythm-endless-accelerando-tempo-doubling-fade-every-other-subdivision-half-and-third-speed-hemiola-layers-rising-gliss-dissonance",
+    "tame-generative-sequencer-constrain-scale-octave-phrase-zero-global-random-restart-points-fewer-pitches-pulses-manual-cycle-variations-random-on-last-notes"
+  ],
+  "aliases": [
+    "drum-groove-programming-swing-and-ghosts",
+    "future-garage-ambient-drum-groove-halftime-kick-rim-base-hat-loose-swung-accent-hats-rims-reversed-flair-hat-faded-foley-chops-lp24-kick-1k-rim-1-5k-freq-shift-self-vocode-halfnote-duck-12bit",
+    "spacious-ambient-drums-accent-mapped-sparse-kick-bar-one-ghost-snares-bars-2-4-reverse-reverb-before-bar-4-only-double-tempo-grid-lfo-eq-hats-ducked-noise-bed-3s-release",
+    "velocity-and-flam-groove-on-step-sequencer",
+    "genre-drum-pattern-families-tempo-map",
+    "organic-downtempo-groove-kick-tom-from-kick-layered-offset-claps-shaker-family-room-sends",
+    "filtered-vibey-drum-bus-lowpass-1k-boxy-mid-tube-drive-borrowed-verb-sends-automated-long-plate-throws",
+    "ambient-dub-techno-kit-sub-50hz-crushed-kick-pitched-down-rim-clap-phaser-ghosts-hard-pan-dusty-hat-crushed-break-hp-2k",
+    "ambient-breakbeat-drum-bed-filtered-top-loop-end-of-phrase-break-swap-saturated-drums-enter-with-bass",
+    "cinematic-percussion-register-density-independent-parts-velocity-contrast-focus-instrument-upbeats-slow-attack-track-delay",
+    "filtered-verse-drums-dark-wet-bus-reverb",
+    "generative-rhythm-euclidean-polyrhythm",
+    "dual-euclidean-pulse-generators-boolean-or-xor-and-sub-rotation-track-rotate-print-to-steps-melodic-redistribute-arp-fill",
+    "eight-layer-euclidean-weaver-drum-or-scale-melody-mode-one-scale-note-per-layer-steps-pulses-rotation-gate-drift-randomize-keep-rhythm-change-scale",
+    "generative-rhythmic-sequence-euclid-length-phase-against-step-count-chance-rests-random-octave-degree-random-accent-release-smooth-random-filter-wt",
+    "pendulum-wave-arpeggio-35-lanes-e-minor-e8-to-e1-top-period-half-beat-plus-0p245pct-per-lane-note-37pct-of-period-all-start-together-realign-after-408-cycles-10-stacked-detuned-saw-layers",
+    "risset-rhythm-endless-accelerando-tempo-doubling-fade-every-other-subdivision-half-and-third-speed-hemiola-layers-rising-gliss-dissonance",
+    "tame-generative-sequencer-constrain-scale-octave-phrase-zero-global-random-restart-points-fewer-pitches-pulses-manual-cycle-variations-random-on-last-notes"
+  ],
+  "pillar": 5
+}

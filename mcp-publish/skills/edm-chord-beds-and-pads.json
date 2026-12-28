@@ -1,0 +1,546 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-chord-beds-and-pads",
+  "name": "EDM pillar 9: chord beds and pads",
+  "goal": "Build warm, wide EDM chord beds and pads from sampled Rhodes/strings plus a softly filtered supersaw bed with static detune, adding movement through filters rather than pitch.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "pad-supersaw-unison-detune-width",
+      "wavetable-and-vector-morph-pads",
+      "pad-phaser-notch-comb-movement"
+    ],
+    "sources": [
+      {
+        "from_skill": "ambient-organic-pluck-pad-ladder-chorus-space",
+        "video_id": "ehKoz6ILmxQ",
+        "url": "https://www.youtube.com/watch?v=ehKoz6ILmxQ",
+        "title": "Making Dreamy & Organic Pads | Vital Sound Design Tutorial"
+      },
+      {
+        "from_skill": "cinematic-warm-analog-pad-drift-stereo",
+        "video_id": "CcXGRCXv8lQ",
+        "url": "https://www.youtube.com/watch?v=CcXGRCXv8lQ",
+        "title": "Serum Tutorial - Warm 'Analog' Cinematic Pad Synth"
+      },
+      {
+        "from_skill": "classic-fin-envelope-filter-sweep-dual-detuned-osc-mono-8-voice-unison-tape-echo-dual-filter-layer",
+        "video_id": "xil_HpL1izg",
+        "url": "https://www.youtube.com/watch?v=xil_HpL1izg",
+        "title": "Why This Classic Filter Sweep Still Sounds So Good"
+      },
+      {
+        "from_skill": "classic-house-pad-ext-chords-16-voice-free-run-unison-width-vs-chorus-resonant-lp-plus-hp-slow-lfo-cutoff-slow-amp-noise-bypass-filter-chord-stab-loop-pad",
+        "video_id": "nbS1pT8V7YU",
+        "url": "https://www.youtube.com/watch?v=nbS1pT8V7YU",
+        "title": "How to Create Classic House Pads (Any Synth!)"
+      },
+      {
+        "from_skill": "evolving-pad-unison-filter-swell-fifth",
+        "video_id": "rv0X7eZNnEo",
+        "url": "https://www.youtube.com/watch?v=rv0X7eZNnEo",
+        "title": "Sound Design with VITAL - Wide BASS - Evolving PAD - Lead PLUCK"
+      },
+      {
+        "from_skill": "granular-dual-saw-ambient-epic-pad",
+        "video_id": "FZ9oXRJIR6o",
+        "url": "https://www.youtube.com/watch?v=FZ9oXRJIR6o",
+        "title": "Amazing pads with the new Granular Generator in Phase Plant"
+      },
+      {
+        "from_skill": "lush-stereo-saw-pad-random-pitch-texture",
+        "video_id": "pQFr594QwI4",
+        "url": "https://www.youtube.com/watch?v=pQFr594QwI4",
+        "title": "How to make LUSH ambient pads in Vital"
+      },
+      {
+        "from_skill": "organic-looped-sample-unison-voicing-pad",
+        "video_id": "CMkXW17LYyA",
+        "url": "https://www.youtube.com/watch?v=CMkXW17LYyA",
+        "title": "Phase Plant | Creating Lush Organic Pads"
+      },
+      {
+        "from_skill": "three-layer-complementary-pad-post-verb-lofi-degrade",
+        "video_id": "UShjYsGgWcM",
+        "url": "https://www.youtube.com/watch?v=UShjYsGgWcM",
+        "title": "How To Create AMAZING Pads and Drones | A Sound Design Tutorial (Venus Theory)"
+      },
+      {
+        "from_skill": "traveler-walkthrough-super-unison-wide-lead",
+        "video_id": "IU76c2Cygs4",
+        "url": "https://www.youtube.com/watch?v=IU76c2Cygs4",
+        "title": "TRAVELER: The Cinematic Hybrid Synthesizer | Official Walkthrough"
+      },
+      {
+        "from_skill": "unison-odd-even-detune-width-clean-supersaw",
+        "video_id": null,
+        "url": null,
+        "title": "Merged from 2 YouTube how-to transcripts"
+      },
+      {
+        "from_skill": "warm-heavenly-supersaw-pad-keytrack-fx",
+        "video_id": "cF5ku3Og0Nk",
+        "url": "https://www.youtube.com/watch?v=cF5ku3Og0Nk",
+        "title": "How to Make Super Warm, Heavenly Pads with Vital"
+      },
+      {
+        "from_skill": "staggered-attack-octave-layer-pad",
+        "video_id": "bAovHufTsc8",
+        "url": "https://www.youtube.com/watch?v=bAovHufTsc8",
+        "title": "How To Make Ambient Pads 100% From Scratch (Vital Tutorial)"
+      },
+      {
+        "from_skill": "ambient-wavetable-scratch-spectral-morph-pad",
+        "video_id": "ImWJixBPZj0",
+        "url": "https://www.youtube.com/watch?v=ImWJixBPZj0",
+        "title": "Ambient Pads in Vital From Scratch"
+      },
+      {
+        "from_skill": "cinematic-multi-envelope-osc-level-morph",
+        "video_id": "AYVmdcgKt_s",
+        "url": "https://www.youtube.com/watch?v=AYVmdcgKt_s",
+        "title": "This One Technique Changes EVERYTHING // Vital Pad Sound Design Tutorial"
+      },
+      {
+        "from_skill": "digital-wt-morph-bandpass-chorus-echo-space",
+        "video_id": "e1ZQssAW7R0",
+        "url": "https://www.youtube.com/watch?v=e1ZQssAW7R0",
+        "title": "Arturia Pigments: Creating A Digital Pad"
+      },
+      {
+        "from_skill": "dual-layer-opposite-vector-morph-pad",
+        "video_id": "6aRgJoBxk4g",
+        "url": "https://www.youtube.com/watch?v=6aRgJoBxk4g",
+        "title": "Synthmaster Tutorial - Vector oscillator \"monster pad\""
+      },
+      {
+        "from_skill": "dual-wt-interval-locked-per-osc-position-level-animators",
+        "video_id": "ysMPHY5oiGc",
+        "url": "https://www.youtube.com/watch?v=ysMPHY5oiGc",
+        "title": "Wavefinder Tutorial // Wavetable on Tonverk with OS 1.3.0"
+      },
+      {
+        "from_skill": "four-layer-wave-sequence-cinematic-pad-crossfade-vs-rhythmic",
+        "video_id": "28uxHnQbulE",
+        "url": "https://www.youtube.com/watch?v=28uxHnQbulE",
+        "title": "Wavestate Cinematic Pad in Minutes"
+      },
+      {
+        "from_skill": "four-source-morph-xy-crossfade-vs-true-parameter-morph-analysed-sources-per-element-additive-spectral-pitch-formant-envelope-lanes-separate-lfos",
+        "video_id": "HXKz89TIlJI",
+        "url": "https://www.youtube.com/watch?v=HXKz89TIlJI",
+        "title": "Logic Pro Advanced Tutorial : Morphing with Alchemy"
+      },
+      {
+        "from_skill": "keysol-venus-fifths-pulsar-wt-impact",
+        "video_id": "jLGz5wq2CRE",
+        "url": "https://www.youtube.com/watch?v=jLGz5wq2CRE",
+        "title": "TRAVELER Track Walkthrough by Venus Theory"
+      },
+      {
+        "from_skill": "keysol-venus-high-wt-artifact-pulse-layer",
+        "video_id": "jLGz5wq2CRE",
+        "url": "https://www.youtube.com/watch?v=jLGz5wq2CRE",
+        "title": "TRAVELER Track Walkthrough by Venus Theory"
+      },
+      {
+        "from_skill": "macro-randomizable-evolving-wavetable-pad-two-formant-wt-oscs-minus-1-and-2-oct-serial-12db-lp-hp-macro-env2-to-wt-positions-env3-to-env2-attack-external-triangle-lfo-opposing-adsr-offsets-unison-shimmer",
+        "video_id": "yZjQ2e4IREI",
+        "url": "https://www.youtube.com/watch?v=yZjQ2e4IREI",
+        "title": "Step-by-Step Guide: Beautiful Wavetable Pads (Ableton Live 12)"
+      },
+      {
+        "from_skill": "per-voice-per-parameter-note-on-random-values-bipolar-offset-compensation-unison-chord-variation-envelope-times-morph-two-cloned-parts-per-voice-lfo-rate-aftertouch-depth",
+        "video_id": "X_zozWSx-RU",
+        "url": "https://www.youtube.com/watch?v=X_zozWSx-RU",
+        "title": "Magnolia Polymove Explained: The Ultimate Randomization Tool"
+      },
+      {
+        "from_skill": "three-layer-pad-key-tracked-ring-shift-cloud-macros-capped-ranges",
+        "video_id": "Rdt5Alxrg60",
+        "url": "https://www.youtube.com/watch?v=Rdt5Alxrg60",
+        "title": "Absynth 6  - Design a Patch From Scratch | Layers, Clouds, Macros & Note FX #absynth6  #sounddesign"
+      },
+      {
+        "from_skill": "traveler-walkthrough-control-track-filter-wt-animation",
+        "video_id": "IU76c2Cygs4",
+        "url": "https://www.youtube.com/watch?v=IU76c2Cygs4",
+        "title": "TRAVELER: The Cinematic Hybrid Synthesizer | Official Walkthrough"
+      },
+      {
+        "from_skill": "traveler-walkthrough-wavetable-morph-filter-motion",
+        "video_id": "IU76c2Cygs4",
+        "url": "https://www.youtube.com/watch?v=IU76c2Cygs4",
+        "title": "TRAVELER: The Cinematic Hybrid Synthesizer | Official Walkthrough"
+      },
+      {
+        "from_skill": "vector-xy-four-oscillator-crossfade-blend",
+        "video_id": "SMB34GRgQWQ",
+        "url": "https://www.youtube.com/watch?v=SMB34GRgQWQ",
+        "title": "Vector Synthesis in Bitwig Grid with the Scrawl Oscillator"
+      },
+      {
+        "from_skill": "wavetable-crossfade-morph-modulate-pad",
+        "video_id": "yuHwGR1R7jY",
+        "url": "https://www.youtube.com/watch?v=yuHwGR1R7jY",
+        "title": "You Won’t Believe What the Modwave Can Do With Wavetables!"
+      },
+      {
+        "from_skill": "wavetable-frames-as-animated-spectral-eq-curve-depth-floor-skew",
+        "video_id": "VrCSssDOxFc",
+        "url": "https://www.youtube.com/watch?v=VrCSssDOxFc",
+        "title": "Wavefield Tutorial Video"
+      },
+      {
+        "from_skill": "lush-dual-saw-filter-env-nonretrigger-lfo-pad",
+        "video_id": "p5ETZc7Zfw4",
+        "url": "https://www.youtube.com/watch?v=p5ETZc7Zfw4",
+        "title": "How to Make Lush Evolving Pads in Wavetable | Ableton Tutorial"
+      },
+      {
+        "from_skill": "three-band-wavetable-rack-counter-lfo-position-glue-reverb-saturate-reverb-macro-drive",
+        "video_id": "RPzAJFC_JkI",
+        "url": "https://www.youtube.com/watch?v=RPzAJFC_JkI",
+        "title": "How to Build Evolving Cinematic Pads with Wavetable Synths"
+      },
+      {
+        "from_skill": "rising-dark-intro-pad-inverted-1-bar-lfo-opens-cutoff-wt-position-saw-to-square-mirrored-2nd-osc-vowel-3rd-osc-looped-env-resonant-filter-pm-depth-rises-tube-large-verb-long-release-sidechain-sample-delay-width",
+        "video_id": "MfVGjR8NlzE",
+        "url": "https://www.youtube.com/watch?v=MfVGjR8NlzE",
+        "title": "This ONE trick made my pads EPIC"
+      },
+      {
+        "from_skill": "complex-wavetable-pad-unison-per-voice-table-spectral-distortion-spread-centre-voices-drop-octave-stereo-random-wt-and-cutoff-ring-mod-fm-river-noise-synced-32-bar-lfo-matched-phaser-note-tracked-eq",
+        "video_id": "6IiC5jUKv4A",
+        "url": "https://www.youtube.com/watch?v=6IiC5jUKv4A",
+        "title": "How to make interesting pads in Vital"
+      },
+      {
+        "from_skill": "animated-wavetable-pad-nonretrig-lfo-position-with-attack-inverted-pan-hp-envelope-slope-and-fading-in-noise-unison",
+        "video_id": "C9XS3gjkhVU",
+        "url": "https://www.youtube.com/watch?v=C9XS3gjkhVU",
+        "title": "Ableton Live 10 304: Wavetable Explored - 15. Animating A Pad"
+      },
+      {
+        "from_skill": "chorus-ensemble-classic-vibrato-pad-modes",
+        "video_id": "25Uiav5UA9c",
+        "url": "https://www.youtube.com/watch?v=25Uiav5UA9c",
+        "title": "Learn Live: Chorus-Ensemble"
+      },
+      {
+        "from_skill": "cinematic-formant-comb-pad-phaser-fx",
+        "video_id": "TmoP3i6-jl0",
+        "url": "https://www.youtube.com/watch?v=TmoP3i6-jl0",
+        "title": "HOW TO MAKE THE WEEKND CINEMATIC PAD | Serum 2 Sound Design Tutorial"
+      },
+      {
+        "from_skill": "eerie-dreamy-phaser-pad-supersaw-keytracked-cutoff-dual-slow-stereo-phasers-low-res-half-second-mod-delay-1-5s-pingpong-reverb-cyclic-env-cutoff-lfo-on-rise-fall",
+        "video_id": "XRCwoFjZFMc",
+        "url": "https://www.youtube.com/watch?v=XRCwoFjZFMc",
+        "title": "Synth + Pedal Sound Design Tutorial - Arturia MicroFreak and Zoom MS-70CDR"
+      },
+      {
+        "from_skill": "high-pass-phaser-chord-pad-saw-resonant-highpass-automated-pingpong-quarter-delay-and-big-reverb-lowcut-200hz-two-bar-phaser-cycle-harmonizer-third-harmonic-bell-unison-light-compression",
+        "video_id": "cR23JfH_33U",
+        "url": "https://www.youtube.com/watch?v=cR23JfH_33U",
+        "title": "Sound Design Weekly 6: High Pass Phaser Chord / Pad"
+      },
+      {
+        "from_skill": "nested-multi-notch-phaser-pad-shimmer-pinch-breath-scale-random",
+        "video_id": "H8fsiSJzKTA",
+        "url": "https://www.youtube.com/watch?v=H8fsiSJzKTA",
+        "title": "You’ve Never Heard a Phaser Sound Like This"
+      },
+      {
+        "from_skill": "parallel-fx-network-phase-flip-dry-cancel-insert-loop",
+        "video_id": "t0X_HQ25jmg",
+        "url": "https://www.youtube.com/watch?v=t0X_HQ25jmg",
+        "title": "Pedals in Parallel - Discovering new ways to use effects you thought you knew"
+      },
+      {
+        "from_skill": "flanger-sequence-pad-tri-plus-pulse-octave-1-bar-fade-lfo-static-flanger-time-stepped-by-square-lfo-vocoder-formant-slow-env-resample-down-swelling-fx-transition",
+        "video_id": "QdveXtMhAnk",
+        "url": "https://www.youtube.com/watch?v=QdveXtMhAnk",
+        "title": "Tutorial #36 | Flanger Sequence Pads"
+      },
+      {
+        "from_skill": "build-stereo-phaser-from-allpass-chain-1-7-stages-dry-plus-wet-half-gain-q-0-7071-center-500hz-exponential-lfo-16x-depth-right-channel-phase-offset-180",
+        "video_id": "1s_wcjB31iA",
+        "url": "https://www.youtube.com/watch?v=1s_wcjB31iA",
+        "title": "How to build a basic Phaser Effect | Max for Live Tutorial"
+      },
+      {
+        "from_skill": "phaser-chorus-pure-wave-octave-pad",
+        "video_id": "ZsbcQZtklGI",
+        "url": "https://www.youtube.com/watch?v=ZsbcQZtklGI",
+        "title": "Sylenth 1 Tutorial \"Phasing\" Pad"
+      },
+      {
+        "from_skill": "phaser-pad-four-bar-ramp-inverse-filter-peaks-reverb-mix-counter-automation",
+        "video_id": "nIGiY1jYgWM",
+        "url": "https://www.youtube.com/watch?v=nIGiY1jYgWM",
+        "title": "Using Phaser Effects"
+      },
+      {
+        "from_skill": "phaser-drums-ping-allpass-bank-short-impulse-feedback-ring-poles-sequenced-sweep-and-resonance",
+        "video_id": "TSiH9MUh4Ec",
+        "url": "https://www.youtube.com/watch?v=TSiH9MUh4Ec",
+        "title": "Phaser Drums - How to turn a Phaser into a Drum Synthesizer"
+      },
+      {
+        "from_skill": "phaser-static-notch-tone-shaping-few-notch-slow-swirl-pad-hat-loop-phaser-after-delay-send-section-bus-phaser-variation",
+        "video_id": "xO9CiDa3324",
+        "url": "https://www.youtube.com/watch?v=xO9CiDa3324",
+        "title": "How To Use Phasers In Your Songs"
+      },
+      {
+        "from_skill": "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
+        "video_id": "VRq4PzW4ztU",
+        "url": "https://www.youtube.com/watch?v=VRq4PzW4ztU",
+        "title": "Ableton Live Tutorials: Exploring Ableton Live's Phaser-Flanger"
+      },
+      {
+        "from_skill": "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
+        "video_id": "UC2hLWImUEA",
+        "url": "https://www.youtube.com/watch?v=UC2hLWImUEA",
+        "title": "Cubase Tutorial - Adding movement to a reverb tail using a phaser"
+      },
+      {
+        "from_skill": "rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell",
+        "video_id": "u2V7FaccThA",
+        "url": "https://www.youtube.com/watch?v=u2V7FaccThA",
+        "title": "Harmor Synth 2: Rhythmic Phaser Pad / Going Backwards Effect"
+      },
+      {
+        "from_skill": "phaser-parameter-architecture-notch-stereo-control",
+        "video_id": "TbqMvaZ905Y",
+        "url": "https://www.youtube.com/watch?v=TbqMvaZ905Y",
+        "title": "Phaser Effect Tutorial - (How To Use A Phaser Effect)"
+      },
+      {
+        "from_skill": "phaser-stage-count-pre-shaper-and-envelope-stepper-routing",
+        "video_id": "peChlwCphgM",
+        "url": "https://www.youtube.com/watch?v=peChlwCphgM",
+        "title": "Phaser Effect? When Should you Use it? | Trance Tutorials"
+      },
+      {
+        "from_skill": "dual-series-comb-filter-pad-with-safety-compressor-vocal-layer-chorus-and-post-fx-macro-filter",
+        "video_id": "CPlLPFNRFJk",
+        "url": "https://www.youtube.com/watch?v=CPlLPFNRFJk",
+        "title": "Pigments 4 - Comb Home Pad | Sound Design Tutorial"
+      }
+    ]
+  },
+  "theory": "Detuned voices beat at the difference of their frequencies; 5-9 voices at 10-25 cents give a chorus-like shimmer. Static detune widens without wobbling pitch. Filter and wavetable motion change timbre, not pitch.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "chords",
+      "type": "list",
+      "description": "Voiced chords from pillar 3",
+      "required": false
+    },
+    {
+      "name": "lane",
+      "type": "string",
+      "description": "Trending lane",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 9)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Layer a sampled chord instrument (Rhodes, strings, or piano) with a supersaw bed."
+    },
+    {
+      "n": 2,
+      "action": "Supersaw: 5-9 voices (odd count keeps a centre voice), static detune 10-25 cents (up to about 50 only for a trance supersaw), spread across stereo but keep lows mono."
+    },
+    {
+      "n": 3,
+      "action": "Filter: 12/24 dB low-pass, cutoff about 1.5-4 kHz but not so low that the bed turns dark; slow LFO or automation on cutoff (0.05-0.3 Hz or per phrase) for movement."
+    },
+    {
+      "n": 4,
+      "action": "Amp envelope: attack 0.3-1.5 s for pads, release 1-3 s; chord stabs use short decay with smooth 3-5 ms edges."
+    },
+    {
+      "n": 5,
+      "action": "Chord stabs in drops: rhythmic, sidechained stabs of the voiced chords; French-house flavour opens a low-pass on the chord loop over phrases."
+    },
+    {
+      "n": 6,
+      "action": "Optional notch movement: slow phaser (4-8 stages, 1-2 bar cycle, shallow depth) on pads; check mono."
+    },
+    {
+      "n": 7,
+      "action": "High-pass beds at 150-250 Hz; duck lightly to the kick; check mono and reduce width if the bed thins."
+    },
+    {
+      "n": 8,
+      "action": "Never modulate pitch on beds or chords; no random pitch offsets."
+    }
+  ],
+  "verification": [
+    "Detune is static; no audible pitch wobble.",
+    "Bed is warm but bright enough, not dark.",
+    "Width collapses cleanly in mono."
+  ],
+  "tags": [
+    "pads",
+    "chords",
+    "supersaw",
+    "detune",
+    "rhodes",
+    "strings",
+    "filter",
+    "chord-bed",
+    "edm",
+    "edm-core",
+    "pillar-9",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-chord-beds-and-pads",
+  "merged_from": [
+    "pad-supersaw-unison-detune-width",
+    "ambient-organic-pluck-pad-ladder-chorus-space",
+    "cinematic-warm-analog-pad-drift-stereo",
+    "classic-fin-envelope-filter-sweep-dual-detuned-osc-mono-8-voice-unison-tape-echo-dual-filter-layer",
+    "classic-house-pad-ext-chords-16-voice-free-run-unison-width-vs-chorus-resonant-lp-plus-hp-slow-lfo-cutoff-slow-amp-noise-bypass-filter-chord-stab-loop-pad",
+    "evolving-pad-unison-filter-swell-fifth",
+    "granular-dual-saw-ambient-epic-pad",
+    "lush-stereo-saw-pad-random-pitch-texture",
+    "organic-looped-sample-unison-voicing-pad",
+    "three-layer-complementary-pad-post-verb-lofi-degrade",
+    "traveler-walkthrough-super-unison-wide-lead",
+    "unison-odd-even-detune-width-clean-supersaw",
+    "warm-heavenly-supersaw-pad-keytrack-fx",
+    "staggered-attack-octave-layer-pad",
+    "wavetable-and-vector-morph-pads",
+    "ambient-wavetable-scratch-spectral-morph-pad",
+    "cinematic-multi-envelope-osc-level-morph",
+    "digital-wt-morph-bandpass-chorus-echo-space",
+    "dual-layer-opposite-vector-morph-pad",
+    "dual-wt-interval-locked-per-osc-position-level-animators",
+    "four-layer-wave-sequence-cinematic-pad-crossfade-vs-rhythmic",
+    "four-source-morph-xy-crossfade-vs-true-parameter-morph-analysed-sources-per-element-additive-spectral-pitch-formant-envelope-lanes-separate-lfos",
+    "keysol-venus-fifths-pulsar-wt-impact",
+    "keysol-venus-high-wt-artifact-pulse-layer",
+    "macro-randomizable-evolving-wavetable-pad-two-formant-wt-oscs-minus-1-and-2-oct-serial-12db-lp-hp-macro-env2-to-wt-positions-env3-to-env2-attack-external-triangle-lfo-opposing-adsr-offsets-unison-shimmer",
+    "per-voice-per-parameter-note-on-random-values-bipolar-offset-compensation-unison-chord-variation-envelope-times-morph-two-cloned-parts-per-voice-lfo-rate-aftertouch-depth",
+    "three-layer-pad-key-tracked-ring-shift-cloud-macros-capped-ranges",
+    "traveler-walkthrough-control-track-filter-wt-animation",
+    "traveler-walkthrough-wavetable-morph-filter-motion",
+    "vector-xy-four-oscillator-crossfade-blend",
+    "wavetable-crossfade-morph-modulate-pad",
+    "wavetable-frames-as-animated-spectral-eq-curve-depth-floor-skew",
+    "lush-dual-saw-filter-env-nonretrigger-lfo-pad",
+    "three-band-wavetable-rack-counter-lfo-position-glue-reverb-saturate-reverb-macro-drive",
+    "rising-dark-intro-pad-inverted-1-bar-lfo-opens-cutoff-wt-position-saw-to-square-mirrored-2nd-osc-vowel-3rd-osc-looped-env-resonant-filter-pm-depth-rises-tube-large-verb-long-release-sidechain-sample-delay-width",
+    "complex-wavetable-pad-unison-per-voice-table-spectral-distortion-spread-centre-voices-drop-octave-stereo-random-wt-and-cutoff-ring-mod-fm-river-noise-synced-32-bar-lfo-matched-phaser-note-tracked-eq",
+    "animated-wavetable-pad-nonretrig-lfo-position-with-attack-inverted-pan-hp-envelope-slope-and-fading-in-noise-unison",
+    "pad-phaser-notch-comb-movement",
+    "chorus-ensemble-classic-vibrato-pad-modes",
+    "cinematic-formant-comb-pad-phaser-fx",
+    "eerie-dreamy-phaser-pad-supersaw-keytracked-cutoff-dual-slow-stereo-phasers-low-res-half-second-mod-delay-1-5s-pingpong-reverb-cyclic-env-cutoff-lfo-on-rise-fall",
+    "high-pass-phaser-chord-pad-saw-resonant-highpass-automated-pingpong-quarter-delay-and-big-reverb-lowcut-200hz-two-bar-phaser-cycle-harmonizer-third-harmonic-bell-unison-light-compression",
+    "nested-multi-notch-phaser-pad-shimmer-pinch-breath-scale-random",
+    "parallel-fx-network-phase-flip-dry-cancel-insert-loop",
+    "flanger-sequence-pad-tri-plus-pulse-octave-1-bar-fade-lfo-static-flanger-time-stepped-by-square-lfo-vocoder-formant-slow-env-resample-down-swelling-fx-transition",
+    "build-stereo-phaser-from-allpass-chain-1-7-stages-dry-plus-wet-half-gain-q-0-7071-center-500hz-exponential-lfo-16x-depth-right-channel-phase-offset-180",
+    "phaser-chorus-pure-wave-octave-pad",
+    "phaser-pad-four-bar-ramp-inverse-filter-peaks-reverb-mix-counter-automation",
+    "phaser-drums-ping-allpass-bank-short-impulse-feedback-ring-poles-sequenced-sweep-and-resonance",
+    "phaser-static-notch-tone-shaping-few-notch-slow-swirl-pad-hat-loop-phaser-after-delay-send-section-bus-phaser-variation",
+    "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
+    "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
+    "rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell",
+    "phaser-parameter-architecture-notch-stereo-control",
+    "phaser-stage-count-pre-shaper-and-envelope-stepper-routing",
+    "dual-series-comb-filter-pad-with-safety-compressor-vocal-layer-chorus-and-post-fx-macro-filter"
+  ],
+  "aliases": [
+    "pad-supersaw-unison-detune-width",
+    "ambient-organic-pluck-pad-ladder-chorus-space",
+    "cinematic-warm-analog-pad-drift-stereo",
+    "classic-fin-envelope-filter-sweep-dual-detuned-osc-mono-8-voice-unison-tape-echo-dual-filter-layer",
+    "classic-house-pad-ext-chords-16-voice-free-run-unison-width-vs-chorus-resonant-lp-plus-hp-slow-lfo-cutoff-slow-amp-noise-bypass-filter-chord-stab-loop-pad",
+    "evolving-pad-unison-filter-swell-fifth",
+    "granular-dual-saw-ambient-epic-pad",
+    "lush-stereo-saw-pad-random-pitch-texture",
+    "organic-looped-sample-unison-voicing-pad",
+    "three-layer-complementary-pad-post-verb-lofi-degrade",
+    "traveler-walkthrough-super-unison-wide-lead",
+    "unison-odd-even-detune-width-clean-supersaw",
+    "warm-heavenly-supersaw-pad-keytrack-fx",
+    "staggered-attack-octave-layer-pad",
+    "wavetable-and-vector-morph-pads",
+    "ambient-wavetable-scratch-spectral-morph-pad",
+    "cinematic-multi-envelope-osc-level-morph",
+    "digital-wt-morph-bandpass-chorus-echo-space",
+    "dual-layer-opposite-vector-morph-pad",
+    "dual-wt-interval-locked-per-osc-position-level-animators",
+    "four-layer-wave-sequence-cinematic-pad-crossfade-vs-rhythmic",
+    "four-source-morph-xy-crossfade-vs-true-parameter-morph-analysed-sources-per-element-additive-spectral-pitch-formant-envelope-lanes-separate-lfos",
+    "keysol-venus-fifths-pulsar-wt-impact",
+    "keysol-venus-high-wt-artifact-pulse-layer",
+    "macro-randomizable-evolving-wavetable-pad-two-formant-wt-oscs-minus-1-and-2-oct-serial-12db-lp-hp-macro-env2-to-wt-positions-env3-to-env2-attack-external-triangle-lfo-opposing-adsr-offsets-unison-shimmer",
+    "per-voice-per-parameter-note-on-random-values-bipolar-offset-compensation-unison-chord-variation-envelope-times-morph-two-cloned-parts-per-voice-lfo-rate-aftertouch-depth",
+    "three-layer-pad-key-tracked-ring-shift-cloud-macros-capped-ranges",
+    "traveler-walkthrough-control-track-filter-wt-animation",
+    "traveler-walkthrough-wavetable-morph-filter-motion",
+    "vector-xy-four-oscillator-crossfade-blend",
+    "wavetable-crossfade-morph-modulate-pad",
+    "wavetable-frames-as-animated-spectral-eq-curve-depth-floor-skew",
+    "lush-dual-saw-filter-env-nonretrigger-lfo-pad",
+    "three-band-wavetable-rack-counter-lfo-position-glue-reverb-saturate-reverb-macro-drive",
+    "rising-dark-intro-pad-inverted-1-bar-lfo-opens-cutoff-wt-position-saw-to-square-mirrored-2nd-osc-vowel-3rd-osc-looped-env-resonant-filter-pm-depth-rises-tube-large-verb-long-release-sidechain-sample-delay-width",
+    "complex-wavetable-pad-unison-per-voice-table-spectral-distortion-spread-centre-voices-drop-octave-stereo-random-wt-and-cutoff-ring-mod-fm-river-noise-synced-32-bar-lfo-matched-phaser-note-tracked-eq",
+    "animated-wavetable-pad-nonretrig-lfo-position-with-attack-inverted-pan-hp-envelope-slope-and-fading-in-noise-unison",
+    "pad-phaser-notch-comb-movement",
+    "chorus-ensemble-classic-vibrato-pad-modes",
+    "cinematic-formant-comb-pad-phaser-fx",
+    "eerie-dreamy-phaser-pad-supersaw-keytracked-cutoff-dual-slow-stereo-phasers-low-res-half-second-mod-delay-1-5s-pingpong-reverb-cyclic-env-cutoff-lfo-on-rise-fall",
+    "high-pass-phaser-chord-pad-saw-resonant-highpass-automated-pingpong-quarter-delay-and-big-reverb-lowcut-200hz-two-bar-phaser-cycle-harmonizer-third-harmonic-bell-unison-light-compression",
+    "nested-multi-notch-phaser-pad-shimmer-pinch-breath-scale-random",
+    "parallel-fx-network-phase-flip-dry-cancel-insert-loop",
+    "flanger-sequence-pad-tri-plus-pulse-octave-1-bar-fade-lfo-static-flanger-time-stepped-by-square-lfo-vocoder-formant-slow-env-resample-down-swelling-fx-transition",
+    "build-stereo-phaser-from-allpass-chain-1-7-stages-dry-plus-wet-half-gain-q-0-7071-center-500hz-exponential-lfo-16x-depth-right-channel-phase-offset-180",
+    "phaser-chorus-pure-wave-octave-pad",
+    "phaser-pad-four-bar-ramp-inverse-filter-peaks-reverb-mix-counter-automation",
+    "phaser-drums-ping-allpass-bank-short-impulse-feedback-ring-poles-sequenced-sweep-and-resonance",
+    "phaser-static-notch-tone-shaping-few-notch-slow-swirl-pad-hat-loop-phaser-after-delay-send-section-bus-phaser-variation",
+    "phaser-pad-stereo-and-dynamics-delta-feedback-polarity-flip-lr-lfo-phase-offset-vs-spin-two-rates-notch-spread-with-blend-static-centre-envelope-follower-slow-attack-warmth-filter-drive",
+    "phaser-on-reverb-return-tail-movement-predelay-150ms-5s-decay-slow-unsynced-rate",
+    "rhythmic-phaser-pad-half-ramp-lfo-and-reverse-swell",
+    "phaser-parameter-architecture-notch-stereo-control",
+    "phaser-stage-count-pre-shaper-and-envelope-stepper-routing",
+    "dual-series-comb-filter-pad-with-safety-compressor-vocal-layer-chorus-and-post-fx-macro-filter"
+  ],
+  "pillar": 9
+}

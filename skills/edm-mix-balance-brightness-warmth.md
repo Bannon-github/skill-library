@@ -1,0 +1,34 @@
+# EDM pillar 15: mix balance, brightness and warmth
+
+Goal: Balance an EDM mix so it is bright, open and warm: gain staging, EQ by frequency role, low-mid mud control, gentle saturation, and brightness from sources and a gentle high shelf.
+
+**Category:** edm-core · pillar 15 of 17
+**Research:** research/edm-patterns-report.md
+
+**Theory:** Bass share (60-250 Hz) is similar across genres, while energy above 4 kHz runs from about 11% in ambient to about 37% in dance/EDM and house; a bright top end defines EDM. Excess 250-500 Hz causes mud.
+
+## Steps
+1. Gain stage stems with headroom; balance with levels first: kick and bass, then hook, then chords, pads and FX.
+2. Frequency roles: sub 20-60 Hz, bass 60-250 Hz, low-mids 250-500 Hz (warmth, mud if excess), mids 500 Hz-2 kHz (hook clarity), upper mids 2-6 kHz (attack), highs 6-16 kHz (brightness).
+3. High-pass non-bass parts (pads and chords about 150-250 Hz); cut mud around 200-400 Hz rather than boosting everything.
+4. Leave the hook's register clear: chords sit around it, not on top of it.
+5. Warmth from sampled instruments and gentle saturation on the bass mid-layer, chords and drum bus; keep the sub clean.
+6. Brightness at the source: open filters, string sheen, airy pads, bright reverb tails; optional quiet air above 8 kHz; finish with a gentle 10-12 kHz shelf of +1-3 dB if needed.
+7. Avoid harshness: soften sharp attacks, keep leads mid-register, check 2-5 kHz.
+8. Check spectral tilt and centroid against earlier bright renders; fix darkness by opening filters or adding air, not by raising loudness.
+
+## Checks
+- Mix sounds bright and open, not dark or muddy.
+- Low-mid build-up controlled.
+- Hook clearly audible above the beds.
+
+## Constraints
+- House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.
+- House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.
+- House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.
+- House rule: mixes are bright, open and energetic, never dark or muddy.
+- House rule: no rapid clicking, ticking or hi-hat streams.
+- House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.
+- Grounded in research/edm-patterns-report.md (section 7, pillar 15).
+
+Merged from 26 earlier skill ids (old ids still resolve through mcp-publish/aliases.json; full earlier text is in git history).

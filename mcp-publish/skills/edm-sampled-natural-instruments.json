@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-sampled-natural-instruments",
+  "name": "EDM pillar 10: sampled natural instruments",
+  "goal": "Use FluidSynth with the FluidR3_GM soundfont to play natural sampled instruments (piano, Rhodes, strings, nylon guitar, flute, harp) for hooks, answers, harmony and chords, with controlled register and velocity.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "synth-strings-choir-ensemble-layers",
+      "physical-modeling-plucks-strings-resonators"
+    ],
+    "sources": [
+      {
+        "from_skill": "dark-hybrid-choir-pad-natural-highs-synthetic-lows-notch-ramp-fx",
+        "video_id": "Futy449F9OY",
+        "url": "https://www.youtube.com/watch?v=Futy449F9OY",
+        "title": "The Secret to HUGE Dark Vocal Pads in Serum 2"
+      },
+      {
+        "from_skill": "ensemble-string-pad-dual-noise-comb-lanes-random-drift-keytracked-darkening-velocity-env-bow-tilt-lfos",
+        "video_id": "leLAm3OigI0",
+        "url": "https://www.youtube.com/watch?v=leLAm3OigI0",
+        "title": "How to Design Cinematic Realistic String Pads - Zebra 3 Sound Design Tutorial"
+      },
+      {
+        "from_skill": "hidden-context-synth-strings-two-opposite-direction-arpeggiated-saw-plucks-brassy-filter-env-vibrato-spectral-phaser-above-fundamental-shared-pitch-mod-shimmer-reverb-gated-glimpses-under-sidechain",
+        "video_id": "_cVKvtFm8J0",
+        "url": "https://www.youtube.com/watch?v=_cVKvtFm8J0",
+        "title": "How To Synth 5: Synthetic Ambient Orchestraish Strings"
+      },
+      {
+        "from_skill": "pwm-80s-string-pad-free-running-lfo-detune",
+        "video_id": "0n23itgG0LU",
+        "url": "https://www.youtube.com/watch?v=0n23itgG0LU",
+        "title": "80s String Pad Tutorial (1/2) - Pulse Width Modulation in Tyrell N6"
+      },
+      {
+        "from_skill": "synth-string-section-unison-vibrato-fm-blend",
+        "video_id": "IK7cIBPKM1s",
+        "url": "https://www.youtube.com/watch?v=IK7cIBPKM1s",
+        "title": "How To Make A Cinematic String Section - Sound Design Tutorial"
+      },
+      {
+        "from_skill": "bowed-string-noise-exciter-keytracked-comb-mpe-pressure-timbre-body-combs",
+        "video_id": "y9eDmBUC8ZU",
+        "url": "https://www.youtube.com/watch?v=y9eDmBUC8ZU",
+        "title": "Physically Modeled MPE Strings in Surge XT"
+      },
+      {
+        "from_skill": "karplus-strong-keytracked-delay-pluck-damping-comp",
+        "video_id": "8b5EX9HcPGk",
+        "url": "https://www.youtube.com/watch?v=8b5EX9HcPGk",
+        "title": "Karplus-Strong Synthesis in Bitwig Studio 3 - The Grid"
+      },
+      {
+        "from_skill": "modal-partial-resonator-exciter-material-tone-hit-inharmonic-series-parallel-velocity-random-hit",
+        "video_id": "Pd9AFeTcl2k",
+        "url": "https://www.youtube.com/watch?v=Pd9AFeTcl2k",
+        "title": "reFX 𝑹𝒊𝒑𝒑𝒍𝒆𝒓 Walkthrough - New Physical Modeling Synth!"
+      },
+      {
+        "from_skill": "noise-crackle-resonator-instrument-filtered-delayed-noise-into-harmonic-resonator",
+        "video_id": "GoMfKhol88k",
+        "url": "https://www.youtube.com/watch?v=GoMfKhol88k",
+        "title": "Spectral Ambience: Turning Noise into Melodic Synths (Ableton Live 12)"
+      },
+      {
+        "from_skill": "scale-locked-12-voice-sequenced-resonator-bank-wave-strum-arp-swarm-noise-exciter",
+        "video_id": "aPsWzEfgEOo",
+        "url": "https://www.youtube.com/watch?v=aPsWzEfgEOo",
+        "title": "Tessera by Audio Damage (Tuned Sequenced Resonator)"
+      },
+      {
+        "from_skill": "struck-string-model-pre-strike-brightness-frequency-dependent-decay-slope-mallet-bounce-polyrhythm-layers",
+        "video_id": "B3n9GOT0Q9A",
+        "url": "https://www.youtube.com/watch?v=B3n9GOT0Q9A",
+        "title": "Syngular: Pianoteq's New Physically Modeled Synth // Walkthrough & Demo"
+      },
+      {
+        "from_skill": "friction-excited-modal-resonator-pad-string-beam-profile-harmonic-warp-low-partials-pinned-slow-lfo-partial-limited-wavetable-bed-serial-comb-keytracked-brilliance-washed-insert-shimmer",
+        "video_id": "rK0pEiBYfq8",
+        "url": "https://www.youtube.com/watch?v=rK0pEiBYfq8",
+        "title": "Arturia Pigments: Building Evolving Pads (With Modal Synthesis)"
+      }
+    ]
+  },
+  "theory": "Natural sampled instruments carry warm mid-register melodies without the shrillness of high synth leads; velocity shapes brightness and dynamics.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "midi_events",
+      "type": "list",
+      "description": "Note events (start, end, pitch, velocity)",
+      "required": false
+    },
+    {
+      "name": "program",
+      "type": "int",
+      "description": "GM program number",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 10)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Render with sample-lab sfmidi.py (FluidSynth, /usr/share/sounds/sf2/FluidR3_GM.sf2). Useful GM programs: 0 acoustic grand piano, 4 electric piano (Rhodes), 24 nylon guitar, 46 harp, 48/49 string ensemble, 73 flute."
+    },
+    {
+      "n": 2,
+      "action": "Hook: piano, Rhodes, strings, nylon guitar or flute in about A3-E5."
+    },
+    {
+      "n": 3,
+      "action": "Answer or harmony: a different sampled instrument in the same middle register, for example nylon guitar a third or sixth from the piano hook."
+    },
+    {
+      "n": 4,
+      "action": "Chords: Rhodes or strings voiced about A3-C5."
+    },
+    {
+      "n": 5,
+      "action": "Velocity: about 60-95 for hooks, 45-75 for accompaniment; avoid maximum velocity, which makes sharp attacks."
+    },
+    {
+      "n": 6,
+      "action": "Soften sharp sampled attacks that trigger click detections: lower velocity, add 2-5 ms fades at note starts and ends."
+    },
+    {
+      "n": 7,
+      "action": "Keep pitches fixed; do not add vibrato, pitch bend or chorus depths that audibly bend the hook."
+    },
+    {
+      "n": 8,
+      "action": "High-pass sampled parts around 100-150 Hz unless they carry the bass; send to the shared reverb."
+    }
+  ],
+  "verification": [
+    "Hook instrument is a natural sampled instrument in the middle register.",
+    "No sharp-attack clicks from sampled notes.",
+    "Velocities within range."
+  ],
+  "tags": [
+    "sampled",
+    "fluidsynth",
+    "soundfont",
+    "piano",
+    "rhodes",
+    "strings",
+    "nylon-guitar",
+    "flute",
+    "harp",
+    "edm",
+    "edm-core",
+    "pillar-10",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-sampled-natural-instruments",
+  "merged_from": [
+    "synth-strings-choir-ensemble-layers",
+    "dark-hybrid-choir-pad-natural-highs-synthetic-lows-notch-ramp-fx",
+    "ensemble-string-pad-dual-noise-comb-lanes-random-drift-keytracked-darkening-velocity-env-bow-tilt-lfos",
+    "hidden-context-synth-strings-two-opposite-direction-arpeggiated-saw-plucks-brassy-filter-env-vibrato-spectral-phaser-above-fundamental-shared-pitch-mod-shimmer-reverb-gated-glimpses-under-sidechain",
+    "pwm-80s-string-pad-free-running-lfo-detune",
+    "synth-string-section-unison-vibrato-fm-blend",
+    "physical-modeling-plucks-strings-resonators",
+    "bowed-string-noise-exciter-keytracked-comb-mpe-pressure-timbre-body-combs",
+    "karplus-strong-keytracked-delay-pluck-damping-comp",
+    "modal-partial-resonator-exciter-material-tone-hit-inharmonic-series-parallel-velocity-random-hit",
+    "noise-crackle-resonator-instrument-filtered-delayed-noise-into-harmonic-resonator",
+    "scale-locked-12-voice-sequenced-resonator-bank-wave-strum-arp-swarm-noise-exciter",
+    "struck-string-model-pre-strike-brightness-frequency-dependent-decay-slope-mallet-bounce-polyrhythm-layers",
+    "friction-excited-modal-resonator-pad-string-beam-profile-harmonic-warp-low-partials-pinned-slow-lfo-partial-limited-wavetable-bed-serial-comb-keytracked-brilliance-washed-insert-shimmer"
+  ],
+  "aliases": [
+    "synth-strings-choir-ensemble-layers",
+    "dark-hybrid-choir-pad-natural-highs-synthetic-lows-notch-ramp-fx",
+    "ensemble-string-pad-dual-noise-comb-lanes-random-drift-keytracked-darkening-velocity-env-bow-tilt-lfos",
+    "hidden-context-synth-strings-two-opposite-direction-arpeggiated-saw-plucks-brassy-filter-env-vibrato-spectral-phaser-above-fundamental-shared-pitch-mod-shimmer-reverb-gated-glimpses-under-sidechain",
+    "pwm-80s-string-pad-free-running-lfo-detune",
+    "synth-string-section-unison-vibrato-fm-blend",
+    "physical-modeling-plucks-strings-resonators",
+    "bowed-string-noise-exciter-keytracked-comb-mpe-pressure-timbre-body-combs",
+    "karplus-strong-keytracked-delay-pluck-damping-comp",
+    "modal-partial-resonator-exciter-material-tone-hit-inharmonic-series-parallel-velocity-random-hit",
+    "noise-crackle-resonator-instrument-filtered-delayed-noise-into-harmonic-resonator",
+    "scale-locked-12-voice-sequenced-resonator-bank-wave-strum-arp-swarm-noise-exciter",
+    "struck-string-model-pre-strike-brightness-frequency-dependent-decay-slope-mallet-bounce-polyrhythm-layers",
+    "friction-excited-modal-resonator-pad-string-beam-profile-harmonic-warp-low-partials-pinned-slow-lfo-partial-limited-wavetable-bed-serial-comb-keytracked-brilliance-washed-insert-shimmer"
+  ],
+  "pillar": 10
+}

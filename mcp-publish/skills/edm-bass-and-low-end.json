@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-bass-and-low-end",
+  "name": "EDM pillar 7: bass and low-end architecture",
+  "goal": "Build a low end with one clean mono sub on the chord roots plus a warm mid-bass layer that reads on small speakers, separated from the kick by timing, tuning and ducking.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "bass-design-sub-reese-808-and-layering"
+    ],
+    "sources": [
+      {
+        "from_skill": "brooding-pw-drone-detuned-octave-stack-split-bend",
+        "video_id": "DFLshMLKkHE",
+        "url": "https://www.youtube.com/watch?v=DFLshMLKkHE",
+        "title": "How to create Massive, Brooding, Cinematic Drones in any Synth"
+      },
+      {
+        "from_skill": "cinematic-bass-distortion-stack-pitch-bend-downer",
+        "video_id": "PUBMG__czwg",
+        "url": "https://www.youtube.com/watch?v=PUBMG__czwg",
+        "title": "How To Sound Design Cinematic Basses and Subdrops"
+      },
+      {
+        "from_skill": "four-punchy-bass-archetypes-808-sine-hold-decay-35ms-pitch-env-punch-tube-drive-100hz-lift-attack-delay-vs-kick-pluck-mono-square-lp24-env-plus-wide-pwm-unison-saw-growl-lfo-duck-sub-sine-5ms-attack",
+        "video_id": "H6i55lXAMh0",
+        "url": "https://www.youtube.com/watch?v=H6i55lXAMh0",
+        "title": "Bass Sound Design: 808s, Plucks, Growls and Sub Bass"
+      },
+      {
+        "from_skill": "hybrid-noise-distortion-separate-sub-layer",
+        "video_id": "EWe_Fnjcceo",
+        "url": "https://www.youtube.com/watch?v=EWe_Fnjcceo",
+        "title": "Serum Tutorial: White Noise Bass (Copycatt/Chee)"
+      },
+      {
+        "from_skill": "keysol-helpling-keytrack-bass-split-delay",
+        "video_id": "yJWS77wyVe0",
+        "url": "https://www.youtube.com/watch?v=yJWS77wyVe0",
+        "title": "TRAVELER | Behind the Scenes with David Helpling"
+      },
+      {
+        "from_skill": "keysol-venus-velocity-hybrid-bass-impact",
+        "video_id": "jLGz5wq2CRE",
+        "url": "https://www.youtube.com/watch?v=jLGz5wq2CRE",
+        "title": "TRAVELER Track Walkthrough by Venus Theory"
+      },
+      {
+        "from_skill": "reese-bass-three-saw-octave-down-mixed-unison-fine-detune-mono-legato-glide-softclip-parallel-comp-hpf-automation-mono-below-120",
+        "video_id": "7OatKTrtmJ8",
+        "url": "https://www.youtube.com/watch?v=7OatKTrtmJ8",
+        "title": "How to Make a HUGE Reese Bass in Vital | Deep Dubstep & DnB Sound Design Tutorial"
+      },
+      {
+        "from_skill": "sub-drop-sine-freq-glide-80hz-to-20hz",
+        "video_id": "FULqquC3-Fc",
+        "url": "https://www.youtube.com/watch?v=FULqquC3-Fc",
+        "title": "How to make custom bass drops / sub drops in Cubase (tutorial)"
+      },
+      {
+        "from_skill": "three-bassline-roles-clear-sub-40-80hz-lowcut-others-100-150hz-matching-rhythm-vs-eighth-pluck-pulse-vs-sustained-root-per-bar",
+        "video_id": "Z6IUhXyOvFc",
+        "url": "https://www.youtube.com/watch?v=Z6IUhXyOvFc",
+        "title": "I Fix A Beginner Producer's Weak Bass (in under 15 minutes)"
+      },
+      {
+        "from_skill": "ambient-bass-mono-voice-light-unison-one-slow-master-lfo-4-bars-on-12-targets-wt-cutoff-drive-formant-fm-macro-direct-out-sine-sub-hp-upper-layers-mono-below-100-120hz",
+        "video_id": "MULPJOhSrZ0",
+        "url": "https://www.youtube.com/watch?v=MULPJOhSrZ0",
+        "title": "Get BETTER ambient bass EVERY time"
+      },
+      {
+        "from_skill": "audible-sub-bass-on-phones-sine-sub-20-60hz-plus-harmonics-60-200hz-volume-compensated-hard-clip-overtone-series-octave-fifth-low-mid-scoop-lowpass-plus-2-4-octave-sines-fast-comp-tilt",
+        "video_id": "63FvtgN6Yrc",
+        "url": "https://www.youtube.com/watch?v=63FvtgN6Yrc",
+        "title": "Create \"Audible\" Sub Bass in Ableton Live"
+      },
+      {
+        "from_skill": "parallel-octave-down-bass-from-stereo-mix",
+        "video_id": "eDErfMlnh7c",
+        "url": "https://www.youtube.com/watch?v=eDErfMlnh7c",
+        "title": "Fix a Thin Mix: Easy Parallel Bass Trick for Ambient Music"
+      },
+      {
+        "from_skill": "kick-bass-four-level-lock",
+        "video_id": "UrpnB5YlGL8",
+        "url": "https://www.youtube.com/watch?v=UrpnB5YlGL8",
+        "title": "This Will Change How You Mix Kick And Bass FOREVER"
+      },
+      {
+        "from_skill": "wide-bass-remove-fundamental-add-mono-sine",
+        "video_id": "5oW5Mb-3sF0",
+        "url": "https://www.youtube.com/watch?v=5oW5Mb-3sF0",
+        "title": "How to make any \"WIDE BASS\" mono-compatible!"
+      },
+      {
+        "from_skill": "short-kick-three-sub-layers-hierarchical-ducking",
+        "video_id": "eG0401qU-Pw",
+        "url": "https://www.youtube.com/watch?v=eG0401qU-Pw",
+        "title": "Regent shows how to craft low end: 1 kick and 3 subs"
+      },
+      {
+        "from_skill": "house-organ-bass-sine-sub-unfiltered-plus-square-fifth-two-octaves-up-lp24-keytrack",
+        "video_id": "HnDS1YURJkE",
+        "url": "https://www.youtube.com/watch?v=HnDS1YURJkE",
+        "title": "The one bass every producer should know how to make [Ableton Live tutorial]"
+      },
+      {
+        "from_skill": "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
+        "video_id": "27ewHn5SAiI",
+        "url": "https://www.youtube.com/watch?v=27ewHn5SAiI",
+        "title": "The SCIENCE of Mixing Perfect Kick and Bass"
+      },
+      {
+        "from_skill": "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
+        "video_id": "Pf0at7zMSDw",
+        "url": "https://www.youtube.com/watch?v=Pf0at7zMSDw",
+        "title": "Unlock Punchy Bass in Serum | Mixing Trick for ANY DAW"
+      },
+      {
+        "from_skill": "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
+        "video_id": "W7EK9Y7io88",
+        "url": "https://www.youtube.com/watch?v=W7EK9Y7io88",
+        "title": "10 Must-Know Tricks for Punchy Bass"
+      },
+      {
+        "from_skill": "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
+        "video_id": "FA2iwomjy8M",
+        "url": "https://www.youtube.com/watch?v=FA2iwomjy8M",
+        "title": "The Key To HUGE Bass Every time (EDM Tutorial)"
+      },
+      {
+        "from_skill": "sub-crossover-distorted-bass-harmonic-call-response",
+        "video_id": "SibQOU0hInA",
+        "url": "https://www.youtube.com/watch?v=SibQOU0hInA",
+        "title": "How to Make Distorted Basses like STVSH (Serum 2 Tutorial)"
+      },
+      {
+        "from_skill": "punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc",
+        "video_id": "DG8mZi4mlUM",
+        "url": "https://www.youtube.com/watch?v=DG8mZi4mlUM",
+        "title": "Create a punchy synth bass patch – Synth Masterclass"
+      },
+      {
+        "from_skill": "fm-feedback-operator-bass-half-sine-phase-invert-velocity",
+        "video_id": "i5beLtKguRE",
+        "url": "https://www.youtube.com/watch?v=i5beLtKguRE",
+        "title": "How To Create The Most Famous House Bass Ever - Lately Bass / Solid Bass Tutorial"
+      },
+      {
+        "from_skill": "dual-oscillator-crossover-spectral-smear-wide-bass-and-pluck-kick-fit",
+        "video_id": "9Ba2boGeznQ",
+        "url": "https://www.youtube.com/watch?v=9Ba2boGeznQ",
+        "title": "Vital BASS Sound Design: 808s, Plucks, Growls and Sub Bass"
+      },
+      {
+        "from_skill": "stabby-pulsating-bass-envelope-gated-sub-sync-saw-bend-triangle-bandpass-envelope-mono-legato",
+        "video_id": "46sVfGKzKUo",
+        "url": "https://www.youtube.com/watch?v=46sVfGKzKUo",
+        "title": "How to Make a Stabby Bass in Vital"
+      }
+    ]
+  },
+  "theory": "The fundamental below about 100 Hz must stay mono and clean; harmonics from 100 Hz to 2 kHz make bass audible on small speakers. Kick and bass share 20-120 Hz, so separate them by timing, tuning and sidechain.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "key",
+      "type": "string",
+      "description": "Key",
+      "required": false
+    },
+    {
+      "name": "chords",
+      "type": "list",
+      "description": "Chord roots",
+      "required": false
+    },
+    {
+      "name": "lane",
+      "type": "string",
+      "description": "Trending lane",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 7)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Sub: sine (or triangle low-passed around 100 Hz), mono and centred, following the chord roots around 40-80 Hz; never distort or widen it."
+    },
+    {
+      "n": 2,
+      "action": "Mid-bass layer: filtered saw, square or sampled bass, high-passed around 100-120 Hz so it adds no second sub, with gentle saturation for harmonics."
+    },
+    {
+      "n": 3,
+      "action": "Lane flavours: speed garage rolling organ-like bass (sine sub plus square a fifth or two octaves up through a low-pass); trance rolling off-beat bass; house off-beat bass between kicks."
+    },
+    {
+      "n": 4,
+      "action": "Pattern: off-beat or syncopated notes that start after the kick transient; or delay the bass attack 10-30 ms behind the kick."
+    },
+    {
+      "n": 5,
+      "action": "Tune kick and bass to the key; check polarity and alignment by summing in mono."
+    },
+    {
+      "n": 6,
+      "action": "Sidechain the bass to the kick (see pillar 8) so the kick owns each downbeat."
+    },
+    {
+      "n": 7,
+      "action": "Keep everything below 120 Hz mono; check on small speakers that the bassline is still audible."
+    }
+  ],
+  "verification": [
+    "Sub is mono, clean and centred.",
+    "Mid layer high-passed above the sub.",
+    "Kick and bass do not mask each other in the drops."
+  ],
+  "tags": [
+    "bass",
+    "sub",
+    "low-end",
+    "mid-bass",
+    "kick-bass",
+    "mono",
+    "saturation",
+    "rolling-bass",
+    "edm",
+    "edm-core",
+    "pillar-7",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-bass-and-low-end",
+  "merged_from": [
+    "bass-design-sub-reese-808-and-layering",
+    "brooding-pw-drone-detuned-octave-stack-split-bend",
+    "cinematic-bass-distortion-stack-pitch-bend-downer",
+    "four-punchy-bass-archetypes-808-sine-hold-decay-35ms-pitch-env-punch-tube-drive-100hz-lift-attack-delay-vs-kick-pluck-mono-square-lp24-env-plus-wide-pwm-unison-saw-growl-lfo-duck-sub-sine-5ms-attack",
+    "hybrid-noise-distortion-separate-sub-layer",
+    "keysol-helpling-keytrack-bass-split-delay",
+    "keysol-venus-velocity-hybrid-bass-impact",
+    "reese-bass-three-saw-octave-down-mixed-unison-fine-detune-mono-legato-glide-softclip-parallel-comp-hpf-automation-mono-below-120",
+    "sub-drop-sine-freq-glide-80hz-to-20hz",
+    "three-bassline-roles-clear-sub-40-80hz-lowcut-others-100-150hz-matching-rhythm-vs-eighth-pluck-pulse-vs-sustained-root-per-bar",
+    "ambient-bass-mono-voice-light-unison-one-slow-master-lfo-4-bars-on-12-targets-wt-cutoff-drive-formant-fm-macro-direct-out-sine-sub-hp-upper-layers-mono-below-100-120hz",
+    "audible-sub-bass-on-phones-sine-sub-20-60hz-plus-harmonics-60-200hz-volume-compensated-hard-clip-overtone-series-octave-fifth-low-mid-scoop-lowpass-plus-2-4-octave-sines-fast-comp-tilt",
+    "parallel-octave-down-bass-from-stereo-mix",
+    "kick-bass-four-level-lock",
+    "wide-bass-remove-fundamental-add-mono-sine",
+    "short-kick-three-sub-layers-hierarchical-ducking",
+    "house-organ-bass-sine-sub-unfiltered-plus-square-fifth-two-octaves-up-lp24-keytrack",
+    "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
+    "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
+    "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
+    "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
+    "sub-crossover-distorted-bass-harmonic-call-response",
+    "punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc",
+    "fm-feedback-operator-bass-half-sine-phase-invert-velocity",
+    "dual-oscillator-crossover-spectral-smear-wide-bass-and-pluck-kick-fit",
+    "stabby-pulsating-bass-envelope-gated-sub-sync-saw-bend-triangle-bandpass-envelope-mono-legato"
+  ],
+  "aliases": [
+    "bass-design-sub-reese-808-and-layering",
+    "brooding-pw-drone-detuned-octave-stack-split-bend",
+    "cinematic-bass-distortion-stack-pitch-bend-downer",
+    "four-punchy-bass-archetypes-808-sine-hold-decay-35ms-pitch-env-punch-tube-drive-100hz-lift-attack-delay-vs-kick-pluck-mono-square-lp24-env-plus-wide-pwm-unison-saw-growl-lfo-duck-sub-sine-5ms-attack",
+    "hybrid-noise-distortion-separate-sub-layer",
+    "keysol-helpling-keytrack-bass-split-delay",
+    "keysol-venus-velocity-hybrid-bass-impact",
+    "reese-bass-three-saw-octave-down-mixed-unison-fine-detune-mono-legato-glide-softclip-parallel-comp-hpf-automation-mono-below-120",
+    "sub-drop-sine-freq-glide-80hz-to-20hz",
+    "three-bassline-roles-clear-sub-40-80hz-lowcut-others-100-150hz-matching-rhythm-vs-eighth-pluck-pulse-vs-sustained-root-per-bar",
+    "ambient-bass-mono-voice-light-unison-one-slow-master-lfo-4-bars-on-12-targets-wt-cutoff-drive-formant-fm-macro-direct-out-sine-sub-hp-upper-layers-mono-below-100-120hz",
+    "audible-sub-bass-on-phones-sine-sub-20-60hz-plus-harmonics-60-200hz-volume-compensated-hard-clip-overtone-series-octave-fifth-low-mid-scoop-lowpass-plus-2-4-octave-sines-fast-comp-tilt",
+    "parallel-octave-down-bass-from-stereo-mix",
+    "kick-bass-four-level-lock",
+    "wide-bass-remove-fundamental-add-mono-sine",
+    "short-kick-three-sub-layers-hierarchical-ducking",
+    "house-organ-bass-sine-sub-unfiltered-plus-square-fifth-two-octaves-up-lp24-keytrack",
+    "kick-bass-interval-aware-low-end-saturate-octave-harmonic-exciter-transient",
+    "punchy-808-2nd-3rd-harmonic-partials-subtle-unipolar-coarse-pitch-dive-convex-decay-fm-ratio-half-transient-two-stage-softclip-zero-cross-print",
+    "punchy-bass-in-mix-filter-env-punch-hp-parallel-distortion-just-audible-kick-keyed-dynamic-eq-dip-split-top-saturate-short-reverb-in-key-ring-mod-tone",
+    "two-layer-bass-sub-first-chord-roots-closed-filter-env-pluck-then-unison-high-layer",
+    "sub-crossover-distorted-bass-harmonic-call-response",
+    "punchy-bass-shared-envelope-filter-and-phase-distortion-fifth-osc",
+    "fm-feedback-operator-bass-half-sine-phase-invert-velocity",
+    "dual-oscillator-crossover-spectral-smear-wide-bass-and-pluck-kick-fit",
+    "stabby-pulsating-bass-envelope-gated-sub-sync-saw-bend-triangle-bandpass-envelope-mono-legato"
+  ],
+  "pillar": 7
+}

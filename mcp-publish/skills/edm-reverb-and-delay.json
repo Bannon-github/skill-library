@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-reverb-and-delay",
+  "name": "EDM pillar 13: space with reverb and delay",
+  "goal": "Place EDM layers in a shared, bright but controlled space using send reverbs with pre-delay and tempo-synced filtered delays, with depth changing by section.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "reverb-delay-space-and-shimmer",
+      "granular-and-spectral-texture-design"
+    ],
+    "sources": [
+      {
+        "from_skill": "distorted-delay-return-bandlimited-send-throws",
+        "video_id": "4fpZFYG83fw",
+        "url": "https://www.youtube.com/watch?v=4fpZFYG83fw",
+        "title": "Ableton Sound Design Tutorial - Distorted Delays"
+      },
+      {
+        "from_skill": "fully-wet-extreme-reverb-pad-from-percussive-sources-20-40s-chained-reverbs-bitcrush-pre-reverb-for-sustained-harmonics-eq-tame-layered-epiano-vibes-piano-glock-bus-low-cut-sidechain-filter-reveal",
+        "video_id": "mnledZoD4QE",
+        "url": "https://www.youtube.com/watch?v=mnledZoD4QE",
+        "title": "How to make an ambient pad in Logic Pro X - Trance Production Tutorials #10"
+      },
+      {
+        "from_skill": "mono-reverb-pockets-narrow-width-before-pingpong-wet-dry-as-distance-post-reverb-bandpass-lfo-dry-left-reverb-right",
+        "video_id": "e1AMHtuuuTQ",
+        "url": "https://www.youtube.com/watch?v=e1AMHtuuuTQ",
+        "title": "STOP Using Stereo Reverb (Do This Instead) (Dub Techno Tutorial Mixing)"
+      },
+      {
+        "from_skill": "reverb-freeze-print-seamless-loop-atmos-layer",
+        "video_id": "-oFbaWsScJw",
+        "url": "https://www.youtube.com/watch?v=-oFbaWsScJw",
+        "title": "Trance Atmosphere Tutorial using Reverb Freeze 🥶"
+      },
+      {
+        "from_skill": "reverb-pads-type-choice-and-send-setup",
+        "video_id": null,
+        "url": null,
+        "title": "Merged from 2 YouTube how-to transcripts"
+      },
+      {
+        "from_skill": "reverse-reverb-swell-print-reverse-print",
+        "video_id": "DpXw9UPrTDU",
+        "url": "https://www.youtube.com/watch?v=DpXw9UPrTDU",
+        "title": "Reverse Reverb Technique, Tips and Tricks in Cubase Music Production Tutorial"
+      },
+      {
+        "from_skill": "self-sustaining-shimmer-pad-few-notes-into-99pct-feedback-asymmetric-stereo-delay-1s-left-150ms-right-melody-dissolves-into-texture-optional-tape-wow",
+        "video_id": "r45X4PYH-fg",
+        "url": "https://www.youtube.com/watch?v=r45X4PYH-fg",
+        "title": "How to Create a Shimmering Pad"
+      },
+      {
+        "from_skill": "shimmer-reverb-pitchshift-plus12-feedback",
+        "video_id": "lzRl8gfa-M8",
+        "url": "https://www.youtube.com/watch?v=lzRl8gfa-M8",
+        "title": "Creating a Shimmer Reverb │ VAST Tips & Tutorials │ Heavyocity"
+      },
+      {
+        "from_skill": "single-macro-reverb-mix-deadzone-freeze-overdub-drone",
+        "video_id": "0NXGraBGWvE",
+        "url": "https://www.youtube.com/watch?v=0NXGraBGWvE",
+        "title": "Create Ambient Drones in Ableton Live 12.2 (Hybrid Reverb Tutorial)"
+      },
+      {
+        "from_skill": "stereo-delay-pingpong-dual-parallel-two-tap",
+        "video_id": null,
+        "url": null,
+        "title": "Merged from 2 YouTube how-to transcripts"
+      },
+      {
+        "from_skill": "traveler-walkthrough-fx-eq-chorus-delay-reverb",
+        "video_id": "IU76c2Cygs4",
+        "url": "https://www.youtube.com/watch?v=IU76c2Cygs4",
+        "title": "TRAVELER: The Cinematic Hybrid Synthesizer | Official Walkthrough"
+      },
+      {
+        "from_skill": "tuned-filtered-delay-resonator-insert-bipolar-feedback",
+        "video_id": "SfqgigefIu0",
+        "url": "https://www.youtube.com/watch?v=SfqgigefIu0",
+        "title": "KARPLUS-STRONG synthesis in Renoise and the •REZONATOR•"
+      },
+      {
+        "from_skill": "delay-as-instrument-mono-checked-haas-sweet-spot-delay-built-chorus-flanger-100-feedback-repitch-octave-looper-grain-delay-octave-shift",
+        "video_id": "VSGYqvV4bTg",
+        "url": "https://www.youtube.com/watch?v=VSGYqvV4bTg",
+        "title": "Get Creative with 6 Unexpected Uses for Ableton's Delays"
+      },
+      {
+        "from_skill": "frozen-granular-buffer-as-playable-wavetable-voice",
+        "video_id": "Dazk-D79k5U",
+        "url": "https://www.youtube.com/watch?v=Dazk-D79k5U",
+        "title": "Mutable Instruments Beads FREEZE Explained – Frozen Textures & Tricks"
+      },
+      {
+        "from_skill": "granular-buffer-core-position-density-freeze-feedback-modes",
+        "video_id": "mBvUObtJTJI",
+        "url": "https://www.youtube.com/watch?v=mBvUObtJTJI",
+        "title": "Clouds (and clones) from the Ground Up: a reverbless explanation of a Granular icon"
+      },
+      {
+        "from_skill": "granular-stack-freeze-infinite-sustain-texture",
+        "video_id": "dxWCEDePgaw",
+        "url": "https://www.youtube.com/watch?v=dxWCEDePgaw",
+        "title": "Sound Design Trick - Creating Sustained Textures with Granular FX"
+      },
+      {
+        "from_skill": "key-mapped-grain-position-slicing-glide-between-slices-tempo-locked-grain-size-auto-recapture",
+        "video_id": "ZVLM1XMT6Z0",
+        "url": "https://www.youtube.com/watch?v=ZVLM1XMT6Z0",
+        "title": "granulate EVERYTHING"
+      },
+      {
+        "from_skill": "live-rolling-buffer-granular-grain-behaviour-modes-mosaic-glide-bloom-tide",
+        "video_id": "3q-o772IYQY",
+        "url": "https://www.youtube.com/watch?v=3q-o772IYQY",
+        "title": "Celestine - A Realtime Granular Dream Machine (Full Walkthrough)"
+      },
+      {
+        "from_skill": "marimba-wt-lfo-pluck-to-granular-pad",
+        "video_id": "Daqws1QWgXw",
+        "url": "https://www.youtube.com/watch?v=Daqws1QWgXw",
+        "title": "Tutorial #21 | Turning A Marimba Into Granular Synthesis Pads"
+      },
+      {
+        "from_skill": "osc-as-granular-pitch-step-delay",
+        "video_id": "XVHx0eCGf5g",
+        "url": "https://www.youtube.com/watch?v=XVHx0eCGf5g",
+        "title": "How to Turn Any Synth Into a Granular Delay ✨ | Vital Pad Tutorial"
+      },
+      {
+        "from_skill": "piano-resonance-multimic-contact-plus-air-mics-blend-sampler-then-paulstretch-fft-size-tonal-noise-extreme-stretch-and-sample-to-wavetable-patches",
+        "video_id": "bIbOgZn1h_Y",
+        "url": "https://www.youtube.com/watch?v=bIbOgZn1h_Y",
+        "title": "Field Recording a Piano - Exploring Resonance & Sustain"
+      },
+      {
+        "from_skill": "spectral-frame-blur-freeze-pad-polyrhythmic-blur-rates-quantized-pitch-lush-mode-sidechain-wet",
+        "video_id": "mllvToyambI",
+        "url": "https://www.youtube.com/watch?v=mllvToyambI",
+        "title": "Magic Blur - Overview and Tutorial"
+      },
+      {
+        "from_skill": "stereo-unlinked-micro-loop-buffer-binary-random-freeze-reverse-cross-feedback",
+        "video_id": "KVtxIwYpGvQ",
+        "url": "https://www.youtube.com/watch?v=KVtxIwYpGvQ",
+        "title": "Ableton's best kept secret for ambient textures"
+      },
+      {
+        "from_skill": "three-pillar-drone-wt-feedback-loop-granular-filter-before-shimmer",
+        "video_id": "aNVjrDQANMw",
+        "url": "https://www.youtube.com/watch?v=aNVjrDQANMw",
+        "title": "Ep. 04 | How to Build Powerful Cinematic Drone Sounds (Modular Synth Sound Design)"
+      },
+      {
+        "from_skill": "sampler-loop-chord-scrub-parallel-harmony-pad",
+        "video_id": "XAch1Q0Iodc",
+        "url": "https://www.youtube.com/watch?v=XAch1Q0Iodc",
+        "title": "Use this 90s sampling technique for ethereal pads"
+      },
+      {
+        "from_skill": "sample-to-synth-keygroup-mono-lowpass-env-pluck-resonance-square-lfo-steps-octave-layer-through-one-filter-reversed-octave-granular",
+        "video_id": "HyXvY_PXI9Q",
+        "url": "https://www.youtube.com/watch?v=HyXvY_PXI9Q",
+        "title": "How to Turn Samples into Synths"
+      },
+      {
+        "from_skill": "arp-smear-pad-grain-delay-resample-stretch-2x-high-wet-echo-spectral-freeze-retrigger-16th-eq-band-plus-feedback-bandpass-loop-motion",
+        "video_id": "LANPsnGB_yY",
+        "url": "https://www.youtube.com/watch?v=LANPsnGB_yY",
+        "title": "Made in Ableton Live: K. Hart on creative resampling, granular techniques and more"
+      },
+      {
+        "from_skill": "orchestral-ostinato-bounce-to-sampler-octave-down-half-speed-pulse-stack-drive-filter-fader-console-shimmer-granular-position-modwheel-scan-remarry-live-orchestra",
+        "video_id": "rEXT0z75IyQ",
+        "url": "https://www.youtube.com/watch?v=rEXT0z75IyQ",
+        "title": "Hybrid Film Scoring: Blending Orchestral and Granular Textures with Samplers"
+      },
+      {
+        "from_skill": "fifth-varispeed-resample-2-3-time-compress-up-fifth-bounce-unwarped-down-fifth-tape-texture-piano-strings",
+        "video_id": "EuPisVu55oU",
+        "url": "https://www.youtube.com/watch?v=EuPisVu55oU",
+        "title": "Lo-Fi Resampling in Ableton Live [Tutorial]"
+      },
+      {
+        "from_skill": "track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note",
+        "video_id": "MprrU3QmnuA",
+        "url": "https://www.youtube.com/watch?v=MprrU3QmnuA",
+        "title": "Easy Pads & Atmospheres That Will ALWAYS Fit Your Track | FL Studio & Edison | Ghosthack"
+      },
+      {
+        "from_skill": "granular-atmosphere-separation-and-glue",
+        "video_id": "B1J1yYjl0n0",
+        "url": "https://www.youtube.com/watch?v=B1J1yYjl0n0",
+        "title": "SERUM 2: Create Cinematic Atmospheres You Can *feel* (Sound Design Tutorial)"
+      }
+    ]
+  },
+  "theory": "Pre-delay keeps the dry attack clear; low-cut and high damping on returns keep lows clean and tails smooth. Synced delays (dotted eighth, quarter) add depth without clutter.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "bpm",
+      "type": "number",
+      "description": "Tempo",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 13)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Use sends: one short room (0.5-1 s) for drums and one hall/plate (2-4 s) shared by hook, chords and pads to glue the mix."
+    },
+    {
+      "n": 2,
+      "action": "Pre-delay 10-40 ms on the hook's reverb; low-cut returns at 150-300 Hz; keep tails bright enough for an open mix but not hissy."
+    },
+    {
+      "n": 3,
+      "action": "Delay on the hook: tempo-synced dotted eighth or quarter, feedback 25-45%, ping-pong for width; filter the return (high-pass about 300 Hz, low-pass about 4-6 kHz)."
+    },
+    {
+      "n": 4,
+      "action": "Delay throws: send only the last note of a phrase for a turnaround."
+    },
+    {
+      "n": 5,
+      "action": "Depth by section: longer tails in breakdowns, tighter and drier drops."
+    },
+    {
+      "n": 6,
+      "action": "Duck reverb returns to the kick or dry hook if the mix gets washy."
+    },
+    {
+      "n": 7,
+      "action": "Make sure delay and reverb tails decay fully at the end; no truncated tail."
+    }
+  ],
+  "verification": [
+    "Hook stays clear (pre-delay, filtered returns).",
+    "Tails end cleanly.",
+    "Breakdowns are more spacious than drops."
+  ],
+  "tags": [
+    "reverb",
+    "delay",
+    "space",
+    "pre-delay",
+    "ping-pong",
+    "throws",
+    "depth",
+    "edm",
+    "edm-core",
+    "pillar-13",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-reverb-and-delay",
+  "merged_from": [
+    "reverb-delay-space-and-shimmer",
+    "distorted-delay-return-bandlimited-send-throws",
+    "fully-wet-extreme-reverb-pad-from-percussive-sources-20-40s-chained-reverbs-bitcrush-pre-reverb-for-sustained-harmonics-eq-tame-layered-epiano-vibes-piano-glock-bus-low-cut-sidechain-filter-reveal",
+    "mono-reverb-pockets-narrow-width-before-pingpong-wet-dry-as-distance-post-reverb-bandpass-lfo-dry-left-reverb-right",
+    "reverb-freeze-print-seamless-loop-atmos-layer",
+    "reverb-pads-type-choice-and-send-setup",
+    "reverse-reverb-swell-print-reverse-print",
+    "self-sustaining-shimmer-pad-few-notes-into-99pct-feedback-asymmetric-stereo-delay-1s-left-150ms-right-melody-dissolves-into-texture-optional-tape-wow",
+    "shimmer-reverb-pitchshift-plus12-feedback",
+    "single-macro-reverb-mix-deadzone-freeze-overdub-drone",
+    "stereo-delay-pingpong-dual-parallel-two-tap",
+    "traveler-walkthrough-fx-eq-chorus-delay-reverb",
+    "tuned-filtered-delay-resonator-insert-bipolar-feedback",
+    "delay-as-instrument-mono-checked-haas-sweet-spot-delay-built-chorus-flanger-100-feedback-repitch-octave-looper-grain-delay-octave-shift",
+    "granular-and-spectral-texture-design",
+    "frozen-granular-buffer-as-playable-wavetable-voice",
+    "granular-buffer-core-position-density-freeze-feedback-modes",
+    "granular-stack-freeze-infinite-sustain-texture",
+    "key-mapped-grain-position-slicing-glide-between-slices-tempo-locked-grain-size-auto-recapture",
+    "live-rolling-buffer-granular-grain-behaviour-modes-mosaic-glide-bloom-tide",
+    "marimba-wt-lfo-pluck-to-granular-pad",
+    "osc-as-granular-pitch-step-delay",
+    "piano-resonance-multimic-contact-plus-air-mics-blend-sampler-then-paulstretch-fft-size-tonal-noise-extreme-stretch-and-sample-to-wavetable-patches",
+    "spectral-frame-blur-freeze-pad-polyrhythmic-blur-rates-quantized-pitch-lush-mode-sidechain-wet",
+    "stereo-unlinked-micro-loop-buffer-binary-random-freeze-reverse-cross-feedback",
+    "three-pillar-drone-wt-feedback-loop-granular-filter-before-shimmer",
+    "sampler-loop-chord-scrub-parallel-harmony-pad",
+    "sample-to-synth-keygroup-mono-lowpass-env-pluck-resonance-square-lfo-steps-octave-layer-through-one-filter-reversed-octave-granular",
+    "arp-smear-pad-grain-delay-resample-stretch-2x-high-wet-echo-spectral-freeze-retrigger-16th-eq-band-plus-feedback-bandpass-loop-motion",
+    "orchestral-ostinato-bounce-to-sampler-octave-down-half-speed-pulse-stack-drive-filter-fader-console-shimmer-granular-position-modwheel-scan-remarry-live-orchestra",
+    "fifth-varispeed-resample-2-3-time-compress-up-fifth-bounce-unwarped-down-fifth-tape-texture-piano-strings",
+    "track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note",
+    "granular-atmosphere-separation-and-glue"
+  ],
+  "aliases": [
+    "reverb-delay-space-and-shimmer",
+    "distorted-delay-return-bandlimited-send-throws",
+    "fully-wet-extreme-reverb-pad-from-percussive-sources-20-40s-chained-reverbs-bitcrush-pre-reverb-for-sustained-harmonics-eq-tame-layered-epiano-vibes-piano-glock-bus-low-cut-sidechain-filter-reveal",
+    "mono-reverb-pockets-narrow-width-before-pingpong-wet-dry-as-distance-post-reverb-bandpass-lfo-dry-left-reverb-right",
+    "reverb-freeze-print-seamless-loop-atmos-layer",
+    "reverb-pads-type-choice-and-send-setup",
+    "reverse-reverb-swell-print-reverse-print",
+    "self-sustaining-shimmer-pad-few-notes-into-99pct-feedback-asymmetric-stereo-delay-1s-left-150ms-right-melody-dissolves-into-texture-optional-tape-wow",
+    "shimmer-reverb-pitchshift-plus12-feedback",
+    "single-macro-reverb-mix-deadzone-freeze-overdub-drone",
+    "stereo-delay-pingpong-dual-parallel-two-tap",
+    "traveler-walkthrough-fx-eq-chorus-delay-reverb",
+    "tuned-filtered-delay-resonator-insert-bipolar-feedback",
+    "delay-as-instrument-mono-checked-haas-sweet-spot-delay-built-chorus-flanger-100-feedback-repitch-octave-looper-grain-delay-octave-shift",
+    "granular-and-spectral-texture-design",
+    "frozen-granular-buffer-as-playable-wavetable-voice",
+    "granular-buffer-core-position-density-freeze-feedback-modes",
+    "granular-stack-freeze-infinite-sustain-texture",
+    "key-mapped-grain-position-slicing-glide-between-slices-tempo-locked-grain-size-auto-recapture",
+    "live-rolling-buffer-granular-grain-behaviour-modes-mosaic-glide-bloom-tide",
+    "marimba-wt-lfo-pluck-to-granular-pad",
+    "osc-as-granular-pitch-step-delay",
+    "piano-resonance-multimic-contact-plus-air-mics-blend-sampler-then-paulstretch-fft-size-tonal-noise-extreme-stretch-and-sample-to-wavetable-patches",
+    "spectral-frame-blur-freeze-pad-polyrhythmic-blur-rates-quantized-pitch-lush-mode-sidechain-wet",
+    "stereo-unlinked-micro-loop-buffer-binary-random-freeze-reverse-cross-feedback",
+    "three-pillar-drone-wt-feedback-loop-granular-filter-before-shimmer",
+    "sampler-loop-chord-scrub-parallel-harmony-pad",
+    "sample-to-synth-keygroup-mono-lowpass-env-pluck-resonance-square-lfo-steps-octave-layer-through-one-filter-reversed-octave-granular",
+    "arp-smear-pad-grain-delay-resample-stretch-2x-high-wet-echo-spectral-freeze-retrigger-16th-eq-band-plus-feedback-bandpass-loop-motion",
+    "orchestral-ostinato-bounce-to-sampler-octave-down-half-speed-pulse-stack-drive-filter-fader-console-shimmer-granular-position-modwheel-scan-remarry-live-orchestra",
+    "fifth-varispeed-resample-2-3-time-compress-up-fifth-bounce-unwarped-down-fifth-tape-texture-piano-strings",
+    "track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note",
+    "granular-atmosphere-separation-and-glue"
+  ],
+  "pillar": 13
+}

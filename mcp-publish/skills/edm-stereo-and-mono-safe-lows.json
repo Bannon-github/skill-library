@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-stereo-and-mono-safe-lows",
+  "name": "EDM pillar 14: stereo image and mono-safe lows",
+  "goal": "Make an EDM mix wide in the mids and highs while keeping sub, kick and bass fundamentals mono and centred below about 120 Hz, and check mono compatibility.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "stereo-width-haas-midside-mono-safe"
+    ],
+    "sources": [
+      {
+        "from_skill": "asymmetric-left-right-processing-width-mono-safe",
+        "video_id": "Z2mgB3LYkgQ",
+        "url": "https://www.youtube.com/watch?v=Z2mgB3LYkgQ",
+        "title": "12 Ways To Widen Your Sounds Like A Pro"
+      },
+      {
+        "from_skill": "haas-plus-phase-offset-width-automated",
+        "video_id": "msDDpbSvdPc",
+        "url": "https://www.youtube.com/watch?v=msDDpbSvdPc",
+        "title": "Principles of Mixing 38 - Stereo Widening with Haas Effect and Phase"
+      },
+      {
+        "from_skill": "pad-width-no-phase-smear-highband-pan-or-chord-split",
+        "video_id": null,
+        "url": null,
+        "title": "Merged from 2 YouTube how-to transcripts"
+      },
+      {
+        "from_skill": "short-ir-widener-width-trim-drawn-pan-multiband-opposite-haas",
+        "video_id": "Mm5eO24aAec",
+        "url": "https://www.youtube.com/watch?v=Mm5eO24aAec",
+        "title": "3 Stereo Width Tricks (That Sound Great In Mono)"
+      },
+      {
+        "from_skill": "width-by-juxtaposition-ms-sides-reverb",
+        "video_id": "zscsukQNOLU",
+        "url": "https://www.youtube.com/watch?v=zscsukQNOLU",
+        "title": "Get A Wide Mix Without Any Issues!"
+      },
+      {
+        "from_skill": "correlation-meter-widening-haas-comb-fail-stereo-phaser-ms-side-gain-linear-vs-detune-chorus-multiband-width-map",
+        "video_id": "LcAcmBKryxE",
+        "url": "https://www.youtube.com/watch?v=LcAcmBKryxE",
+        "title": "Stereo Width Part 2 - Widening"
+      },
+      {
+        "from_skill": "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
+        "video_id": "YduLklXcofM",
+        "url": "https://www.youtube.com/watch?v=YduLklXcofM",
+        "title": "Pad Sound Design in Wavetable for Beginners | Ableton Live Tutorial"
+      },
+      {
+        "from_skill": "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns",
+        "video_id": "spaqBr-cCFw",
+        "url": "https://www.youtube.com/watch?v=spaqBr-cCFw",
+        "title": "How to Mix in Stereo... Without Sucking in Mono (part 1)"
+      },
+      {
+        "from_skill": "cascading-parallel-doubler-width-40-80-120ms",
+        "video_id": "cVdEtw225rA",
+        "url": "https://www.youtube.com/watch?v=cVdEtw225rA",
+        "title": "The Phaser-Flanger Secret Professional Producers Use"
+      },
+      {
+        "from_skill": "haas-split-delay-1ms-15ms-two-chain-setup",
+        "video_id": "gcIE-g8G-cU",
+        "url": "https://www.youtube.com/watch?v=gcIE-g8G-cU",
+        "title": "4 techniques to widen your sound - production tips for more stereo width"
+      },
+      {
+        "from_skill": "mono-vs-stereo-correlation-meter-audit",
+        "video_id": "E3HK05_GhLY",
+        "url": "https://www.youtube.com/watch?v=E3HK05_GhLY",
+        "title": "Mind-Blowing Mixing Tips - Be Advanced in Stereo Width, Stereo Field, Phase Correlation, Panorama"
+      },
+      {
+        "from_skill": "midside-eq-stereo-content-trim",
+        "video_id": "2NESTvG0NQc",
+        "url": "https://www.youtube.com/watch?v=2NESTvG0NQc",
+        "title": "Art of the Mixdown - Part 007 - Mid-Side EQ"
+      },
+      {
+        "from_skill": "ambient-mid-channel-complementary-eq-unmasking",
+        "video_id": "yd7_oy4vFXo",
+        "url": "https://www.youtube.com/watch?v=yd7_oy4vFXo",
+        "title": "A better way to EQ? Mid-side for mixing ambient music"
+      },
+      {
+        "from_skill": "parallel-mid-side-rack-split-independent-processing",
+        "video_id": "lORu0zmSKzc",
+        "url": "https://www.youtube.com/watch?v=lORu0zmSKzc",
+        "title": "Ableton Live Utility Plugin Secret Trick to Increase Width"
+      }
+    ]
+  },
+  "theory": "Width comes from left/right differences (detune, panning, stereo reverb). Correlation near +1 is mono, near 0 wide, negative risks cancellation. Haas delays widen but comb-filter in mono.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "stems",
+      "type": "list",
+      "description": "Rendered stems",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 14)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Centre and mono: kick, sub and bass fundamentals; sum everything below 120 Hz to mono (side high-pass at about 120 Hz)."
+    },
+    {
+      "n": 2,
+      "action": "Width sources: statically detuned supersaws, stereo sampled strings, gently panned arpeggios, stereo reverb and ping-pong delay."
+    },
+    {
+      "n": 3,
+      "action": "Prefer decorrelation (detune, different filter cutoffs, chord notes split left/right) over Haas delays."
+    },
+    {
+      "n": 4,
+      "action": "Keep the hook and lead centred or only slightly wide so they stay solid."
+    },
+    {
+      "n": 5,
+      "action": "Check: side energy below 120 Hz strongly negative (past renders about -30 dB relative); correlation not negative; mono fold-down loses no important part."
+    }
+  ],
+  "verification": [
+    "side_lt120_db strongly negative (about -25 dB or lower).",
+    "Mono fold-down keeps kick, bass and hook.",
+    "No negative correlation."
+  ],
+  "tags": [
+    "stereo",
+    "width",
+    "mono",
+    "mid-side",
+    "low-end",
+    "correlation",
+    "edm",
+    "edm-core",
+    "pillar-14",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-stereo-and-mono-safe-lows",
+  "merged_from": [
+    "stereo-width-haas-midside-mono-safe",
+    "asymmetric-left-right-processing-width-mono-safe",
+    "haas-plus-phase-offset-width-automated",
+    "pad-width-no-phase-smear-highband-pan-or-chord-split",
+    "short-ir-widener-width-trim-drawn-pan-multiband-opposite-haas",
+    "width-by-juxtaposition-ms-sides-reverb",
+    "correlation-meter-widening-haas-comb-fail-stereo-phaser-ms-side-gain-linear-vs-detune-chorus-multiband-width-map",
+    "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
+    "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns",
+    "cascading-parallel-doubler-width-40-80-120ms",
+    "haas-split-delay-1ms-15ms-two-chain-setup",
+    "mono-vs-stereo-correlation-meter-audit",
+    "midside-eq-stereo-content-trim",
+    "ambient-mid-channel-complementary-eq-unmasking",
+    "parallel-mid-side-rack-split-independent-processing"
+  ],
+  "aliases": [
+    "stereo-width-haas-midside-mono-safe",
+    "asymmetric-left-right-processing-width-mono-safe",
+    "haas-plus-phase-offset-width-automated",
+    "pad-width-no-phase-smear-highband-pan-or-chord-split",
+    "short-ir-widener-width-trim-drawn-pan-multiband-opposite-haas",
+    "width-by-juxtaposition-ms-sides-reverb",
+    "correlation-meter-widening-haas-comb-fail-stereo-phaser-ms-side-gain-linear-vs-detune-chorus-multiband-width-map",
+    "background-pad-sine-plus-saw-lp-460hz-12db-3-voice-unison-20pct-eq-hp-65-lp-4k3-ms-eq-mid-hp-600hz-side-hp-110hz-high-shelf-1k35-pushes-pad-behind",
+    "mono-compatible-wide-mix-level-only-panning-mono-first-balance-side-boost-for-textures-and-panned-fx-returns",
+    "cascading-parallel-doubler-width-40-80-120ms",
+    "haas-split-delay-1ms-15ms-two-chain-setup",
+    "mono-vs-stereo-correlation-meter-audit",
+    "midside-eq-stereo-content-trim",
+    "ambient-mid-channel-complementary-eq-unmasking",
+    "parallel-mid-side-rack-split-independent-processing"
+  ],
+  "pillar": 14
+}

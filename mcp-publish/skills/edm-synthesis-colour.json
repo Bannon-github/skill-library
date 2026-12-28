@@ -1,0 +1,461 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-synthesis-colour",
+  "name": "EDM pillar 11: synthesis colour",
+  "goal": "Add synth colour (filtered plucks, FM keys and bells, gentle modulation) to EDM tracks while routing all modulation to timbre, filter or level, never to the pitch of melodic parts.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "filter-types-and-resonance-design",
+      "fm-pm-phase-distortion-sync-synthesis",
+      "modulation-lfo-envelope-random-routing"
+    ],
+    "sources": [
+      {
+        "from_skill": "click-train-resonant-filter-feedback-delay-comb-texture",
+        "video_id": "acM4NM4lH0k",
+        "url": "https://www.youtube.com/watch?v=acM4NM4lH0k",
+        "title": "Organic Alien Comb Filter Modulation Tutorial (Subtractive Synthesis)"
+      },
+      {
+        "from_skill": "dual-path-filter-spread-inverse-amp-lfo-stereo",
+        "video_id": "02_MBQrqJS8",
+        "url": "https://www.youtube.com/watch?v=02_MBQrqJS8",
+        "title": "How to Make your Synthesizer Stereo"
+      },
+      {
+        "from_skill": "filter-ladder-diode-comb-formant-flavors",
+        "video_id": "XvA4wRZsLsE",
+        "url": "https://www.youtube.com/watch?v=XvA4wRZsLsE",
+        "title": "Vital's Filter Types Explained | Sound Design Tutorial"
+      },
+      {
+        "from_skill": "keysol-venus-noise-audiorate-filter-texture",
+        "video_id": "jLGz5wq2CRE",
+        "url": "https://www.youtube.com/watch?v=jLGz5wq2CRE",
+        "title": "TRAVELER Track Walkthrough by Venus Theory"
+      },
+      {
+        "from_skill": "morph-filter-lp-bp-hp-notch-lfo-cycle",
+        "video_id": "Z4mMGSg6ebY",
+        "url": "https://www.youtube.com/watch?v=Z4mMGSg6ebY",
+        "title": "Why does nobody use this filter ? (Ableton Morph Filter Tutorial)"
+      },
+      {
+        "from_skill": "operator-osc-filter-pairs-three-filters-into-master-fm-into-filter",
+        "video_id": "X4TPAWQw4ss",
+        "url": "https://www.youtube.com/watch?v=X4TPAWQw4ss",
+        "title": "I Tried Building an Analog Synth Inside the Opsix…"
+      },
+      {
+        "from_skill": "parallel-filter-rhythmic-pad-chains",
+        "video_id": "i4ZZwzxTpf0",
+        "url": "https://www.youtube.com/watch?v=i4ZZwzxTpf0",
+        "title": "Make basic sounds interesting with parallel processing!"
+      },
+      {
+        "from_skill": "resonant-filter-sample-rate-reduction-talking-formant",
+        "video_id": "gzJEQiTC_SQ",
+        "url": "https://www.youtube.com/watch?v=gzJEQiTC_SQ",
+        "title": "Creating a vocal formant speaking voice in VCV Rack"
+      },
+      {
+        "from_skill": "sequenced-stereo-12-band-filterbank-rhythmic-pad-q-slope-lr-alternation-random-trigger",
+        "video_id": "Py4XQbjvn4o",
+        "url": "https://www.youtube.com/watch?v=Py4XQbjvn4o",
+        "title": "Philtor 12 Band Sequencer Filter"
+      },
+      {
+        "from_skill": "six-pole-bandpass-stepped-freq-bandwidth-snapshot-morph",
+        "video_id": "NFWAC2kLqvo",
+        "url": "https://www.youtube.com/watch?v=NFWAC2kLqvo",
+        "title": "How to make your own Buchla Style Morphing Filter in VCV"
+      },
+      {
+        "from_skill": "traveler-walkthrough-stereo-ladder-lf-width",
+        "video_id": "IU76c2Cygs4",
+        "url": "https://www.youtube.com/watch?v=IU76c2Cygs4",
+        "title": "TRAVELER: The Cinematic Hybrid Synthesizer | Official Walkthrough"
+      },
+      {
+        "from_skill": "triple-bandpass-bank-unsynced-lfo-pad",
+        "video_id": "L0IXE_whmso",
+        "url": "https://www.youtube.com/watch?v=L0IXE_whmso",
+        "title": "Sound Design 53: Pads 3 Bandpass"
+      },
+      {
+        "from_skill": "velocity-filter-cutoff-envelope-amount",
+        "video_id": "cWPfqPwXBos",
+        "url": "https://www.youtube.com/watch?v=cWPfqPwXBos",
+        "title": "Adjusting Velocity to Filter Cutoff – Synth Clips 7 – Daniel Fisher"
+      },
+      {
+        "from_skill": "noof-synth-pulse-noise-saw-octave-unison-saw-closed-ladder-env-cutoff-energy-macro",
+        "video_id": "VhjJlD0Gck0",
+        "url": "https://www.youtube.com/watch?v=VhjJlD0Gck0",
+        "title": "Use this 4 step formula to create epic synth pulses in any synth: Serum, Phase Plant, Pigment, Vital"
+      },
+      {
+        "from_skill": "dub-stab-family-detuned-saw-lp24-res-hp120-drawn-cutoff-dual-bandpass-lfo-sidechained-dub-verb",
+        "video_id": "BfRyPzy-e-k",
+        "url": "https://www.youtube.com/watch?v=BfRyPzy-e-k",
+        "title": "Make Lush & Dubby Synths (Like Traumer, Kolter & Janaret)"
+      },
+      {
+        "from_skill": "audio-rate-am-wave-shape-texture",
+        "video_id": "5686u1c9kdM",
+        "url": "https://www.youtube.com/watch?v=5686u1c9kdM",
+        "title": "Don’t forget about this old trick – Audio rate amplitude modulation (AM)"
+      },
+      {
+        "from_skill": "audio-rate-wavefolder-triangle-vs-sine-fold-gain-sweep-aliasing-wt-synth",
+        "video_id": "G3CIJ3l5Fd8",
+        "url": "https://www.youtube.com/watch?v=G3CIJ3l5Fd8",
+        "title": "EXTREME WAVE FOLDING: a Pure Data experiment."
+      },
+      {
+        "from_skill": "casio-pd-piecewise-phase-warp-cosine-to-saw",
+        "video_id": "EW12RYc7QRA",
+        "url": "https://www.youtube.com/watch?v=EW12RYc7QRA",
+        "title": "GroovyDSP: Introduction to Phase Distortion Synthesis"
+      },
+      {
+        "from_skill": "casio-pd-wave-family-and-windowed-sync-resonance",
+        "video_id": "94vSgZXg1nQ",
+        "url": "https://www.youtube.com/watch?v=94vSgZXg1nQ",
+        "title": "GroovyDSP: More Phase Distortion!"
+      },
+      {
+        "from_skill": "complex-oscillator-cross-fm-follow-sync-fold-voice",
+        "video_id": "c8aQMp0vkRg",
+        "url": "https://www.youtube.com/watch?v=c8aQMp0vkRg",
+        "title": "Make Noise DPO — The Ultimate Complex Oscillator?"
+      },
+      {
+        "from_skill": "fm-carrier-modulator-ratio-basics",
+        "video_id": "vvBl3YUBUyY",
+        "url": "https://www.youtube.com/watch?v=vvBl3YUBUyY",
+        "title": "FM SYNTHS in under 4 minutes"
+      },
+      {
+        "from_skill": "fm-operator-inline-effects-delayed-modulator-bell-noise-comb-string",
+        "video_id": "XnSE9X0-S9M",
+        "url": "https://www.youtube.com/watch?v=XnSE9X0-S9M",
+        "title": "Opsix Effects Mode: The Secret to New Sounds"
+      },
+      {
+        "from_skill": "fm-resonant-tines-keys-index-as-cutoff-three-op-stack-macros-mpe-mods",
+        "video_id": "yuQqY0dx2Rw",
+        "url": "https://www.youtube.com/watch?v=yuQqY0dx2Rw",
+        "title": "Multiphonics CV-3 FM Core Patch Reconstruction with Adam—Resonant Tines"
+      },
+      {
+        "from_skill": "four-phasor-wavetable-voices-per-voice-phase-shaper-cross-pm-matrix-modulator-only-operator-morph-filter-notch",
+        "video_id": "JC-UA2C-sZU",
+        "url": "https://www.youtube.com/watch?v=JC-UA2C-sZU",
+        "title": "Phase Distortion / Phase Modulation Synth in VCV Rack"
+      },
+      {
+        "from_skill": "hard-sync-master-slave-mod-envelope-timbre",
+        "video_id": "C_d3SCz2u-c",
+        "url": "https://www.youtube.com/watch?v=C_d3SCz2u-c",
+        "title": "Oscillator Syncing in Thor (Patch Design in Thor)"
+      },
+      {
+        "from_skill": "phase-distortion-shapes-modular-phase-chain",
+        "video_id": "TrkXgDQbhjk",
+        "url": "https://www.youtube.com/watch?v=TrkXgDQbhjk",
+        "title": "What is a Phase Distortion Oscillator and why is it"
+      },
+      {
+        "from_skill": "ring-mod-envelope-bell-stab-pulse",
+        "video_id": "0t0yrlwrvt4",
+        "url": "https://www.youtube.com/watch?v=0t0yrlwrvt4",
+        "title": "What is Ring Modulation? | Intro to Synths Part 12"
+      },
+      {
+        "from_skill": "transient-splice-attack-body-hybrid-voice",
+        "video_id": "C_NkGQqTdSo",
+        "url": "https://www.youtube.com/watch?v=C_NkGQqTdSo",
+        "title": "Wave Sequencing Synthesis: What Is It and How To Do It (Korg Wavestate Tutorial)"
+      },
+      {
+        "from_skill": "warp-modes-as-phase-signal-transforms",
+        "video_id": "D4K5g8t3aIc",
+        "url": "https://www.youtube.com/watch?v=D4K5g8t3aIc",
+        "title": "A comprehensive guide to phase and warp modes in Serum, Bitwigs Grid and other synths like it"
+      },
+      {
+        "from_skill": "windowed-sync-amplitude-modulator-drawable-window",
+        "video_id": "g0QRn65Mwwc",
+        "url": "https://www.youtube.com/watch?v=g0QRn65Mwwc",
+        "title": "Windowed Sync in the Grid"
+      },
+      {
+        "from_skill": "envelope-follower-audio-driven-modulation",
+        "video_id": "odosCwWVL2c",
+        "url": "https://www.youtube.com/watch?v=odosCwWVL2c",
+        "title": "Using Envelope Followers for Modulation in Your Music! The How, the When, the Why"
+      },
+      {
+        "from_skill": "keysol-venus-fm-lfo-evolving-chase-sequence",
+        "video_id": "jLGz5wq2CRE",
+        "url": "https://www.youtube.com/watch?v=jLGz5wq2CRE",
+        "title": "TRAVELER Track Walkthrough by Venus Theory"
+      },
+      {
+        "from_skill": "keysol-venus-polyrhythmic-control-track-pitch",
+        "video_id": "jLGz5wq2CRE",
+        "url": "https://www.youtube.com/watch?v=jLGz5wq2CRE",
+        "title": "TRAVELER Track Walkthrough by Venus Theory"
+      },
+      {
+        "from_skill": "modulation-lfo-envelope-mod-matrix-routing",
+        "video_id": null,
+        "url": null,
+        "title": "Merged from 2 YouTube how-to transcripts"
+      },
+      {
+        "from_skill": "nested-modulation-depth-chain-velocity-env-lfo-lfo-cutoff",
+        "video_id": "pYbWRCrFsHQ",
+        "url": "https://www.youtube.com/watch?v=pYbWRCrFsHQ",
+        "title": "Modulate the modulations to expand your sound design with Magnolia!"
+      },
+      {
+        "from_skill": "random-gate-generators-from-noise-sample-and-hold-window-comparator-and-logic-probability-skipper-free-random-burst-clock-feedback-bernoulli-two-voice",
+        "video_id": "uorRN6iH87U",
+        "url": "https://www.youtube.com/watch?v=uorRN6iH87U",
+        "title": "Patch Programmability - Episode 4 - Random Gate Generators"
+      },
+      {
+        "from_skill": "random-rate-lfo-wt-drone-parallel-panned-filters-granular-layer",
+        "video_id": "fxh2ccZKEb0",
+        "url": "https://www.youtube.com/watch?v=fxh2ccZKEb0",
+        "title": "Create Evolving Cinematic Drones In Pigments - Full Tutorial"
+      },
+      {
+        "from_skill": "sample-and-hold-as-processor-on-lfo-or-step-input-automate-lfo-rate-up-and-s-h-rate-for-noise-filter-riser-aliasing-slowdown-random-hat-volume-inverse-fx-mix-layer",
+        "video_id": "SZKIODnJuwU",
+        "url": "https://www.youtube.com/watch?v=SZKIODnJuwU",
+        "title": "This is Sample & Hold | Cubase Modulators Explained"
+      },
+      {
+        "from_skill": "sample-hold-random-lfo-pitch-wave-filter-glide-textures",
+        "video_id": "IiWPL_v8Eqk",
+        "url": "https://www.youtube.com/watch?v=IiWPL_v8Eqk",
+        "title": "Zebra 2 - Using LFO`s Random Features (Sample & Hold) - How To Tutorial"
+      },
+      {
+        "from_skill": "traveler-walkthrough-curved-envelope-evolving-pad",
+        "video_id": "IU76c2Cygs4",
+        "url": "https://www.youtube.com/watch?v=IU76c2Cygs4",
+        "title": "TRAVELER: The Cinematic Hybrid Synthesizer | Official Walkthrough"
+      },
+      {
+        "from_skill": "wavefolded-lfo-slew-filter-wobble",
+        "video_id": "k9ZURoAww0k",
+        "url": "https://www.youtube.com/watch?v=k9ZURoAww0k",
+        "title": "Wavefolding LFO's in VCV Rack to make interesting wobble effects and unique waves Synth Sound Design"
+      },
+      {
+        "from_skill": "velocity-to-lfo-rate-evolving-pad-smooth-wander-lfo-shape-filter-3-6-50-slow-adsr-parallel-doubler-grain-reverb-lanes-utility-trim-outer-lowpass-glue",
+        "video_id": "mmn6iSBKdp8",
+        "url": "https://www.youtube.com/watch?v=mmn6iSBKdp8",
+        "title": "How to Make HUGE Evolving Pads with Ableton Drift"
+      },
+      {
+        "from_skill": "multiband-rhythmic-gating-five-bus-split",
+        "video_id": "WmAn_Q1Oj7g",
+        "url": "https://www.youtube.com/watch?v=WmAn_Q1Oj7g",
+        "title": "Trifonic: Rhythmic Multi-Band Gating in Logic"
+      }
+    ]
+  },
+  "theory": "Subtractive filters remove harmonics (low-pass warms, high-pass thins); FM sidebands at fc +/- k fm give keys, bells and plucks; decaying FM index gives a bright attack and mellow tail.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "role",
+      "type": "string",
+      "description": "Pluck, stab, bell, texture",
+      "required": false
+    },
+    {
+      "name": "key",
+      "type": "string",
+      "description": "Key",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 11)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Plucks and stabs: saw or square into a low-pass with a fast attack and 100-400 ms decay, low sustain; key-tracking 50-100% keeps higher notes bright."
+    },
+    {
+      "n": 2,
+      "action": "FM colour: ratio 1:1 or 2:1 for keys, 3.5:1 for bells; index high at the attack and decaying over 0.2-2 s; keep bells soft and in the middle register."
+    },
+    {
+      "n": 3,
+      "action": "Filter choice: low-pass for warmth, band-pass for focused stabs, high-pass to thin; resonance low to moderate (Q about 0.7-3) to avoid whistles."
+    },
+    {
+      "n": 4,
+      "action": "Movement: slow LFOs (bars-long) or envelopes on cutoff, wavetable position, pan or level."
+    },
+    {
+      "n": 5,
+      "action": "Pitch modulation only as static detune for width; no vibrato, random pitch or pitch LFOs on hooks or chords."
+    },
+    {
+      "n": 6,
+      "action": "Keep synth colour parts below the hook in level and out of the shrill high register; low-pass harsh tops."
+    },
+    {
+      "n": 7,
+      "action": "Arpeggios: soft plucked or harp-like patterns in the middle register, panned gently, never rapid clicking."
+    }
+  ],
+  "verification": [
+    "No pitch modulation on melodic parts.",
+    "Synth colour stays warm and below the hook.",
+    "No harsh resonant peaks."
+  ],
+  "tags": [
+    "synthesis",
+    "filter",
+    "fm",
+    "pluck",
+    "modulation",
+    "timbre",
+    "arp",
+    "edm",
+    "edm-core",
+    "pillar-11",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-synthesis-colour",
+  "merged_from": [
+    "filter-types-and-resonance-design",
+    "click-train-resonant-filter-feedback-delay-comb-texture",
+    "dual-path-filter-spread-inverse-amp-lfo-stereo",
+    "filter-ladder-diode-comb-formant-flavors",
+    "keysol-venus-noise-audiorate-filter-texture",
+    "morph-filter-lp-bp-hp-notch-lfo-cycle",
+    "operator-osc-filter-pairs-three-filters-into-master-fm-into-filter",
+    "parallel-filter-rhythmic-pad-chains",
+    "resonant-filter-sample-rate-reduction-talking-formant",
+    "sequenced-stereo-12-band-filterbank-rhythmic-pad-q-slope-lr-alternation-random-trigger",
+    "six-pole-bandpass-stepped-freq-bandwidth-snapshot-morph",
+    "traveler-walkthrough-stereo-ladder-lf-width",
+    "triple-bandpass-bank-unsynced-lfo-pad",
+    "velocity-filter-cutoff-envelope-amount",
+    "noof-synth-pulse-noise-saw-octave-unison-saw-closed-ladder-env-cutoff-energy-macro",
+    "dub-stab-family-detuned-saw-lp24-res-hp120-drawn-cutoff-dual-bandpass-lfo-sidechained-dub-verb",
+    "fm-pm-phase-distortion-sync-synthesis",
+    "audio-rate-am-wave-shape-texture",
+    "audio-rate-wavefolder-triangle-vs-sine-fold-gain-sweep-aliasing-wt-synth",
+    "casio-pd-piecewise-phase-warp-cosine-to-saw",
+    "casio-pd-wave-family-and-windowed-sync-resonance",
+    "complex-oscillator-cross-fm-follow-sync-fold-voice",
+    "fm-carrier-modulator-ratio-basics",
+    "fm-operator-inline-effects-delayed-modulator-bell-noise-comb-string",
+    "fm-resonant-tines-keys-index-as-cutoff-three-op-stack-macros-mpe-mods",
+    "four-phasor-wavetable-voices-per-voice-phase-shaper-cross-pm-matrix-modulator-only-operator-morph-filter-notch",
+    "hard-sync-master-slave-mod-envelope-timbre",
+    "phase-distortion-shapes-modular-phase-chain",
+    "ring-mod-envelope-bell-stab-pulse",
+    "transient-splice-attack-body-hybrid-voice",
+    "warp-modes-as-phase-signal-transforms",
+    "windowed-sync-amplitude-modulator-drawable-window",
+    "modulation-lfo-envelope-random-routing",
+    "envelope-follower-audio-driven-modulation",
+    "keysol-venus-fm-lfo-evolving-chase-sequence",
+    "keysol-venus-polyrhythmic-control-track-pitch",
+    "modulation-lfo-envelope-mod-matrix-routing",
+    "nested-modulation-depth-chain-velocity-env-lfo-lfo-cutoff",
+    "random-gate-generators-from-noise-sample-and-hold-window-comparator-and-logic-probability-skipper-free-random-burst-clock-feedback-bernoulli-two-voice",
+    "random-rate-lfo-wt-drone-parallel-panned-filters-granular-layer",
+    "sample-and-hold-as-processor-on-lfo-or-step-input-automate-lfo-rate-up-and-s-h-rate-for-noise-filter-riser-aliasing-slowdown-random-hat-volume-inverse-fx-mix-layer",
+    "sample-hold-random-lfo-pitch-wave-filter-glide-textures",
+    "traveler-walkthrough-curved-envelope-evolving-pad",
+    "wavefolded-lfo-slew-filter-wobble",
+    "velocity-to-lfo-rate-evolving-pad-smooth-wander-lfo-shape-filter-3-6-50-slow-adsr-parallel-doubler-grain-reverb-lanes-utility-trim-outer-lowpass-glue",
+    "multiband-rhythmic-gating-five-bus-split"
+  ],
+  "aliases": [
+    "filter-types-and-resonance-design",
+    "click-train-resonant-filter-feedback-delay-comb-texture",
+    "dual-path-filter-spread-inverse-amp-lfo-stereo",
+    "filter-ladder-diode-comb-formant-flavors",
+    "keysol-venus-noise-audiorate-filter-texture",
+    "morph-filter-lp-bp-hp-notch-lfo-cycle",
+    "operator-osc-filter-pairs-three-filters-into-master-fm-into-filter",
+    "parallel-filter-rhythmic-pad-chains",
+    "resonant-filter-sample-rate-reduction-talking-formant",
+    "sequenced-stereo-12-band-filterbank-rhythmic-pad-q-slope-lr-alternation-random-trigger",
+    "six-pole-bandpass-stepped-freq-bandwidth-snapshot-morph",
+    "traveler-walkthrough-stereo-ladder-lf-width",
+    "triple-bandpass-bank-unsynced-lfo-pad",
+    "velocity-filter-cutoff-envelope-amount",
+    "noof-synth-pulse-noise-saw-octave-unison-saw-closed-ladder-env-cutoff-energy-macro",
+    "dub-stab-family-detuned-saw-lp24-res-hp120-drawn-cutoff-dual-bandpass-lfo-sidechained-dub-verb",
+    "fm-pm-phase-distortion-sync-synthesis",
+    "audio-rate-am-wave-shape-texture",
+    "audio-rate-wavefolder-triangle-vs-sine-fold-gain-sweep-aliasing-wt-synth",
+    "casio-pd-piecewise-phase-warp-cosine-to-saw",
+    "casio-pd-wave-family-and-windowed-sync-resonance",
+    "complex-oscillator-cross-fm-follow-sync-fold-voice",
+    "fm-carrier-modulator-ratio-basics",
+    "fm-operator-inline-effects-delayed-modulator-bell-noise-comb-string",
+    "fm-resonant-tines-keys-index-as-cutoff-three-op-stack-macros-mpe-mods",
+    "four-phasor-wavetable-voices-per-voice-phase-shaper-cross-pm-matrix-modulator-only-operator-morph-filter-notch",
+    "hard-sync-master-slave-mod-envelope-timbre",
+    "phase-distortion-shapes-modular-phase-chain",
+    "ring-mod-envelope-bell-stab-pulse",
+    "transient-splice-attack-body-hybrid-voice",
+    "warp-modes-as-phase-signal-transforms",
+    "windowed-sync-amplitude-modulator-drawable-window",
+    "modulation-lfo-envelope-random-routing",
+    "envelope-follower-audio-driven-modulation",
+    "keysol-venus-fm-lfo-evolving-chase-sequence",
+    "keysol-venus-polyrhythmic-control-track-pitch",
+    "modulation-lfo-envelope-mod-matrix-routing",
+    "nested-modulation-depth-chain-velocity-env-lfo-lfo-cutoff",
+    "random-gate-generators-from-noise-sample-and-hold-window-comparator-and-logic-probability-skipper-free-random-burst-clock-feedback-bernoulli-two-voice",
+    "random-rate-lfo-wt-drone-parallel-panned-filters-granular-layer",
+    "sample-and-hold-as-processor-on-lfo-or-step-input-automate-lfo-rate-up-and-s-h-rate-for-noise-filter-riser-aliasing-slowdown-random-hat-volume-inverse-fx-mix-layer",
+    "sample-hold-random-lfo-pitch-wave-filter-glide-textures",
+    "traveler-walkthrough-curved-envelope-evolving-pad",
+    "wavefolded-lfo-slew-filter-wobble",
+    "velocity-to-lfo-rate-evolving-pad-smooth-wander-lfo-shape-filter-3-6-50-slow-adsr-parallel-doubler-grain-reverb-lanes-utility-trim-outer-lowpass-glue",
+    "multiband-rhythmic-gating-five-bus-split"
+  ],
+  "pillar": 11
+}

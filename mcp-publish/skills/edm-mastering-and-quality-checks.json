@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-mastering-and-quality-checks",
+  "name": "EDM pillar 16: mastering and quality checks",
+  "goal": "Master the daily EDM track to the house targets and verify every technical and musical check, keeping a revision log that names the skills used.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "mix-eq-gain-staging-and-balance"
+    ],
+    "sources": [
+      {
+        "from_skill": "eq-balance-three-questions-focus-static-vs-dynamic-sidechained-dynamic-eq-mid-only-when-competitor-is-mono",
+        "video_id": null,
+        "url": "https://www.youtube.com/watch?v=2cR4omOL6p4",
+        "title": "I HATED Mixing Until I Learned This Hack"
+      },
+      {
+        "from_skill": "midside-eq-bass-focus-width-depth",
+        "video_id": "kEiILPm1VSc",
+        "url": "https://www.youtube.com/watch?v=kEiILPm1VSc",
+        "title": "Mid Side EQ Simplified - A Powerful Tool for Stereo Mixing"
+      },
+      {
+        "from_skill": "mix-pads-role-eq-width-clarity",
+        "video_id": "6NXqV9jWJ1s",
+        "url": "https://www.youtube.com/watch?v=6NXqV9jWJ1s",
+        "title": "5 Tips for Mixing Pads and Synths for a Full, Clear Sound"
+      },
+      {
+        "from_skill": "multiband-low-band-gentle-control-and-expand",
+        "video_id": "T2poUGh6qPg",
+        "url": "https://www.youtube.com/watch?v=T2poUGh6qPg",
+        "title": "Ultimate Compression Tutorial Pt.5 - Multiband Compression quick settings for Drums and 2bus"
+      },
+      {
+        "from_skill": "selective-saturation-and-lofi-grit-toolkit",
+        "video_id": "MWzBoFOOzco",
+        "url": "https://www.youtube.com/watch?v=MWzBoFOOzco",
+        "title": "How to use DISTORTION properly in Ableton Live: Tips & tricks for Saturator, Redux, Erosion & more"
+      },
+      {
+        "from_skill": "soft-tape-saturation-pads-before-space",
+        "video_id": "o71KYxEqPdU",
+        "url": "https://www.youtube.com/watch?v=o71KYxEqPdU",
+        "title": "How to mix Pads & Strings - The complete process - Part 1 - Saturation - Mini Series"
+      },
+      {
+        "from_skill": "dynamics-restoring-saturation",
+        "video_id": "GomiGC__HC0",
+        "url": "https://www.youtube.com/watch?v=GomiGC__HC0",
+        "title": "Saturation Is Killing Your Mix"
+      },
+      {
+        "from_skill": "cloakroom-check-lpf-shelf-low-end-balance",
+        "video_id": "MsT_yjp5kpI",
+        "url": "https://www.youtube.com/watch?v=MsT_yjp5kpI",
+        "title": "Why your low end sounds amateur (maybe)"
+      },
+      {
+        "from_skill": "pad-vs-drone-roles-aux-verb-as-cohesion-layer-ensemble-split-octave-displace-tuned-field-drone-octave-copy-top-down-mix-drone-last",
+        "video_id": "X2xijc3S8cc",
+        "url": "https://www.youtube.com/watch?v=X2xijc3S8cc",
+        "title": "How to create AMAZING Pads & Drones (for any genre) - Sound Design Tutorial"
+      },
+      {
+        "from_skill": "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
+        "video_id": "pYHFKgJSkeQ",
+        "url": "https://www.youtube.com/watch?v=pYHFKgJSkeQ",
+        "title": "How to Mix & Process Pads, Strings, and Similar Sounds"
+      },
+      {
+        "from_skill": "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
+        "video_id": "zrWA9rglG24",
+        "url": "https://www.youtube.com/watch?v=zrWA9rglG24",
+        "title": "Andy Wallace Bass EQ Trick | Get Huge, Tight Bass In Your Mix"
+      },
+      {
+        "from_skill": "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
+        "video_id": "CrYj3TMIj3Q",
+        "url": "https://www.youtube.com/watch?v=CrYj3TMIj3Q",
+        "title": "How to Balance Kick, Snare, and Bass Like a PRO"
+      },
+      {
+        "from_skill": "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz",
+        "video_id": "F8Kin7YtZXA",
+        "url": "https://www.youtube.com/watch?v=F8Kin7YtZXA",
+        "title": "Still Layering Kick and Bass Without This? No Wonder It Sounds Muddy"
+      }
+    ]
+  },
+  "theory": "Commercial dance masters are much louder (median about -8.7 LUFS), but streaming turns loud masters down; our delivery target is about -17 LUFS with true peak at or below -1 dBTP, keeping contrast between sections.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "track",
+      "type": "audio",
+      "description": "Rendered mix",
+      "required": false
+    },
+    {
+      "name": "revision_log",
+      "type": "text",
+      "description": "Notes from earlier revisions",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 16)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Master chain: gentle bus saturation or glue if needed, mono below 120 Hz, gentle high shelf for air, loudness normalisation to about -17 LUFS, look-ahead limiter with ceiling leaving true peak at or below -1 dBTP."
+    },
+    {
+      "n": 2,
+      "action": "Export WAV and MP3; check true peak again after MP3 encoding."
+    },
+    {
+      "n": 3,
+      "action": "Checks: integrated LUFS -16 to -18; true peak <= -1 dBTP; click scan 0; side level below 120 Hz strongly negative; drumsInSec about 9-12 s; highest hook note about E5 or lower on a sampled/natural instrument; section loudness curve (drops above intro and breakdown); clean start and tail."
+    },
+    {
+      "n": 4,
+      "action": "Listen for house-rule breaks the numbers miss: pitch wobble, shrill leads, clicking or ticking patterns, darkness."
+    },
+    {
+      "n": 5,
+      "action": "Revise at least 5 times before judging; log each revision with what changed and which pillar skill was used."
+    },
+    {
+      "n": 6,
+      "action": "After the judge's 10 improvements, do one final iteration and verify each improvement and every check again."
+    }
+  ],
+  "verification": [
+    "All numeric checks pass on WAV and MP3.",
+    "At least 5 revisions logged with skills named.",
+    "All 10 judge improvements verified in the final iteration."
+  ],
+  "tags": [
+    "mastering",
+    "loudness",
+    "lufs",
+    "true-peak",
+    "click-scan",
+    "quality",
+    "revision-log",
+    "edm",
+    "edm-core",
+    "pillar-16",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-mastering-and-quality-checks",
+  "merged_from": [
+    "mix-eq-gain-staging-and-balance",
+    "eq-balance-three-questions-focus-static-vs-dynamic-sidechained-dynamic-eq-mid-only-when-competitor-is-mono",
+    "midside-eq-bass-focus-width-depth",
+    "mix-pads-role-eq-width-clarity",
+    "multiband-low-band-gentle-control-and-expand",
+    "selective-saturation-and-lofi-grit-toolkit",
+    "soft-tape-saturation-pads-before-space",
+    "dynamics-restoring-saturation",
+    "cloakroom-check-lpf-shelf-low-end-balance",
+    "pad-vs-drone-roles-aux-verb-as-cohesion-layer-ensemble-split-octave-displace-tuned-field-drone-octave-copy-top-down-mix-drone-last",
+    "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
+    "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
+    "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
+    "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz"
+  ],
+  "aliases": [
+    "mix-eq-gain-staging-and-balance",
+    "eq-balance-three-questions-focus-static-vs-dynamic-sidechained-dynamic-eq-mid-only-when-competitor-is-mono",
+    "midside-eq-bass-focus-width-depth",
+    "mix-pads-role-eq-width-clarity",
+    "multiband-low-band-gentle-control-and-expand",
+    "selective-saturation-and-lofi-grit-toolkit",
+    "soft-tape-saturation-pads-before-space",
+    "dynamics-restoring-saturation",
+    "cloakroom-check-lpf-shelf-low-end-balance",
+    "pad-vs-drone-roles-aux-verb-as-cohesion-layer-ensemble-split-octave-displace-tuned-field-drone-octave-copy-top-down-mix-drone-last",
+    "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
+    "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
+    "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
+    "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz"
+  ],
+  "pillar": 16
+}

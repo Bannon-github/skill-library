@@ -1,0 +1,548 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-arrangement-and-energy-curve",
+  "name": "EDM pillar 2: arrangement and energy curve",
+  "goal": "Lay out a short EDM track (about 1:30-2:00) as 4-8 bar sections with a pad-only intro, drums by about 10-12 s, builds, two drops, a contrasted breakdown, a lifted second drop and a resolved outro.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "arrangement-loop-to-song-build-drop",
+      "arrangement-ambient-cinematic-score"
+    ],
+    "sources": [
+      {
+        "from_skill": "breakdown-arrangement-4-bar-break-two-8-bar-breakdowns-8-bar-build-up-rhythm-stripped-drop-chords-melody-foreshadowed-via-lowpass-automation",
+        "video_id": "ojDea0jCQ5o",
+        "url": "https://www.youtube.com/watch?v=ojDea0jCQ5o",
+        "title": "You'll Never Make Bad Breakdown & Buildup Again After Watching This - FL Studio 20 Tutorial"
+      },
+      {
+        "from_skill": "eight-bar-build-up-seven-bars-risers-drums-then-one-bar-pre-drop-low-end-removal-kick-doubling-schedule-vocal-and-single-note-pad-transition",
+        "video_id": "nkNSlRVGb38",
+        "url": "https://www.youtube.com/watch?v=nkNSlRVGb38",
+        "title": "3 Step Guide To Make The Perfect Build Up | Structure, Transitions & Core Elements"
+      },
+      {
+        "from_skill": "eight-bar-phrase-repetition-variation-a-b-a-c-bars-d-bar-fill-or-empty-spine-beat-weak-beat-frequency-mix-polymeter-shifting-loops",
+        "video_id": "JE3QM_9sljI",
+        "url": "https://www.youtube.com/watch?v=JE3QM_9sljI",
+        "title": "Fundamentals of Rhythm for Electronic Music"
+      },
+      {
+        "from_skill": "four-levels-loop-to-story-arrangement-subtractive-lego-blocks-energy-contour-turnaround-and-marker-transitions-performed-protagonist-crescendo-element-additive-cinematic-start-from-silence",
+        "video_id": "xY7vRHiSJSM",
+        "url": "https://www.youtube.com/watch?v=xY7vRHiSJSM",
+        "title": "turn your loop into a story: an arrangement masterclass"
+      },
+      {
+        "from_skill": "loop-is-the-climax-give-away-arrangement-reference-section-notes-every-8-bars-high-passed-kick-intro-thin-filtered-bass-root-pedal-before-progression-kick-gaps-before-drop-mirrored-outro",
+        "video_id": "gIVUpqVRf-w",
+        "url": "https://www.youtube.com/watch?v=gIVUpqVRf-w",
+        "title": "How to Structure Melodic House Tracks Like a Pro"
+      },
+      {
+        "from_skill": "rule-of-three-phrase-repetition-play-idea-twice-then-third-pass-goes-somewhere-new-or-starts-same-and-diverges-halfway",
+        "video_id": "iiL3K3ewfuc",
+        "url": "https://www.youtube.com/watch?v=iiL3K3ewfuc",
+        "title": "This Arrangement Rule Will Change Your Music"
+      },
+      {
+        "from_skill": "three-riser-free-transitions-solo-lead-pad-filter-down-drop-clap-on-beat-no-kick-hp-bass-single-tom-hit-strip-to-hats-tease-lead-variations-short-fill-all-in",
+        "video_id": "vzlZ4GabrAs",
+        "url": "https://www.youtube.com/watch?v=vzlZ4GabrAs",
+        "title": "3 SIMPLE transitions WITHOUT using risers or snare roll build ups"
+      },
+      {
+        "from_skill": "withhold-the-reveal-arrangement-constant-ostinato-and-one-note-bass-until-stacked-firsts-climax-pad-minus-14db-in-full-parts-fx-marked-entries-silence-before-mutes-loopable-edges",
+        "video_id": "axLAIw6Iw7A",
+        "url": "https://www.youtube.com/watch?v=axLAIw6Iw7A",
+        "title": "Arrangement Hacks for MELODIC TECHNO | Jonas Saalbach | Ableton Live"
+      },
+      {
+        "from_skill": "ambient-loop-to-track-arp-rate-energy",
+        "video_id": "PE3c8J6glho",
+        "url": "https://www.youtube.com/watch?v=PE3c8J6glho",
+        "title": "Turn an Ambient Loop into a Full Track in Bitwig Studio (Part 2)"
+      },
+      {
+        "from_skill": "hypnotic-drone-arrangement-phrase-layer-fade-ins-sequence-instrument-swap-drone-only-break",
+        "video_id": "6x1_XZDcI8I",
+        "url": "https://www.youtube.com/watch?v=6x1_XZDcI8I",
+        "title": "How I Arranged Hypnotic Techno Track – Arrangement Breakdown"
+      },
+      {
+        "from_skill": "climax-break-structures-committed-turnaround-linear-rise-trilogy-fall-rise-hang-double-trilogy-insert-time-last",
+        "video_id": "dGGMbqe4QYQ",
+        "url": "https://www.youtube.com/watch?v=dGGMbqe4QYQ",
+        "title": "How to climax in electronic music"
+      },
+      {
+        "from_skill": "dynamic-interest-16-bar-block-map-top-perc-gear-shifts-break-turnaround-squeeze-in-markers-reverses-plus-minus-layers-scoop-up-minimalism",
+        "video_id": "JHiTUBVLmFI",
+        "url": "https://www.youtube.com/watch?v=JHiTUBVLmFI",
+        "title": "6 key concepts for arranging techno"
+      },
+      {
+        "from_skill": "end-of-bar-dissonant-pad-minor-sixth-over-root-resolve-on-downbeat-early-resolve-for-energy-drop-silence-break-freeze-reverb-size-riser",
+        "video_id": "IuscQShlL58",
+        "url": "https://www.youtube.com/watch?v=IuscQShlL58",
+        "title": "Tips and Tricks for Creating Tension in Electronic Music"
+      },
+      {
+        "from_skill": "three-section-macro-arrangement-16-bar-micro-entries-one-off-fills-ride-through-break",
+        "video_id": "5wIcu7h334w",
+        "url": "https://www.youtube.com/watch?v=5wIcu7h334w",
+        "title": "Techno Production: How to think about song structure and arrangements"
+      },
+      {
+        "from_skill": "melody-first-beat-arrangement-intro8-hook16-verse16-bridge8-density-arc-drumless-bridge-slice-chops-at-section-edges",
+        "video_id": "VE_QE5D291s",
+        "url": "https://www.youtube.com/watch?v=VE_QE5D291s",
+        "title": "How To ARRANGE BEATS (STEP BY STEP)"
+      },
+      {
+        "from_skill": "sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser",
+        "video_id": "oxJBrhyQ5jk",
+        "url": "https://www.youtube.com/watch?v=oxJBrhyQ5jk",
+        "title": "How to Arrange Drum and Bass Music | Minimal DNB Ableton Tutorial [Part 1]"
+      },
+      {
+        "from_skill": "subtractive-breakdown-delay-freeze-build-post-limiter-dip",
+        "video_id": "SSmkACHd67E",
+        "url": "https://www.youtube.com/watch?v=SSmkACHd67E",
+        "title": "Perfecting Arrangement & The Drop - Progressive House from scratch pt.2"
+      },
+      {
+        "from_skill": "smooth-breakdown-entry-converging-hp-lp-noise-bed",
+        "video_id": "YwfMpeXHotM",
+        "url": "https://www.youtube.com/watch?v=YwfMpeXHotM",
+        "title": "How to Transition Into a Breakdown Smoothly (Psytrance Arrangement)"
+      },
+      {
+        "from_skill": "breakdown-and-break-root-hold-transform-reprise",
+        "video_id": "yQkspYcBuvU",
+        "url": "https://www.youtube.com/watch?v=yQkspYcBuvU",
+        "title": "How to Make Uplifting Trance – EP 10: Breakdown & Transition Design"
+      },
+      {
+        "from_skill": "prerise-announce-next-block-from-bounced-drums-bass-pad",
+        "video_id": "Ac7KGO6FXYU",
+        "url": "https://www.youtube.com/watch?v=Ac7KGO6FXYU",
+        "title": "Psytrance Transitions (Drops, BuildUp) - Full-On Tutorial Ableton"
+      },
+      {
+        "from_skill": "subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub",
+        "video_id": "bXd6Fys0raw",
+        "url": "https://www.youtube.com/watch?v=bXd6Fys0raw",
+        "title": "Structure and Arrangement in Electronic Music: Creation (Structuring)"
+      },
+      {
+        "from_skill": "eight-bar-page-loop-arrangement-octave-formant-and-granular-drone-bridge",
+        "video_id": "QDtuk85EgSY",
+        "url": "https://www.youtube.com/watch?v=QDtuk85EgSY",
+        "title": "From Loop To Full Song (How to get unstuck)"
+      },
+      {
+        "from_skill": "ambient-44-bar-arrangement-map-low-pad-percussion-high-pad-piano-staggered-entry-strip-to-shaker-return-with-new-chords-coda-ending",
+        "video_id": "wirMkOC-hGQ",
+        "url": "https://www.youtube.com/watch?v=wirMkOC-hGQ",
+        "title": "HOW TO PRODUCE AMBIENT MUSIC - ARRANGING YOUR AMBIENT SONG"
+      },
+      {
+        "from_skill": "ambient-multi-section-arrangement-drama-opening-textures-then-grounding-bass-drop-cue-signalled-sections-per-section-tempo-key-change-final-push-taper",
+        "video_id": "0bB8rWEcScA",
+        "url": "https://www.youtube.com/watch?v=0bB8rWEcScA",
+        "title": "Ambient Arrangements | Tips for Arranging Ambient Music"
+      },
+      {
+        "from_skill": "dark-ambient-underscore-under-dialogue-five-sections-every-8-bars-sub-boom-every-2-bars-filter-grown-intro-self-made-whoosh-riser-impact-octave-up-builds-lr-complementary-hit-pair-breakdown-pulse-climax-hits-every-2-mirrored-outro",
+        "video_id": "E4eghKjWH1o",
+        "url": "https://www.youtube.com/watch?v=E4eghKjWH1o",
+        "title": "Dark Ambient Production From Start to Finish | Sync Ready Tracks"
+      },
+      {
+        "from_skill": "emotional-cinematic-arrangement-arc-subtle-intro-gradual-additions-climax-first-melody-only-in-climax-fade-out-outro-chord-arpeggio-melody-method",
+        "video_id": "gtg27jkzY1s",
+        "url": "https://www.youtube.com/watch?v=gtg27jkzY1s",
+        "title": "How to Create Emotional Cinematic Music in Logic Pro | Full Tutorial & Project Breakdown"
+      },
+      {
+        "from_skill": "hybrid-score-role-first-layering-synth-drone-string-swells-square-motor-dotted-pingpong-staggered-entry-reverse-render",
+        "video_id": "m6wfGX7rwiQ",
+        "url": "https://www.youtube.com/watch?v=m6wfGX7rwiQ",
+        "title": "Hybrid Orchestral Scoring: Synths + Strings + Percussion That Work Together"
+      },
+      {
+        "from_skill": "lydian-ambient-soundscape-layering-by-frequency-range-choir-chords-noise-loop-mid-pad-dark-bass-granular-reversed-piano-sparkle-mute-test-fade-in-filter-open-reverb-mix-swell-arrangement",
+        "video_id": "C871ckX4GfQ",
+        "url": "https://www.youtube.com/watch?v=C871ckX4GfQ",
+        "title": "How to Make Beautiful Ambient Soundscapes"
+      },
+      {
+        "from_skill": "one-note-horror-soundscape-stacked-triad-chord-shifts-4-7-13-17-20-osc-pitch-spread-plus3-minus2-oct-lp-170hz-res-wander-lfo-shape-parallel-wet-pingpong-fade-delay-range-limited-glider",
+        "video_id": "2Yt1Ae91fv0",
+        "url": "https://www.youtube.com/watch?v=2Yt1Ae91fv0",
+        "title": "How to Make HORROR Soundscapes in Ableton Live"
+      },
+      {
+        "from_skill": "three-track-cinematic-sketch-lp-filter-close-open-reverb-swell-on-runs-rhythmic-autofilter-mix-tempo-ramp-contrary-motion",
+        "video_id": "0Jj5qQQzDLU",
+        "url": "https://www.youtube.com/watch?v=0Jj5qQQzDLU",
+        "title": "How to Compose Cinematic Music - FAST"
+      },
+      {
+        "from_skill": "mix-by-arrangement-ambient-techno-self-oscillating-filter-kick-sub-keytracked-tuned-to-root-pads-low-mid-high-rotate-out-16-vs-14-step-glitch-hp-kick-return",
+        "video_id": "CwRN2ZVZweA",
+        "url": "https://www.youtube.com/watch?v=CwRN2ZVZweA",
+        "title": "Ambient track walkthrough - how to make music like Martin Stürtzer"
+      },
+      {
+        "from_skill": "metric-modulation-action-cue",
+        "video_id": "Dscd9Q79fwQ",
+        "url": "https://www.youtube.com/watch?v=Dscd9Q79fwQ",
+        "title": "Build tension for your action cue: Metric modulation, time signature changes, ostinatos and more !"
+      },
+      {
+        "from_skill": "cinematic-seven-section-arc-ostinato-countermelody-bookend",
+        "video_id": "LF4yNpzSARQ",
+        "url": "https://www.youtube.com/watch?v=LF4yNpzSARQ",
+        "title": "How to compose Cinematic Music (in 7 easy steps)"
+      },
+      {
+        "from_skill": "hybrid-orchestra-four-synth-roles-sub-pulse-pad-chord-tone-pluck-ostinati",
+        "video_id": "u4tg0u-THS8",
+        "url": "https://www.youtube.com/watch?v=u4tg0u-THS8",
+        "title": "How to Combine Synths with Orchestra"
+      },
+      {
+        "from_skill": "sleep-descent-arrangement-40-50bpm-descending-lines-staggered-fade-ins-lowpass-recede-key-tuned-binaural-notch",
+        "video_id": "64H_K7rosSo",
+        "url": "https://www.youtube.com/watch?v=64H_K7rosSo",
+        "title": "How I Produce a Sleep Meditation Track in Ableton Live (Step-By-Step Tutorial)"
+      },
+      {
+        "from_skill": "envelope-matched-chord-spacing-6s-attack-filter-env-long-verb-tail-synth-note-gated-field-recording-fx-4bar-lfo-sub",
+        "video_id": "Cx8mEhPdtB4",
+        "url": "https://www.youtube.com/watch?v=Cx8mEhPdtB4",
+        "title": "Make Ambient Like LOSCIL: Field Recordings to Floating Pads"
+      },
+      {
+        "from_skill": "ambient-home-base-step-away-and-return-progression-static-sequence-anchor-expanding-harmonic-distance-stay-in-key-delayed-echo-copy",
+        "video_id": "TfBMKlJV96U",
+        "url": "https://www.youtube.com/watch?v=TfBMKlJV96U",
+        "title": "How I Make Ambient Music That Moves"
+      },
+      {
+        "from_skill": "drumless-emotional-ambient-cue-sneak-in-layers-high-cut-pads-reverse-delay-piano-artifacts-bass-entry-note-root-vs-flat-six-pulsing-piano-filter-revealed-texture-motif-ebb",
+        "video_id": "uZfNc_oCwOc",
+        "url": "https://www.youtube.com/watch?v=uZfNc_oCwOc",
+        "title": "Ambient Composing Secrets: Scoring Under Dialogue For Film & TV"
+      },
+      {
+        "from_skill": "ambient-variation-sets-per-voice-presence-focus-map-frequency-slot-plan-texture-pad-melody",
+        "video_id": "CW3jk3BgE1E",
+        "url": "https://www.youtube.com/watch?v=CW3jk3BgE1E",
+        "title": "Learn to make ambient music in 4 simple steps"
+      },
+      {
+        "from_skill": "light-tension-cue-aba-every-4-bars-energy-pulse-engine-mediant-chord-lever-breakdown-simmer-a-plus-b-return-cliffhanger-edit-point",
+        "video_id": "yMJaUS776yQ",
+        "url": "https://www.youtube.com/watch?v=yMJaUS776yQ",
+        "title": "How to Write Investigative Tension Cues | 52 Cues Podcast, 2025 Week 34"
+      },
+      {
+        "from_skill": "theme-to-theme-transition-list-differences-sentence-form-half-cadence-iv-start-borrowed-motifs-register-walk-hybrid-timbre-breath",
+        "video_id": "GXNWpGSkgBo",
+        "url": "https://www.youtube.com/watch?v=GXNWpGSkgBo",
+        "title": "How to Compose a Seamless Transition Between Themes"
+      },
+      {
+        "from_skill": "four-part-dreamy-ambient-common-tone-imaj7-iii-loop-melody-grows-by-unmuting-notes-pad-filter-opens-grain-delay-shimmer-air-ramp",
+        "video_id": "POMnaOf92UI",
+        "url": "https://www.youtube.com/watch?v=POMnaOf92UI",
+        "title": "How to Make Dark, Dreamy Ambient from Scratch in Ableton Live 12"
+      },
+      {
+        "from_skill": "ambient-zone-owners-low-a1-body-150-800-focus-air-hand-off-foreground-one-sequence-quiet-noise-minus-20-establish-expand-contrast-return",
+        "video_id": "YdnMi_TIXso",
+        "url": "https://www.youtube.com/watch?v=YdnMi_TIXso",
+        "title": "Beyond the Texture: Advanced Ambient Music Tutorial"
+      },
+      {
+        "from_skill": "cinematic-cue-intro-from-a-section-dna-first-two-chords-augmented-motive-preview-pitched-hit-long-reverb-ostinato-fade-in-horn-crescendo-a1-a1prime-borrowed-major-iv-b-keep-one-element-a2-octaves-countermelody",
+        "video_id": "Fj3jwdLBD60",
+        "url": "https://www.youtube.com/watch?v=Fj3jwdLBD60",
+        "title": "How to Write Your First Piece of Cinematic Music"
+      },
+      {
+        "from_skill": "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx",
+        "video_id": "3KHYguJIz48",
+        "url": "https://www.youtube.com/watch?v=3KHYguJIz48",
+        "title": "From Blank Project to Full Ambient Track in Bitwig"
+      },
+      {
+        "from_skill": "ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow",
+        "video_id": "GiAAduRDexw",
+        "url": "https://www.youtube.com/watch?v=GiAAduRDexw",
+        "title": "The Secret to Starting Ambient Tracks"
+      },
+      {
+        "from_skill": "ambient-fantasy-aaabaa-incremental-complexity-6-phrase-template-2-3-voice-open-start-voices-added-every-2-bars-pedal-ostinati-theme-b-wide-voicing-reverse-drop-out-pad-crossfade",
+        "video_id": "YtGqFx2W_FQ",
+        "url": "https://www.youtube.com/watch?v=YtGqFx2W_FQ",
+        "title": "How to Write Ambient Fantasy Music (Like Skyrim)"
+      },
+      {
+        "from_skill": "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash",
+        "video_id": "CP0yk0TVR2Q",
+        "url": "https://www.youtube.com/watch?v=CP0yk0TVR2Q",
+        "title": "breaking down a cinematic lofi track [track breakdown]"
+      },
+      {
+        "from_skill": "mood-transition-staggered-overlap-texture-continued-swell-mask-transposed-motif-free-time-ritardando-held-pedal-note-safe-place",
+        "video_id": "5e0zB8jhYxw",
+        "url": "https://www.youtube.com/watch?v=5e0zB8jhYxw",
+        "title": "The Secret to Successful Musical Transitions"
+      },
+      {
+        "from_skill": "long-form-ambient-arrangement-section-map",
+        "video_id": "tAHpU-qkAMU",
+        "url": "https://www.youtube.com/watch?v=tAHpU-qkAMU",
+        "title": "How to Arrange a 1990s Ambient Jungle Song - Template and Tutorial"
+      },
+      {
+        "from_skill": "cinematic-hybrid-arrangement-shimmer-piano-split-voice-orchestra-breathing-choir-and-solo-cello-breakdown",
+        "video_id": "sAdmSxajm-I",
+        "url": "https://www.youtube.com/watch?v=sAdmSxajm-I",
+        "title": "How To Write Cinematic Music - Music Production Breakdown"
+      },
+      {
+        "from_skill": "ambient-blueprint-brief-dummy-clip-role-map-short-bass-idea-stretched-slow-time-minute-arc-shared-reverb-glue",
+        "video_id": "uUOXzvOa7po",
+        "url": "https://www.youtube.com/watch?v=uUOXzvOa7po",
+        "title": "The Ambient Track Blueprint: How to Turn an Idea Into a Finished Piece"
+      }
+    ]
+  },
+  "theory": "Sections of 8/16/32 bars that change on phrase boundaries create a tension-release curve. Energy comes from adding and removing layers, filter movement and density, not loudness alone. The drop lands kick, sub, bass and hook on the same downbeat.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "bpm",
+      "type": "number",
+      "description": "Tempo",
+      "required": false
+    },
+    {
+      "name": "brief",
+      "type": "text",
+      "description": "Lane brief from pillar 1",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 2)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Build the full drop loop first (drums, bass, chords, hook), then copy it and subtract layers to make the earlier sections."
+    },
+    {
+      "n": 2,
+      "action": "Map the short form: pad intro, groove/verse 4-8 bars, build 1 (4), drop 1 (8), breakdown (4), build 2 (4), drop 2 lift (8), outro (4)."
+    },
+    {
+      "n": 3,
+      "action": "Pad intro length: 4 bars at 90-100 BPM (about 9.6-10.7 s); at 120-128 BPM use 5-6 bars, or 4 bars plus a pickup, so drums land near 10-12 s. Only pad (and optional soft strings) before the drums."
+    },
+    {
+      "n": 4,
+      "action": "Groove/verse: drums, bass and chords; tease the hook in fragments so the main idea is heard early."
+    },
+    {
+      "n": 5,
+      "action": "Build: open filters, add motion (reversed chord swell, soft fill), thin the low end in the last bar; optional gap of one beat or one bar before the drop."
+    },
+    {
+      "n": 6,
+      "action": "Drop 1: kick, sub, bass and the full hook arrive together on the downbeat."
+    },
+    {
+      "n": 7,
+      "action": "Breakdown: remove or reduce drums; present the hook or chords in their purest form on piano or strings."
+    },
+    {
+      "n": 8,
+      "action": "Build 2: rebuild with a variation such as a new counter-line or harmony."
+    },
+    {
+      "n": 9,
+      "action": "Drop 2 is the peak by addition: add one new element (harmony line a third or sixth away in the middle register, new bass rhythm, or soft extra percussion)."
+    },
+    {
+      "n": 10,
+      "action": "Outro: remove elements in reverse order and end on the tonic chord with a clean tail."
+    },
+    {
+      "n": 11,
+      "action": "Change at least one element every 4-8 bars; after rendering, check drumsInSec is about 9-12 s."
+    }
+  ],
+  "verification": [
+    "drumsInSec about 9-12 s, pad only before it.",
+    "Drop 2 differs from drop 1 by at least one added element.",
+    "Section loudness shows drops louder than intro and breakdown."
+  ],
+  "tags": [
+    "arrangement",
+    "energy-curve",
+    "build",
+    "drop",
+    "breakdown",
+    "intro",
+    "outro",
+    "early-drums",
+    "sections",
+    "edm",
+    "edm-core",
+    "pillar-2",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-arrangement-and-energy-curve",
+  "merged_from": [
+    "arrangement-loop-to-song-build-drop",
+    "breakdown-arrangement-4-bar-break-two-8-bar-breakdowns-8-bar-build-up-rhythm-stripped-drop-chords-melody-foreshadowed-via-lowpass-automation",
+    "eight-bar-build-up-seven-bars-risers-drums-then-one-bar-pre-drop-low-end-removal-kick-doubling-schedule-vocal-and-single-note-pad-transition",
+    "eight-bar-phrase-repetition-variation-a-b-a-c-bars-d-bar-fill-or-empty-spine-beat-weak-beat-frequency-mix-polymeter-shifting-loops",
+    "four-levels-loop-to-story-arrangement-subtractive-lego-blocks-energy-contour-turnaround-and-marker-transitions-performed-protagonist-crescendo-element-additive-cinematic-start-from-silence",
+    "loop-is-the-climax-give-away-arrangement-reference-section-notes-every-8-bars-high-passed-kick-intro-thin-filtered-bass-root-pedal-before-progression-kick-gaps-before-drop-mirrored-outro",
+    "rule-of-three-phrase-repetition-play-idea-twice-then-third-pass-goes-somewhere-new-or-starts-same-and-diverges-halfway",
+    "three-riser-free-transitions-solo-lead-pad-filter-down-drop-clap-on-beat-no-kick-hp-bass-single-tom-hit-strip-to-hats-tease-lead-variations-short-fill-all-in",
+    "withhold-the-reveal-arrangement-constant-ostinato-and-one-note-bass-until-stacked-firsts-climax-pad-minus-14db-in-full-parts-fx-marked-entries-silence-before-mutes-loopable-edges",
+    "ambient-loop-to-track-arp-rate-energy",
+    "hypnotic-drone-arrangement-phrase-layer-fade-ins-sequence-instrument-swap-drone-only-break",
+    "climax-break-structures-committed-turnaround-linear-rise-trilogy-fall-rise-hang-double-trilogy-insert-time-last",
+    "dynamic-interest-16-bar-block-map-top-perc-gear-shifts-break-turnaround-squeeze-in-markers-reverses-plus-minus-layers-scoop-up-minimalism",
+    "end-of-bar-dissonant-pad-minor-sixth-over-root-resolve-on-downbeat-early-resolve-for-energy-drop-silence-break-freeze-reverb-size-riser",
+    "three-section-macro-arrangement-16-bar-micro-entries-one-off-fills-ride-through-break",
+    "melody-first-beat-arrangement-intro8-hook16-verse16-bridge8-density-arc-drumless-bridge-slice-chops-at-section-edges",
+    "sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser",
+    "subtractive-breakdown-delay-freeze-build-post-limiter-dip",
+    "smooth-breakdown-entry-converging-hp-lp-noise-bed",
+    "breakdown-and-break-root-hold-transform-reprise",
+    "prerise-announce-next-block-from-bounced-drums-bass-pad",
+    "subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub",
+    "eight-bar-page-loop-arrangement-octave-formant-and-granular-drone-bridge",
+    "arrangement-ambient-cinematic-score",
+    "ambient-44-bar-arrangement-map-low-pad-percussion-high-pad-piano-staggered-entry-strip-to-shaker-return-with-new-chords-coda-ending",
+    "ambient-multi-section-arrangement-drama-opening-textures-then-grounding-bass-drop-cue-signalled-sections-per-section-tempo-key-change-final-push-taper",
+    "dark-ambient-underscore-under-dialogue-five-sections-every-8-bars-sub-boom-every-2-bars-filter-grown-intro-self-made-whoosh-riser-impact-octave-up-builds-lr-complementary-hit-pair-breakdown-pulse-climax-hits-every-2-mirrored-outro",
+    "emotional-cinematic-arrangement-arc-subtle-intro-gradual-additions-climax-first-melody-only-in-climax-fade-out-outro-chord-arpeggio-melody-method",
+    "hybrid-score-role-first-layering-synth-drone-string-swells-square-motor-dotted-pingpong-staggered-entry-reverse-render",
+    "lydian-ambient-soundscape-layering-by-frequency-range-choir-chords-noise-loop-mid-pad-dark-bass-granular-reversed-piano-sparkle-mute-test-fade-in-filter-open-reverb-mix-swell-arrangement",
+    "one-note-horror-soundscape-stacked-triad-chord-shifts-4-7-13-17-20-osc-pitch-spread-plus3-minus2-oct-lp-170hz-res-wander-lfo-shape-parallel-wet-pingpong-fade-delay-range-limited-glider",
+    "three-track-cinematic-sketch-lp-filter-close-open-reverb-swell-on-runs-rhythmic-autofilter-mix-tempo-ramp-contrary-motion",
+    "mix-by-arrangement-ambient-techno-self-oscillating-filter-kick-sub-keytracked-tuned-to-root-pads-low-mid-high-rotate-out-16-vs-14-step-glitch-hp-kick-return",
+    "metric-modulation-action-cue",
+    "cinematic-seven-section-arc-ostinato-countermelody-bookend",
+    "hybrid-orchestra-four-synth-roles-sub-pulse-pad-chord-tone-pluck-ostinati",
+    "sleep-descent-arrangement-40-50bpm-descending-lines-staggered-fade-ins-lowpass-recede-key-tuned-binaural-notch",
+    "envelope-matched-chord-spacing-6s-attack-filter-env-long-verb-tail-synth-note-gated-field-recording-fx-4bar-lfo-sub",
+    "ambient-home-base-step-away-and-return-progression-static-sequence-anchor-expanding-harmonic-distance-stay-in-key-delayed-echo-copy",
+    "drumless-emotional-ambient-cue-sneak-in-layers-high-cut-pads-reverse-delay-piano-artifacts-bass-entry-note-root-vs-flat-six-pulsing-piano-filter-revealed-texture-motif-ebb",
+    "ambient-variation-sets-per-voice-presence-focus-map-frequency-slot-plan-texture-pad-melody",
+    "light-tension-cue-aba-every-4-bars-energy-pulse-engine-mediant-chord-lever-breakdown-simmer-a-plus-b-return-cliffhanger-edit-point",
+    "theme-to-theme-transition-list-differences-sentence-form-half-cadence-iv-start-borrowed-motifs-register-walk-hybrid-timbre-breath",
+    "four-part-dreamy-ambient-common-tone-imaj7-iii-loop-melody-grows-by-unmuting-notes-pad-filter-opens-grain-delay-shimmer-air-ramp",
+    "ambient-zone-owners-low-a1-body-150-800-focus-air-hand-off-foreground-one-sequence-quiet-noise-minus-20-establish-expand-contrast-return",
+    "cinematic-cue-intro-from-a-section-dna-first-two-chords-augmented-motive-preview-pitched-hit-long-reverb-ostinato-fade-in-horn-crescendo-a1-a1prime-borrowed-major-iv-b-keep-one-element-a2-octaves-countermelody",
+    "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx",
+    "ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow",
+    "ambient-fantasy-aaabaa-incremental-complexity-6-phrase-template-2-3-voice-open-start-voices-added-every-2-bars-pedal-ostinati-theme-b-wide-voicing-reverse-drop-out-pad-crossfade",
+    "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash",
+    "mood-transition-staggered-overlap-texture-continued-swell-mask-transposed-motif-free-time-ritardando-held-pedal-note-safe-place",
+    "long-form-ambient-arrangement-section-map",
+    "cinematic-hybrid-arrangement-shimmer-piano-split-voice-orchestra-breathing-choir-and-solo-cello-breakdown",
+    "ambient-blueprint-brief-dummy-clip-role-map-short-bass-idea-stretched-slow-time-minute-arc-shared-reverb-glue"
+  ],
+  "aliases": [
+    "arrangement-loop-to-song-build-drop",
+    "breakdown-arrangement-4-bar-break-two-8-bar-breakdowns-8-bar-build-up-rhythm-stripped-drop-chords-melody-foreshadowed-via-lowpass-automation",
+    "eight-bar-build-up-seven-bars-risers-drums-then-one-bar-pre-drop-low-end-removal-kick-doubling-schedule-vocal-and-single-note-pad-transition",
+    "eight-bar-phrase-repetition-variation-a-b-a-c-bars-d-bar-fill-or-empty-spine-beat-weak-beat-frequency-mix-polymeter-shifting-loops",
+    "four-levels-loop-to-story-arrangement-subtractive-lego-blocks-energy-contour-turnaround-and-marker-transitions-performed-protagonist-crescendo-element-additive-cinematic-start-from-silence",
+    "loop-is-the-climax-give-away-arrangement-reference-section-notes-every-8-bars-high-passed-kick-intro-thin-filtered-bass-root-pedal-before-progression-kick-gaps-before-drop-mirrored-outro",
+    "rule-of-three-phrase-repetition-play-idea-twice-then-third-pass-goes-somewhere-new-or-starts-same-and-diverges-halfway",
+    "three-riser-free-transitions-solo-lead-pad-filter-down-drop-clap-on-beat-no-kick-hp-bass-single-tom-hit-strip-to-hats-tease-lead-variations-short-fill-all-in",
+    "withhold-the-reveal-arrangement-constant-ostinato-and-one-note-bass-until-stacked-firsts-climax-pad-minus-14db-in-full-parts-fx-marked-entries-silence-before-mutes-loopable-edges",
+    "ambient-loop-to-track-arp-rate-energy",
+    "hypnotic-drone-arrangement-phrase-layer-fade-ins-sequence-instrument-swap-drone-only-break",
+    "climax-break-structures-committed-turnaround-linear-rise-trilogy-fall-rise-hang-double-trilogy-insert-time-last",
+    "dynamic-interest-16-bar-block-map-top-perc-gear-shifts-break-turnaround-squeeze-in-markers-reverses-plus-minus-layers-scoop-up-minimalism",
+    "end-of-bar-dissonant-pad-minor-sixth-over-root-resolve-on-downbeat-early-resolve-for-energy-drop-silence-break-freeze-reverb-size-riser",
+    "three-section-macro-arrangement-16-bar-micro-entries-one-off-fills-ride-through-break",
+    "melody-first-beat-arrangement-intro8-hook16-verse16-bridge8-density-arc-drumless-bridge-slice-chops-at-section-edges",
+    "sixteen-bar-block-story-bass-call-and-response-reese-ending-percussion-thinning-riser",
+    "subtractive-breakdown-delay-freeze-build-post-limiter-dip",
+    "smooth-breakdown-entry-converging-hp-lp-noise-bed",
+    "breakdown-and-break-root-hold-transform-reprise",
+    "prerise-announce-next-block-from-bounced-drums-bass-pad",
+    "subtractive-macro-arrangement-from-eight-bar-loop-with-isolated-kick-sub",
+    "eight-bar-page-loop-arrangement-octave-formant-and-granular-drone-bridge",
+    "arrangement-ambient-cinematic-score",
+    "ambient-44-bar-arrangement-map-low-pad-percussion-high-pad-piano-staggered-entry-strip-to-shaker-return-with-new-chords-coda-ending",
+    "ambient-multi-section-arrangement-drama-opening-textures-then-grounding-bass-drop-cue-signalled-sections-per-section-tempo-key-change-final-push-taper",
+    "dark-ambient-underscore-under-dialogue-five-sections-every-8-bars-sub-boom-every-2-bars-filter-grown-intro-self-made-whoosh-riser-impact-octave-up-builds-lr-complementary-hit-pair-breakdown-pulse-climax-hits-every-2-mirrored-outro",
+    "emotional-cinematic-arrangement-arc-subtle-intro-gradual-additions-climax-first-melody-only-in-climax-fade-out-outro-chord-arpeggio-melody-method",
+    "hybrid-score-role-first-layering-synth-drone-string-swells-square-motor-dotted-pingpong-staggered-entry-reverse-render",
+    "lydian-ambient-soundscape-layering-by-frequency-range-choir-chords-noise-loop-mid-pad-dark-bass-granular-reversed-piano-sparkle-mute-test-fade-in-filter-open-reverb-mix-swell-arrangement",
+    "one-note-horror-soundscape-stacked-triad-chord-shifts-4-7-13-17-20-osc-pitch-spread-plus3-minus2-oct-lp-170hz-res-wander-lfo-shape-parallel-wet-pingpong-fade-delay-range-limited-glider",
+    "three-track-cinematic-sketch-lp-filter-close-open-reverb-swell-on-runs-rhythmic-autofilter-mix-tempo-ramp-contrary-motion",
+    "mix-by-arrangement-ambient-techno-self-oscillating-filter-kick-sub-keytracked-tuned-to-root-pads-low-mid-high-rotate-out-16-vs-14-step-glitch-hp-kick-return",
+    "metric-modulation-action-cue",
+    "cinematic-seven-section-arc-ostinato-countermelody-bookend",
+    "hybrid-orchestra-four-synth-roles-sub-pulse-pad-chord-tone-pluck-ostinati",
+    "sleep-descent-arrangement-40-50bpm-descending-lines-staggered-fade-ins-lowpass-recede-key-tuned-binaural-notch",
+    "envelope-matched-chord-spacing-6s-attack-filter-env-long-verb-tail-synth-note-gated-field-recording-fx-4bar-lfo-sub",
+    "ambient-home-base-step-away-and-return-progression-static-sequence-anchor-expanding-harmonic-distance-stay-in-key-delayed-echo-copy",
+    "drumless-emotional-ambient-cue-sneak-in-layers-high-cut-pads-reverse-delay-piano-artifacts-bass-entry-note-root-vs-flat-six-pulsing-piano-filter-revealed-texture-motif-ebb",
+    "ambient-variation-sets-per-voice-presence-focus-map-frequency-slot-plan-texture-pad-melody",
+    "light-tension-cue-aba-every-4-bars-energy-pulse-engine-mediant-chord-lever-breakdown-simmer-a-plus-b-return-cliffhanger-edit-point",
+    "theme-to-theme-transition-list-differences-sentence-form-half-cadence-iv-start-borrowed-motifs-register-walk-hybrid-timbre-breath",
+    "four-part-dreamy-ambient-common-tone-imaj7-iii-loop-melody-grows-by-unmuting-notes-pad-filter-opens-grain-delay-shimmer-air-ramp",
+    "ambient-zone-owners-low-a1-body-150-800-focus-air-hand-off-foreground-one-sequence-quiet-noise-minus-20-establish-expand-contrast-return",
+    "cinematic-cue-intro-from-a-section-dna-first-two-chords-augmented-motive-preview-pitched-hit-long-reverb-ostinato-fade-in-horn-crescendo-a1-a1prime-borrowed-major-iv-b-keep-one-element-a2-octaves-countermelody",
+    "ambient-track-outline-first-section-bar-map-track-role-bar-ranges-subtraction-method-handoff-sequences-breakdown-only-sfx",
+    "ambient-intro-first-three-pad-frequency-picked-custom-pad-octave-layers-delays-hold-best-idea-back-with-lowpass-open-later-draw-energy-curve-min-max-ebb-flow",
+    "ambient-fantasy-aaabaa-incremental-complexity-6-phrase-template-2-3-voice-open-start-voices-added-every-2-bars-pedal-ostinati-theme-b-wide-voicing-reverse-drop-out-pad-crossfade",
+    "drumless-cinematic-arrangement-section-layer-swaps-ambience-in-out-master-width-and-reverb-wash",
+    "mood-transition-staggered-overlap-texture-continued-swell-mask-transposed-motif-free-time-ritardando-held-pedal-note-safe-place",
+    "long-form-ambient-arrangement-section-map",
+    "cinematic-hybrid-arrangement-shimmer-piano-split-voice-orchestra-breathing-choir-and-solo-cello-breakdown",
+    "ambient-blueprint-brief-dummy-clip-role-map-short-bass-idea-stretched-slow-time-minute-arc-shared-reverb-glue"
+  ],
+  "pillar": 2
+}

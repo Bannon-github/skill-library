@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-hook-and-melody-writing",
+  "name": "EDM pillar 4: hook and melody writing",
+  "goal": "Write a short, memorable, steady EDM hook in a warm middle register on a sampled instrument, stated early, repeated with small changes and answered by a second phrase.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "scales-modes-and-melody-writing"
+    ],
+    "sources": [
+      {
+        "from_skill": "melodic-cells-ostinato-repetition-legitimizes-tonic-against-bass-tension-major-triad-release-octatonic-half-step-cycle",
+        "video_id": "efnKT5pHqUo",
+        "url": "https://www.youtube.com/watch?v=efnKT5pHqUo",
+        "title": "Decode ACTION CUES with Melodic Cells"
+      },
+      {
+        "from_skill": "ambient-melody-three-tricks-vector-melody-dissonant-start-end-scale-step-sequence-over-common-tone-a-bass-modal-transformation-maj7-to-min7-to-maj7-half-step-voice-slips-lydian-dorian",
+        "video_id": "liS9PQyHSa4",
+        "url": "https://www.youtube.com/watch?v=liS9PQyHSa4",
+        "title": "3 Simple Tricks for Beautiful Ambient Melodies"
+      },
+      {
+        "from_skill": "bass-lead-descending-from-sixth-octave-jumps-and-chromatic-glide",
+        "video_id": "upload-2026-12-22-pml-leads",
+        "url": "local://uploaded-video/2026-12-22/pml-melodic-techno-leads",
+        "title": "Production Music Live (PML) Melodic Techno Leads Excerpt: Lead 5 (Bass Lead) & Lead 6 (Less Is More) — Lead 5: Bass Lead"
+      },
+      {
+        "from_skill": "sparse-chord-complement-top-lead-with-unison-and-third-harmonies",
+        "video_id": "upload-2026-12-22-pml-leads",
+        "url": "local://uploaded-video/2026-12-22/pml-melodic-techno-leads",
+        "title": "Production Music Live (PML) Melodic Techno Leads Excerpt: Lead 5 (Bass Lead) & Lead 6 (Less Is More) — Lead 6: Less Is More"
+      }
+    ]
+  },
+  "theory": "Memorable hooks are 1-2 bar motifs from a small note set, often with repeated notes and stepwise motion. Call and response splits the melody into a call and an answer. Rule of three: state twice, vary the third time.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "key",
+      "type": "string",
+      "description": "Key and mode",
+      "required": false
+    },
+    {
+      "name": "chords",
+      "type": "list",
+      "description": "Chord loop from pillar 3",
+      "required": false
+    },
+    {
+      "name": "instrument",
+      "type": "string",
+      "description": "Sampled hook instrument",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 4)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Choose the hook instrument: sampled grand piano, Rhodes, strings, nylon guitar or flute."
+    },
+    {
+      "n": 2,
+      "action": "Write a 1-2 bar motif of about 3-7 notes, mostly steps with at most one leap, using repeated-note figures where natural."
+    },
+    {
+      "n": 3,
+      "action": "Keep every hook note between about A3 and E5 (highest ideally at or below E5); never a high synth lead."
+    },
+    {
+      "n": 4,
+      "action": "Use fixed MIDI pitches only: no pitch bend, vibrato, glide or random note selection."
+    },
+    {
+      "n": 5,
+      "action": "Land phrase endings on chord tones; emphasise the mode's characteristic note (Dorian natural 6) on strong beats if useful."
+    },
+    {
+      "n": 6,
+      "action": "State the hook early, even reduced (fragments in the groove, full statement in drop 1)."
+    },
+    {
+      "n": 7,
+      "action": "Call and response: follow the call with an answer phrase, often after a short gap, on another sampled instrument in the same middle register."
+    },
+    {
+      "n": 8,
+      "action": "Rule of three: play the idea twice, then vary rhythm or ending on the third pass."
+    },
+    {
+      "n": 9,
+      "action": "Second drop: add a harmony line a third or sixth away, still inside the middle register."
+    },
+    {
+      "n": 10,
+      "action": "Optional forward motion: start the hook on beat 3 so it runs slightly offset from the bass (as in 'Levels')."
+    }
+  ],
+  "verification": [
+    "Highest hook note at or below about E5 and instrument is sampled/natural.",
+    "No pitch automation on the melody.",
+    "Hook appears before or at drop 1 and is answered or varied later."
+  ],
+  "tags": [
+    "hook",
+    "melody",
+    "motif",
+    "call-and-response",
+    "rule-of-three",
+    "mid-register",
+    "fixed-pitch",
+    "edm",
+    "edm-core",
+    "pillar-4",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-hook-and-melody-writing",
+  "merged_from": [
+    "scales-modes-and-melody-writing",
+    "melodic-cells-ostinato-repetition-legitimizes-tonic-against-bass-tension-major-triad-release-octatonic-half-step-cycle",
+    "ambient-melody-three-tricks-vector-melody-dissonant-start-end-scale-step-sequence-over-common-tone-a-bass-modal-transformation-maj7-to-min7-to-maj7-half-step-voice-slips-lydian-dorian",
+    "bass-lead-descending-from-sixth-octave-jumps-and-chromatic-glide",
+    "sparse-chord-complement-top-lead-with-unison-and-third-harmonies"
+  ],
+  "aliases": [
+    "scales-modes-and-melody-writing",
+    "melodic-cells-ostinato-repetition-legitimizes-tonic-against-bass-tension-major-triad-release-octatonic-half-step-cycle",
+    "ambient-melody-three-tricks-vector-melody-dissonant-start-end-scale-step-sequence-over-common-tone-a-bass-modal-transformation-maj7-to-min7-to-maj7-half-step-voice-slips-lydian-dorian",
+    "bass-lead-descending-from-sixth-octave-jumps-and-chromatic-glide",
+    "sparse-chord-complement-top-lead-with-unison-and-third-harmonies"
+  ],
+  "pillar": 4
+}

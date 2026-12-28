@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-sidechain-and-ducking",
+  "name": "EDM pillar 8: sidechain and ducking",
+  "goal": "Duck bass, chords and pads from the kick with smooth, repeatable curves so the kick stays clear and the track gets the pumping movement of house and EDM.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "sidechain-ducking-per-element"
+    ],
+    "sources": [
+      {
+        "from_skill": "sidechain-compressor-duck-synth-pads",
+        "video_id": "e6Ek5Kmieq0",
+        "url": "https://www.youtube.com/watch?v=e6Ek5Kmieq0",
+        "title": "Sidechain Synthesizers (and any other instruments, also called the sidechain effect or ducking)"
+      },
+      {
+        "from_skill": "sidechain-shape-per-element-bass-full-kick-mids-highs-punch-only-depth-by-loudness-multiband-for-full-range-avoid-50pct-mix-limiter-overlap",
+        "video_id": null,
+        "url": "https://www.youtube.com/watch?v=UwrnD0CSi_U",
+        "title": "Sidechain Tutorials Ruined A Generation of Producers"
+      },
+      {
+        "from_skill": "trance-gate-sidechain-chop-texture",
+        "video_id": "DxyQNgNKUf8",
+        "url": "https://www.youtube.com/watch?v=DxyQNgNKUf8",
+        "title": "The trance gate technique (like Ross from Friends, Bicep, Max Cooper and Moderat)"
+      },
+      {
+        "from_skill": "offbeat-ghost-kick-sidechain-pad-tone-chasing",
+        "video_id": "_8dGQGJf4sg",
+        "url": "https://www.youtube.com/watch?v=_8dGQGJf4sg",
+        "title": "The Ambient Dub Techno Tutorial"
+      }
+    ]
+  },
+  "theory": "Ducking gain g(t) = 1 - depth x envelope(t) after each kick; the release sets the pump. Partial wet/dry ducking leaves the element on top of the kick and raises peaks.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "bpm",
+      "type": "number",
+      "description": "Tempo",
+      "required": false
+    },
+    {
+      "name": "kick_times",
+      "type": "list",
+      "description": "Kick positions",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 8)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Trigger every duck from the kick positions (in the sample lab, draw the duck curve per kick)."
+    },
+    {
+      "n": 2,
+      "action": "Bass/sub: deep duck (near full) lasting the kick length, recovering as the kick tail ends; release about 150-250 ms at 120-128 BPM, longer at slower tempos."
+    },
+    {
+      "n": 3,
+      "action": "Chords, pads and hook: light duck of about 3-6 dB on the kick punch only, release about 50-120 ms; louder foreground parts duck a bit deeper."
+    },
+    {
+      "n": 4,
+      "action": "Full-range sounds: duck only the low band so the top stays steady."
+    },
+    {
+      "n": 5,
+      "action": "Pump depth by section: stronger pump in drops and French-house flavours, lighter in grooves, none in the pad intro or breakdown without kick."
+    },
+    {
+      "n": 6,
+      "action": "Use smooth attack and release curves (raised cosine) so the duck itself never clicks."
+    },
+    {
+      "n": 7,
+      "action": "Do not fix pumping with a 50% wet mix; reshape the curve instead, and check limiter gain reduction."
+    }
+  ],
+  "verification": [
+    "Kick is clearly audible through bass and chords.",
+    "Pump is smooth with no clicks.",
+    "Breakdown and intro are not pumped without a kick."
+  ],
+  "tags": [
+    "sidechain",
+    "ducking",
+    "pump",
+    "kick",
+    "bass",
+    "pads",
+    "edm",
+    "edm-core",
+    "pillar-8",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-sidechain-and-ducking",
+  "merged_from": [
+    "sidechain-ducking-per-element",
+    "sidechain-compressor-duck-synth-pads",
+    "sidechain-shape-per-element-bass-full-kick-mids-highs-punch-only-depth-by-loudness-multiband-for-full-range-avoid-50pct-mix-limiter-overlap",
+    "trance-gate-sidechain-chop-texture",
+    "offbeat-ghost-kick-sidechain-pad-tone-chasing"
+  ],
+  "aliases": [
+    "sidechain-ducking-per-element",
+    "sidechain-compressor-duck-synth-pads",
+    "sidechain-shape-per-element-bass-full-kick-mids-highs-punch-only-depth-by-loudness-multiband-for-full-range-avoid-50pct-mix-limiter-overlap",
+    "trance-gate-sidechain-chop-texture",
+    "offbeat-ghost-kick-sidechain-pad-tone-chasing"
+  ],
+  "pillar": 8
+}

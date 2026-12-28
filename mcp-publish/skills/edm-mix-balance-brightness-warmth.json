@@ -1,0 +1,311 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-mix-balance-brightness-warmth",
+  "name": "EDM pillar 15: mix balance, brightness and warmth",
+  "goal": "Balance an EDM mix so it is bright, open and warm: gain staging, EQ by frequency role, low-mid mud control, gentle saturation, and brightness from sources and a gentle high shelf.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "mix-eq-gain-staging-and-balance",
+      "brightness-and-air-at-the-source"
+    ],
+    "sources": [
+      {
+        "from_skill": "eq-balance-three-questions-focus-static-vs-dynamic-sidechained-dynamic-eq-mid-only-when-competitor-is-mono",
+        "video_id": null,
+        "url": "https://www.youtube.com/watch?v=2cR4omOL6p4",
+        "title": "I HATED Mixing Until I Learned This Hack"
+      },
+      {
+        "from_skill": "midside-eq-bass-focus-width-depth",
+        "video_id": "kEiILPm1VSc",
+        "url": "https://www.youtube.com/watch?v=kEiILPm1VSc",
+        "title": "Mid Side EQ Simplified - A Powerful Tool for Stereo Mixing"
+      },
+      {
+        "from_skill": "mix-pads-role-eq-width-clarity",
+        "video_id": "6NXqV9jWJ1s",
+        "url": "https://www.youtube.com/watch?v=6NXqV9jWJ1s",
+        "title": "5 Tips for Mixing Pads and Synths for a Full, Clear Sound"
+      },
+      {
+        "from_skill": "multiband-low-band-gentle-control-and-expand",
+        "video_id": "T2poUGh6qPg",
+        "url": "https://www.youtube.com/watch?v=T2poUGh6qPg",
+        "title": "Ultimate Compression Tutorial Pt.5 - Multiband Compression quick settings for Drums and 2bus"
+      },
+      {
+        "from_skill": "selective-saturation-and-lofi-grit-toolkit",
+        "video_id": "MWzBoFOOzco",
+        "url": "https://www.youtube.com/watch?v=MWzBoFOOzco",
+        "title": "How to use DISTORTION properly in Ableton Live: Tips & tricks for Saturator, Redux, Erosion & more"
+      },
+      {
+        "from_skill": "soft-tape-saturation-pads-before-space",
+        "video_id": "o71KYxEqPdU",
+        "url": "https://www.youtube.com/watch?v=o71KYxEqPdU",
+        "title": "How to mix Pads & Strings - The complete process - Part 1 - Saturation - Mini Series"
+      },
+      {
+        "from_skill": "dynamics-restoring-saturation",
+        "video_id": "GomiGC__HC0",
+        "url": "https://www.youtube.com/watch?v=GomiGC__HC0",
+        "title": "Saturation Is Killing Your Mix"
+      },
+      {
+        "from_skill": "cloakroom-check-lpf-shelf-low-end-balance",
+        "video_id": "MsT_yjp5kpI",
+        "url": "https://www.youtube.com/watch?v=MsT_yjp5kpI",
+        "title": "Why your low end sounds amateur (maybe)"
+      },
+      {
+        "from_skill": "pad-vs-drone-roles-aux-verb-as-cohesion-layer-ensemble-split-octave-displace-tuned-field-drone-octave-copy-top-down-mix-drone-last",
+        "video_id": "X2xijc3S8cc",
+        "url": "https://www.youtube.com/watch?v=X2xijc3S8cc",
+        "title": "How to create AMAZING Pads & Drones (for any genre) - Sound Design Tutorial"
+      },
+      {
+        "from_skill": "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
+        "video_id": "pYHFKgJSkeQ",
+        "url": "https://www.youtube.com/watch?v=pYHFKgJSkeQ",
+        "title": "How to Mix & Process Pads, Strings, and Similar Sounds"
+      },
+      {
+        "from_skill": "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
+        "video_id": "zrWA9rglG24",
+        "url": "https://www.youtube.com/watch?v=zrWA9rglG24",
+        "title": "Andy Wallace Bass EQ Trick | Get Huge, Tight Bass In Your Mix"
+      },
+      {
+        "from_skill": "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
+        "video_id": "CrYj3TMIj3Q",
+        "url": "https://www.youtube.com/watch?v=CrYj3TMIj3Q",
+        "title": "How to Balance Kick, Snare, and Bass Like a PRO"
+      },
+      {
+        "from_skill": "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz",
+        "video_id": "F8Kin7YtZXA",
+        "url": "https://www.youtube.com/watch?v=F8Kin7YtZXA",
+        "title": "Still Layering Kick and Bass Without This? No Wonder It Sounds Muddy"
+      },
+      {
+        "from_skill": "start-bright-then-filter-pad",
+        "video_id": "TosV3erGfsg",
+        "url": "https://www.youtube.com/watch?v=TosV3erGfsg",
+        "title": "Sound Design - Ambient Pads and Atmospheres"
+      },
+      {
+        "from_skill": "field-recording-hpf-exciter-air-layer",
+        "video_id": "HPDGp6b829s",
+        "url": "https://www.youtube.com/watch?v=HPDGp6b829s",
+        "title": "Ambient Step by Step Tutorial - Techniques and Processing: Creating Ambient Environment Soundscapes"
+      },
+      {
+        "from_skill": "synth-noise-osc-split-filter-env-air-plus-tuned-noise-layers",
+        "video_id": "-yzW0DZuo40",
+        "url": "https://www.youtube.com/watch?v=-yzW0DZuo40",
+        "title": "How to Use White Noise in Your Music"
+      },
+      {
+        "from_skill": "noise-recording-tuned-to-key-stacked-max-q-eq-boosts-at-root-freeze-flatten-chromatic-sampler-pad-attack-verb-delay-sidechain-eq-automation",
+        "video_id": "Aqe3ISng8jA",
+        "url": "https://www.youtube.com/watch?v=Aqe3ISng8jA",
+        "title": "How To Make Pads From Noise/Recordings Like Burial | Inspired By..."
+      },
+      {
+        "from_skill": "four-role-atmospheric-pad-lp-low-wavetable-hp-harsh-high-layer-octave-up-triangle-key-tracked-noise-sample-chorus-phaser-flanger-delay-reverb-eq-placement",
+        "video_id": "0qOs9e5UwAU",
+        "url": "https://www.youtube.com/watch?v=0qOs9e5UwAU",
+        "title": "How to Create Unique PADS in VITAL, Serum and Phaseplant"
+      },
+      {
+        "from_skill": "band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb",
+        "video_id": "u76m19NKFmA",
+        "url": "https://www.youtube.com/watch?v=u76m19NKFmA",
+        "title": "Airwindows Exciter: Free Mac/Windows/Linux/Pi AU/VST"
+      },
+      {
+        "from_skill": "aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after",
+        "video_id": "-MGcBX0zYjc",
+        "url": "https://www.youtube.com/watch?v=-MGcBX0zYjc",
+        "title": "How to Use the Waves Aphex Vintage Aural Exciter Plugin"
+      },
+      {
+        "from_skill": "high-frequency-harmonic-exciter-wet-audit-and-conservative-blend",
+        "video_id": "-nExQ2gNkTk",
+        "url": "https://www.youtube.com/watch?v=-nExQ2gNkTk",
+        "title": "How to use audio enhancers (exciters)"
+      },
+      {
+        "from_skill": "plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf",
+        "video_id": "upload-2026-12-22-pml-leads",
+        "url": "local://uploaded-video/2026-12-22/pml-melodic-techno-leads",
+        "title": "Production Music Live (PML) Melodic Techno Leads Excerpt: Lead 5 (Bass Lead) & Lead 6 (Less Is More) — Lead 6: Sound Design & Chain"
+      },
+      {
+        "from_skill": "warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore",
+        "video_id": "HyzuC0Ym9j8",
+        "url": "https://www.youtube.com/watch?v=HyzuC0Ym9j8",
+        "title": "'Analog Warmth' in Ableton Live?"
+      },
+      {
+        "from_skill": "multiband-high-band-dynamic-air-enhancer-parallel-blend-and-sidechain-filter-shaping",
+        "video_id": "pJ_mM8s3Cyo",
+        "url": "https://www.youtube.com/watch?v=pJ_mM8s3Cyo",
+        "title": "UAD A-Type Multiband Dynamic Enhancer | Complete Tutorial & Walkthrough"
+      }
+    ]
+  },
+  "theory": "Bass share (60-250 Hz) is similar across genres, while energy above 4 kHz runs from about 11% in ambient to about 37% in dance/EDM and house; a bright top end defines EDM. Excess 250-500 Hz causes mud.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "stems",
+      "type": "list",
+      "description": "Rendered stems",
+      "required": false
+    },
+    {
+      "name": "reference",
+      "type": "text",
+      "description": "Optional reference traits",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 15)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Gain stage stems with headroom; balance with levels first: kick and bass, then hook, then chords, pads and FX."
+    },
+    {
+      "n": 2,
+      "action": "Frequency roles: sub 20-60 Hz, bass 60-250 Hz, low-mids 250-500 Hz (warmth, mud if excess), mids 500 Hz-2 kHz (hook clarity), upper mids 2-6 kHz (attack), highs 6-16 kHz (brightness)."
+    },
+    {
+      "n": 3,
+      "action": "High-pass non-bass parts (pads and chords about 150-250 Hz); cut mud around 200-400 Hz rather than boosting everything."
+    },
+    {
+      "n": 4,
+      "action": "Leave the hook's register clear: chords sit around it, not on top of it."
+    },
+    {
+      "n": 5,
+      "action": "Warmth from sampled instruments and gentle saturation on the bass mid-layer, chords and drum bus; keep the sub clean."
+    },
+    {
+      "n": 6,
+      "action": "Brightness at the source: open filters, string sheen, airy pads, bright reverb tails; optional quiet air above 8 kHz; finish with a gentle 10-12 kHz shelf of +1-3 dB if needed."
+    },
+    {
+      "n": 7,
+      "action": "Avoid harshness: soften sharp attacks, keep leads mid-register, check 2-5 kHz."
+    },
+    {
+      "n": 8,
+      "action": "Check spectral tilt and centroid against earlier bright renders; fix darkness by opening filters or adding air, not by raising loudness."
+    }
+  ],
+  "verification": [
+    "Mix sounds bright and open, not dark or muddy.",
+    "Low-mid build-up controlled.",
+    "Hook clearly audible above the beds."
+  ],
+  "tags": [
+    "mix",
+    "eq",
+    "balance",
+    "brightness",
+    "air",
+    "warmth",
+    "saturation",
+    "gain-staging",
+    "edm",
+    "edm-core",
+    "pillar-15",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-mix-balance-brightness-warmth",
+  "merged_from": [
+    "mix-eq-gain-staging-and-balance",
+    "eq-balance-three-questions-focus-static-vs-dynamic-sidechained-dynamic-eq-mid-only-when-competitor-is-mono",
+    "midside-eq-bass-focus-width-depth",
+    "mix-pads-role-eq-width-clarity",
+    "multiband-low-band-gentle-control-and-expand",
+    "selective-saturation-and-lofi-grit-toolkit",
+    "soft-tape-saturation-pads-before-space",
+    "dynamics-restoring-saturation",
+    "cloakroom-check-lpf-shelf-low-end-balance",
+    "pad-vs-drone-roles-aux-verb-as-cohesion-layer-ensemble-split-octave-displace-tuned-field-drone-octave-copy-top-down-mix-drone-last",
+    "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
+    "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
+    "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
+    "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz",
+    "brightness-and-air-at-the-source",
+    "start-bright-then-filter-pad",
+    "field-recording-hpf-exciter-air-layer",
+    "synth-noise-osc-split-filter-env-air-plus-tuned-noise-layers",
+    "noise-recording-tuned-to-key-stacked-max-q-eq-boosts-at-root-freeze-flatten-chromatic-sampler-pad-attack-verb-delay-sidechain-eq-automation",
+    "four-role-atmospheric-pad-lp-low-wavetable-hp-harsh-high-layer-octave-up-triangle-key-tracked-noise-sample-chorus-phaser-flanger-delay-reverb-eq-placement",
+    "band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb",
+    "aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after",
+    "high-frequency-harmonic-exciter-wet-audit-and-conservative-blend",
+    "plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf",
+    "warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore",
+    "multiband-high-band-dynamic-air-enhancer-parallel-blend-and-sidechain-filter-shaping"
+  ],
+  "aliases": [
+    "mix-eq-gain-staging-and-balance",
+    "eq-balance-three-questions-focus-static-vs-dynamic-sidechained-dynamic-eq-mid-only-when-competitor-is-mono",
+    "midside-eq-bass-focus-width-depth",
+    "mix-pads-role-eq-width-clarity",
+    "multiband-low-band-gentle-control-and-expand",
+    "selective-saturation-and-lofi-grit-toolkit",
+    "soft-tape-saturation-pads-before-space",
+    "dynamics-restoring-saturation",
+    "cloakroom-check-lpf-shelf-low-end-balance",
+    "pad-vs-drone-roles-aux-verb-as-cohesion-layer-ensemble-split-octave-displace-tuned-field-drone-octave-copy-top-down-mix-drone-last",
+    "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
+    "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
+    "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
+    "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz",
+    "brightness-and-air-at-the-source",
+    "start-bright-then-filter-pad",
+    "field-recording-hpf-exciter-air-layer",
+    "synth-noise-osc-split-filter-env-air-plus-tuned-noise-layers",
+    "noise-recording-tuned-to-key-stacked-max-q-eq-boosts-at-root-freeze-flatten-chromatic-sampler-pad-attack-verb-delay-sidechain-eq-automation",
+    "four-role-atmospheric-pad-lp-low-wavetable-hp-harsh-high-layer-octave-up-triangle-key-tracked-noise-sample-chorus-phaser-flanger-delay-reverb-eq-placement",
+    "band-exciter-3k-band-slight-distortion-harmonics-near-8k-subtle-blend-tune-frequency-to-just-before-grit-separate-source-from-reverb",
+    "aural-exciter-parallel-send-full-wet-blend-5-8-of-10-input-drive-sets-grunge-compressor-or-limiter-after",
+    "high-frequency-harmonic-exciter-wet-audit-and-conservative-blend",
+    "plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf",
+    "warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore",
+    "multiband-high-band-dynamic-air-enhancer-parallel-blend-and-sidechain-filter-shaping"
+  ],
+  "pillar": 15
+}

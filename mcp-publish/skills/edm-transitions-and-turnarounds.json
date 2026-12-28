@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "id": "edm-transitions-and-turnarounds",
+  "name": "EDM pillar 12: transitions and turnarounds",
+  "goal": "Connect EDM sections with phrase-end turnarounds, filter builds, reversed swells, pre-drop gaps and soft impacts, without noisy risers or clicking textures.",
+  "domain": "music-production",
+  "category": "edm-core",
+  "source": {
+    "kind": "revised-library-overhaul",
+    "research": "research/edm-patterns-report.md",
+    "revised_at": "2026-12-28T20:22:16.634156+00:00",
+    "clusters": [
+      "risers-impacts-transition-fx"
+    ],
+    "sources": [
+      {
+        "from_skill": "cinematic-braam-sine-sub-dual-saw-pitch-curve-formant",
+        "video_id": "iBA0P7MTUEc",
+        "url": "https://www.youtube.com/watch?v=iBA0P7MTUEc",
+        "title": "Vital Sound Design: Build Cinematic Braams from Scratch"
+      },
+      {
+        "from_skill": "fm-stack-uplifter-pitch-env-noise-swell",
+        "video_id": "G4Tc59aAeoE",
+        "url": "https://www.youtube.com/watch?v=G4Tc59aAeoE",
+        "title": "FM8 - FX Sounds - pt 1 - Uplifter - How To Tutorial"
+      },
+      {
+        "from_skill": "noise-layer-whoosh-doppler-and-rising-variants",
+        "video_id": "uFk9xUVg7Q0",
+        "url": "https://www.youtube.com/watch?v=uFk9xUVg7Q0",
+        "title": "How to design 'Whoosh' sound effects [EASY]"
+      },
+      {
+        "from_skill": "one-bar-transition-riser-mod-envelope-timeline-atomized-targets-triangle-sync-ducked-reverb-tail",
+        "video_id": "Q_0QcuRePZ0",
+        "url": "https://www.youtube.com/watch?v=Q_0QcuRePZ0",
+        "title": "How to Create Epic Sound FX and Risers That Transform Your Tracks | 100 Sound Design Tips Ep. 13"
+      },
+      {
+        "from_skill": "pitch-ramp-riser-resonant-smear-filter-reverb",
+        "video_id": "9v-p2k8Nnec",
+        "url": "https://www.youtube.com/watch?v=9v-p2k8Nnec",
+        "title": "Serum Tutorial - How To Make Risers"
+      },
+      {
+        "from_skill": "section-transition-toolkit-layered-risers-downlifters-impacts-throw-to-delay-early-pickup-stacked-exponential-automation-resampled-whooshes-reverse-reverb-removal-silence-across-barline-hangover",
+        "video_id": "lnJA5rOrp-M",
+        "url": "https://www.youtube.com/watch?v=lnJA5rOrp-M",
+        "title": "25 song transition tips I wish I learned from the start"
+      },
+      {
+        "from_skill": "shepard-tone-endless-riser-octave-crossfade-voices",
+        "video_id": "YvUbr8GaqUo",
+        "url": "https://www.youtube.com/watch?v=YvUbr8GaqUo",
+        "title": "Shepard Tone Tutorial - How to Create INFINITE Risers!"
+      },
+      {
+        "from_skill": "synthesized-noise-impact-tail-lfo-shaped",
+        "video_id": "q-N55tqLUr4",
+        "url": "https://www.youtube.com/watch?v=q-N55tqLUr4",
+        "title": "Sound Design Tutorial: Synthesizing Tails for Cinematic Hits & Impacts"
+      },
+      {
+        "from_skill": "uplifter-downlifter-pitchbend-filter-lfo",
+        "video_id": "t97TU3p7-kE",
+        "url": "https://www.youtube.com/watch?v=t97TU3p7-kE",
+        "title": "HOW TO MAKE UPLIFTERS & DOWNLIFTERS IN SERUM!!!"
+      },
+      {
+        "from_skill": "whoosh-into-hit-layer-resample-chain",
+        "video_id": "3rCUdTDodrc",
+        "url": "https://www.youtube.com/watch?v=3rCUdTDodrc",
+        "title": "Sound Design Tutorial: Cinematic Whoosh hit"
+      },
+      {
+        "from_skill": "organic-tension-from-track-sounds",
+        "video_id": "Pp88aLB3LpE",
+        "url": "https://www.youtube.com/watch?v=Pp88aLB3LpE",
+        "title": "How The Pros Build Tension (Without FX Samples)"
+      },
+      {
+        "from_skill": "nested-lfo-layered-riser-downer-kit",
+        "video_id": "M7fEMi8VSy4",
+        "url": "https://www.youtube.com/watch?v=M7fEMi8VSy4",
+        "title": "How To Sound Design Complex Risers (using Vital)"
+      },
+      {
+        "from_skill": "hybrid-explosion-impact-sine-plus-noise-distorted-reverb-before-distortion-pitch-down-tail-layer-mono-transient",
+        "video_id": "B_Vc694xk0E",
+        "url": "https://www.youtube.com/watch?v=B_Vc694xk0E",
+        "title": "How To Sound Design Explosions (using Vital)"
+      },
+      {
+        "from_skill": "transition-fx-from-track-material",
+        "video_id": "kxmRjfMTw7A",
+        "url": "https://www.youtube.com/watch?v=kxmRjfMTw7A",
+        "title": "Create Transition Effects For Your Tracks - White Noise, Risers, Impacts"
+      },
+      {
+        "from_skill": "reverse-reverb-buildup-hp-open-wide-to-mono-narrowing",
+        "video_id": "kwd59edkWwM",
+        "url": "https://www.youtube.com/watch?v=kwd59edkWwM",
+        "title": "How to make Builds and Rises - Creating Tracks"
+      },
+      {
+        "from_skill": "reverb-freeze-overdub-size-sweep-riser-from-any-sound",
+        "video_id": "nDBXNe8JKgI",
+        "url": "https://www.youtube.com/watch?v=nDBXNe8JKgI",
+        "title": "Turn ANY Sound into a Riser with ONE Effect in Ableton Live 11"
+      },
+      {
+        "from_skill": "reverse-reverbed-first-note-preview-transition",
+        "video_id": "2a6eIEKy0BM",
+        "url": "https://www.youtube.com/watch?v=2a6eIEKy0BM",
+        "title": "How to Create Smoother Transitions - Audio Sampling (Ableton Live tips)"
+      }
+    ]
+  },
+  "theory": "Rising filter cutoff, rising density and short gaps signal tension; the downbeat release resolves it. Every 8-bar phrase end benefits from a small turnaround.",
+  "prerequisites": [
+    "Sample-lab pipeline at /workspace/skill-library/sample-lab (Python DSP + FluidSynth/FluidR3_GM), run with /home/box/audio-tools/bin/python"
+  ],
+  "inputs": [
+    {
+      "name": "sections",
+      "type": "list",
+      "description": "Section boundaries in bars",
+      "required": false
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe-or-notes",
+      "description": "Recipe settings, MIDI/arrangement plan or notes following the steps"
+    }
+  ],
+  "constraints": [
+    "House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.",
+    "House rule: melodies keep steady, fixed pitches; no pitch wobble, vibrato drift or random note choice.",
+    "House rule: leads stay in a warm middle register (about A3-E5) or use natural sampled instruments; no shrill high synth leads.",
+    "House rule: mixes are bright, open and energetic, never dark or muddy.",
+    "House rule: no rapid clicking, ticking or hi-hat streams.",
+    "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 12)."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "At every 8-bar phrase end add a small turnaround: soft fill (toms, congas, brushed snare), short reversed chord swell, delay throw on the last hook note, brief gap, or one element dropping out."
+    },
+    {
+      "n": 2,
+      "action": "Builds: open a low-pass on chords or pads over 4 bars and add density gradually."
+    },
+    {
+      "n": 3,
+      "action": "Use reversed chord or cymbal-free swells made from the track's own sounds instead of noisy white-noise risers; keep swells smooth."
+    },
+    {
+      "n": 4,
+      "action": "Pre-drop: thin or remove the low end and kick in the last bar; optional silence of one beat or one bar before the drop."
+    },
+    {
+      "n": 5,
+      "action": "Drop downbeat: optional soft impact (low boom with a filtered tail) under the kick; keep it quiet and mono in the lows."
+    },
+    {
+      "n": 6,
+      "action": "Into the breakdown: fade kick and bass with a gentle low-pass and let reverb tails carry over."
+    },
+    {
+      "n": 7,
+      "action": "Never use rapid snare rolls, stutter clicks or ticking risers."
+    }
+  ],
+  "verification": [
+    "Each phrase boundary has a turnaround or clear change.",
+    "No noisy or clicking risers.",
+    "Pre-drop gap or thinning present before at least one drop."
+  ],
+  "tags": [
+    "transitions",
+    "turnaround",
+    "build",
+    "riser",
+    "reverse",
+    "pre-drop",
+    "impact",
+    "fill",
+    "edm",
+    "edm-core",
+    "pillar-12",
+    "music-production"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://edm-transitions-and-turnarounds",
+  "merged_from": [
+    "risers-impacts-transition-fx",
+    "cinematic-braam-sine-sub-dual-saw-pitch-curve-formant",
+    "fm-stack-uplifter-pitch-env-noise-swell",
+    "noise-layer-whoosh-doppler-and-rising-variants",
+    "one-bar-transition-riser-mod-envelope-timeline-atomized-targets-triangle-sync-ducked-reverb-tail",
+    "pitch-ramp-riser-resonant-smear-filter-reverb",
+    "section-transition-toolkit-layered-risers-downlifters-impacts-throw-to-delay-early-pickup-stacked-exponential-automation-resampled-whooshes-reverse-reverb-removal-silence-across-barline-hangover",
+    "shepard-tone-endless-riser-octave-crossfade-voices",
+    "synthesized-noise-impact-tail-lfo-shaped",
+    "uplifter-downlifter-pitchbend-filter-lfo",
+    "whoosh-into-hit-layer-resample-chain",
+    "organic-tension-from-track-sounds",
+    "nested-lfo-layered-riser-downer-kit",
+    "hybrid-explosion-impact-sine-plus-noise-distorted-reverb-before-distortion-pitch-down-tail-layer-mono-transient",
+    "transition-fx-from-track-material",
+    "reverse-reverb-buildup-hp-open-wide-to-mono-narrowing",
+    "reverb-freeze-overdub-size-sweep-riser-from-any-sound",
+    "reverse-reverbed-first-note-preview-transition"
+  ],
+  "aliases": [
+    "risers-impacts-transition-fx",
+    "cinematic-braam-sine-sub-dual-saw-pitch-curve-formant",
+    "fm-stack-uplifter-pitch-env-noise-swell",
+    "noise-layer-whoosh-doppler-and-rising-variants",
+    "one-bar-transition-riser-mod-envelope-timeline-atomized-targets-triangle-sync-ducked-reverb-tail",
+    "pitch-ramp-riser-resonant-smear-filter-reverb",
+    "section-transition-toolkit-layered-risers-downlifters-impacts-throw-to-delay-early-pickup-stacked-exponential-automation-resampled-whooshes-reverse-reverb-removal-silence-across-barline-hangover",
+    "shepard-tone-endless-riser-octave-crossfade-voices",
+    "synthesized-noise-impact-tail-lfo-shaped",
+    "uplifter-downlifter-pitchbend-filter-lfo",
+    "whoosh-into-hit-layer-resample-chain",
+    "organic-tension-from-track-sounds",
+    "nested-lfo-layered-riser-downer-kit",
+    "hybrid-explosion-impact-sine-plus-noise-distorted-reverb-before-distortion-pitch-down-tail-layer-mono-transient",
+    "transition-fx-from-track-material",
+    "reverse-reverb-buildup-hp-open-wide-to-mono-narrowing",
+    "reverb-freeze-overdub-size-sweep-riser-from-any-sound",
+    "reverse-reverbed-first-note-preview-transition"
+  ],
+  "pillar": 12
+}
