@@ -109,6 +109,12 @@
         "video_id": "gyhfAdy6eq8",
         "url": "https://www.youtube.com/watch?v=gyhfAdy6eq8",
         "title": "Torso T1: The 3 Rules That Make Generative Sequencing Musical"
+      },
+      {
+        "from_skill": "tuned-interlocking-low-high-tom-groove",
+        "video_id": "PM6OKUBdrkI",
+        "url": "https://www.youtube.com/watch?v=PM6OKUBdrkI",
+        "title": "How To Make PERFECT Tom Drums (for Afro, Deep & Melodic House)"
       }
     ]
   },
@@ -184,12 +190,17 @@
     {
       "n": 8,
       "action": "Drums enter at the bar set by the arrangement, about 10-12 s."
+    },
+    {
+      "n": 9,
+      "action": "Tuned tom groove (Afro/deep/melodic house): identify each tom's pitch from its spectral peak; if unclear, raise it an octave briefly to check, then restore it. Write low toms between kicks, lowering the phrase's last low tom by five semitones, and fill remaining gaps with a different high tom, still avoiding kicks. Use the highest high-tom velocity as the accent and optionally add a low-passed acoustic tom at phrase ends. Give the low tom light partial-wet saturation and short filtered reverb; give the high tom a short, quiet, low-passed ping-pong delay and light reverb."
     }
   ],
   "verification": [
     "Kick and backbeat pattern matches the lane.",
     "No hat/tick patterns audible or detected.",
-    "Fills at phrase ends use soft percussion."
+    "Fills at phrase ends use soft percussion.",
+    "Tom pitches fit the key and tom hits avoid the kick beats."
   ],
   "tags": [
     "drums",
@@ -228,7 +239,8 @@
     "generative-rhythmic-sequence-euclid-length-phase-against-step-count-chance-rests-random-octave-degree-random-accent-release-smooth-random-filter-wt",
     "pendulum-wave-arpeggio-35-lanes-e-minor-e8-to-e1-top-period-half-beat-plus-0p245pct-per-lane-note-37pct-of-period-all-start-together-realign-after-408-cycles-10-stacked-detuned-saw-layers",
     "risset-rhythm-endless-accelerando-tempo-doubling-fade-every-other-subdivision-half-and-third-speed-hemiola-layers-rising-gliss-dissonance",
-    "tame-generative-sequencer-constrain-scale-octave-phrase-zero-global-random-restart-points-fewer-pitches-pulses-manual-cycle-variations-random-on-last-notes"
+    "tame-generative-sequencer-constrain-scale-octave-phrase-zero-global-random-restart-points-fewer-pitches-pulses-manual-cycle-variations-random-on-last-notes",
+    "tuned-interlocking-low-high-tom-groove"
   ],
   "aliases": [
     "drum-groove-programming-swing-and-ghosts",
@@ -248,7 +260,8 @@
     "generative-rhythmic-sequence-euclid-length-phase-against-step-count-chance-rests-random-octave-degree-random-accent-release-smooth-random-filter-wt",
     "pendulum-wave-arpeggio-35-lanes-e-minor-e8-to-e1-top-period-half-beat-plus-0p245pct-per-lane-note-37pct-of-period-all-start-together-realign-after-408-cycles-10-stacked-detuned-saw-layers",
     "risset-rhythm-endless-accelerando-tempo-doubling-fade-every-other-subdivision-half-and-third-speed-hemiola-layers-rising-gliss-dissonance",
-    "tame-generative-sequencer-constrain-scale-octave-phrase-zero-global-random-restart-points-fewer-pitches-pulses-manual-cycle-variations-random-on-last-notes"
+    "tame-generative-sequencer-constrain-scale-octave-phrase-zero-global-random-restart-points-fewer-pitches-pulses-manual-cycle-variations-random-on-last-notes",
+    "tuned-interlocking-low-high-tom-groove"
   ],
   "pillar": 5
 }

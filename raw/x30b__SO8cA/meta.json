@@ -1,0 +1,46 @@
+{
+  "video_id": "x30b__SO8cA",
+  "title": "3 Drop Arrangement Tricks You Should Know",
+  "url": "https://www.youtube.com/watch?v=x30b__SO8cA",
+  "fetched_at": "2026-12-29T16:21:28.943398+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "Rocket Powered Sound",
+  "duration": 724,
+  "ok": true,
+  "cue_count": 284,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/x30b__SO8cA/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/x30b__SO8cA/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

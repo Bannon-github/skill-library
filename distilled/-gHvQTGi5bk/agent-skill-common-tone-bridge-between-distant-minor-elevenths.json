@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "id": "common-tone-bridge-between-distant-minor-elevenths",
+  "name": "Connect distant minor eleventh chords with clusters and common tones",
+  "goal": "Delta: connect two harmonically distant minor 11th chords smoothly by clustering their upper extensions in one register, shaping a top line from the home scale and repeating common tones in the bass.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "-gHvQTGi5bk",
+    "url": "https://www.youtube.com/watch?v=-gHvQTGi5bk",
+    "title": "Make Chords That Vibe Using The Wormhole Method",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via the pipeline fetch ladder.",
+    "outline_span": [
+      "1:28",
+      "16:51"
+    ],
+    "batch": "2026-12-29-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/-gHvQTGi5bk/agent-skill-common-tone-bridge-between-distant-minor-elevenths.json"
+  },
+  "prerequisites": [
+    "MIDI piano roll or sequencer and basic knowledge of minor scales"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "audio-or-midi",
+      "description": "A home minor key and a contrasting minor key",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe",
+      "description": "An extended-chord progression with smooth connections between distant chords"
+    }
+  ],
+  "constraints": [
+    "Portable recipe using original synthesis or sounds you own; not affiliated with any vendor. Recreate in any DAW or comparable DSP pipeline.",
+    "Keep voiced notes in the warm middle register when using this for daily EDM; use fewer chord tones rather than spreading into a high register.",
+    "House rules: drums enter early around 10-12 s after a pad-only intro; melodies use steady fixed pitches; leads stay warm and mid-register or use natural sampled instruments; no rapid clicking textures; lows below 120 Hz stay mono."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Build an 11th chord in the home minor scale by stacking alternate notes (root, 3rd, 5th, 7th, 9th, 11th), and build the same chord type from the other minor scale; for example C minor 11 and A-flat minor 11.",
+      "tool": "MIDI sequencer",
+      "expect": "Two contrasting extended chords alternate."
+    },
+    {
+      "n": 2,
+      "action": "Move upper notes by octaves into a close cluster and optionally double some notes: for C minor 11, place D, E-flat, F and G (9th, minor 3rd, 11th, 5th) together and double the 7th and 9th above.",
+      "tool": "MIDI sequencer",
+      "expect": "Muddy low voicings become a compact upper cluster."
+    },
+    {
+      "n": 3,
+      "action": "Octave-shift and omit notes of the second chord so its notes occupy the same narrow register as the first, preserving as much of the cluster as possible.",
+      "tool": "MIDI sequencer",
+      "expect": "The change between chords moves smoothly despite different keys."
+    },
+    {
+      "n": 4,
+      "action": "Create alternate voicings of each chord from the same notes. Choose top notes that also belong to the home scale; for example D, B-flat, F and E-flat over C minor and A-flat minor. Omit minor thirds from some voicings to make suspended 9th chords.",
+      "tool": "MIDI sequencer",
+      "expect": "Repeated chords evolve while the top line keeps the home key recognizable."
+    },
+    {
+      "n": 5,
+      "action": "Anticipate chord changes: start the first chord on the downbeat and move every later chord one eighth note earlier, to the 'and' of beat 4. Repeat early chords of the progression again on the 'and' of beat 3.",
+      "tool": "MIDI sequencer",
+      "expect": "Chord changes arrive just before the bar line."
+    },
+    {
+      "n": 6,
+      "action": "Write bass on chord roots and insert shared tones on offbeats; between C minor 11 and A-flat minor 11, E-flat is the minor third of the first and fifth of the second, and B-flat is also shared.",
+      "tool": "MIDI sequencer",
+      "expect": "The bass links both chords through notes they have in common."
+    }
+  ],
+  "verification": [
+    "Distant chords are voiced within one shared register and their top notes belong to the home scale.",
+    "After the opening downbeat, chord changes are anticipated on the 'and' of beat 4."
+  ],
+  "tags": [
+    "harmony",
+    "borrowed-chords",
+    "eleventh-chords",
+    "common-tones",
+    "syncopation"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://common-tone-bridge-between-distant-minor-elevenths"
+}

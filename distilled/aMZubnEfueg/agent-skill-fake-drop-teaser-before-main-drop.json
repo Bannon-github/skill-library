@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "id": "fake-drop-teaser-before-main-drop",
+  "name": "Fake-drop teaser before the main EDM drop",
+  "goal": "Delta: insert a short fake drop between a build and the real drop that previews only fragments of the coming bass line or sustains one washed-out note before the full drop arrives.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "aMZubnEfueg",
+    "url": "https://www.youtube.com/watch?v=aMZubnEfueg",
+    "title": "How To Make Fake Drops 🤯 (Tech House Tutorial)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via the pipeline fetch ladder.",
+    "outline_span": [
+      "1:51",
+      "6:55"
+    ],
+    "batch": "2026-12-29-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/aMZubnEfueg/agent-skill-fake-drop-teaser-before-main-drop.json"
+  },
+  "prerequisites": [
+    "DAW or sequencer with automation, synth or sampled instrument, delay and reverb"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "audio-or-midi",
+      "description": "A build, the following drop, and the drop's bass line and melody",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe",
+      "description": "A short fake-drop section leading into the full drop"
+    }
+  ],
+  "constraints": [
+    "Portable recipe using original synthesis or sounds you own; not affiliated with any vendor. Recreate in any DAW or comparable DSP pipeline.",
+    "House rules: drums enter early around 10-12 s after a pad-only intro; melodies use steady fixed pitches; leads stay warm and mid-register or use natural sampled instruments; no rapid clicking textures; lows below 120 Hz stay mono."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "In the fake drop, play a melodic instrument on notes taken from the coming bass line and other notes in the same key, with automated reverb for movement.",
+      "tool": "MIDI sequencer and automation",
+      "expect": "A reduced preview matches the harmony of the coming drop."
+    },
+    {
+      "n": 2,
+      "action": "Play only the opening notes of the coming bass line to introduce the bass, then stop and leave a gap for the next part.",
+      "tool": "MIDI sequencer",
+      "expect": "The bass is hinted at without revealing the full line."
+    },
+    {
+      "n": 3,
+      "action": "As an alternative, make a one-bar fake drop from a single lead note on the track's tonic: extend a note that lasts half a bar in the drop to the whole bar.",
+      "tool": "MIDI sequencer",
+      "expect": "One sustained note holds the one-bar section."
+    },
+    {
+      "n": 4,
+      "action": "Process that sustained note with delay, stereo widening, compression and reverb, and automate the effects to lead into the real drop.",
+      "tool": "Delay, reverb and automation",
+      "expect": "A washed-out sustained note resolves into the full drop."
+    }
+  ],
+  "verification": [
+    "The fake drop withholds part of the full drop material, and the real drop that follows is fuller than the fake drop.",
+    "Notes in the fake drop stay in the track's key."
+  ],
+  "tags": [
+    "fake-drop",
+    "arrangement",
+    "anticipation",
+    "sustained-note",
+    "drop"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://fake-drop-teaser-before-main-drop"
+}

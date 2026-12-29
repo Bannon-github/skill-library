@@ -15,11 +15,13 @@ Goal: Write an original EDM chord loop that lifts, with 7ths/9ths/sus colour and
 5. Keep low intervals wide: no thirds below about C3; the sub owns the root below the chords.
 6. Harmonic rhythm: one chord per bar (or two bars for slower lanes).
 7. Optional tension: a sus4 or brief suspension at the end of a phrase that resolves on the next downbeat.
+8. Distant-chord option: alternate home-key and contrasting minor 11th chords (stack alternate scale notes; e.g. C minor 11 and A-flat minor 11). Cluster upper extensions (for C minor 11: D, E-flat, F, G) and voice both chords in the same middle register. Make alternate voicings whose top notes belong to the home scale, omitting some thirds for suspended sounds. Anticipate every chord after the first on the 'and' of beat 4, and use offbeat bass notes shared by both chords (E-flat, B-flat) between roots.
 
 ## Checks
 - Progression is original and uses colour tones.
 - Chord voices sit roughly A3-C5 with smooth voice leading.
 - Sub carries roots; no muddy low thirds.
+- Distant chords are voiced within one shared register and their top notes belong to the home scale.
 
 ## Constraints
 - House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.
@@ -31,3 +33,5 @@ Goal: Write an original EDM chord loop that lifts, with 7ths/9ths/sus colour and
 - Grounded in research/edm-patterns-report.md (section 7, pillar 3).
 
 Merged from 10 earlier skill ids (old ids still resolve through mcp-publish/aliases.json; full earlier text is in git history).
+
+Added 2026-12-29: [Make Chords That Vibe Using The Wormhole Method](https://www.youtube.com/watch?v=-gHvQTGi5bk) · `common-tone-bridge-between-distant-minor-elevenths`.

@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "id": "resampled-filter-delay-transition-from-own-track",
+  "name": "Resampled filter and delay transition from the track itself",
+  "goal": "Delta: record a section of the existing track through opposing automated filters and a rising-feedback delay, then reuse that recording as a separate transition effect that matches the track.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "chODW5F1kR4",
+    "url": "https://www.youtube.com/watch?v=chODW5F1kR4",
+    "title": "FX Trick: Resampling Parts of Your Song (Progressive House, Resample FX)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via the pipeline fetch ladder.",
+    "outline_span": [
+      "0:58",
+      "7:30"
+    ],
+    "batch": "2026-12-29-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/chODW5F1kR4/agent-skill-resampled-filter-delay-transition-from-own-track.json"
+  },
+  "prerequisites": [
+    "DAW or DSP pipeline with resampling, two filters, delay and audio fades"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "audio-or-midi",
+      "description": "An existing section of the track, such as part of a drop",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe",
+      "description": "A separate audio transition derived from the track"
+    }
+  ],
+  "constraints": [
+    "Portable recipe using original synthesis or sounds you own; not affiliated with any vendor. Recreate in any DAW or comparable DSP pipeline.",
+    "House-rule adaptation: the video mentions chorus as one way to change the recorded sound; avoid chorus depths that audibly bend pitch.",
+    "House rules: drums enter early around 10-12 s after a pad-only intro; melodies use steady fixed pitches; leads stay warm and mid-register or use natural sampled instruments; no rapid clicking textures; lows below 120 Hz stay mono."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Place two filters followed by a delay on the master output, with the filters using contrasting modes, and leave the delay inactive initially.",
+      "tool": "Filters and delay",
+      "expect": "The source section plays through an initial processing chain without a prominent delay."
+    },
+    {
+      "n": 2,
+      "action": "Automate the two filter frequencies in opposite directions, moving one upward and the other downward, and hold the ending values.",
+      "tool": "Filter automation",
+      "expect": "The tonal range of the section changes progressively."
+    },
+    {
+      "n": 3,
+      "action": "Bring in the delay during the sweep, starting with feedback around 30, and increase both the delay and its feedback through the passage.",
+      "tool": "Delay automation",
+      "expect": "Filtered echoes become more prominent toward the end."
+    },
+    {
+      "n": 4,
+      "action": "Create an audio track, set its input to resample or record the processed output, and record the automated passage. Keep the useful portion on an audio track.",
+      "tool": "Audio recording",
+      "expect": "A standalone audio clip contains the effected passage."
+    },
+    {
+      "n": 5,
+      "action": "Disable the three recording effects on the original output so the rest of the track is unaffected. Fade the recorded clip in and trim its low end with an EQ.",
+      "tool": "Audio editing and EQ",
+      "expect": "Only the recorded transition carries the effect, with a clean entrance and low end."
+    },
+    {
+      "n": 6,
+      "action": "If the recorded layer phases against the original, change the character of the recorded sound. Place the clip alongside other parts taken from the same song, such as material from the intro.",
+      "tool": "Audio editing",
+      "expect": "The transition fits the song and does not cause audible phase cancellation."
+    }
+  ],
+  "verification": [
+    "The recorded transition exists as a separate clip and the original track output no longer has the temporary recording effects enabled.",
+    "The transition starts and ends without clicks or obvious phase cancellation."
+  ],
+  "tags": [
+    "resampling",
+    "transition",
+    "filter-automation",
+    "delay-feedback",
+    "bounce"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://resampled-filter-delay-transition-from-own-track"
+}

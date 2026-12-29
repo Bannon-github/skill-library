@@ -114,6 +114,12 @@
         "video_id": "2a6eIEKy0BM",
         "url": "https://www.youtube.com/watch?v=2a6eIEKy0BM",
         "title": "How to Create Smoother Transitions - Audio Sampling (Ableton Live tips)"
+      },
+      {
+        "from_skill": "resampled-filter-delay-transition-from-own-track",
+        "video_id": "chODW5F1kR4",
+        "url": "https://www.youtube.com/watch?v=chODW5F1kR4",
+        "title": "FX Trick: Resampling Parts of Your Song (Progressive House, Resample FX)"
       }
     ]
   },
@@ -173,12 +179,17 @@
     {
       "n": 7,
       "action": "Never use rapid snare rolls, stutter clicks or ticking risers."
+    },
+    {
+      "n": 8,
+      "action": "Resampled transition: record part of the track through two serial filters and a following delay. Sweep the filters in opposite directions and hold their end values while bringing in delay (feedback starts around 30) and raising delay level and feedback. Capture the result as audio, disable those effects on the original output, fade the clip in and cut its lows, then place it as a transition; if it phases against underlying parts, change its character without using pitch-wobbling chorus."
     }
   ],
   "verification": [
     "Each phrase boundary has a turnaround or clear change.",
     "No noisy or clicking risers.",
-    "Pre-drop gap or thinning present before at least one drop."
+    "Pre-drop gap or thinning present before at least one drop.",
+    "The recorded transition exists as a separate clip and the original track output no longer has the temporary recording effects enabled."
   ],
   "tags": [
     "transitions",
@@ -216,7 +227,8 @@
     "transition-fx-from-track-material",
     "reverse-reverb-buildup-hp-open-wide-to-mono-narrowing",
     "reverb-freeze-overdub-size-sweep-riser-from-any-sound",
-    "reverse-reverbed-first-note-preview-transition"
+    "reverse-reverbed-first-note-preview-transition",
+    "resampled-filter-delay-transition-from-own-track"
   ],
   "aliases": [
     "risers-impacts-transition-fx",
@@ -236,7 +248,8 @@
     "transition-fx-from-track-material",
     "reverse-reverb-buildup-hp-open-wide-to-mono-narrowing",
     "reverb-freeze-overdub-size-sweep-riser-from-any-sound",
-    "reverse-reverbed-first-note-preview-transition"
+    "reverse-reverbed-first-note-preview-transition",
+    "resampled-filter-delay-transition-from-own-track"
   ],
   "pillar": 12
 }

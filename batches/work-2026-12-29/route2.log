@@ -1,0 +1,66 @@
+  [chODW5F1kR4] Q0 pipeline env importable? -> yes
+  [chODW5F1kR4] Q1 transcript already saved? -> no  => fetch via track ladder
+  [chODW5F1kR4] Q2 track ladder produced English text? -> yes
+  [chODW5F1kR4] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [chODW5F1kR4] Q4 English text is a translation? -> no
+  [chODW5F1kR4] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [chODW5F1kR4] Q6 term graph built? -> yes
+  [chODW5F1kR4] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [chODW5F1kR4] OUTCOME CANDIDATES_READY
+  [PM6OKUBdrkI] Q0 pipeline env importable? -> yes
+  [PM6OKUBdrkI] Q1 transcript already saved? -> no  => fetch via track ladder
+  [PM6OKUBdrkI] Q2 track ladder produced English text? -> yes
+  [PM6OKUBdrkI] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [PM6OKUBdrkI] Q4 English text is a translation? -> no
+  [PM6OKUBdrkI] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [PM6OKUBdrkI] Q6 term graph built? -> yes
+  [PM6OKUBdrkI] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [PM6OKUBdrkI] OUTCOME CANDIDATES_READY
+  [Rz6BBcYlsJA] Q0 pipeline env importable? -> yes
+  [Rz6BBcYlsJA] Q1 transcript already saved? -> no  => fetch via track ladder
+  [Rz6BBcYlsJA] Q2 track ladder produced English text? -> yes
+  [Rz6BBcYlsJA] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [Rz6BBcYlsJA] Q4 English text is a translation? -> no
+  [Rz6BBcYlsJA] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [Rz6BBcYlsJA] Q6 term graph built? -> yes
+  [Rz6BBcYlsJA] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [Rz6BBcYlsJA] OUTCOME CANDIDATES_READY
+  [-gHvQTGi5bk] Q0 pipeline env importable? -> yes
+  [-gHvQTGi5bk] Q1 transcript already saved? -> no  => fetch via track ladder
+  [-gHvQTGi5bk] Q2 track ladder produced English text? -> yes
+  [-gHvQTGi5bk] Q3 transcript usable (>=150 words, not music-only)? -> yes
+  [-gHvQTGi5bk] Q4 English text is a translation? -> no
+  [-gHvQTGi5bk] Q5 domain lexicon matched (>=8 hits)? -> yes
+  [-gHvQTGi5bk] Q6 term graph built? -> yes
+  [-gHvQTGi5bk] Q7 gap vs library (procedure-level overlap < 0.5, uncovered technique, or NOVEL)? -> yes  => NEXT: distill-transcript on each candidate span -> quality_check_skill.py -> novelty_check_skill.py
+  [-gHvQTGi5bk] OUTCOME CANDIDATES_READY
+[
+ {
+  "video_id": "chODW5F1kR4",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "PM6OKUBdrkI",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "Rz6BBcYlsJA",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ },
+ {
+  "video_id": "-gHvQTGi5bk",
+  "outcome": "CANDIDATES_READY",
+  "route": "auto-target-original-audio",
+  "translated": false,
+  "domain": "synth"
+ }
+]

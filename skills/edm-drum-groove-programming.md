@@ -16,11 +16,13 @@ Goal: Program the EDM drum groove for the chosen lane (four-on-the-floor, half-t
 6. Phrase variation: A-B-A-C across bars; a soft fill (toms, congas, brushed snare) or a short gap in the last bar of every 8-bar phrase.
 7. Builds: thin or remove the kick in the last bar before a drop; drops bring the full groove back on the downbeat.
 8. Drums enter at the bar set by the arrangement, about 10-12 s.
+9. Tuned tom groove (Afro/deep/melodic house): identify each tom's pitch from its spectral peak; if unclear, raise it an octave briefly to check, then restore it. Write low toms between kicks, lowering the phrase's last low tom by five semitones, and fill remaining gaps with a different high tom, still avoiding kicks. Use the highest high-tom velocity as the accent and optionally add a low-passed acoustic tom at phrase ends. Give the low tom light partial-wet saturation and short filtered reverb; give the high tom a short, quiet, low-passed ping-pong delay and light reverb.
 
 ## Checks
 - Kick and backbeat pattern matches the lane.
 - No hat/tick patterns audible or detected.
 - Fills at phrase ends use soft percussion.
+- Tom pitches fit the key and tom hits avoid the kick beats.
 
 ## Constraints
 - House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.
@@ -32,3 +34,5 @@ Goal: Program the EDM drum groove for the chosen lane (four-on-the-floor, half-t
 - Grounded in research/edm-patterns-report.md (section 7, pillar 5).
 
 Merged from 18 earlier skill ids (old ids still resolve through mcp-publish/aliases.json; full earlier text is in git history).
+
+Added 2026-12-29: [How To Make PERFECT Tom Drums (for Afro, Deep & Melodic House)](https://www.youtube.com/watch?v=PM6OKUBdrkI) · `tuned-interlocking-low-high-tom-groove`.

@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "id": "tuned-interlocking-low-high-tom-groove",
+  "name": "Tuned interlocking low and high tom groove",
+  "goal": "Delta: build an Afro, deep or melodic house percussion groove from identified, key-tuned low and high toms whose offbeat patterns interlock without colliding with the kick, with separate processing per tom.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "PM6OKUBdrkI",
+    "url": "https://www.youtube.com/watch?v=PM6OKUBdrkI",
+    "title": "How To Make PERFECT Tom Drums (for Afro, Deep & Melodic House)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via the pipeline fetch ladder.",
+    "outline_span": [
+      "1:20",
+      "11:36"
+    ],
+    "batch": "2026-12-29-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/PM6OKUBdrkI/agent-skill-tuned-interlocking-low-high-tom-groove.json"
+  },
+  "prerequisites": [
+    "Drum sampler or soft tom synthesizer, spectrum analyzer, EQ, saturation, delay and reverb"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "audio-or-midi",
+      "description": "Existing kick pattern and low and high tom sounds in a chosen key",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe",
+      "description": "A tuned, interlocking tom percussion pattern"
+    }
+  ],
+  "constraints": [
+    "Portable recipe using original synthesis or sounds you own; not affiliated with any vendor. Recreate in any DAW or comparable DSP pipeline.",
+    "Check that the lowered final tom is in key; the source video calls the five-semitone drop a perfect fifth, but five semitones is a perfect fourth.",
+    "House rules: drums enter early around 10-12 s after a pad-only intro; melodies use steady fixed pitches; leads stay warm and mid-register or use natural sampled instruments; no rapid clicking textures; lows below 120 Hz stay mono."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Find the tom's pitch from the strongest peak in its spectrum, read against musical note names. If uncertain, temporarily move the tom up an octave to check the note, then restore the original octave.",
+      "tool": "Spectrum analyzer",
+      "expect": "The tom's root note is known and fits the track key."
+    },
+    {
+      "n": 2,
+      "action": "Program the low tom on offbeats, avoiding the beats where the kick plays. Lower the final low-tom hit of the phrase by five semitones.",
+      "tool": "MIDI sequencer",
+      "expect": "The low tom fills spaces between kicks and ends with a lower accent."
+    },
+    {
+      "n": 3,
+      "action": "Show the low-tom notes as a reference and write a separate high-tom pattern, preferably with a different tom sound, in the remaining gaps. Move any high tom that lands on a kick.",
+      "tool": "MIDI sequencer",
+      "expect": "Low and high toms alternate and neither collides with the kick."
+    },
+    {
+      "n": 4,
+      "action": "Vary high-tom velocities so the highest-velocity hit marks the accent. Optionally layer a low-passed acoustic tom on selected hits such as the end of the phrase.",
+      "tool": "MIDI sequencer and EQ",
+      "expect": "Accents define the pattern and the acoustic layer adds a darker natural tone."
+    },
+    {
+      "n": 5,
+      "action": "Add a little saturation to the low tom with partial wet mix, then a short reverb at low level with its high frequencies filtered.",
+      "tool": "Saturation and reverb",
+      "expect": "The low tom has added harmonics and a compact sense of space."
+    },
+    {
+      "n": 6,
+      "action": "On the high tom, use a short, low-passed ping-pong delay at low wet level for width, plus a small amount of reverb.",
+      "tool": "Ping-pong delay and reverb",
+      "expect": "The high tom is wider than the low tom while the groove stays clear."
+    }
+  ],
+  "verification": [
+    "Tom pitches fit the key and tom hits avoid the kick beats.",
+    "Low and high tom patterns occupy separate gaps.",
+    "Low frequencies remain centred and the percussion does not sound like rapid clicking."
+  ],
+  "tags": [
+    "toms",
+    "percussion",
+    "afro-house",
+    "interlocking-rhythm",
+    "tuning"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://tuned-interlocking-low-high-tom-groove"
+}

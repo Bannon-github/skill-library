@@ -1,0 +1,46 @@
+{
+  "video_id": "CfAe0MtahmQ",
+  "title": "Creating an Afro House Groove  with Bitwig Studio",
+  "url": "https://www.youtube.com/watch?v=CfAe0MtahmQ",
+  "fetched_at": "2026-12-29T16:21:38.149029+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en",
+  "channel": "Samplesound Music",
+  "duration": 564,
+  "ok": true,
+  "cue_count": 115,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/CfAe0MtahmQ/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/CfAe0MtahmQ/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

@@ -19,11 +19,13 @@ Goal: Lay out a short EDM track (about 1:30-2:00) as 4-8 bar sections with a pad
 9. Drop 2 is the peak by addition: add one new element (harmony line a third or sixth away in the middle register, new bass rhythm, or soft extra percussion).
 10. Outro: remove elements in reverse order and end on the tonic chord with a clean tail.
 11. Change at least one element every 4-8 bars; after rendering, check drumsInSec is about 9-12 s.
+12. Optional fake drop before the main drop: preview fragments of the coming bass line, using a melodic part on those notes and other in-key notes with automated reverb, and play only the bass line's first notes before leaving a gap. Or hold one tonic note for a full bar with delay, widening, compression and reverb, automating into the real drop. Keep the preview warm and mid-register, preferably on a sampled instrument.
 
 ## Checks
 - drumsInSec about 9-12 s, pad only before it.
 - Drop 2 differs from drop 1 by at least one added element.
 - Section loudness shows drops louder than intro and breakdown.
+- The fake drop withholds part of the full drop material, and the real drop that follows is fuller than the fake drop.
 
 ## Constraints
 - House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.
@@ -35,3 +37,5 @@ Goal: Lay out a short EDM track (about 1:30-2:00) as 4-8 bar sections with a pad
 - Grounded in research/edm-patterns-report.md (section 7, pillar 2).
 
 Merged from 54 earlier skill ids (old ids still resolve through mcp-publish/aliases.json; full earlier text is in git history).
+
+Added 2026-12-29: [How To Make Fake Drops 🤯 (Tech House Tutorial)](https://www.youtube.com/watch?v=aMZubnEfueg) · `fake-drop-teaser-before-main-drop`.

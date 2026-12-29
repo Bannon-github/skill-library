@@ -157,6 +157,12 @@
         "video_id": "pJ_mM8s3Cyo",
         "url": "https://www.youtube.com/watch?v=pJ_mM8s3Cyo",
         "title": "UAD A-Type Multiband Dynamic Enhancer | Complete Tutorial & Walkthrough"
+      },
+      {
+        "from_skill": "hook-triggered-dynamic-eq-unmasking",
+        "video_id": "ONBw9mlWfF0",
+        "url": "https://www.youtube.com/watch?v=ONBw9mlWfF0",
+        "title": "Eliminate Frequency Masking - Free and Simple Mixing Technique"
       }
     ]
   },
@@ -226,12 +232,17 @@
     {
       "n": 8,
       "action": "Check spectral tilt and centroid against earlier bright renders; fix darkness by opening filters or adding air, not by raising loudness."
+    },
+    {
+      "n": 9,
+      "action": "Hook-triggered dynamic EQ: if a pad still masks the hook, put a dynamic EQ on the pad and feed the hook to its external detector (control only). Overlay both spectra, place a light cutting band on the overlap (for example near the hook fundamental), and tune threshold, ratio, attack and release; add bands for other clashes. Mute the hook to verify the pad recovers its full spectrum; then the cut should return with the hook."
     }
   ],
   "verification": [
     "Mix sounds bright and open, not dark or muddy.",
     "Low-mid build-up controlled.",
-    "Hook clearly audible above the beds."
+    "Hook clearly audible above the beds.",
+    "When the hook is silent, the background pad retains its full spectrum and the dynamic EQ shows no cut."
   ],
   "tags": [
     "mix",
@@ -277,7 +288,8 @@
     "high-frequency-harmonic-exciter-wet-audit-and-conservative-blend",
     "plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf",
     "warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore",
-    "multiband-high-band-dynamic-air-enhancer-parallel-blend-and-sidechain-filter-shaping"
+    "multiband-high-band-dynamic-air-enhancer-parallel-blend-and-sidechain-filter-shaping",
+    "hook-triggered-dynamic-eq-unmasking"
   ],
   "aliases": [
     "mix-eq-gain-staging-and-balance",
@@ -305,7 +317,8 @@
     "high-frequency-harmonic-exciter-wet-audit-and-conservative-blend",
     "plucky-dual-octave-saw-top-lead-with-high-pass-long-reverb-and-air-shelf",
     "warmth-saturation-odd-plus-even-harmonics-lowpass-and-high-shelf-restore",
-    "multiband-high-band-dynamic-air-enhancer-parallel-blend-and-sidechain-filter-shaping"
+    "multiband-high-band-dynamic-air-enhancer-parallel-blend-and-sidechain-filter-shaping",
+    "hook-triggered-dynamic-eq-unmasking"
   ],
   "pillar": 15
 }

@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "id": "hook-triggered-dynamic-eq-unmasking",
+  "name": "Hook-triggered dynamic EQ to clear masking",
+  "goal": "Delta: cut only the frequencies where a lead or hook masks a pad, and only while the hook plays, using an externally sidechained dynamic EQ instead of a static cut or full-band duck.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "ONBw9mlWfF0",
+    "url": "https://www.youtube.com/watch?v=ONBw9mlWfF0",
+    "title": "Eliminate Frequency Masking - Free and Simple Mixing Technique",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via the pipeline fetch ladder.",
+    "outline_span": [
+      "1:18",
+      "2:51"
+    ],
+    "batch": "2026-12-29-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/ONBw9mlWfF0/agent-skill-hook-triggered-dynamic-eq-unmasking.json"
+  },
+  "prerequisites": [
+    "DAW or DSP pipeline with dynamic EQ and external sidechain input"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "audio-or-midi",
+      "description": "A foreground hook and a background pad or chord track that overlap in frequency",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe",
+      "description": "Background track that yields selected frequencies only while the hook sounds"
+    }
+  ],
+  "constraints": [
+    "Portable recipe using original synthesis or sounds you own; not affiliated with any vendor. Recreate in any DAW or comparable DSP pipeline.",
+    "House rules: drums enter early around 10-12 s after a pad-only intro; melodies use steady fixed pitches; leads stay warm and mid-register or use natural sampled instruments; no rapid clicking textures; lows below 120 Hz stay mono."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Insert a dynamic EQ on the background pad and route the foreground lead to its sidechain as a detector signal, without adding that signal to the audible pad output.",
+      "tool": "Dynamic EQ",
+      "expect": "The detector carries the lead while the pad output contains only the pad."
+    },
+    {
+      "n": 2,
+      "action": "Show both the pad and the sidechain input in the spectrum analyzer and set a dynamic cutting band where they overlap, for example around the lead's fundamental.",
+      "tool": "Spectrum analyzer",
+      "expect": "The selected band sits on the overlapping frequencies."
+    },
+    {
+      "n": 3,
+      "action": "Enable the band's external sidechain detection and confirm that the correct input is selected in the device settings.",
+      "tool": "Dynamic EQ sidechain",
+      "expect": "The pad's EQ reacts to the lead rather than to the pad itself."
+    },
+    {
+      "n": 4,
+      "action": "Add further externally triggered bands for any other overlapping regions, adjusting threshold, ratio, attack and release per band; apply a light cut.",
+      "tool": "Dynamic EQ",
+      "expect": "The lead is clear without permanently thinning the pad."
+    },
+    {
+      "n": 5,
+      "action": "Mute or pause the lead and confirm the pad returns to its full frequency range; unmute the lead and confirm the cut returns.",
+      "tool": "Transport",
+      "expect": "The background track changes only while the foreground part plays."
+    }
+  ],
+  "verification": [
+    "When the hook is silent, the background pad retains its full spectrum and the dynamic EQ shows no cut.",
+    "When the hook plays, the selected band on the background track cuts and the hook remains clear."
+  ],
+  "tags": [
+    "dynamic-eq",
+    "unmasking",
+    "external-sidechain",
+    "hook",
+    "pads"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://hook-triggered-dynamic-eq-unmasking"
+}

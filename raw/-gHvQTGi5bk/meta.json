@@ -1,0 +1,53 @@
+{
+  "video_id": "-gHvQTGi5bk",
+  "title": "Make Chords That Vibe Using The Wormhole Method",
+  "url": "https://www.youtube.com/watch?v=-gHvQTGi5bk",
+  "fetched_at": "2026-12-29T16:22:15.370844+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Jaron Lopez",
+  "duration": 1093,
+  "ok": true,
+  "cue_count": 365,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/-gHvQTGi5bk/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/-gHvQTGi5bk/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)",
+        "fr(auto)",
+        "de(auto)",
+        "hi(auto)",
+        "id(auto)",
+        "it(auto)",
+        "pt(auto)",
+        "es(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

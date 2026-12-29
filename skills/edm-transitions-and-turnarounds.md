@@ -15,11 +15,13 @@ Goal: Connect EDM sections with phrase-end turnarounds, filter builds, reversed 
 5. Drop downbeat: optional soft impact (low boom with a filtered tail) under the kick; keep it quiet and mono in the lows.
 6. Into the breakdown: fade kick and bass with a gentle low-pass and let reverb tails carry over.
 7. Never use rapid snare rolls, stutter clicks or ticking risers.
+8. Resampled transition: record part of the track through two serial filters and a following delay. Sweep the filters in opposite directions and hold their end values while bringing in delay (feedback starts around 30) and raising delay level and feedback. Capture the result as audio, disable those effects on the original output, fade the clip in and cut its lows, then place it as a transition; if it phases against underlying parts, change its character without using pitch-wobbling chorus.
 
 ## Checks
 - Each phrase boundary has a turnaround or clear change.
 - No noisy or clicking risers.
 - Pre-drop gap or thinning present before at least one drop.
+- The recorded transition exists as a separate clip and the original track output no longer has the temporary recording effects enabled.
 
 ## Constraints
 - House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.
@@ -31,3 +33,5 @@ Goal: Connect EDM sections with phrase-end turnarounds, filter builds, reversed 
 - Grounded in research/edm-patterns-report.md (section 7, pillar 12).
 
 Merged from 18 earlier skill ids (old ids still resolve through mcp-publish/aliases.json; full earlier text is in git history).
+
+Added 2026-12-29: [FX Trick: Resampling Parts of Your Song (Progressive House, Resample FX)](https://www.youtube.com/watch?v=chODW5F1kR4) · `resampled-filter-delay-transition-from-own-track`.
