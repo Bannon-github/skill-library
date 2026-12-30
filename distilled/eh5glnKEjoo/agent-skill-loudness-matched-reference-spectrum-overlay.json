@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "loudness-matched-reference-spectrum-overlay",
+  "name": "Loudness-matched reference spectrum overlay for mixing",
+  "goal": "Delta: isolate a reference track from the master processing, match its integrated loudness to the mix, overlay both spectra, and correct individual elements and sections against the frozen curves.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "eh5glnKEjoo",
+    "url": "https://www.youtube.com/watch?v=eh5glnKEjoo",
+    "title": "How to Actually Mix with References (and free tools!)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via the pipeline fetch ladder.",
+    "outline_span": [
+      "0:00",
+      "10:30"
+    ],
+    "batch": "2026-12-30-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/eh5glnKEjoo/agent-skill-loudness-matched-reference-spectrum-overlay.json"
+  },
+  "prerequisites": [
+    "DAW or audio analysis pipeline with gain control, LUFS meter, and dual-input spectrum analyzer"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "audio",
+      "description": "The user's multitrack mix and a reference track for analysis only",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe",
+      "description": "A mix whose tonal balance has been compared and adjusted section by section against a loudness-matched reference"
+    }
+  ],
+  "constraints": [
+    "Portable recipe using original synthesis or sounds you own; not affiliated with any vendor. Recreate in any DAW or comparable DSP pipeline.",
+    "House rules: drums enter early around 10-12 s after a pad-only intro; melodies use steady fixed pitches; leads stay warm and mid-register or use natural sampled instruments; no rapid clicking textures; lows below 120 Hz stay mono.",
+    "Use the reference only for analysis; do not copy its audio into the user's track."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Put the same utility gain, loudness meter, and spectrum analyzer on the reference track and on the master bus. Route the reference directly to the monitoring output so it bypasses the mastering chain, and set up a quick way to toggle between the mix and the reference.",
+      "tool": "DAW routing",
+      "expect": "The mix and reference can be switched quickly, and the reference is unaffected by master processing."
+    },
+    {
+      "n": 2,
+      "action": "Reset the loudness meter and measure integrated LUFS over the loudest part of the mix. Measure the corresponding loudest part of the reference and reset between measurements.",
+      "tool": "LUFS meter",
+      "expect": "Both signals have a recorded integrated loudness."
+    },
+    {
+      "n": 3,
+      "action": "Reduce the louder reference by the difference between the two integrated loudness readings using its utility gain, then remeasure. Use gain rather than relying on a fader if the analyzer is pre-fader.",
+      "tool": "Utility gain",
+      "expect": "Both signals play at the same loudness."
+    },
+    {
+      "n": 4,
+      "action": "Send the reference, after its gain and analysis effects, to a second input of the master spectrum analyzer solely for analysis. Display the two curves in distinct colors and freeze the display to compare bands.",
+      "tool": "Dual-input spectrum analyzer",
+      "expect": "A frozen overlay shows which frequency ranges differ."
+    },
+    {
+      "n": 5,
+      "action": "For each difference, solo the mix elements occupying that range, adjust their levels, unsolo, and compare again.",
+      "tool": "Mixer faders",
+      "expect": "The adjusted mix spectrum moves closer to the reference."
+    },
+    {
+      "n": 6,
+      "action": "Repeat the comparison for quieter sections such as breakdowns against the matching reference section; remove bass or automate a pad's gain per section where the comparison supports it.",
+      "tool": "Automation",
+      "expect": "Each section has a tonal balance appropriate to its role."
+    }
+  ],
+  "verification": [
+    "Mix and reference integrated loudness match before spectral comparison.",
+    "The reference is muted or excluded from the final exported mix.",
+    "Corresponding sections, such as drop to drop and breakdown to breakdown, were compared."
+  ],
+  "tags": [
+    "mixing",
+    "reference-track",
+    "spectrum",
+    "loudness-matching",
+    "tonal-balance",
+    "eq"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://loudness-matched-reference-spectrum-overlay"
+}

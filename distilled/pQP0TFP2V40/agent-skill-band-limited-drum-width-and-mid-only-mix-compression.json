@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "band-limited-drum-width-and-mid-only-mix-compression",
+  "name": "Band-limited drum width and mid-only mix-bus compression",
+  "goal": "Delta: widen and saturate only the middle band of a drum bus, anchor a wide snare with a filtered center copy, and compress only the mid channel of the mix bus while keeping the sides uncompressed.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "pQP0TFP2V40",
+    "url": "https://www.youtube.com/watch?v=pQP0TFP2V40",
+    "title": "Skrillex’s Mid/Side Secrets for Massive 3D Mixes",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube manual English transcript via the pipeline fetch ladder.",
+    "outline_span": [
+      "1:09",
+      "3:23"
+    ],
+    "batch": "2026-12-30-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/pQP0TFP2V40/agent-skill-band-limited-drum-width-and-mid-only-mix-compression.json"
+  },
+  "prerequisites": [
+    "DAW with multiband stereo imager, multiband saturator, and mid/side compressor"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "audio",
+      "description": "Drum bus, a single snare, or a full mix bus",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe",
+      "description": "A stereo mix with width concentrated in the middle band and an uncompressed side channel"
+    }
+  ],
+  "constraints": [
+    "Portable recipe using original synthesis or sounds you own; not affiliated with any vendor. Recreate in any DAW or comparable DSP pipeline.",
+    "House rules: drums enter early around 10-12 s after a pad-only intro; melodies use steady fixed pitches; leads stay warm and mid-register or use natural sampled instruments; no rapid clicking textures; lows below 120 Hz stay mono.",
+    "Limit Haas-style delay to the snare copies described here and check mono compatibility; verify that short offsets do not create audible clicks."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "On the drum bus, use a multiband stereo imager to widen only the band below the synths, for example 250 Hz to 5 kHz, and narrow the band below 250 Hz toward mono.",
+      "tool": "Multiband stereo imager",
+      "expect": "Drums widen in the midrange while low frequencies stay centered."
+    },
+    {
+      "n": 2,
+      "action": "Optionally apply a multiband saturator to the same 250 Hz to 5 kHz band to add harmonics to that stereo information.",
+      "tool": "Multiband saturator",
+      "expect": "The middle band becomes thicker without saturating the other bands."
+    },
+    {
+      "n": 3,
+      "action": "For an individual soft snare, make three copies: pan one hard left, one hard right, and keep one centered. Delay the right copy by 15 ms.",
+      "tool": "Audio tracks and panning",
+      "expect": "Left and right copies differ slightly, creating a wide snare with a center anchor."
+    },
+    {
+      "n": 4,
+      "action": "Roll off the top and bottom frequencies of the center snare and blend it with the two stereo copies; optionally boost the midrange of the right snare to increase the left-right difference.",
+      "tool": "EQ",
+      "expect": "The center copy supplies lower midrange and preserves impact in mono."
+    },
+    {
+      "n": 5,
+      "action": "On the mix bus, split mid and side signals, compress only the mid channel, and recombine it with the uncompressed dry side signal.",
+      "tool": "Mid/side compressor",
+      "expect": "The center is compressed while the sides retain their dynamics."
+    },
+    {
+      "n": 6,
+      "action": "In the source demonstration, the compressed mono signal was raised by around 5 dB; introduce this balance gradually from subtle settings, because it can change the whole mix balance.",
+      "tool": "Gain and mid/side mixing",
+      "expect": "The mid and side channels stay balanced."
+    }
+  ],
+  "verification": [
+    "Content below 120 Hz remains mono.",
+    "The snare and drum bus remain audible and solid in a mono fold-down.",
+    "The side channel of the mix bus is not compressed."
+  ],
+  "tags": [
+    "stereo",
+    "multiband",
+    "drums",
+    "mid-side",
+    "compression",
+    "mix-bus"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://band-limited-drum-width-and-mid-only-mix-compression"
+}

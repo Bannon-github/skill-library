@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:24:06.697576+00:00",
+  "updated_at": "2026-12-30T16:22:04.067869+00:00",
   "note": "Retired skill ids merged on 2026-10-03; get_skill/skill:// resolve old ids to the merged id. Retired docs kept in mcp-publish/retired/. 2026-11-03 compaction: merged ids resolve to cluster skills; see archive/MAPPING.md. 2026-12-28 EDM overhaul: music clusters revised into 17 EDM core pillars (edm-*) plus separated ambient, brainwave, voice-FX, generative-rhythm and physical-modeling skills; old cluster ids resolve via these aliases. See research/library-overhaul-2026-12-28.md.",
   "aliases": {
     "acoustic-style-kick-four-layers-sine-body-pitch-env-phase-offset-transient-osc-faded-in-sample-layer-hp-filtered-short-pink-noise-tail": "edm-drum-sound-design",
@@ -415,6 +415,10 @@
     "tuned-interlocking-low-high-tom-groove": "edm-drum-groove-programming",
     "common-tone-bridge-between-distant-minor-elevenths": "edm-harmony-and-chord-voicing",
     "resampled-filter-delay-transition-from-own-track": "edm-transitions-and-turnarounds",
-    "fake-drop-teaser-before-main-drop": "edm-arrangement-and-energy-curve"
+    "fake-drop-teaser-before-main-drop": "edm-arrangement-and-energy-curve",
+    "band-limited-drum-width-and-mid-only-mix-compression": "edm-stereo-and-mono-safe-lows",
+    "loudness-matched-reference-spectrum-overlay": "edm-mix-balance-brightness-warmth",
+    "swung-melodic-uk-garage-bassline": "edm-bass-and-low-end",
+    "harmonic-and-textural-spacing-in-drop-exchanges": "edm-arrangement-and-energy-curve"
   }
 }

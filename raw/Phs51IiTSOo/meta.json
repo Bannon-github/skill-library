@@ -1,0 +1,56 @@
+{
+  "video_id": "Phs51IiTSOo",
+  "title": "How to Correctly Clip Your Master Bus",
+  "url": "https://www.youtube.com/watch?v=Phs51IiTSOo",
+  "fetched_at": "2026-12-30T16:19:45.701899+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Black Ghost Audio",
+  "duration": 418,
+  "ok": true,
+  "cue_count": 175,
+  "route": "manual-target",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": false,
+  "transcript_kind": "manual",
+  "transcript_path": "/workspace/skill-library/raw/Phs51IiTSOo/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/Phs51IiTSOo/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en",
+        "en(auto)",
+        "fr-FR(auto)",
+        "de-DE(auto)",
+        "hi(auto)",
+        "id(auto)",
+        "it(auto)",
+        "pt-BR(auto)",
+        "es-US(auto)",
+        "te(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "1:manual-target:en",
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch manual-target (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

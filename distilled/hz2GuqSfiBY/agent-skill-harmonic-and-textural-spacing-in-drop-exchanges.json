@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "id": "harmonic-and-textural-spacing-in-drop-exchanges",
+  "name": "Harmonic and textural spacing for alternating drop sounds",
+  "goal": "Delta: choose how closely alternating bass or mid-layer sounds can follow each other in a drop by comparing their prominent harmonics and textures, and vary timbre on the repeat.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "hz2GuqSfiBY",
+    "url": "https://www.youtube.com/watch?v=hz2GuqSfiBY",
+    "title": "THIS is why your Drops still suck... (Call and Response Dubstep Tutorial)",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via the pipeline fetch ladder.",
+    "outline_span": [
+      "3:27",
+      "18:02"
+    ],
+    "batch": "2026-12-30-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/hz2GuqSfiBY/agent-skill-harmonic-and-textural-spacing-in-drop-exchanges.json"
+  },
+  "prerequisites": [
+    "MIDI sequencer, spectrum analyzer, and two or more synth or sampled sounds"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "audio-or-midi",
+      "description": "A drop loop built from alternating sounds",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe",
+      "description": "A drop in which alternating sounds connect smoothly despite changes in timbre"
+    }
+  ],
+  "constraints": [
+    "Portable recipe using original synthesis or sounds you own; not affiliated with any vendor. Recreate in any DAW or comparable DSP pipeline.",
+    "House rules: drums enter early around 10-12 s after a pad-only intro; melodies use steady fixed pitches; leads stay warm and mid-register or use natural sampled instruments; no rapid clicking textures; lows below 120 Hz stay mono."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "When a drop responds or resolves, land the responding phrase or resolving note on the root, and leave a small gap or use a gentle lead-in before returning to the next phrase start.",
+      "tool": "MIDI sequencer",
+      "expect": "Resolving phrases settle on the root and the return to the start is clear."
+    },
+    {
+      "n": 2,
+      "action": "Group the alternating sounds and inspect them with a spectrum analyzer while playing the same note on each. Compare which harmonics stand out and how different the textures sound.",
+      "tool": "Spectrum analyzer",
+      "expect": "Each sound's prominent harmonics and texture are identified."
+    },
+    {
+      "n": 3,
+      "action": "Tune the sounds so contrasting textures emphasize a shared harmonic; this connects them even when their textures differ.",
+      "tool": "Synth and spectrum analyzer",
+      "expect": "Contrasting sounds share a prominent harmonic."
+    },
+    {
+      "n": 4,
+      "action": "Place sounds with similar textures and harmonics close together. Give strongly contrasting sounds longer phrases, switching on bar boundaries rather than quickly.",
+      "tool": "MIDI sequencer",
+      "expect": "Spacing between sound changes reflects how different the sounds are."
+    },
+    {
+      "n": 5,
+      "action": "Repeat the phrase twice, changing wavetable position or FM amount slightly in the second half on a repeat; a more complex phrase can tolerate more repetition.",
+      "tool": "Synth modulation",
+      "expect": "Repetitions develop through timbre while retaining the phrase."
+    }
+  ],
+  "verification": [
+    "Rapidly alternating sounds have similar textures or related harmonics.",
+    "Strongly different textures are separated into longer phrases.",
+    "The drop returns clearly to the start of each phrase."
+  ],
+  "tags": [
+    "drop",
+    "arrangement",
+    "harmonics",
+    "texture",
+    "call-and-response",
+    "timbre"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://harmonic-and-textural-spacing-in-drop-exchanges"
+}

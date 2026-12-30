@@ -20,12 +20,14 @@ Goal: Lay out a short EDM track (about 1:30-2:00) as 4-8 bar sections with a pad
 10. Outro: remove elements in reverse order and end on the tonic chord with a clean tail.
 11. Change at least one element every 4-8 bars; after rendering, check drumsInSec is about 9-12 s.
 12. Optional fake drop before the main drop: preview fragments of the coming bass line, using a melodic part on those notes and other in-key notes with automated reverb, and play only the bass line's first notes before leaving a gap. Or hold one tonic note for a full bar with delay, widening, compression and reverb, automating into the real drop. Keep the preview warm and mid-register, preferably on a sampled instrument.
+13. Alternating drop sounds: compare each sound on the same note with a spectrum analyzer. Give contrasting textures a shared prominent harmonic to connect them. Place similar textures and harmonics close together, and give strongly different sounds longer phrases that switch on bar boundaries. Resolve responding phrases on the root, and on repeats vary wavetable position or FM amount slightly while keeping pitches steady.
 
 ## Checks
 - drumsInSec about 9-12 s, pad only before it.
 - Drop 2 differs from drop 1 by at least one added element.
 - Section loudness shows drops louder than intro and breakdown.
 - The fake drop withholds part of the full drop material, and the real drop that follows is fuller than the fake drop.
+- Strongly contrasting textures in a drop are spaced farther apart than similar ones.
 
 ## Constraints
 - House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.
@@ -39,3 +41,5 @@ Goal: Lay out a short EDM track (about 1:30-2:00) as 4-8 bar sections with a pad
 Merged from 54 earlier skill ids (old ids still resolve through mcp-publish/aliases.json; full earlier text is in git history).
 
 Added 2026-12-29: [How To Make Fake Drops 🤯 (Tech House Tutorial)](https://www.youtube.com/watch?v=aMZubnEfueg) · `fake-drop-teaser-before-main-drop`.
+
+Added 2026-12-30: [THIS is why your Drops still suck... (Call and Response Dubstep Tutorial)](https://www.youtube.com/watch?v=hz2GuqSfiBY) · `harmonic-and-textural-spacing-in-drop-exchanges`.

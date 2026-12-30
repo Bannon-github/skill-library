@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-29T16:24:06.697576+00:00",
-  "entry_count": 406,
+  "updated_at": "2026-12-30T16:22:04.067869+00:00",
+  "entry_count": 410,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -5721,6 +5721,58 @@
       "skills": [
         "edm-arrangement-and-energy-curve"
       ]
+    },
+    {
+      "id": "music-production-pQP0TFP2V40",
+      "video_id": "pQP0TFP2V40",
+      "url": "https://www.youtube.com/watch?v=pQP0TFP2V40",
+      "title": "Skrillex’s Mid/Side Secrets for Massive 3D Mixes",
+      "topic": "music-production",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/pQP0TFP2V40/raw.txt",
+      "summary": "Skills: band-limited-drum-width-and-mid-only-mix-compression (folded into edm-stereo-and-mono-safe-lows)",
+      "skills": [
+        "edm-stereo-and-mono-safe-lows"
+      ]
+    },
+    {
+      "id": "music-production-eh5glnKEjoo",
+      "video_id": "eh5glnKEjoo",
+      "url": "https://www.youtube.com/watch?v=eh5glnKEjoo",
+      "title": "How to Actually Mix with References (and free tools!)",
+      "topic": "music-production",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/eh5glnKEjoo/raw.txt",
+      "summary": "Skills: loudness-matched-reference-spectrum-overlay (folded into edm-mix-balance-brightness-warmth)",
+      "skills": [
+        "edm-mix-balance-brightness-warmth"
+      ]
+    },
+    {
+      "id": "music-production-D8Hn1-YSe8E",
+      "video_id": "D8Hn1-YSe8E",
+      "url": "https://www.youtube.com/watch?v=D8Hn1-YSe8E",
+      "title": "3 Easy Steps To UK Garage Basslines",
+      "topic": "music-production",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/D8Hn1-YSe8E/raw.txt",
+      "summary": "Skills: swung-melodic-uk-garage-bassline (folded into edm-bass-and-low-end)",
+      "skills": [
+        "edm-bass-and-low-end"
+      ]
+    },
+    {
+      "id": "music-production-hz2GuqSfiBY",
+      "video_id": "hz2GuqSfiBY",
+      "url": "https://www.youtube.com/watch?v=hz2GuqSfiBY",
+      "title": "THIS is why your Drops still suck... (Call and Response Dubstep Tutorial)",
+      "topic": "music-production",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/hz2GuqSfiBY/raw.txt",
+      "summary": "Skills: harmonic-and-textural-spacing-in-drop-exchanges (folded into edm-arrangement-and-energy-curve)",
+      "skills": [
+        "edm-arrangement-and-energy-curve"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -7126,6 +7178,38 @@
         "CfAe0MtahmQ",
         "Rz6BBcYlsJA",
         "x30b__SO8cA"
+      ]
+    },
+    {
+      "at": "2026-12-30T16:22:04.067869+00:00",
+      "batch": "2026-12-30-synth-youtube-skill-hunt",
+      "folded": [
+        {
+          "video_id": "pQP0TFP2V40",
+          "skill": "band-limited-drum-width-and-mid-only-mix-compression",
+          "cluster": "edm-stereo-and-mono-safe-lows"
+        },
+        {
+          "video_id": "eh5glnKEjoo",
+          "skill": "loudness-matched-reference-spectrum-overlay",
+          "cluster": "edm-mix-balance-brightness-warmth"
+        },
+        {
+          "video_id": "D8Hn1-YSe8E",
+          "skill": "swung-melodic-uk-garage-bassline",
+          "cluster": "edm-bass-and-low-end"
+        },
+        {
+          "video_id": "hz2GuqSfiBY",
+          "skill": "harmonic-and-textural-spacing-in-drop-exchanges",
+          "cluster": "edm-arrangement-and-energy-curve"
+        }
+      ],
+      "rejected": [
+        "1pSSD1aSho8",
+        "Jx32vNC9pus",
+        "tRDJRCoDXPg",
+        "Phs51IiTSOo"
       ]
     }
   ],

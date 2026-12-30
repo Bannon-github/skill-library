@@ -96,6 +96,12 @@
         "video_id": "lORu0zmSKzc",
         "url": "https://www.youtube.com/watch?v=lORu0zmSKzc",
         "title": "Ableton Live Utility Plugin Secret Trick to Increase Width"
+      },
+      {
+        "from_skill": "band-limited-drum-width-and-mid-only-mix-compression",
+        "video_id": "pQP0TFP2V40",
+        "url": "https://www.youtube.com/watch?v=pQP0TFP2V40",
+        "title": "Skrillex’s Mid/Side Secrets for Massive 3D Mixes"
       }
     ]
   },
@@ -147,12 +153,25 @@
     {
       "n": 5,
       "action": "Check: side energy below 120 Hz strongly negative (past renders about -30 dB relative); correlation not negative; mono fold-down loses no important part."
+    },
+    {
+      "n": 6,
+      "action": "Optional midrange drum width: use a multiband imager to widen the drum bus only from about 250 Hz to 5 kHz, below the synths, narrow the band below 250 Hz, and optionally saturate the same 250 Hz-5 kHz band to add harmonics."
+    },
+    {
+      "n": 7,
+      "action": "Optional wide snare with a center anchor: pan two copies of a soft snare hard left and hard right and delay the right copy by 15 ms. Blend in a third, centered copy with its top and bottom rolled off; optionally boost the midrange of the right copy. As this uses a short Haas delay, check the result in mono."
+    },
+    {
+      "n": 8,
+      "action": "Mid-only mix-bus compression: compress only the mid channel and recombine it with the uncompressed side channel to preserve side dynamics. The source raised the compressed mono signal by around 5 dB; start subtly and adjust the balance."
     }
   ],
   "verification": [
     "side_lt120_db strongly negative (about -25 dB or lower).",
     "Mono fold-down keeps kick, bass and hook.",
-    "No negative correlation."
+    "No negative correlation.",
+    "Widened drum layers retain their body and impact in mono."
   ],
   "tags": [
     "stereo",
@@ -185,7 +204,8 @@
     "mono-vs-stereo-correlation-meter-audit",
     "midside-eq-stereo-content-trim",
     "ambient-mid-channel-complementary-eq-unmasking",
-    "parallel-mid-side-rack-split-independent-processing"
+    "parallel-mid-side-rack-split-independent-processing",
+    "band-limited-drum-width-and-mid-only-mix-compression"
   ],
   "aliases": [
     "stereo-width-haas-midside-mono-safe",
@@ -202,7 +222,8 @@
     "mono-vs-stereo-correlation-meter-audit",
     "midside-eq-stereo-content-trim",
     "ambient-mid-channel-complementary-eq-unmasking",
-    "parallel-mid-side-rack-split-independent-processing"
+    "parallel-mid-side-rack-split-independent-processing",
+    "band-limited-drum-width-and-mid-only-mix-compression"
   ],
   "pillar": 14
 }

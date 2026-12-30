@@ -1,0 +1,50 @@
+{
+  "video_id": "eh5glnKEjoo",
+  "title": "How to Actually Mix with References (and free tools!)",
+  "url": "https://www.youtube.com/watch?v=eh5glnKEjoo",
+  "fetched_at": "2026-12-30T16:19:59.867977+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Zahand / LotusTunes",
+  "duration": 802,
+  "ok": true,
+  "cue_count": 333,
+  "route": "auto-target-original-audio",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": true,
+  "transcript_kind": "auto-generated",
+  "transcript_path": "/workspace/skill-library/raw/eh5glnKEjoo/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/eh5glnKEjoo/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en(auto)",
+        "de-DE(auto)",
+        "hi(auto)",
+        "ru(auto)",
+        "es-US(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch auto-target-original-audio (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

@@ -331,6 +331,12 @@
         "video_id": "aMZubnEfueg",
         "url": "https://www.youtube.com/watch?v=aMZubnEfueg",
         "title": "How To Make Fake Drops 🤯 (Tech House Tutorial)"
+      },
+      {
+        "from_skill": "harmonic-and-textural-spacing-in-drop-exchanges",
+        "video_id": "hz2GuqSfiBY",
+        "url": "https://www.youtube.com/watch?v=hz2GuqSfiBY",
+        "title": "THIS is why your Drops still suck... (Call and Response Dubstep Tutorial)"
       }
     ]
   },
@@ -416,13 +422,18 @@
     {
       "n": 12,
       "action": "Optional fake drop before the main drop: preview fragments of the coming bass line, using a melodic part on those notes and other in-key notes with automated reverb, and play only the bass line's first notes before leaving a gap. Or hold one tonic note for a full bar with delay, widening, compression and reverb, automating into the real drop. Keep the preview warm and mid-register, preferably on a sampled instrument."
+    },
+    {
+      "n": 13,
+      "action": "Alternating drop sounds: compare each sound on the same note with a spectrum analyzer. Give contrasting textures a shared prominent harmonic to connect them. Place similar textures and harmonics close together, and give strongly different sounds longer phrases that switch on bar boundaries. Resolve responding phrases on the root, and on repeats vary wavetable position or FM amount slightly while keeping pitches steady."
     }
   ],
   "verification": [
     "drumsInSec about 9-12 s, pad only before it.",
     "Drop 2 differs from drop 1 by at least one added element.",
     "Section loudness shows drops louder than intro and breakdown.",
-    "The fake drop withholds part of the full drop material, and the real drop that follows is fuller than the fake drop."
+    "The fake drop withholds part of the full drop material, and the real drop that follows is fuller than the fake drop.",
+    "Strongly contrasting textures in a drop are spaced farther apart than similar ones."
   ],
   "tags": [
     "arrangement",
@@ -498,7 +509,8 @@
     "long-form-ambient-arrangement-section-map",
     "cinematic-hybrid-arrangement-shimmer-piano-split-voice-orchestra-breathing-choir-and-solo-cello-breakdown",
     "ambient-blueprint-brief-dummy-clip-role-map-short-bass-idea-stretched-slow-time-minute-arc-shared-reverb-glue",
-    "fake-drop-teaser-before-main-drop"
+    "fake-drop-teaser-before-main-drop",
+    "harmonic-and-textural-spacing-in-drop-exchanges"
   ],
   "aliases": [
     "arrangement-loop-to-song-build-drop",
@@ -555,7 +567,8 @@
     "long-form-ambient-arrangement-section-map",
     "cinematic-hybrid-arrangement-shimmer-piano-split-voice-orchestra-breathing-choir-and-solo-cello-breakdown",
     "ambient-blueprint-brief-dummy-clip-role-map-short-bass-idea-stretched-slow-time-minute-arc-shared-reverb-glue",
-    "fake-drop-teaser-before-main-drop"
+    "fake-drop-teaser-before-main-drop",
+    "harmonic-and-textural-spacing-in-drop-exchanges"
   ],
   "pillar": 2
 }

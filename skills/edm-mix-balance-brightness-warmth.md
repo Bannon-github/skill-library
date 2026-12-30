@@ -17,12 +17,14 @@ Goal: Balance an EDM mix so it is bright, open and warm: gain staging, EQ by fre
 7. Avoid harshness: soften sharp attacks, keep leads mid-register, check 2-5 kHz.
 8. Check spectral tilt and centroid against earlier bright renders; fix darkness by opening filters or adding air, not by raising loudness.
 9. Hook-triggered dynamic EQ: if a pad still masks the hook, put a dynamic EQ on the pad and feed the hook to its external detector (control only). Overlay both spectra, place a light cutting band on the overlap (for example near the hook fundamental), and tune threshold, ratio, attack and release; add bands for other clashes. Mute the hook to verify the pad recovers its full spectrum; then the cut should return with the hook.
+10. Loudness-matched reference overlay: route a reference track directly to monitoring, bypassing the mastering chain, and put matching gain, LUFS meters and spectrum analyzers on it and the master. Measure integrated LUFS for the loudest part of each, resetting between measurements, and lower the reference with utility gain by the difference. Feed the post-gain reference only to a second analyzer input, overlay and freeze both spectra, then solo and adjust the mix elements in any mismatched range. Repeat for matching sections such as breakdowns, using per-section gain automation or removing bass; never include the reference audio in the track.
 
 ## Checks
 - Mix sounds bright and open, not dark or muddy.
 - Low-mid build-up controlled.
 - Hook clearly audible above the beds.
 - When the hook is silent, the background pad retains its full spectrum and the dynamic EQ shows no cut.
+- Reference comparisons use loudness-matched audio and corresponding song sections.
 
 ## Constraints
 - House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.
@@ -36,3 +38,5 @@ Goal: Balance an EDM mix so it is bright, open and warm: gain staging, EQ by fre
 Merged from 26 earlier skill ids (old ids still resolve through mcp-publish/aliases.json; full earlier text is in git history).
 
 Added 2026-12-29: [Eliminate Frequency Masking - Free and Simple Mixing Technique](https://www.youtube.com/watch?v=ONBw9mlWfF0) · `hook-triggered-dynamic-eq-unmasking`.
+
+Added 2026-12-30: [How to Actually Mix with References (and free tools!)](https://www.youtube.com/watch?v=eh5glnKEjoo) · `loudness-matched-reference-spectrum-overlay`.

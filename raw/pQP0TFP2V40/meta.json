@@ -1,0 +1,48 @@
+{
+  "video_id": "pQP0TFP2V40",
+  "title": "Skrillex’s Mid/Side Secrets for Massive 3D Mixes",
+  "url": "https://www.youtube.com/watch?v=pQP0TFP2V40",
+  "fetched_at": "2026-12-30T16:19:57.206395+00:00",
+  "source_ui": "youtube-show-transcript",
+  "target_language": "en",
+  "original_language": "en-US",
+  "channel": "Matthew Vere",
+  "duration": 236,
+  "ok": true,
+  "cue_count": 54,
+  "route": "manual-target",
+  "method": "youtube-transcript-api",
+  "language_code": "en",
+  "is_generated": false,
+  "transcript_kind": "manual",
+  "transcript_path": "/workspace/skill-library/raw/pQP0TFP2V40/transcript.txt",
+  "prose_path": "/workspace/skill-library/raw/pQP0TFP2V40/raw.txt",
+  "translated": false,
+  "decisions": [
+    {
+      "q": "yt-dlp probe ok? (availability + original language)",
+      "a": true,
+      "evidence": "en-US"
+    },
+    {
+      "q": "transcript tracks listed?",
+      "a": true,
+      "evidence": [
+        "en",
+        "en(auto)"
+      ]
+    },
+    {
+      "q": "track ladder",
+      "a": [
+        "1:manual-target:en",
+        "2:auto-target-original-audio:en"
+      ]
+    },
+    {
+      "q": "fetch manual-target (en)",
+      "a": true
+    }
+  ],
+  "retries": []
+}

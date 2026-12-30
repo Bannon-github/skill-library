@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "swung-melodic-uk-garage-bassline",
+  "name": "Swung melodic UK garage bassline",
+  "goal": "Delta: turn a supporting root-note bass part into a foreground UK garage bassline using heavy swing, octave and fifth flourishes, chord tones, and in-scale passing notes.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "D8Hn1-YSe8E",
+    "url": "https://www.youtube.com/watch?v=D8Hn1-YSe8E",
+    "title": "3 Easy Steps To UK Garage Basslines",
+    "transcript": "youtube-provided",
+    "transcript_note": "YouTube auto-generated English transcript via the pipeline fetch ladder.",
+    "batch": "2026-12-30-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/D8Hn1-YSe8E/agent-skill-swung-melodic-uk-garage-bassline.json",
+    "outline_scope": "whole-video"
+  },
+  "prerequisites": [
+    "MIDI sequencer with a swing or groove control, and a bass synth or sampled bass"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "midi",
+      "description": "Chord progression and a groove with drums and held chords or pads",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe",
+      "description": "A dense, swung melodic bassline supported by a separate sub"
+    }
+  ],
+  "constraints": [
+    "Portable recipe using original synthesis or sounds you own; not affiliated with any vendor. Recreate in any DAW or comparable DSP pipeline.",
+    "House rules: drums enter early around 10-12 s after a pad-only intro; melodies use steady fixed pitches; leads stay warm and mid-register or use natural sampled instruments; no rapid clicking textures; lows below 120 Hz stay mono.",
+    "Keep the final number of notes moderate enough to avoid rapid clicking textures under the library's house rules."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Decide whether the bass will support the track or act as its melody. If the bass is the focus, keep the accompanying pads or chords as long held notes.",
+      "tool": "MIDI sequencer",
+      "expect": "The arrangement leaves room for the bass to carry melodic interest."
+    },
+    {
+      "n": 2,
+      "action": "Anchor the line on each chord's root, using syncopated notes on the offbeats.",
+      "tool": "MIDI sequencer",
+      "expect": "Each chord change is supported by root notes in a syncopated rhythm."
+    },
+    {
+      "n": 3,
+      "action": "Apply swing to the bass, delaying alternate subdivisions. The demonstrated starting amount is at least 66%; print the groove to MIDI to inspect the shifted notes if useful.",
+      "tool": "Groove or swing control",
+      "expect": "Alternate syncopated notes are delayed and the line bounces."
+    },
+    {
+      "n": 4,
+      "action": "Add flourishes from the current chord: octaves, fifths, and other chord tones. Add lower and higher octave swaps where the pattern needs variation.",
+      "tool": "MIDI sequencer",
+      "expect": "Flourishes outline the current harmony."
+    },
+    {
+      "n": 5,
+      "action": "Fill remaining gaps with short runs of in-scale passing notes that bridge from one important root to the next.",
+      "tool": "MIDI sequencer",
+      "expect": "The bassline connects successive roots melodically."
+    },
+    {
+      "n": 6,
+      "action": "Soften the bass articulation by slowing its envelope attack slightly, and place a separate sine-style sub underneath the line.",
+      "tool": "Synth envelope and sub oscillator",
+      "expect": "A round upper bass sits over a separate sub."
+    }
+  ],
+  "verification": [
+    "Main bass notes support the chord roots and flourishes fit the chords or scale.",
+    "The bass is audibly swung compared with an unswung copy.",
+    "Notes use fixed pitches and the sub remains mono."
+  ],
+  "tags": [
+    "bass",
+    "uk-garage",
+    "swing",
+    "syncopation",
+    "passing-notes",
+    "octaves"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://swung-melodic-uk-garage-bassline"
+}
