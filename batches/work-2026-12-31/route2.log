@@ -1,0 +1,14 @@
+  [zAD2cYyaYQU] Q0 pipeline env importable? -> yes
+  [zAD2cYyaYQU] Q1 transcript already saved? -> no  => fetch via track ladder
+  [zAD2cYyaYQU] Q2 track ladder produced English text? -> no
+  [zAD2cYyaYQU] Q2b rate-limited / IP-blocked after backoff? -> yes  => DEFER to pipeline/queue/deferred.json; retry later or Matt sets YT_TRANSCRIPT_PROXY
+  [zAD2cYyaYQU] OUTCOME DEFER_rate_limited
+[
+ {
+  "video_id": "zAD2cYyaYQU",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ }
+]

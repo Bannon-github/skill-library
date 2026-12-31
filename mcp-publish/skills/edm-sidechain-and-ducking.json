@@ -71,42 +71,49 @@
     "House rule: mixes are bright, open and energetic, never dark or muddy.",
     "House rule: no rapid clicking, ticking or hi-hat streams.",
     "House rule: lows below 120 Hz are mono; loudness about -16 to -18 LUFS (target -17); true peak at or below -1 dBTP; click scan 0.",
-    "Grounded in research/edm-patterns-report.md (section 7, pillar 8)."
+    "Grounded in research/edm-patterns-report.md (section 7, pillar 8).",
+    "Revised 2026-12-31 using research/edm-patterns-report.md (sections 4.2, 4.5). Additional timing and level ranges are starting defaults; adjust them by listening."
   ],
   "steps": [
     {
       "n": 1,
-      "action": "Trigger every duck from the kick positions (in the sample lab, draw the duck curve per kick)."
+      "action": "Build one duck-trigger list from the actual kick events, including fills, and use it for every ducked part (in the sample lab, draw the duck curve per kick). Changing or removing a kick must update its duck as well."
     },
     {
       "n": 2,
-      "action": "Bass/sub: deep duck (near full) lasting the kick length, recovering as the kick tail ends; release about 150-250 ms at 120-128 BPM, longer at slower tempos."
+      "action": "Bass/sub: start the deep duck on the kick attack and hold it near full depth through the kick body, then release over 150-250 ms at 120-128 BPM (longer at slower tempos). End the release before the next kick: one beat is 500 ms at 120 BPM and about 469 ms at 128 BPM."
     },
     {
       "n": 3,
-      "action": "Chords, pads and hook: light duck of about 3-6 dB on the kick punch only, release about 50-120 ms; louder foreground parts duck a bit deeper."
+      "action": "Chords, pads and hook: duck 6 dB on drops and 3 dB in lighter grooves, only around the kick punch, with a 50-120 ms release. A foreground hook may use the deeper end if it still masks the kick."
     },
     {
       "n": 4,
-      "action": "Full-range sounds: duck only the low band so the top stays steady."
+      "action": "To convert a reduction in dB into the gain curve, set depth = 1 - 10^(-reduction_dB/20): 3 dB is about 0.29, 6 dB is about 0.50, and 20 dB is 0.90. Use gain reduction on the full layer rather than a partial wet/dry mix."
     },
     {
       "n": 5,
-      "action": "Pump depth by section: stronger pump in drops and French-house flavours, lighter in grooves, none in the pad intro or breakdown without kick."
+      "action": "Full-range sounds: split at 120 Hz and duck the low band deeply like the bass, leaving the upper band steady or giving it only the light 3-6 dB duck. Recombine the bands in mono and stereo to check that the split does not thin the sound."
     },
     {
       "n": 6,
-      "action": "Use smooth attack and release curves (raised cosine) so the duck itself never clicks."
+      "action": "Set depth by section: strongest in drops and French-house flavours, lighter in grooves. Disable ducking in the pad-only intro and in any breakdown without a kick; restore it on the first returning kick, including the early drum entry around 10-12 s."
     },
     {
       "n": 7,
-      "action": "Do not fix pumping with a 50% wet mix; reshape the curve instead, and check limiter gain reduction."
+      "action": "Use raised-cosine attack and release curves; start with a 2-5 ms attack to avoid clicks. If the kick still masks the bass, shorten or move the bass note and reshape the duck (research/edm-patterns-report.md, sections 4.2 and 4.5) before adding limiting."
+    },
+    {
+      "n": 8,
+      "action": "If the result pumps too much or raises peaks, reshape the curve depth and release instead of using a 50% wet mix. Compare limiter gain reduction before and after the change."
     }
   ],
   "verification": [
     "Kick is clearly audible through bass and chords.",
     "Pump is smooth with no clicks.",
-    "Breakdown and intro are not pumped without a kick."
+    "Breakdown and intro are not pumped without a kick.",
+    "Every duck aligns with an actual kick and recovers before the next kick.",
+    "Bass ducks are deeper than chord, pad and hook ducks."
   ],
   "tags": [
     "sidechain",

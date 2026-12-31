@@ -1,0 +1,60 @@
+{
+ "video_id": "zAD2cYyaYQU",
+ "started_at": "2026-12-31T16:14:38.343719+00:00",
+ "outcome": "DEFER_rate_limited",
+ "decisions": [
+  {
+   "q": "Q0 pipeline env importable?",
+   "a": true
+  },
+  {
+   "q": "Q1 transcript already saved?",
+   "a": false,
+   "then": "fetch via track ladder"
+  },
+  {
+   "q": "Q2 track ladder produced English text?",
+   "a": false,
+   "evidence": "rate_limited_or_ip_blocked"
+  },
+  {
+   "q": "Q2b rate-limited / IP-blocked after backoff?",
+   "a": true,
+   "evidence": [
+    {
+     "retry": 1,
+     "reason": "rate_limited_or_ip_blocked",
+     "sleep_s": 5.5
+    },
+    {
+     "retry": 2,
+     "reason": "rate_limited_or_ip_blocked",
+     "sleep_s": 8.2
+    },
+    {
+     "retry": 3,
+     "reason": "rate_limited_or_ip_blocked",
+     "sleep_s": 16.9
+    }
+   ],
+   "then": "DEFER to pipeline/queue/deferred.json; retry later or Matt sets YT_TRANSCRIPT_PROXY"
+  }
+ ],
+ "fetch_decisions": [
+  {
+   "q": "yt-dlp probe ok? (availability + original language)",
+   "a": false,
+   "evidence": "rate_limited_or_ip_blocked"
+  },
+  {
+   "q": "transcript tracks listed?",
+   "a": false,
+   "evidence": "rate_limited_or_ip_blocked"
+  },
+  {
+   "q": "yt-dlp fallback (en.*,en,.*-orig)",
+   "a": false
+  }
+ ],
+ "finished_at": "2026-12-31T16:15:14.083420+00:00"
+}
