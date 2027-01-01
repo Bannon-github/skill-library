@@ -90,6 +90,12 @@
         "video_id": "F8Kin7YtZXA",
         "url": "https://www.youtube.com/watch?v=F8Kin7YtZXA",
         "title": "Still Layering Kick and Bass Without This? No Wonder It Sounds Muddy"
+      },
+      {
+        "from_skill": "master-sub-regeneration-by-diagnosis",
+        "video_id": "KTSzOfVYDZY",
+        "url": "https://www.youtube.com/watch?v=KTSzOfVYDZY",
+        "title": "How to Create Punchy Sub Bass in Your Master"
       }
     ]
   },
@@ -151,12 +157,21 @@
     {
       "n": 6,
       "action": "After the judge's 10 improvements, do one final iteration and verify each improvement and every check again."
+    },
+    {
+      "n": 7,
+      "action": "Low-end repair before final loudness processing: inspect 20-60 Hz. If sub is present but weak, raise that range gently with EQ and remove content below 20 Hz. Only if sub is almost entirely absent, generate a lower component from the detected fundamental with a sub-frequency generator, using a nearly minimal amount, a narrow low range and phase alignment; blend a strong generator through a parallel send."
+    },
+    {
+      "n": 8,
+      "action": "If the master still needs small-speaker translation, generate and compress upper harmonics of the sub and blend them sparingly while comparing generated and original signals. Keep the resulting low end mono and recheck loudness and true peak."
     }
   ],
   "verification": [
     "All numeric checks pass on WAV and MP3.",
     "At least 5 revisions logged with skills named.",
-    "All 10 judge improvements verified in the final iteration."
+    "All 10 judge improvements verified in the final iteration.",
+    "Master-bus sub generation is used only for a mix missing its sub, without cancellation or a doubled low end."
   ],
   "tags": [
     "mastering",
@@ -189,7 +204,8 @@
     "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
     "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
     "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
-    "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz"
+    "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz",
+    "master-sub-regeneration-by-diagnosis"
   ],
   "aliases": [
     "mix-eq-gain-staging-and-balance",
@@ -205,7 +221,8 @@
     "section-switched-pad-mix-breakdown-eq-keeps-body-drop-eq-clone-cuts-lows-automated-swap-submix-glue-slow-attack-long-release-reverb-after-comp-sidechain-reverb-only-low-band-duck-orchestral-seating-pan",
     "huge-tight-bass-max-boost-at-fundamental-then-high-pass-low-mid-cut-4to1-compression",
     "three-mode-meter-calibration-for-kick-snare-and-bass-balance",
-    "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz"
+    "kick-bass-separation-fet-slow-attack-transient-gate-tail-opto-bass-pultec-cut-and-boost-60hz-kick-lowcut-20hz",
+    "master-sub-regeneration-by-diagnosis"
   ],
   "pillar": 16
 }

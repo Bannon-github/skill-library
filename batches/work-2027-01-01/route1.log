@@ -1,0 +1,77 @@
+  [t6jLV6-etI8] Q0 pipeline env importable? -> yes
+  [t6jLV6-etI8] Q1 transcript already saved? -> no  => fetch via track ladder
+  [t6jLV6-etI8] Q2 track ladder produced English text? -> no
+  [t6jLV6-etI8] Q2b rate-limited / IP-blocked after backoff? -> yes  => DEFER to pipeline/queue/deferred.json; retry later or Matt sets YT_TRANSCRIPT_PROXY
+  [t6jLV6-etI8] OUTCOME DEFER_rate_limited
+  [zAD2cYyaYQU] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [zAD2cYyaYQU] OUTCOME DEFER_rate_limited
+  [NW-wuhNm_F4] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [NW-wuhNm_F4] OUTCOME DEFER_rate_limited
+  [06TYnlwlwnI] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [06TYnlwlwnI] OUTCOME DEFER_rate_limited
+  [DPpN-AWTxXo] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [DPpN-AWTxXo] OUTCOME DEFER_rate_limited
+  [hNftnTn7TY8] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [hNftnTn7TY8] OUTCOME DEFER_rate_limited
+  [yDQ7C92REGo] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [yDQ7C92REGo] OUTCOME DEFER_rate_limited
+  [8KnZP_sz-DA] Q-cool: did an earlier video in this run hit a 429/IP block? -> yes  => DEFER without contacting YouTube (more requests extend the block)
+  [8KnZP_sz-DA] OUTCOME DEFER_rate_limited
+[
+ {
+  "video_id": "t6jLV6-etI8",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "zAD2cYyaYQU",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "NW-wuhNm_F4",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "06TYnlwlwnI",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "DPpN-AWTxXo",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "hNftnTn7TY8",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "yDQ7C92REGo",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ },
+ {
+  "video_id": "8KnZP_sz-DA",
+  "outcome": "DEFER_rate_limited",
+  "route": null,
+  "translated": null,
+  "domain": null
+ }
+]

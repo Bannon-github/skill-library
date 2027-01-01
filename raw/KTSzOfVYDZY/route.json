@@ -1,6 +1,6 @@
 {
  "video_id": "KTSzOfVYDZY",
- "started_at": "2026-11-11T16:37:52.547804+00:00",
+ "started_at": "2027-01-01T16:17:16.859908+00:00",
  "outcome": "CANDIDATES_READY",
  "route": "auto-target-original-audio",
  "language_code": "en",
@@ -39,12 +39,19 @@
   "graph_nodes": 45,
   "graph_edges": 44,
   "terms_checked": 29,
-  "terms_covered": 2,
-  "gap_nodes": 27,
+  "terms_covered": 1,
+  "gap_nodes": 28,
   "gap_nodes_excl_phrases": 20,
   "relations_checked": 3,
   "gap_edges": 3,
   "candidates": 1,
+  "kg": {
+   "videos": 454,
+   "nodes": 2075,
+   "edges": 536,
+   "uncovered_nodes": 25,
+   "uncovered_edges": 258
+  },
   "candidate_ids": [
    "synth-phase-distortion-mixer-0-26"
   ],
@@ -158,5 +165,5 @@
    "a": true
   }
  ],
- "finished_at": "2026-11-11T16:37:52.748367+00:00"
+ "finished_at": "2027-01-01T16:17:17.108778+00:00"
 }

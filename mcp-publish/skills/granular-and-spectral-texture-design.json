@@ -119,6 +119,12 @@
         "video_id": "B1J1yYjl0n0",
         "url": "https://www.youtube.com/watch?v=B1J1yYjl0n0",
         "title": "SERUM 2: Create Cinematic Atmospheres You Can *feel* (Sound Design Tutorial)"
+      },
+      {
+        "from_skill": "resynthesized-partial-morphing-instrument",
+        "video_id": "cwwOLuAuvbc",
+        "url": "https://www.youtube.com/watch?v=cwwOLuAuvbc",
+        "title": "DJW Audio: Morolith - Spectral Analysis Introduction Tutorial"
       }
     ]
   },
@@ -169,11 +175,20 @@
     {
       "n": 6,
       "action": "Finish with filter and reverb, kept under the main elements."
+    },
+    {
+      "n": 7,
+      "action": "Spectral partial morphing: analyze two tonal notes you own, raise the analysis threshold to see each fundamental and its harmonics, and untrack uncertain short detections. Load both analyses into a partial resynthesizer, disable looping, and connect key-down to the gate and MIDI pitch to the played pitch."
+    },
+    {
+      "n": 8,
+      "action": "Morph the two resynthesized sounds by changing partial amplitudes and frequencies together. Add polyphony (the source tests 5 voices, then 10) and an ADSR gated by key-down; for an atmospheric version extend the release toward 4 s and add feedback-delay-network reverb with more size, more wetness and less damping."
     }
   ],
   "verification": [
     "Texture is continuous without grain clicks.",
-    "Pitches stay in key."
+    "Pitches stay in key.",
+    "Resynthesized voices follow fixed MIDI pitches, morph between the two analyzed timbres, and respond to both playback and envelope gates."
   ],
   "tags": [
     "granular",
@@ -206,7 +221,8 @@
     "orchestral-ostinato-bounce-to-sampler-octave-down-half-speed-pulse-stack-drive-filter-fader-console-shimmer-granular-position-modwheel-scan-remarry-live-orchestra",
     "fifth-varispeed-resample-2-3-time-compress-up-fifth-bounce-unwarped-down-fifth-tape-texture-piano-strings",
     "track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note",
-    "granular-atmosphere-separation-and-glue"
+    "granular-atmosphere-separation-and-glue",
+    "resynthesized-partial-morphing-instrument"
   ],
   "aliases": [
     "frozen-granular-buffer-as-playable-wavetable-voice",
@@ -226,7 +242,8 @@
     "orchestral-ostinato-bounce-to-sampler-octave-down-half-speed-pulse-stack-drive-filter-fader-console-shimmer-granular-position-modwheel-scan-remarry-live-orchestra",
     "fifth-varispeed-resample-2-3-time-compress-up-fifth-bounce-unwarped-down-fifth-tape-texture-piano-strings",
     "track-fitting-blur-pad-resample-own-arp-capture-middle-pass-for-seamless-loop-spectral-blur-flat-impulse-seam-fades-thin-to-root-fifth-top-note",
-    "granular-atmosphere-separation-and-glue"
+    "granular-atmosphere-separation-and-glue",
+    "resynthesized-partial-morphing-instrument"
   ],
   "generator": {
     "path": "sample-lab/theory/granular_cloud.py",

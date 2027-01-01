@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "id": "resynthesized-partial-morphing-instrument",
+  "name": "Resynthesized partial morphing instrument",
+  "goal": "Delta: analyze two tonal recordings into tracked fundamentals and harmonics, rebuild them as a playable polyphonic instrument, and morph between their timbres.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "cwwOLuAuvbc",
+    "url": "https://www.youtube.com/watch?v=cwwOLuAuvbc",
+    "title": "DJW Audio: Morolith - Spectral Analysis Introduction Tutorial",
+    "transcript": "youtube-provided",
+    "transcript_note": "Previously saved YouTube auto-generated English transcript via the pipeline fetch ladder.",
+    "batch": "2027-01-01-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/cwwOLuAuvbc/agent-skill-resynthesized-partial-morphing-instrument.json",
+    "outline_scope": "0:11-9:07"
+  },
+  "prerequisites": [
+    "Spectral analyzer and additive resynthesizer that can store two analyses and morph between them"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "audio",
+      "description": "Two tonal recordings you own, such as a single piano note and a flute note",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe",
+      "description": "A MIDI-playable polyphonic instrument that morphs between two analyzed timbres"
+    }
+  ],
+  "constraints": [
+    "Original synthesis using sounds you own; not affiliated with any vendor. Recreate in a browser/Web Audio or any hybrid synth or DAW with comparable modules.",
+    "House rules: drums enter early, about 10-12 s, after a pad-only intro; melodies use steady fixed pitches; leads stay in a warm middle register or use natural sampled instruments; no rapid clicking textures; lows below 120 Hz stay mono."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Analyze a single tonal note and raise the analysis threshold while viewing the result. Identify the fundamental and the harmonics above it; expect the opening transient to be less regular than the sustained tone.",
+      "tool": "Spectral analyzer",
+      "expect": "The fundamental and its harmonic lines are visible."
+    },
+    {
+      "n": 2,
+      "action": "Save the analysis, then stop tracking short, uncertain harmonic detections so they return to the residual-noise background. Load the saved analysis into a partial resynthesizer and preview the recreated tone.",
+      "tool": "Partial resynthesizer",
+      "expect": "The resynthesis resembles the original note, mostly without its residual noise."
+    },
+    {
+      "n": 3,
+      "action": "Turn off looping, connect the playback gate to key-down, and connect the pitch input to the MIDI key pitch.",
+      "tool": "Midi mapping",
+      "expect": "Each played key triggers the sound and sets its pitch."
+    },
+    {
+      "n": 4,
+      "action": "Analyze a second tonal recording in the same way and load it into the second analysis slot. Hold one note and move a morph control that changes both partial amplitudes and partial frequencies from the first sound to the second.",
+      "tool": "Spectral morph",
+      "expect": "The timbre changes continuously between the two analyzed sounds."
+    },
+    {
+      "n": 5,
+      "action": "Add a MIDI voice allocator for polyphony; the demonstration starts with 5 voices and increases to 10. Connect an ADSR envelope and gate it with key-down as well.",
+      "tool": "Voice allocator and ADSR",
+      "expect": "Chords play several voices, and the envelope shapes every note."
+    },
+    {
+      "n": 6,
+      "action": "Lengthen the release toward the demonstrated 4 seconds for an atmospheric version, then add a feedback-delay-network reverb; increase size and wetness and reduce damping for more atmosphere.",
+      "tool": "ADSR and reverb",
+      "expect": "Held chords leave a long ambient tail."
+    }
+  ],
+  "verification": [
+    "Different MIDI keys produce their corresponding fixed pitches.",
+    "At the two ends of the morph, the sound resembles each analyzed source.",
+    "No event is silent because an envelope or playback gate is disconnected."
+  ],
+  "tags": [
+    "spectral-resynthesis",
+    "additive-synthesis",
+    "partial-tracking",
+    "morphing",
+    "polyphony"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://resynthesized-partial-morphing-instrument"
+}

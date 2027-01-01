@@ -16,12 +16,15 @@ Goal: Build a low end with one clean mono sub on the chord roots plus a warm mid
 6. Sidechain the bass to the kick (see pillar 8) so the kick owns each downbeat.
 7. Keep everything below 120 Hz mono; check on small speakers that the bassline is still audible.
 8. Melodic UK garage bassline: when the bass is the hook, hold the accompanying pads on long notes. Anchor syncopated bass notes on chord roots and swing them (the source starts at least at 66% on a 50-100% scale). Add flourishes using octaves, fifths and other chord tones, and bridge roots with short in-scale passing runs, keeping the density from turning into rapid clicking. Slow the bass envelope attack and keep a separate clean sub underneath.
+9. Dispersed mid-bass: on the mid-bass layer only, add light distortion, a short note-tuned resonator and long-time multiband compression. Follow with series phase dispersers, for example at 172 Hz and 1.4 kHz, then a high-pass, a modulated phaser with soft clipping, and a roughly 5-band vocoder.
+10. Cut excess upper mids from the dispersed mid-bass, optionally adding further dispersion. Recheck and high-pass after each multiband compressor if lows return; add only slight width, keep lows mono, and match output levels rather than stacking gain boosts.
 
 ## Checks
 - Sub is mono, clean and centred.
 - Mid layer high-passed above the sub.
 - Kick and bass do not mask each other in the drops.
 - Melodic garage bass flourishes use chord tones or in-scale passing notes.
+- Dispersed bass texture stays above the separate clean mono sub and does not gain uncontrolled level or pitch wobble.
 
 ## Constraints
 - House rule: drums enter early, about 10-12 s (by roughly the count of 8), with only the pad before them.
@@ -35,3 +38,5 @@ Goal: Build a low end with one clean mono sub on the chord roots plus a warm mid
 Merged from 26 earlier skill ids (old ids still resolve through mcp-publish/aliases.json; full earlier text is in git history).
 
 Added 2026-12-30: [3 Easy Steps To UK Garage Basslines](https://www.youtube.com/watch?v=D8Hn1-YSe8E) · `swung-melodic-uk-garage-bassline`.
+
+Added 2027-01-01: [How I made a Watery Phaser Bass with Harmor | Treyx Tutorial](https://www.youtube.com/watch?v=9MCc7wbYFQU) · `dispersed-midbass-phased-texture`.

@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "id": "dispersed-midbass-phased-texture",
+  "name": "Dispersed and phased mid-bass texture",
+  "goal": "Delta: give a filtered mid-bass a watery texture with a tuned resonator, serial phase dispersers at different frequencies, a phaser and a few-band vocoder.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "9MCc7wbYFQU",
+    "url": "https://www.youtube.com/watch?v=9MCc7wbYFQU",
+    "title": "How I made a Watery Phaser Bass with Harmor | Treyx Tutorial",
+    "transcript": "youtube-provided",
+    "transcript_note": "Previously saved YouTube auto-generated English transcript via the pipeline fetch ladder.",
+    "batch": "2027-01-01-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/9MCc7wbYFQU/agent-skill-dispersed-midbass-phased-texture.json",
+    "outline_scope": "2:37-12:25"
+  },
+  "prerequisites": [
+    "A bass synth and effects chain supporting distortion, resonance, phase dispersion, EQ and vocoding"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "audio",
+      "description": "A mid-bass layer; keep any clean sub on a separate track",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe",
+      "description": "A textured upper bass layer with filtered lows and controlled tails"
+    }
+  ],
+  "constraints": [
+    "Original synthesis using sounds you own; not affiliated with any vendor. Recreate in a browser/Web Audio or any hybrid synth or DAW with comparable modules.",
+    "House rules: drums enter early, about 10-12 s, after a pad-only intro; melodies use steady fixed pitches; leads stay in a warm middle register or use natural sampled instruments; no rapid clicking textures; lows below 120 Hz stay mono.",
+    "Some dispersion settings were estimated or described incompletely in the transcript; treat numeric values as approximate. Avoid the source's repeated 8-9.5 dB output boosts and pitch-bend automation."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Start the effects chain with light distortion, then add a resonator tuned to the note (the source uses F). Reduce the resonator decay until only a very small tail remains.",
+      "tool": "Distortion and resonator",
+      "expect": "The bass gains a short tuned resonance without a long ringing tail."
+    },
+    {
+      "n": 2,
+      "action": "Add multiband upward/downward compression with a long time setting to reduce remaining unwanted resonance. The source uses about 61% depth and raises output; compensate the level instead of copying repeated large gain increases.",
+      "tool": "Multiband compressor",
+      "expect": "The resonance tail is tighter and the level remains controlled."
+    },
+    {
+      "n": 3,
+      "action": "Insert two phase dispersers in series: one at F3 (172 Hz), focused around that frequency, and a second at 1.4 kHz with about 50% amount. High-pass away the unwanted low frequencies.",
+      "tool": "Phase disperser and EQ",
+      "expect": "The upper bass has a bubbling, dispersed character and no extra low end."
+    },
+    {
+      "n": 4,
+      "action": "Follow with a phaser whose frequency is modulated along with a soft-clipper's distortion, then a vocoder set to about 5 bands so the original synth character remains.",
+      "tool": "Phaser, soft clipper and vocoder",
+      "expect": "The texture is watery while the underlying synth remains recognizable."
+    },
+    {
+      "n": 5,
+      "action": "Cut excess upper mids with EQ, then use further dispersion stages as needed; the source adds one full-amount stage and a later stage around 1.46 kHz.",
+      "tool": "EQ and phase disperser",
+      "expect": "Harsh upper mids are reduced while the dispersed texture remains."
+    },
+    {
+      "n": 6,
+      "action": "Recheck the low end after each multiband compressor and high-pass again if low frequencies return. Add only slight stereo widening, then use mid/side processing to keep the lows out of the side channel.",
+      "tool": "EQ and mid/side processing",
+      "expect": "The side channel contains no low end and the layer combines cleanly with a separate mono sub."
+    }
+  ],
+  "verification": [
+    "The added resonators and dispersers are applied only to the upper bass layer.",
+    "Turning on the effects chain does not cause clipping or a large level jump.",
+    "No rapid clicking or melodic pitch wobble is introduced."
+  ],
+  "tags": [
+    "bass",
+    "phase-dispersion",
+    "phaser",
+    "resonator",
+    "multiband-compression",
+    "vocoder"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://dispersed-midbass-phased-texture"
+}

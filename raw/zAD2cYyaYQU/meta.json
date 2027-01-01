@@ -2,7 +2,7 @@
   "video_id": "zAD2cYyaYQU",
   "title": null,
   "url": "https://www.youtube.com/watch?v=zAD2cYyaYQU",
-  "fetched_at": "2026-12-31T16:14:38.586843+00:00",
+  "fetched_at": "2027-01-01T16:15:31.796085+00:00",
   "source_ui": "youtube-show-transcript",
   "target_language": "en",
   "ok": false,
@@ -27,17 +27,17 @@
     {
       "retry": 1,
       "reason": "rate_limited_or_ip_blocked",
-      "sleep_s": 5.5
+      "sleep_s": 4.5
     },
     {
       "retry": 2,
       "reason": "rate_limited_or_ip_blocked",
-      "sleep_s": 8.2
+      "sleep_s": 8.7
     },
     {
       "retry": 3,
       "reason": "rate_limited_or_ip_blocked",
-      "sleep_s": 16.9
+      "sleep_s": 17.0
     }
   ]
 }

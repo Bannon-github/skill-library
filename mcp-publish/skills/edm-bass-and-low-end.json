@@ -168,6 +168,12 @@
         "video_id": "D8Hn1-YSe8E",
         "url": "https://www.youtube.com/watch?v=D8Hn1-YSe8E",
         "title": "3 Easy Steps To UK Garage Basslines"
+      },
+      {
+        "from_skill": "dispersed-midbass-phased-texture",
+        "video_id": "9MCc7wbYFQU",
+        "url": "https://www.youtube.com/watch?v=9MCc7wbYFQU",
+        "title": "How I made a Watery Phaser Bass with Harmor | Treyx Tutorial"
       }
     ]
   },
@@ -243,13 +249,22 @@
     {
       "n": 8,
       "action": "Melodic UK garage bassline: when the bass is the hook, hold the accompanying pads on long notes. Anchor syncopated bass notes on chord roots and swing them (the source starts at least at 66% on a 50-100% scale). Add flourishes using octaves, fifths and other chord tones, and bridge roots with short in-scale passing runs, keeping the density from turning into rapid clicking. Slow the bass envelope attack and keep a separate clean sub underneath."
+    },
+    {
+      "n": 9,
+      "action": "Dispersed mid-bass: on the mid-bass layer only, add light distortion, a short note-tuned resonator and long-time multiband compression. Follow with series phase dispersers, for example at 172 Hz and 1.4 kHz, then a high-pass, a modulated phaser with soft clipping, and a roughly 5-band vocoder."
+    },
+    {
+      "n": 10,
+      "action": "Cut excess upper mids from the dispersed mid-bass, optionally adding further dispersion. Recheck and high-pass after each multiband compressor if lows return; add only slight width, keep lows mono, and match output levels rather than stacking gain boosts."
     }
   ],
   "verification": [
     "Sub is mono, clean and centred.",
     "Mid layer high-passed above the sub.",
     "Kick and bass do not mask each other in the drops.",
-    "Melodic garage bass flourishes use chord tones or in-scale passing notes."
+    "Melodic garage bass flourishes use chord tones or in-scale passing notes.",
+    "Dispersed bass texture stays above the separate clean mono sub and does not gain uncontrolled level or pitch wobble."
   ],
   "tags": [
     "bass",
@@ -296,7 +311,8 @@
     "fm-feedback-operator-bass-half-sine-phase-invert-velocity",
     "dual-oscillator-crossover-spectral-smear-wide-bass-and-pluck-kick-fit",
     "stabby-pulsating-bass-envelope-gated-sub-sync-saw-bend-triangle-bandpass-envelope-mono-legato",
-    "swung-melodic-uk-garage-bassline"
+    "swung-melodic-uk-garage-bassline",
+    "dispersed-midbass-phased-texture"
   ],
   "aliases": [
     "bass-design-sub-reese-808-and-layering",
@@ -325,7 +341,8 @@
     "fm-feedback-operator-bass-half-sine-phase-invert-velocity",
     "dual-oscillator-crossover-spectral-smear-wide-bass-and-pluck-kick-fit",
     "stabby-pulsating-bass-envelope-gated-sub-sync-saw-bend-triangle-bandpass-envelope-mono-legato",
-    "swung-melodic-uk-garage-bassline"
+    "swung-melodic-uk-garage-bassline",
+    "dispersed-midbass-phased-texture"
   ],
   "pillar": 7
 }

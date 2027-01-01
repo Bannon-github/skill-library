@@ -1,8 +1,8 @@
 {
   "library_name": "YouTube Practical Skills Library",
   "version": 1,
-  "updated_at": "2026-12-31T16:15:52.818996+00:00",
-  "entry_count": 410,
+  "updated_at": "2027-01-01T16:17:52.474580+00:00",
+  "entry_count": 413,
   "append_rule": "Write batches/YYYY-MM-DD-batch-NN.json then merge unique ids into LIBRARY.json; add skills/<name>.md",
   "entries": [
     {
@@ -5773,6 +5773,45 @@
       "skills": [
         "edm-arrangement-and-energy-curve"
       ]
+    },
+    {
+      "id": "music-production-cwwOLuAuvbc",
+      "video_id": "cwwOLuAuvbc",
+      "url": "https://www.youtube.com/watch?v=cwwOLuAuvbc",
+      "title": "DJW Audio: Morolith - Spectral Analysis Introduction Tutorial",
+      "topic": "music-production",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/cwwOLuAuvbc/raw.txt",
+      "summary": "Skills: resynthesized-partial-morphing-instrument (folded into granular-and-spectral-texture-design)",
+      "skills": [
+        "granular-and-spectral-texture-design"
+      ]
+    },
+    {
+      "id": "music-production-9MCc7wbYFQU",
+      "video_id": "9MCc7wbYFQU",
+      "url": "https://www.youtube.com/watch?v=9MCc7wbYFQU",
+      "title": "How I made a Watery Phaser Bass with Harmor | Treyx Tutorial",
+      "topic": "music-production",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/9MCc7wbYFQU/raw.txt",
+      "summary": "Skills: dispersed-midbass-phased-texture (folded into edm-bass-and-low-end)",
+      "skills": [
+        "edm-bass-and-low-end"
+      ]
+    },
+    {
+      "id": "music-production-KTSzOfVYDZY",
+      "video_id": "KTSzOfVYDZY",
+      "url": "https://www.youtube.com/watch?v=KTSzOfVYDZY",
+      "title": "How to Create Punchy Sub Bass in Your Master",
+      "topic": "music-production",
+      "transcript_source": "youtube-provided",
+      "transcript_file": "raw/KTSzOfVYDZY/raw.txt",
+      "summary": "Skills: master-sub-regeneration-by-diagnosis (folded into edm-mastering-and-quality-checks)",
+      "skills": [
+        "edm-mastering-and-quality-checks"
+      ]
     }
   ],
   "guiding_purpose": "Build an agent that can do anything a human can do, by learning from YouTube how-to videos through their available transcripts (not raw pixels), continuously expanding executable skills, workflows, and curriculums toward that trajectory.",
@@ -7210,6 +7249,43 @@
         "Jx32vNC9pus",
         "tRDJRCoDXPg",
         "Phs51IiTSOo"
+      ]
+    },
+    {
+      "at": "2027-01-01T16:17:52.474580+00:00",
+      "batch": "2027-01-01-synth-youtube-skill-hunt",
+      "folded": [
+        {
+          "video_id": "cwwOLuAuvbc",
+          "skill": "resynthesized-partial-morphing-instrument",
+          "cluster": "granular-and-spectral-texture-design"
+        },
+        {
+          "video_id": "9MCc7wbYFQU",
+          "skill": "dispersed-midbass-phased-texture",
+          "cluster": "edm-bass-and-low-end"
+        },
+        {
+          "video_id": "KTSzOfVYDZY",
+          "skill": "master-sub-regeneration-by-diagnosis",
+          "cluster": "edm-mastering-and-quality-checks"
+        }
+      ],
+      "rejected": [
+        "Qj2bLCq1PA4",
+        "CuF7pb3Hw1E",
+        "ScZIslxpYaU",
+        "7idR6B2UyJg"
+      ],
+      "deferred": [
+        "t6jLV6-etI8",
+        "zAD2cYyaYQU",
+        "NW-wuhNm_F4",
+        "06TYnlwlwnI",
+        "DPpN-AWTxXo",
+        "hNftnTn7TY8",
+        "yDQ7C92REGo",
+        "8KnZP_sz-DA"
       ]
     }
   ],

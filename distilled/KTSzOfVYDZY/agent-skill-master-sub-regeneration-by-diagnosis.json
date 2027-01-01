@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "id": "master-sub-regeneration-by-diagnosis",
+  "name": "Repair missing master sub by diagnosis",
+  "goal": "Delta: distinguish weak but present sub from a master with almost no sub, and generate a sparse phase-aligned lower component only when the fundamental is missing.",
+  "domain": "music-production",
+  "source": {
+    "kind": "youtube-transcript",
+    "video_id": "KTSzOfVYDZY",
+    "url": "https://www.youtube.com/watch?v=KTSzOfVYDZY",
+    "title": "How to Create Punchy Sub Bass in Your Master",
+    "transcript": "youtube-provided",
+    "transcript_note": "Previously saved YouTube auto-generated English transcript via the pipeline fetch ladder.",
+    "batch": "2027-01-01-synth-youtube-skill-hunt",
+    "distilled_path": "distilled/KTSzOfVYDZY/agent-skill-master-sub-regeneration-by-diagnosis.json",
+    "outline_scope": "0:26-11:26"
+  },
+  "prerequisites": [
+    "Stereo analyzer, EQ and optional sub-frequency generator on the master bus"
+  ],
+  "inputs": [
+    {
+      "name": "source_part",
+      "type": "audio",
+      "description": "A stereo mix or master that lacks low-end weight",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "recipe",
+      "description": "A master whose low end is corrected according to whether sub content was weak or absent"
+    }
+  ],
+  "constraints": [
+    "Original synthesis using sounds you own; not affiliated with any vendor. Recreate in a browser/Web Audio or any hybrid synth or DAW with comparable modules.",
+    "House rules: drums enter early, about 10-12 s, after a pad-only intro; melodies use steady fixed pitches; leads stay in a warm middle register or use natural sampled instruments; no rapid clicking textures; lows below 120 Hz stay mono.",
+    "The library's existing rule still applies to designed tracks: prefer one clean mono sub. Treat master-bus sub generation as a sparing repair."
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Inspect the stereo mix between 20 and 60 Hz and decide whether the sub is present but too quiet, or almost entirely absent.",
+      "tool": "Spectrum analyzer",
+      "expect": "The correction method matches the amount of existing sub content."
+    },
+    {
+      "n": 2,
+      "action": "If sub is present but weak, raise 20-60 Hz with a resonant sub filter or a linear-phase EQ. Remove content below 20 Hz with a high-pass filter.",
+      "tool": "EQ",
+      "expect": "Existing sub is stronger without adding a newly generated component."
+    },
+    {
+      "n": 3,
+      "action": "If the mix almost completely lacks sub, use a sub-frequency generator to detect the fundamental and generate a lower pitch-shifted component. Keep the amount nearly off, restrict it to the low range, and enable phase alignment to avoid cancellation.",
+      "tool": "Sub-frequency generator",
+      "expect": "A small amount of new low-frequency content appears below the original fundamental."
+    },
+    {
+      "n": 4,
+      "action": "If the chosen sub generator is too strong for a direct insert, place it on a parallel auxiliary send and blend a little of the processed signal into the original mix.",
+      "tool": "Auxiliary send",
+      "expect": "The generated sub can be blended at a lower level."
+    },
+    {
+      "n": 5,
+      "action": "If the sub needs to translate to small speakers, instead use a harmonic enhancer to create and compress harmonics above the fundamental. Monitor the generated harmonics and original signal separately, then blend them carefully.",
+      "tool": "Low-frequency harmonic enhancer",
+      "expect": "Small speakers suggest the low note without excessive added harmonics."
+    }
+  ],
+  "verification": [
+    "A sub generator is used only when the original mix lacks sub.",
+    "After generating sub, the generated and original components do not cancel, and the low end remains mono under the house rules.",
+    "The result still meets the library's loudness and true-peak targets."
+  ],
+  "tags": [
+    "mastering",
+    "sub-bass",
+    "subharmonic-generation",
+    "phase-alignment",
+    "parallel-processing",
+    "harmonic-enhancement"
+  ],
+  "curriculum_ids": [
+    "curriculum-edm-production"
+  ],
+  "mcp_resource": "skill://master-sub-regeneration-by-diagnosis"
+}

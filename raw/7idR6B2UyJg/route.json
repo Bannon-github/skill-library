@@ -1,6 +1,6 @@
 {
  "video_id": "7idR6B2UyJg",
- "started_at": "2026-11-17T16:28:21.366503+00:00",
+ "started_at": "2027-01-01T16:15:07.483053+00:00",
  "outcome": "CANDIDATES_READY",
  "route": "auto-target-original-audio",
  "language_code": "en",
@@ -46,15 +46,8 @@
   "relations_checked": 1,
   "gap_edges": 1,
   "candidates": 1,
-  "kg": {
-   "videos": 312,
-   "nodes": 1539,
-   "edges": 433,
-   "uncovered_nodes": 25,
-   "uncovered_edges": 168
-  },
   "candidate_ids": [
-   "synth-bass-compressor-eq-1-32"
+   "synth-bass-eq-compressor-1-32"
   ],
   "decision": "GAP",
   "covered_verdict": {
@@ -172,5 +165,5 @@
    "a": true
   }
  ],
- "finished_at": "2026-11-17T16:28:21.597897+00:00"
+ "finished_at": "2027-01-01T16:15:07.720239+00:00"
 }

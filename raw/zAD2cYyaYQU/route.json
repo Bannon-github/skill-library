@@ -1,6 +1,6 @@
 {
  "video_id": "zAD2cYyaYQU",
- "started_at": "2026-12-31T16:14:38.343719+00:00",
+ "started_at": "2027-01-01T16:15:31.508518+00:00",
  "outcome": "DEFER_rate_limited",
  "decisions": [
   {
@@ -24,17 +24,17 @@
     {
      "retry": 1,
      "reason": "rate_limited_or_ip_blocked",
-     "sleep_s": 5.5
+     "sleep_s": 4.5
     },
     {
      "retry": 2,
      "reason": "rate_limited_or_ip_blocked",
-     "sleep_s": 8.2
+     "sleep_s": 8.7
     },
     {
      "retry": 3,
      "reason": "rate_limited_or_ip_blocked",
-     "sleep_s": 16.9
+     "sleep_s": 17.0
     }
    ],
    "then": "DEFER to pipeline/queue/deferred.json; retry later or Matt sets YT_TRANSCRIPT_PROXY"
@@ -56,5 +56,5 @@
    "a": false
   }
  ],
- "finished_at": "2026-12-31T16:15:14.083420+00:00"
+ "finished_at": "2027-01-01T16:16:07.120894+00:00"
 }
